@@ -2,7 +2,7 @@ from fastapi import APIRouter, File, UploadFile, BackgroundTasks, HTTPException,
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 from typing import Optional, List
-from services import process_pdf, get_session_history, build_qa_chain, ProcessingStatus, DocumentStatus
+from .services import process_pdf, get_session_history, build_qa_chain, ProcessingStatus, DocumentStatus
 import os
 import json
 from datetime import datetime
@@ -18,82 +18,30 @@ class ChatRequest(BaseModel):
     class Config:
         json_schema_extra = {
             "example": {
-                "message": "How do I plant maize?",
+                "message": "what is freedom of dpeech",
                 "session_id": "user123"
             }
         }
 
 class ChatResponse(BaseModel):
-    answer: str = Field(..., description="SHAMBA BOT's response")
+    answer: str = Field(..., description="Lawguard's response")
     source_documents: Optional[List[str]] = None
     
     class Config:
         json_schema_extra = {
             "example": {
-                "answer": "To plant maize, first prepare your soil well...",
-                "source_documents": ["farming_guide.pdf", "maize_planting.pdf"]
+                "answer": "you have a right to express your opinion on the matter.",
+                "source_documents": ['document1.pdf', 'document2.pdf']
             }
         }
 
-docs_dir = 'documents'
-db_dir = 'shamba_bot_db'
+docs_dir = 'texts'
+db_dir = 'lawguard_db'
 
 @router.get("/")
 def read_root():
-    return {"message": "Welcome to SHAMBA BOT API 🌱"}
+    return {"message": "Welcome to LawGuard API"}
 
-@router.post("/upload",
-    tags=["Document Management"],
-    summary="Upload Agricultural Document")
-async def upload_file(
-    background_tasks: BackgroundTasks,
-    file: UploadFile = File(..., description="PDF file with agricultural content")
-):
-    """Upload and process agricultural PDF document."""
-    if not file.filename.endswith('.pdf'):
-        raise HTTPException(
-            status_code=400,
-            detail="Only PDF files are accepted"
-        )
-    
-    try:
-        document_id = str(uuid.uuid4())
-        file_path = f"{docs_dir}/{document_id}_{file.filename}"
-        
-        # Save file
-        content = await file.read()
-        with open(file_path, "wb") as f:
-            f.write(content)
-        
-        # Process in background
-        background_tasks.add_task(process_pdf, file_path, document_id)
-        
-        return {
-            "message": "Document upload started",
-            "status": "processing",
-            "document_id": document_id,
-            "filename": file.filename
-        }
-    except Exception as e:
-        raise HTTPException(
-            status_code=500,
-            detail=str(e)
-        )
-
-@router.get("/documents/{document_id}/status",
-    tags=["Document Management"],
-    summary="Check Document Processing Status")
-async def get_processing_status(document_id: str):
-    """Get document processing status."""
-    status_file = f"{docs_dir}/{document_id}_status.json"
-    if not os.path.exists(status_file):
-        raise HTTPException(
-            status_code=404,
-            detail="Document status not found"
-        )
-    
-    with open(status_file, 'r') as f:
-        return json.load(f)
 
 @router.post("/chat",
     tags=["Chat"],

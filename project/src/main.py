@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from dotenv import load_dotenv
 import os
 import uvicorn
-from routes import router  # Import the router from routes.py
+from .routes import router  # Import the router from routes.py
 
 # Load environment variables
 load_dotenv()
@@ -15,10 +15,9 @@ if not openai_api_key:
 
 # Initialize FastAPI app
 app = FastAPI(
-    title="SHAMBA BOT - AI Agricultural Advisor",
+    title="LAWGUARD",
     description="""
-    SHAMBA BOT is an AI agricultural advisor that helps farmers with agricultural information.
-    Upload agricultural documents and get expert farming advice in English or Swahili.
+    LawGuard is a Law assistant that helps with Tanzania law information.
     """,
     version="1.0.0",
 )
@@ -33,8 +32,8 @@ app.add_middleware(
 )
 
 # Create directories
-docs_dir = 'documents'
-db_dir = 'shamba_bot_db'
+docs_dir = 'texts'
+db_dir = 'lawguard_db'
 os.makedirs(docs_dir, exist_ok=True)
 os.makedirs(db_dir, exist_ok=True)
 

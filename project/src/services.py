@@ -5,7 +5,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain.chains import create_retrieval_chain
 from langchain.chains.combine_documents import create_stuff_documents_chain
 from langchain_community.chat_message_histories import ChatMessageHistory
-from prompts import qa_prompt  # Import prompt from prompts.py
+from .prompts import qa_prompt  # Import prompt from prompts.py
 from enum import Enum
 import os
 import json
@@ -36,13 +36,13 @@ openai_api_key = os.getenv("OPENAI_API_KEY")
 llm = ChatOpenAI(
     api_key=openai_api_key,
     model="gpt-4-turbo-preview",
-    temperature=0.7
+    temperature=0.3,
 )
 
 streaming_llm = ChatOpenAI(
     api_key=openai_api_key,
     model="gpt-4-turbo-preview",
-    temperature=0.7,
+    temperature=0.3,
     streaming=True
 )
 
@@ -54,8 +54,8 @@ embedding = OpenAIEmbeddings(
 
 # Chat history storage
 chat_stores = {}
-docs_dir = 'documents'
-db_dir = 'shamba_bot_db'
+docs_dir = 'texts'
+db_dir = 'lawguard_db'
 
 def get_session_history(session_id: str) -> ChatMessageHistory:
     """Get or create chat history for a session."""
@@ -91,21 +91,18 @@ async def process_pdf(file_path: str, document_id: str) -> ProcessingStatus:
             raise ValueError("No content found in PDF")
             
         # Filter for agricultural content
-        agricultural_terms = [
+        law_terms = [
             # English terms
             'agriculture', 'farming', 'crop', 'livestock', 'soil', 'harvest',
             'fertilizer', 'irrigation', 'pesticide', 'seeds', 'planting',
-            # Swahili terms
-            'kilimo', 'ukulima', 'mazao', 'mifugo', 'udongo', 'mavuno',
-            'mbolea', 'umwagiliaji', 'dawa', 'mbegu', 'kupanda'
         ]
         
-        agricultural_docs = [
+        law_docs = [
             doc for doc in documents 
-            if any(term in doc.page_content.lower() for term in agricultural_terms)
+            if any(term in doc.page_content.lower() for term in law_terms)
         ]
         
-        if not agricultural_docs:
+        if not law_docs:
             raise ValueError("No agricultural content found in document")
         
         update_processing_status(document_id, ProcessingStatus(
@@ -156,7 +153,7 @@ async def process_pdf(file_path: str, document_id: str) -> ProcessingStatus:
         raise e
 
 def build_qa_chain(streaming: bool = False):
-    """Build QA chain for SHAMBA BOT."""
+    
     db = Chroma(
         persist_directory=db_dir,
         embedding_function=embedding
