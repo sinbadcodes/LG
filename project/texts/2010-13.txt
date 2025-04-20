@@ -1,0 +1,1515 @@
+Tanzania
+Grazing-Land and Animal Feed Resources Act, 2010
+Act 13 of 2010
+Legislation as at 28 May 2010
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 3 of 2020, Act 9 of 2021.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:14.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2010/13/eng@2010-05-28
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title and commencement .......................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 1
+Part II – Administration provisions ............................................................................................................................................................... 3
+4. Establishment of the Council .............................................................................................................................................................. 3
+5. Functions of the Council ....................................................................................................................................................................... 4
+6. Appointment and functions of the Director ................................................................................................................................... 4
+7. Inspectors ..................................................................................................................................................................................................... 5
+8. Powers of inspectors ............................................................................................................................................................................... 5
+9. Sample of animal feed and appointment of government analyst .........................................................................................  5
+10. Duty to submit sample to the government analyst .................................................................................................................. 6
+11. Certiﬁcate of analysis ........................................................................................................................................................................... 6
+12. Powers of the court to order ............................................................................................................................................................  6
+13. Tampering with feed samples ..........................................................................................................................................................  6
+14. Entry to a dwelling house .................................................................................................................................................................  6
+15. Obstructing an inspector .................................................................................................................................................................... 6
+Part III – Grazing-land development and management .......................................................................................................................  7
+16. Safeguarding and development of grazinglands ....................................................................................................................... 7
+17. Management of communal and strategic grazing-land ........................................................................................................... 7
+18. Grazing-land development ................................................................................................................................................................. 7
+19. Grazing-land management ................................................................................................................................................................. 7
+20. Stock rate and measures in case of excess livestock units ...................................................................................................  7
+Part IV – Control, manufacture and composition of animal feed resources .................................................................................. 8
+(a) – Control and manufacture of animal feed resources .............................................................................................................. 8
+21. Restriction on the manufacture, importation or sale of animal feed resources ......................................................  8
+22. Restriction of premises for manufacture of animal feed resources .............................................................................  8
+23. Registration of premises .............................................................................................................................................................. 8
+24. Revocation of registration of premises ..................................................................................................................................  9
+25. Sterilization of hone and animal products ........................................................................................................................... 9
+26. Application for permit to establish sterilizing plant ......................................................................................................... 9
+27. Validity of registration ..................................................................................................................................................................  9
+28. Replacement of a lost or destroyed document ................................................................................................................. 10
+29. Procedures for sterilization ......................................................................................................................................................  10
+ii
+30. Obligation to furnish prescribed statement ....................................................................................................................... 10
+(b) – Composition of animal feed resources .................................................................................................................................... 10
+31. Composition of animal feed resources ................................................................................................................................  10
+32. Adherence to names and standards of feed resources ..................................................................................................  11
+33. Prohibition or limitation of manufacture and sale of risky or hazardous products .............................................. 11
+Part V – Container, packaging and labelling of animal peed resources ....................................................................................... 11
+34. Labelling of Animal feed resources .............................................................................................................................................  11
+Part VI – General provisions ......................................................................................................................................................................... 12
+37. Protection of grazingland ................................................................................................................................................................. 12
+38. National register .................................................................................................................................................................................. 12
+39. Offences and penalties ..................................................................................................................................................................... 13
+40. General restrictions of forage seeds ............................................................................................................................................ 13
+41. Powers to arrest ..................................................................................................................................................................................  13
+42. Facilitative powers of the court .................................................................................................................................................... 13
+43. Transitional provision ........................................................................................................................................................................ 13
+44. Regulations ............................................................................................................................................................................................ 13
+First Schedule (Made under seclion 4(4)) ................................................................................................................................................  14
+Second Schedule (Made under section 21(2)) ........................................................................................................................................  15
+Third Schedule (Made tinder section 30.31 and 32 ............................................................................................................................. 16
+iii
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+Tanzania
+Grazing-Land and Animal Feed Resources Act, 2010
+Act 13 of 2010
+Published in Tanzania Government Gazette 22 on 28 May 2010
+Assented to on 20 May 2010
+Commenced on 1 November 2010 by  Grazing-Land and Animal
+Feed Resources Act (Date of Commencement) Notice, 2010
+[This is the version of this document as it was from 28 May 2010 to 18 June 2020.]
+An Act to provide for the management and control of grazing lands, animal feed resources and trade and
+to provide for other related matters.
+ENACTED by Parliament of United Republic of Tanzania.
+Part I – Preliminary provisions
+1.
+Short title and commencement
+This Act may be cited as the Grazing-land and Animal Feed Resources Act, 2010 and shall come into
+operation on such a date as the Minister may, by notice published in the Gazette, appoint.
+2.
+Application
+This Act shall apply to Mainland Tanzania.
+3.
+Interpretation
+In this Act, unless the context otherwise requires—
+“agro-pastoralist” means a person whose household income depends on livestock and crop farming;
+“analyst” means an analyst appointed under section 9;
+"animal" means all vertebrate and invertebrate animals other than human beings;
+"animal carcass" means the dead body of any animal, bird or ﬁsh;
+"animal feed resources" means animal feeds, feedstuffs and feed additives;
+"animal feed scientist" means an expert in animal science, veterinary science, range science or feed
+technology;
+“animal products” means meat, milk, bones, hides and skins, blood, hooves, horns and any other product
+of animal origin used as an ingredient in animal feed formulation;
+"by-products" means secondary products produced in addition to the principal product;
+"carrier" means carrier by air, railway, vehicle and vessels of all descriptions;
+"carrying capacity" means the potential of a unit of land to support a speciﬁed number of animals for a
+period of time without suffering detrimental effects;
+"certiﬁcation agency" means the Tanzania Ofﬁcial Seeds Certiﬁcation Agency established under the Seed
+Act;
+[Cap 308]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+"commercial animal feeds" means any material or substance meant for feeding domesticated animals
+singly or in combination with other materials to fulﬁl a nutritional requirement;
+"commercial feed resources" means all edible materials which arc sold for the purpose of mixing or
+feeding of domestic animals;
+“common seed” means a variety of seeds of any kind for sale in Mainland Tanzania but without deﬁned
+pedigree records;
+"communal grazing-lands" means grazing-lands owned by livestock keepers;
+“concentrate” means a feed used with another to improve the nutritive balance of the total and may or
+may not be intended to be further diluted and mixed to produce a supplement or complete feed;
+“Council” means the Council established by section 4;
+“customary land tenure” has the meaning ascribed to it under the Land Act;
+[Cap 113]
+"deferred grazing-land" means an area within the grazing-land which has been put off from use for a
+speciﬁed period of time for the purpose of allowing vegetation regeneration;
+"Director" means the Director responsible for grazing-lands utilisation and animal feed resources;
+"feed additives" means any material or substance added in the feed mixture or its parts to improve or
+maintain the quality in any form or provide a medicinal effect;
+"feed" means any edible material that provides nutrients to animals;
+"forage" means vegetative material derived from plants including leaves, stems, ﬂowers, pods, seeds, buds
+or barks meant for feeding animals;
+"formula feed" means two or more ingredients proportioned, mixed and processed according to
+speciﬁcations;
+"general land" has the meaning ascribed to it under the Land Act;
+[Cap 113]
+"grade name" includes any mark, description or designation of a grade;
+"grazing-land inventory" means a list of resources or physical features found in a grazing-land;
+"grazing-land management unit" means an area within a grazing land as shall be prescribed;
+"grazing-land trend" means a direction of change of a grazing land condition over time;
+"grazing-land" means a developed or undeveloped land used for grazing;
+"label" includes any legend, word, mark, symbol or design applied or attached to, included in, belonging to
+or accompanying any seed, animal feed, feed resources and feed additives or package;
+“livestock keeper” means any person who engages livestock keeping for production purposes;
+“livestock unit” means mature stock of 250 kilograms live weight;
+"Minister" means the Minister responsible for livestock;
+"National Register" means a register kept by the Director;
+"overgrazing" means stocking in a manner which is consistently higher than the carrying capacity, such
+that it degrades the ecosystem;
+"package" includes a sack, bag, barrel, case or any other container in which seed or animal feed resources
+arc packed;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+"pastoralist" means a person whose household livelihood depends on livestock and includes nomads,
+transhumant and semi transhumant;
+"permit" means a permit issued by the competent authority under section 26;
+“phytosanitary” means any measure applied to protect plant life or health within the territory from the
+risks related to the entry, establishment or spread of pests or diseases, disease carrying organisms or
+disease-causing organisms;
+"premises" means any land, building, vehicle and vessel or any part thereof or receptacle whatsoever
+used for the purpose of manufacturing, selling, transporting or in any way connected with the handling of
+animal, animal feeds, feed resources and feed additives:
+“prescribed statement” means a written declaration of content and amount of moisture present in the
+feed material;
+“ranch” means a livestock farm with established boundaries and relevant infrastructures used for the
+production of meat, milk, or wool;
+“rangeland” means land on which the indigenous vegetation is predominantly grassed, grass-like plants,
+forbs or shrubs and is managed as a natural ecosystem;
+“reserved land” has the meaning ascribed to it under the Land Act;
+[Cap 113]
+"seed" means the seed of any cereal, forage, legume, tree, turf, root, vegetable, ﬁbre or oil bearing crop
+grown, sold or offered for sale and distributed or given away;
+“stocking rate,” means the actual number of animals per unit area of grazing land for a speciﬁc period of
+time;
+“Tanzania pedigree grade” has the meaning ascribed to it under the Seeds Act;
+[Cap 308]
+"village land" has the meaning ascribed to it under the Village Land Act:
+[Cap 114]
+“zoo-sanitary” means any of the measures applied to protect human and animal life or health arising
+from food additives, contaminants, toxins or disease-causing organisms in animal feeds.
+Part II – Administration provisions
+4.
+Establishment of the Council
+(1)
+There is established a Council to be known as the National Grazing-land and Animal Feed
+Resources Advisory Council.
+(2)
+The Council shall be composed of a Chairman and eleven other members all of whom shall be
+appointed by the Minister.
+(3)
+Other members of the Council shall be drawn from the following institutions:
+(a)
+a representative from the Ministry responsible for local government authorities;
+(b)
+a representative from the Ministry responsible for lands;
+(c)
+one member from national pastoral and agro pastoral organisations;
+(d)
+a representative from the Tanzania Ranching Association;
+(e)
+a representative from the National Commercial Forage Producers Association;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+(f)
+a representative from the Tanzania Bureau of Standards;
+(g)
+a representative from the Tanzania Food and Drugs Authority;
+(h)
+a representative from the Directorate of Veterinary Service;
+(i)
+one representative from the Tanzania Feed Manufacturers Association;
+(j)
+the Director of the National Livestock Research Institute;
+(k)
+one representative from the irrigation department
+(4)
+The provisions of the First Schedule to this Act shall govern the tenure of ofﬁce, termination of
+appointment and proceedings at the meetings of the Council.
+(5)
+The Director of Grazing land shall be the Secretary to the Council.
+5.
+Functions of the Council
+(1)
+The Council shall have the general function of advising the Minister on policies and strategics for
+promotion, development and management of grazing-land and animal feed resources.
+(2)
+Without prejudice subsection (1), the Council shall perform functions in relation to—
+(a)
+advocacy for participatory, equitable use and management of grazing-land resources;
+(b)
+foster collaboration with public and private institutions or authorities in issues related to the
+use and management of grazing-land;
+(c)
+collaborate with other agencies in setting up standards for animal feed resources; and
+(d)
+perform any other functions as may be directed by the Minister.
+6.
+Appointment and functions of the Director
+(1)
+There shall be a Director within the organisational structure of the Ministry responsible for
+grazing-land who shall be responsible for the day to day administration of grazing-land utilisation
+and animal feed resources.
+(2)
+The Director appointed under sub-section (1) shall be the Secretary to the Council.
+(3)
+The functions of the Director shall be to—
+(a)
+manage and control grazing-land, animal feed resources and trade;
+(b)
+develop policy, strategics, activities and implementation plan for the management and
+development of grazing-land control, manufacture and composition of animal feed resources
+and control of container, packaging and labelling of animal feed resources;
+(c)
+liaise with the Tanzania Bureau of Standards in setting standards on animal feed resources;
+(d)
+provide backstopping and capacity building to local government authorities in coordinating
+and supervising the implementation of this Act;
+(e)
+issue operational guidelines and standard operating procedures for the manufacture and
+composition of animal feed resources, container packaging and labelling of animal feed
+resources; and
+(f)
+perform any other functions as may be assigned by the Minister.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+7.
+Inspectors
+(1)
+For the purposes of this Act, the Minister shall designate speciﬁed ofﬁcers in the central
+government and local government authorities to be inspectors who shall perform functions
+stipulated under subsection (3).
+(2)
+A person shall not be qualiﬁed for designation as an inspector unless that person possess a
+minimum or equivalent qualiﬁcation of a bachelor degree in animal science, range science,
+veterinary medicine or animal feeds technology.
+(3)
+The inspector shall perform the following functions—
+(a)
+to inspect premises, dealing and handling animal feed resources for compliance:
+(b)
+to take feed samples or feed additives in the prescribed manner for the purpose of analysis;
+(c)
+to take such measures as in the opinion of the Director, shall be necessary or expedient for
+prevention of manufacturing of compounded animal feeds or feed additives.
+(4)
+Every inspector shall, in the performance of the functions under this Act, maintain a system
+of consultation and collaboration with the Tanzania Bureau of Standards or any other body
+established by or under any written law and having functions which relate to animal feeds quality
+and safety standards or public health generally.
+8.
+Powers of inspectors
+(1)
+The inspector may, at any reasonable time—
+(a)
+enter and inspect any premises in which he has reasonable grounds for believing that there
+is any animal feed resources or sterilizing plant or records pertaining to the importation,
+manufacture or sale of animal feed resources or to the operation of such sterilizing plant;
+(b)
+open and examine any package found in that premises; and
+(c)
+inspect, seize, remove or take samples of any animal feed resources in the prescribed
+manner, books, records or documents found in or upon such premises or to the sterilizing of
+bones or other products of an animal carcass, if he considers necessary.
+(2)
+The inspector shall, where any sample procured pursuant to the provisions of paragraph (c) of
+subsection (1) is intended for analysis by an analyst, inform the owner of the animal feed resources
+or other substances that the sample shall be analysed.
+(3)
+The inspector shall enforce standards, designs, construction and maintenance criteria for grazing-
+land improvement and other additional conditions, stipulations or modiﬁcations made or
+prescribed by the Minister.
+9.
+Sample of animal feed and appointment of government analyst
+(1)
+Where an inspector has taken a sample of animal feed resources or other substances for analysis, he
+shall—
+(a)
+divide the sample into three pails and cause it to be marked;
+(b)
+seal and fasten it up;
+(c)
+submit two of the parts of the sample to the analyst together with a signed statement taken
+in the prescribed manner; and
+(d)
+deliver the third part to the owner or seller as may be prescribed.
+(2)
+The Minister may, by notice in the Gazette, appoint a suitably qualiﬁed person to be an analyst for
+the purposes of this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+10.
+Duty to submit sample to the government analyst
+The analyst shall, subject to the provisions of section 9 and any regulation made under this Act, analyse
+any sample submitted to him and issue a certiﬁcate.
+11.
+Certiﬁcate of analysis
+(1)
+The analyst shall issue a signed certiﬁcate for any sample delivered to him for analysis.
+(2)
+Every certiﬁcate of an analyst issued under this Act shall be in the form prescribed in the
+regulations.
+(3)
+Where any method is prescribed for the analysis of any animal feed resources, the analyst shall, in
+his certiﬁcate, declare that he has used the prescribed method.
+(4)
+Any person who causes or permits any copy of an analyst's certiﬁcate obtained under this Act to be
+used in any advertisement commits an offence.
+12.
+Powers of the court to order
+(1)
+The court, before which any proceedings arc conducted under this Act, may order pail of the
+original sample produced before it to be sent to an analyst other than the analyst who analysed the
+sample.
+(2)
+A certiﬁcate of the results of analysis issued by the analyst under this section shall, in the absence
+of other evidence to the contrary, be accepted as evidence of the facts stated in it.
+13.
+Tampering with feed samples
+Any person who fraudulently tampers or interferes with any feed sample in the course of collecting it or
+when it is taken or submitted for analysis commits an offence and shall, on conviction, be liable to a ﬁne
+not exceeding shillings three million or to imprisonment for a term not exceeding two years or to both.
+14.
+Entry to a dwelling house
+(1)
+Where any premises referred to in paragraph (a) of sub-section (3) of section 7 is a dwelling house,
+an inspector may enter into that dwelling house in the company of the Chairman of the Village or
+Kitongoji leader of the location in which the premises is located.
+(2)
+Where upon an application, the court is satisﬁed by information on afﬁdavit that—
+(a)
+the conditions for entry exist in relation to a dwelling house;
+(b)
+entry to the dwelling-house is necessary for any purpose relating to the administration or
+enforcement of this Act; or
+(c)
+entry to the dwelling-house has been refused or that there are reasonable grounds for
+believing that entry to the premises may be refused,
+it shall issue an order authorizing the inspector named therein to enter into that dwelling house
+subject to such conditions as may be speciﬁed in the order.
+(3)
+The owner or person in charge of any premises prescribed under subsection (1) shall give an
+inspector all reasonable assistance to enable the inspector to carry out his duties or performing his
+functions.
+15.
+Obstructing an inspector
+(1)
+No person shall obstruct or hinder an inspector from carrying out his duties or performing his
+functions under this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+(2)
+Any person who makes a false or misleading statement or obstruct an ofﬁcer engaged in carrying
+out his duties or performing his functions under this Act commits an offence.
+Part III – Grazing-land development and management
+16.
+Safeguarding and development of grazinglands
+(1)
+The grazing-lands shall be demarcated or delineated in accordance with the provisions of the
+Village Land Act and the Land Use Planning Act.
+(2)
+Without prejudice to the generality of section 32(1) of the Village Land Act, the Village Council
+shall grant the right of way for stock-driving for purposes of providing access to water, dipping,
+marketing facilities and other services which are not within the grazing-land.
+[Cap. 113]
+[Cap. 114]
+17.
+Management of communal and strategic grazing-land
+(1)
+The Village Council shall set aside part of the communal village land to be a strategic grazing-land
+in accordance with the provisions of the Land Use Planning Act.
+(2)
+t he grazing-lands referred to in subsection (1), shall be communally or privately owned by livestock
+keepers.
+(3)
+Subject to other written laws, the Village Council shall prohibit, restrict, limit or control entry into
+grazing land for purposes of cultivation, mining, establishment of wildlife protected areas or any
+other use other than livestock keeping.
+18.
+Grazing-land development
+(1)
+Any development on the grazing-land, shall be undertaken in a manner that is consistent with
+sustainable land use planning and management practices.
+(2)
+The grazing-land development shall include but not limited to—
+(a)
+vegetation management practices directly concerned with the use and growth of plants;
+(b)
+livestock management and marketing infrastructure; and
+(c)
+environmental conservation and development of water sources for livestock use.
+(3)
+The land set for livestock keeping shall be developed in the manner prescribed by the Minister in
+consultation with the Village Assembly.
+19.
+Grazing-land management
+(1)
+The local government authorities shall prepare grazing-land inventory, trend condition and land
+use planning for sustainable grazing-land productivity.
+(2)
+The plans shall, become effective upon approval by the village land use planning authority as
+stipulated under the land use planning Act.
+20.
+Stock rate and measures in case of excess livestock units
+(1)
+Where an inspector is satisﬁed that there arc excess livestock units in the grazing-land he
+may order and issue a three years notice to the livestock owner for the harvesting or any other
+appropriate measures of such number of livestock unit so kept or grazed.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+(2)
+The owner who has been issued with a notice under subsection (1) shall within the period of
+three years progressively harvest or take any other appropriate measures in relation to the excess
+livestock units.
+(3)
+The inspector may, upon expiry of the period of three years, and on application or request by the
+livestock owner, extend the period for harvesting or any other appropriate measure to a further
+period not exceeding three years.
+(4)
+The inspector shall, where the owner fails to comply with an order made under this section, apply
+to the court for an order to enforce the order for harvesting or any other appropriate measure.
+(5)
+For the purposes of this section, the Minister shall prescribe the authorised stocking rate on a
+grazing-land.
+Part IV – Control, manufacture and composition of animal feed resources
+(a) – Control and manufacture of animal feed resources
+21.
+Restriction on the manufacture, importation or sale of animal feed resources
+(1)
+A person shall not manufacture, export from or import into Mainland Tanzania any animal feed
+resources unless he has obtained a permit issued by the competent authority.
+(2)
+A person shall not manufacture, sell, export or import into Mainland Tanzania any animal Iced
+resources that may adversely affect animal, human health and the environment or which contain
+substances listed under the Second Schedule to this Act.
+(3)
+Any person who manufactures, intends to manufacture or import animal feed resources for
+commercial purposes or for commercial production, shall be required to engage a qualiﬁed animal
+feed scientist.
+(4)
+For the purpose of this section "competent authority" means the Director, a local government
+authority or any person who, in accordance with the provisions of this Act, has powers to issue a
+permit.
+22.
+Restriction of premises for manufacture of animal feed resources
+(1)
+A person shall not manufacture animal feed resources outside the premises registered in
+accordance with this Act.
+(2)
+Any person who contravenes the provisions of this section commits an offence.
+23.
+Registration of premises
+(1)
+A person who wishes to register a premises for manufacturing animal feed resources shall make an
+application to the Director in the prescribed manner.
+(2)
+The Director may, if the premises arc in compliance with standards for the manufacture of animal
+feed resourses, register the premises and issue a certiﬁcate of registration.
+(3)
+The Director may, when an application is made for the registration of premises, grant or refuse the
+application and give reasons for such refusal.
+(4)
+Any person who is aggrieved by the decision of the Director to refuse the application for
+registration may appeal to the Minister.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+24.
+Revocation of registration of premises
+(1)
+The Director may, on the recommendation of an inspector, revoke the registration of any premises
+registered if he is satisﬁed that the premises arc no longer in compliance with the set standards.
+(2)
+Any person who is aggrieved by the decision of the Director may appeal to the Minister.
+25.
+Sterilization of hone and animal products
+(1)
+A person shall not—
+(a)
+use any animal feed resources which contain bone or any other substance derived from an
+animal carcass that has not been rendered sterile; or
+(b)
+import bones or any other substances derived from an animal carcass for the purpose of
+manufacturing.
+any animal feed resources, unless he has ﬁrst submitted to the Director a certiﬁcate signed in
+the country of origin by a designated authority, certifying that such bone or substance has been
+effectively and completely sterilized in such manner as may be prescribed and is free from such
+pathogenic organisms.
+(2)
+A person shall not manufacture or sell animal feed resources containing bone or any other
+substance derived from an animal carcass unless such bone or substance has been sterilized in the
+prescribed manner.
+(3)
+Any person who contravenes the provisions of this section commits an offence.
+26.
+Application for permit to establish sterilizing plant
+(1)
+Any person who intends to establish a sterilizing plant for carcass, parts of carcass or blood for the
+purpose of manufacturing or sale of animal feed resources shall make an application for permit to
+the Director.
+(2)
+Where the Director is satisﬁed that the applicant has complied with conditions for the activity for
+which the application is made, he shall issue a permit.
+(3)
+Any person who is aggrieved by the decision of the Director may appeal to the Minister.
+(4)
+Without prejudice to any other written law, the Director shall maintain a register of sterilizing
+plants for the purposes of this Act.
+(5)
+Any person who, manufactures or sells animal feed resources in contravention of subsection (1)
+commits an offence.
+27.
+Validity of registration
+(1)
+A registration certiﬁcate of premises and sterilizing plants issued under this Act shall be valid for
+three years and shall be renewable on payment of the prescribed fees.
+(2)
+The Minister may, by order in the Gazette, prescribe terms and conditions for registration of the
+premises including—
+(a)
+form and method of application under this section;
+(b)
+fees payable on the issuing a of certiﬁcate of registration; and
+(c)
+such other information as may be prescribed.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+28.
+Replacement of a lost or destroyed document
+(1)
+Where the registration certiﬁcate or any other certiﬁcates or documents issued under this Act is lost
+or destroyed, the holder of such document, may apply to the Director for a duplicate of the lost or
+destroyed certiﬁcate or document.
+(2)
+The Director shall, after being satisﬁed that the document has been lost or destroyed and upon
+payment of the prescribed fee, issue a duplicate certiﬁcate or document.
+(3)
+The certiﬁed copy of the certiﬁcate or document shall be as effective as the original.
+29.
+Procedures for sterilization
+(1)
+Any person undertaking sterilization of carcass, parts of carcass or blood shall do so in the manner
+prescribed by the Director.
+(2)
+Any person who contravenes the provisions of this section commits an offence.
+30.
+Obligation to furnish prescribed statement
+(1)
+Animal feed resources speciﬁed in paragraph (k) of the Third Schedule shall contain the following
+information on the container or package—
+(a)
+the name of product;
+(b)
+the name and address of manufacturer;
+(c)
+the batch number;
+(d)
+the net mass;
+(e)
+the manufacturing and expiry date;
+(f)
+directions and precautions for use;
+(g)
+information about the species or category of animals for which the feed is intended;
+(h)
+name and relative amount of any ingredients speciﬁed in the Third Schedule;
+(i)
+directions on storage temperature and humidity;
+(j)
+registered label with the ofﬁcial stamp or signature of the manufacturer and registration
+number; and
+(k)
+the country or place of origin.
+(2)
+All animal feed resources speciﬁed under paragraph (k) of the Third Schedule shall bear a label
+conspicuously, indelible and ﬁrmly attached onto the container or package and a similar one
+included inside the container or package.
+(3)
+Any person who contravenes the provisions of subsection (1) commits an offence and shall on
+conviction be liable to a ﬁne not exceeding shillings three million or to imprisonment for a term not
+exceeding two years or to both.
+(b) – Composition of animal feed resources
+31.
+Composition of animal feed resources
+All animal feed resources shall conform to and be manufactured or processed in accordance with the
+current Tanzanian and International Standards of good manufacturing practices speciﬁed in the Third
+Schedule.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+32.
+Adherence to names and standards of feed resources
+(1)
+There shall be a list of names, classiﬁcation, composition and levels of animal feed resources,
+ingredients in animal feeds and feed additives, deﬁnitions implied on sale under certain names and
+standards set out on the Third Schedule to this Act.
+(2)
+Any person who sells or uses any of the listed animal feed resources contrary to names and
+standards speciﬁed under subsection (1) commits an offence.
+33.
+Prohibition or limitation of manufacture and sale of risky or hazardous products
+(1)
+A person shall not, with intent to manufacture and sell animal feed resources—
+(a)
+add any substance to the animal feed resources or use any risk substances or any hazardous
+material as an ingredient of that animal feed resources or feed additives during manufacture
+or extract any constituent from them; or
+(b)
+subject the animal feed resources to any other process or treatment that may lead to
+substandard.
+(2)
+Any person who contravenes the provisions of subsection (1) commits an offence and shall on
+conviction be liable to a line not exceeding shillings one million or to imprisonment for a term not
+exceeding six months or to both.
+Part V – Container, packaging and labelling of animal peed resources
+34.
+Labelling of Animal feed resources
+(1)
+A person shall not, in the course of his business, sell, supply or have in his possession, for the
+purpose of selling or supplying any animal feed resources a container or package which is not
+labelled.
+(2)
+Without prejudice subsection (1), a person shall not in the course of a business, supply animal feed
+resources of any description in a container or package which is labelled or marked in such a way
+which—
+(a)
+falsely describes the product; or
+(b)
+is likely to be misleading as to the nature, quality, efﬁcacy and safety of the product or as to
+the use or effects of animal feed resources of that description.
+(3)
+Every container of animal feed resources shall be conspicuously and indelibly marked or the
+particulars shown on it shall bear a securely attached label showing the following particulars on it—
+(a)
+the name and full postal and business address of the manufacturer or seller;
+(b)
+the name and weight of the animal feed resources packed in it;
+(c)
+the guaranteed analysis expressed as a percentage to the ﬁrst decimal place of each of the
+constituents;
+(d)
+the date of manufacture or other code or reference ﬁgures or letter by which the animal feed
+resources may be identiﬁed.
+(4)
+Any person who contravenes the provisions of subsection (3) commits an offence and shall upon
+conviction be liable to a Tine not exceeding shillings three million or to imprisonment for a term of
+not less than two years or to both.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+35.
+Containers and packages
+(1)
+Approved animal feed resources exposed for sale shall be packed in containers which arc of
+sufﬁcient strength and sufﬁciently sealed.
+(2)
+A person shall not pack animal feed resources in a container or package which may alter its
+efﬁcacy, safety and quality.
+36.
+Animal feed resources leaﬂets
+(1)
+A person shall not, in the course of a business, supply animal feed resources leaﬂets relating
+to such animal feed resources and animal products which do not comply with regulations
+made under this Act.
+(2)
+A person shall not, in the course of a business, supply, animal feed resources leaﬂets which—
+(a)
+falsely describe animal feed resource products to which it relates; or
+(b)
+is likely to be misleading as to the nature, efﬁcacy, safety and quality of such animal
+feed resources.
+Part VI – General provisions
+37.
+Protection of grazingland
+The local government authority may, for the purposes of soil conservation, prevention of adverse effects
+to soil and soil erosion in a grazing-land, rehabilitation, protection or improvement of the grazing-land,
+make by-laws on—
+(a)
+clearing of land for the purpose of cultivation of crops other than animal feed;
+(b)
+use of implements or machinery:
+(c)
+introduction or removal of Hora or fauna;
+(d)
+gathering of natural produce;
+(e)
+introduction, grazing, watering or movement of stock and other domestic animals;
+(f)
+husbandry practices of grazing-land; and
+(g)
+construction of infrastructures.
+38.
+National register
+The Director shall, for the purposes of grazing-land and development of animal feed resources, keep and
+maintain a National Register of—
+(a)
+grazing-land demarcated for livestock use;
+(b)
+forage and forage products producers and importers;
+(c)
+pastoral associations;
+(d)
+ranching associations;
+(e)
+animal feed resources producers and dealers;
+(f)
+animal feed additive producers and dealers;
+(g)
+feed producers associations; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+(h)
+livestock producers associations.
+39.
+Offences and penalties
+Any person who contravenes any provision of this Act for which no speciﬁc penalty has been prescribed
+shall be liable on conviction to a ﬁne not exceeding shillings one million or to imprisonment for a term not
+exceeding six months or to both.
+40.
+General restrictions of forage seeds
+(1)
+A person shall not, unless prescribed otherwise—
+(a)
+sell, or export any seed grown or produced in Tanzania as per the Seeds Act, which docs not
+conform with the prescribed standards and is marked and packed in the package which is not
+labelled in the prescribed manner, or
+(b)
+sell, stock, advertise or distribute for sale any seed variety that is not prescribed for sale or
+importation.
+(2)
+Any person who contravenes this section commits an offence and upon conviction shall be liable to
+a ﬁne not exceeding shillings three million or to imprisonment for a term not exceeding two years
+or to both.
+41.
+Powers to arrest
+An inspector or a police ofﬁcer may arrest without warrant any person whom he reasonably suspects to
+have committed an offence under this Act or any regulations made under this Act where—
+(a)
+that person refuses to give his name and address or gives a name or address which there is reason to
+believe to be false; or
+(b)
+there is reason to believe that such person is likely to abscond.
+42.
+Facilitative powers of the court
+The court, before which proceedings have been instituted under this Act, may if it thinks ﬁt, cause part
+of the original sample produced before it to be submitted to the analyst other than the analyst who has
+analysed the other parts of the sample.
+43.
+Transitional provision
+For purpose of giving room for preparation for the implementation of the requirement for removal of
+excess livestock units, the provisions relating to stock rate and measures to be taken in ease of excess
+livestock units shall not be enforced during the initial three years of the coming into operation of this Act.
+44.
+Regulations
+The Minister may make regulations prescribing—
+(a)
+the safeguarding, development and sustainable use of grazing-lands;
+(b)
+the manner of making inspection on grazing-lands and animal feed resources;
+(c)
+standards of animal feed resources;
+(d)
+requirements for proper storage of animal feed resources;
+(e)
+the manner in which animal feed resources shall be packed, branded, labelled and sealed;
+(f)
+the manner in which animal feed additives shall be described;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+(g)
+the methods whereby bones and other substances derived from an animal carcass shall be sterilized
+for sale or for manufacture as animal feed resources;
+(h)
+prescribing in collaboration with other seed certiﬁcation agencies procedures to ensure the
+varietals purity of all foundation and certiﬁed seed;
+(i)
+prescribing the forms to be used and the particulars to be furnished for any of the purposes of this
+Act;
+(j)
+prescribing the terms and conditions under which and the manner in which forage plants may be
+inspected or seeds may be graded or tested;
+(k)
+prescribing the minimum standards of purity, germination, quality and disease for seeds;
+(l)
+prescribing the packing and marking of seeds and labelling of the packages thereof;
+(m)
+prescribing the terms and conditions under which varieties of a kind may be certiﬁed;
+(n)
+prescribing the taking of samples and the testing of seeds for the purposes of this Act;
+(o)
+prescribing the fees that may be charged for any services provided or for anything to be done under
+this Act;
+(p)
+prescribing the varieties of forage seeds that may be grown, sold, imported or exported;
+(q)
+prescribing grades of forage seeds;
+(r)
+prescribing procedures for storage and preservation of forage seeds;
+(s)
+prescribing procedures for the detention or destruction of anything seized, forfeited or placed under
+stop sale under the provisions of this Act;
+(t)
+importation of risk products for animal feeds production; and
+(u)
+generally prescribing anything, which in this Act, is required or authorized.
+First Schedule (Made under seclion 4(4))
+Tenure of members and procedure for meetings
+1.
+Tenure of ofﬁce
+(1)
+A member of the Council shall hold ofﬁce for a term not exceeding three years from the date of his
+appointment and may be eligible for reappointment to one more term.
+(2)
+In the case of a member who is a member by virtue of his holding some other ofﬁce, he shall cease
+to be a member upon his ceasing to hold that other ofﬁce.
+(3)
+A member appointed may at anytime resign his ofﬁce by notice in writing to the appointing
+authority.
+(4)
+Notwithstanding the a foregoing provisions, the appointing authority may at any lime revoke an
+appointment of a member.
+(5)
+If a member of the Council who is a member by virtue of his ofﬁce is unable for any reason to attend
+any meeting of the Council, he may nominate in writing another person from his institution to
+attend the meeting on his behalf.
+(6)
+Where any vacancy occurs in the membership of the Council by any reason of any member thereof
+or otherwise, the appointing authority may appoint another person to ﬁll that vacancy.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+2.
+Meetings of council
+The Council shall ordinarily meet for the transaction of its business at the times and places to be
+determined by it but it shall meet at least once every three months.
+3.
+Notice of meeting
+The secretary to the Council shall give each member adequate notice of the lime and place of every
+meeting and shall keep record of the proceedings of every meeting of the Council.
+4.
+Quorum
+The quorum at any meeting of the Council shall be a half of the total number of members of the Council.
+5.
+Decision of Council
+(1)
+Any matter proposed al the meeting of the Council shall be decided by a majority of the votes of
+the members present and voting and in the event of an equality of votes, the person presiding shall
+have a casting vote in addition to his normal or deliberative vole.
+(2)
+Notwithstanding sub-paragraph (1), a decision may be made by the Council without a meeting by
+way of circulation of the relevant papers among the members, and expression in writing of the
+views of the majority of members.
+6.
+Council to conﬁrm minutes of meetings
+(1)
+The Council shall cause to be recorded and kept minutes of all business conducted or transacted
+at its meetings and the minutes of each meeting of the Council shall be read and conﬁrmed or
+amended and conﬁrmed at the next meeting and signed by the person presiding at the meeting.
+(2)
+Minutes signed or purporting to have been signed by the person presiding at the meeting of the
+Council shall in absence of proof of error be deemed to be a correct record of the meeting whose
+minutes they purport to be.
+7.
+Council to regulate its proceedings
+Subject to the provisions of this Schedule the Council shall regulate its own proceedings.
+Second Schedule (Made under section 21(2))
+Hazardous ingredients in animae feed resources
+1.
+Salts soluble in water, if present in an animal feed in proportion likely to be hazardous to the health of the
+animals, or generally retard or curtail the performance of animals
+2.
+All poisonous substances except those naturally present in the materials or materials from which the
+compounded animal feeds is derived.
+3.
+(1)
+Sand, siliceous matter or other insoluble mineral matter not naturally associated with ingredients
+of the feed resources which do not fall within the scope of this schedule, or which, even if naturally
+so associated, are present in greater proportion than the maximum that may be expected to be to
+such natural association.
+(2)
+For the purpose of subparagraph (1), the term insoluble" shall imply insolubility in hydrochloric
+acid, as determined by a prescribed method.
+(3)
+The term "natural association" shall be construed as applying to average commercial samples of the
+feeding material with which it may be claimed that a particular mineral ingredient is associated.
+(4)
+Any other ingredient unsuitable for inclusion in compounded animal feed resources, including, but not
+limited to such materials like mouldy material, auto-oxidized fats, heat damaged material, saponins, toxic
+or noxious seeds and weeds, pathogenic materials or any other material which, by means of organoleptic
+assessment, appears unsuitable for use in animal feeds and/or feed additives.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+(5)
+Any contaminant resulting from pesticide application, industrial contaminants or radioactive material.
+Third Schedule (Made tinder section 30.31 and 32
+Names, classiﬁcation, composition and levels of animal feed
+resources, ingredients in animal feeds and feed additives
+and deﬁnitions implied on sale under certain names
+Article
+Particulars to be contained in prescribed statement
+A: Grains and cereals
+Bailey
+Moisture, aﬂatoxin contamination not more than 10 ppb. metabolizable
+energy, sugar & starch respectively.
+Burlrush millet
+Moisture, aﬂatoxin contamination not more than 10 ppb. metabolizable
+energy, sugar & starch respectively.
+Finger millet
+Moisture, aﬂatoxin contamination not more than 10 ppb. metabolizable
+energy, sugar & starch respectively.
+Maize
+Moisture, aﬂatoxin contamination not more than 10 ppb. metabolizable
+energy, sugar & starch respectively.
+Whole maize cob
+Moisture, aﬂatoxin contamination not more than 10 ppb. metabolizable
+energy, sugar & starch respectively.
+Maize ﬂaked
+Moisture, aﬂatoxin contamination not more than 10 ppb. metabolizable
+energy, sugar & starch respectively.
+Oat Feed (grain or crushed)
+Moisture, allatoxin contamination not more than 10 ppb. metabolizable
+energy, sugar & starch respectively.
+Rice Polished
+Moisture, aﬂatoxin contamination not more than 10 ppb. metabolizable
+energy, sugar & starch respectively.
+Sorghum, white
+Tannic acid, moisture, allatoxins contamination not more than 10ppb.
+Sorghum, red
+Tannic acid, moisture, allatoxins contamination not more than 10ppb.
+Triticale
+Moisture, aﬂatoxin contamination not more than 10 ppb. metabolizable
+energy, sugar & starch respectively.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+Article
+Particulars to be contained in prescribed statement
+B: Cereal by-products
+Maize bran
+Fibre
+Hominy Feed
+Fibre
+Maize gluten
+Oil, protein and moisture respectively
+Maize germ eake or meal
+Oil, protein and moisture respective!
+Rice bran
+Fibre
+Rice pollards
+Fibre
+Rice polishings
+Fibre
+Rice feed meal
+Fibre
+Wheal bran
+Fibre
+Wheal mildings
+Fibre and oil respectively
+Oat meal by-products
+Fibre
+Wheat pollards
+Fibre
+Other by-products
+resulting from processing
+of maize, rice, barley,
+wheal, millets, oats or any
+other cereal not otherwise
+speciﬁcally mentioned in
+this schedule.
+Oil, protein and Fibre respectively
+C: Oil seeds and oil seed by-products
+Allen Blacky cake
+Oil and Fibre respectively
+Cashew nuts
+Protein and oil respectively
+Cashew nut cake
+Protein and oil respectively
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+Article
+Particulars to be contained in prescribed statement
+Castor seeds
+Protein and oil respectively
+Castor oil cake
+Protein and oil respectively
+Copra cake
+Oil and protein respectively
+Cotton seeds
+Protein, oil and ﬁbre respectively
+Cotton seed hulls
+Fibre
+Cotton seed cake or meal
+(not decorticated)
+Oil, protein ﬁbre, gossypol levels
+Cotton seed cake or meal
+(decorticated)
+Oil, protein and ﬁbre respectively
+Kapok seed cake or meal
+Oil and protein respectively
+Linseed meal
+Oil and protein respectively
+Linseed cake and meal
+(extracted)
+Oil and protein respectively
+Palm kernel cake or meal
+Oil, protein and ﬁbre respectively
+Pumpkin seed meal
+Oil and protein respectively
+Rapeseed cake or meal
+Oil, protein and ﬁbre glucosinolate -myrosinasc respectively
+Simsim (sesame) seed
+Oil and protein respectively
+Simsim oil cake or meal
+Oil and protein respectively
+Soybean meal (full fat)
+Oil and protein
+Soybean cake (extruded)
+Protein and ﬁbre respectively
+Soybean cake (not
+extruded)
+Oil and protein respectively
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+18
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+Article
+Particulars to be contained in prescribed statement
+Sunﬂower seed
+Protein and ﬁbre respectively
+Sunﬂower seed cake or
+meal (decorticated)
+Protein, Oil and ﬁbre respectively
+Sunﬂower seed cake or
+meal (not decorticated)
+Protein, Oil and ﬁbre respectively
+Oil cakes or meals not
+otherwise speciﬁcally
+mentioned in this schedule
+which are the products
+of any one decorticated
+substance or seed from
+which oil has been
+extracted
+Oil, protein and ﬁbre respectively
+Water melon seed meal
+Protein, ﬁbre
+D: By-products of brewery
+Dried brewery and
+distillery spent grains
+(brewers waste)
+Sugar and starch, protein and oil respectively
+Wet brewery and distillery
+spent grain (wet brewers
+mash)
+Sugar and starch, protein, oil and moisture respectively
+Malt culms
+Protein and ﬁbre respectively
+Sorghum brewers waste
+(chibuku)
+Sugar and starch, protein and ﬁbre respectively
+Brewers yeast
+Protein
+E: By-products of sugar industry
+Dried plain beet pulp
+Fibre
+Dried molassed beet pulp
+Total sugars and ﬁbre respectively
+Molasses
+Total sugars
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+19
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+Article
+Particulars to be contained in prescribed statement
+Molassed feeds (other than
+dried molassed beet pulp)
+including any compounded
+animal feeds composed o f
+treacle or molasses with an
+absorbent and containing
+no less than 10 percent
+sugar
+Total sugars and ﬁbre respectively
+Sugar cane bagasse (treated
+or untreated)
+Fibre
+F: Animal and ﬁsh by-products
+Blood meal (wet or dried)
+Protein
+Lake ﬁsh meal or any other
+product obtained by drying
+and grinding or otherwise
+treating ﬁsh or ﬁsh waste
+from fresh water.
+Oil and protein respectively
+Meal meal or any other
+product other than bone
+meal and blood meal
+obtained by processing
+meat or carcass offals
+(including whale meat)
+Protein and oil respectively
+Prawns head meal
+Calcium, phosphorous, protein, and oil respectively
+Sea ﬁsh meal or any other
+product obtained by drying
+and grinding or otherwise
+treating ﬁsh or ﬁsh waste
+from salty water.
+Oil protein and Sodium chloride respectively
+G: Leguminous seeds
+Faba beans or bean meal
+Protein
+Faba bean and pod meal
+Protein and ﬁbre respectively
+Gram meal (chick pea)
+Protein
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+20
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+Article
+Particulars to be contained in prescribed statement
+Gram bran
+Protein and ﬁbre respectively
+Gram husks
+Fibre
+Locust bean meal
+Protein
+Phaseolus beans or bean
+meal
+Protein
+Phaseolus bean and pod
+meal
+Protein, ﬁbre and hasing respectively
+Pea meal (including all
+types o f peas)
+Protein and ﬁbre respectively
+Pea and pod meal
+Protein and ﬁbre respectively
+H: Forage crops and other multi-purpose trees
+Acacia seed meal
+Protein
+Acacia seed meal and pod
+meal
+Protein and ﬁbre respectively
+Alfalfa meal (Lucerne)
+Protein and ﬁbre respectively
+Cassava leaf meal
+Protein and ﬁbre respectively
+Clover meal
+Protein and ﬁbre respectively
+Coffee husks or hullings
+Fibre
+Coffee silver skin
+Protein and ﬁbre respectively
+Dried fodder crops
+(hay), grass or any green
+roughage
+Protein and ﬁbre respectively
+Glyricidia leaf meal
+Protein and ﬁbre respectively
+Lcucaena leaf meal
+Protein and ﬁbre respectively
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+21
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+Article
+Particulars to be contained in prescribed statement
+Maize whole plant (at
+silking stage)
+Protein, moisture and ﬁbre respectively
+Maize green plant leaves
+(stripped/or topped)
+Protein and ﬁbre respectively
+Marejea whole plant meal
+(Clotalaria odiraleitca)
+Protein and ﬁbre respectively
+Mchunga leaf meal
+(Launaca cornuta)
+Protein and ﬁbre respectively
+Moringa oleifera leafs
+Protein, ﬁbre
+Pyrethrum marc
+Fibre
+Potato vines (stem and
+leaves
+Protein, moisture and ﬁbre respectively
+Pumpkin seed meal
+Oil and protein respectively
+Silage (grass or mixed)
+Moisture and ammonia respectively
+Sorghum whole plant (at
+silking stage)
+Protein, moisture and ﬁbre respectively
+Sorghum green leaves
+(stripped and/or lopped)
+Protein, moisture and ﬁbre respectively
+Sisal waste
+Metabolizable energy and ﬁbre respectively
+Trichantera gigantea leafs
+Protein, ﬁbre
+Watermelon (whole plant)
+Total sugar and moisture respectively
+Water melon seed meal
+Protein
+I: Roots and tubers
+Cassava meal ( Tapioca)
+Metabolizable energy, starch and hydrocyanic acid, cyanide, ﬁbre, protein
+levels respectively
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+22
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+Article
+Particulars to be contained in prescribed statement
+Irish potatoes (unpeeled
+and boiled)
+Starch and sugar respectively
+Sweet potatoes (un-pealed
+and boiled)
+Starch and sugar respectively
+Carrot (whole plant)
+Starch and sugar respectively
+Sugar, starch and ﬁbre respectively
+Yams and coco-yams
+Starch and Sugar respectively
+J: Mineral sources
+Bone meal
+Calcium, phosphorous and protein respectively
+Limestone
+Calcium
+Mono - or Dicalcium
+phosphate
+Calcium and phosphorous respectively
+Oystershell meal or similar
+products derived from
+crustaceans
+Calcium phosphorous and sodium respectively
+Common Salt
+Sodium and chlorine respectively
+K: Formular feeds
+(i) Poultry Feeds
+Chick starter feed
+Metabolizable energy protein ﬁbre calcium phosphorous, lysine, methionine &
+cystin
+Growers mash
+Metabolizable energy, protein, ﬁbre, calcium phosphorous, lysine, methionine
++ cystine
+Layers mash
+Metabolizable energy, protein, ﬁbre, calcium, phosphorous, lysine, methionine
++ cystine
+Broiler starter feed
+Metabolizable energy, protein, ﬁbre, calcium, phosphorous, lysine, methionine
++ cystine
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+23
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+Article
+Particulars to be contained in prescribed statement
+Broiler ﬁnisher feed
+Metabolizable energy, protein, ﬁbre, calcium, phosphorous, lysine, methionine
++ cystine
+Ducklings starter feed
+Metabolizable energy, protein, ﬁbre, calcium, phosphorous, lysine, methionine
++ cystine
+Poults feed
+Metabolizable energy, protein, ﬁbre, calcium, phosphorous, lysine, methionine
++ cystine
+Breeders feed
+Metabolizable energy, protein, ﬁbre, calcium, phosphorous. Ivsine. methionine
++ cystine
+(ii) Cattle Feeds
+Calf milk replacer feed
+(milk substitute meal)
+Metabolizable energy, protein, calcium and phosphorous respectively.
+Calf meal (Calf starter feed)
+Metabolizable energy, protein, ﬁbre, calcium and phosphorous respectively
+Heifer grower feed
+Metabolizable energy, protein, ﬁbre, calcium
+Dairy meal (lactating cow
+feed)
+Metabolizable energy, protein, ﬁbre, calcium and phosphorous respectively
+Dry cow, bull feed.
+Metabolizable energy, protein, ﬁbre, calcium and phosphorous respectivelv.
+Beef concentrate (fattening
+cow feed)
+Metabolizable energy, protein, ﬁbre, calcium and phosphorous respectively
+(iii) Swine Feeds
+Creep feed
+Metabolizable energy protein ﬁbre calcium phosphorous, lysine, methionine +
+cystine
+Sow and weaner meal
+Metabolizable energy, protein, ﬁbre, calcium, phosphorous, lysine,
+methionine + cystine Metabolizable energy, protein, calcium and phosphorous
+respectivelyMetabolizable energy, protein, ﬁbre, lysine, methionine + cystine
+calcium and phosphorous respectivelyMetabolizable energy, and protein
+respectively Metabolizable energy, protein. Eibre. Lysine and Methionine
+respectivelyMetabolizable energy. Eibre and protein respectivelyMetabolizable
+energy. Eibre and protein respectivelv as applicable to East African
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+24
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+Article
+Particulars to be contained in prescribed statement
+Pig ﬁnisher feed
+Metabolizable energy, protein, ﬁbre, calcium, phosphorous, lysine, methionine
++ cystine
+Gestation/Lactating pig
+feed
+Metabolizable energy, protein, ﬁbre, calcium, phosphorous, lysine, methionine
++ cystine
+(iv) Others
+Lamb & goal fattener feed
+Metabolizable energy, protein, calcium and phosphorous respectively
+Ostrich complete meal
+Metabolizable energy, protein, ﬁbre. Ivsine. methionine + cystine calcium and
+phosphorous respectively
+Horse meat
+Metabolizable energy, and protein respectively
+Pond ﬁsh meal
+Metabolizable energy, protein, Fibre, Lysine and Methionine respectively
+Dog feed
+Metabolizable energy, Fibre and protein respectively
+Cat feed
+Metabolizable energy, Fibre and protein respectively as applicable to Last
+African Standards
+Camel feed
+Energy and protein respectively
+Rabbit meal
+Energy, protein and ﬁbre respectively
+Dried Yeast
+Protein
+Feed grade urea
+Nitrogen
+Other formulated feeds
+and feed supplements
+(concentrates) otherwise
+not speciﬁcally mentioned
+in this schedule but
+intended to be fed wholly
+or mixed with other
+articles mentioned in this
+schedule.
+Name o f product, important nutritional composition, type and class of
+livestock for which the product is intended and directions for use.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+25
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+Article
+Particulars to be contained in prescribed statement
+L: Premixes
+These include premixes
+for all classes of livestock,
+vitamin-mineral
+concentrates of any
+kind including those
+administrates of any
+kind including those
+administered through
+drinking water, mineral
+lick, stone, urea-molasses
+lick stones and similar
+products, and all mineral
+supplements not otherwise
+speciﬁed in this schedule
+Name of product, important nutritional composition, type and class of
+livestock for which the product is intended and directions for use.
+M: Feed additives
+These include coccidiostas:
+antibiotics, organic acids:
+growth promoters and
+hormones: pigments
+and colorants: other in-
+feed medications and
+therapeutical substance.
+preservatives, stabilizers,
+emulsiﬁers and any such
+products include in the
+feed during compounding.
+Name of product, all constituent ingredients and class of livestock for which
+the product is intended; expiry date.
+PROVIDED
+That the amounts in column two of this schedule, in each case, arc to be staled as a deﬁnite percentage of the
+dry matter weight of the article, and not as a range of percentages for protein, ﬁbre, total sugars, sugar & starch,
+oil. calcium, phosphorous, sodium chloride, nitrogen, lysine, methionine & Cystine. Amounts of vitamin are
+to be stated in "International Units" (IU) and other micro-elements are to be stated in ppm (parts per million),
+metabolizable energy in megajoules per kilogram of dry matter weight (MJ/KGADm). phasin in ppm and the rest
+of constituent ingredients of articles in section L) of ﬁrst schedule are to be staled according to international
+convention as prescribed in Tanzania Standards (TZS).
+**ppb: means parts per billion or Micrograms per Kilogram.
+P: Ingredients in animal feeds and Feed additives the presence and amount of which must be declared
+Husks, chaff, glumes, shudder, hulls, nutshells or skins of nuts, from any source when used as separate
+ingredients or artiﬁcial mixtures in the manufacture or processing of animal feed resources.
+Where the kernels naturally associated in seeds with one or other of the above materials are present in a
+compounded animal feeds along with the materials that might reasonably be expected to accompany such
+kernels when the seed from which they are derived is in its natural condition, provided that feeding in this
+condition is regarded as a common practice in the feeding of animals, such need not be declared:
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+26
+Grazing-Land and Animal Feed Resources Act, 2010 (Act 13 of 2010) 
+ Tanzania
+(a)
+Cereal straws, ground or otherwise:
+(b)
+Maize cobs, treated or untreated;
+(c)
+Peat or peat moss, treated or untreated;
+(d)
+Sawdust or an) other form of wood, treated or untreated;
+(e)
+Cotton seed cake in feeds for laying hens, ducks, turkeys, geese and ostriches.
+Any of the following substances not occurring naturally in any other ingredient—
+(a)
+Hormones and synthetic hormone-like substances;
+(b)
+Vitamins;
+(c)
+Mineral supplements;
+(d)
+Urea;
+(e)
+Pigments:
+(f)
+Antibiotics:
+(g)
+Genetically Modiﬁed Organisms (GMO's);
+(h)
+Other therapeutical substances and medicinal preparations.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+27

@@ -1,0 +1,1090 @@
+Tanzania
+Statistics Act
+Chapter 351
+Legislation as at 30 November 2019
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 15:01.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2015/9/eng@2019-11-30
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Statistics Act (Chapter 351)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title .................................................................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 1
+Part II – The National Bureau of Statistics and the Governing Board ............................................................................................. 2
+(a) The National Bureau of Statistics ....................................................................................................................................................  2
+4. Continuation of the Bureau ........................................................................................................................................................... 2
+5. Integrity of Bureau ...........................................................................................................................................................................  3
+6. Functions of Bureau ......................................................................................................................................................................... 3
+(b) Governing Board .....................................................................................................................................................................................  3
+7. Establishment and composition of Board ................................................................................................................................  3
+8. Functions of Board ........................................................................................................................................................................... 4
+9. Appointment of Statistician General .........................................................................................................................................  4
+10. Termination of appointment ....................................................................................................................................................... 4
+11. Functions of the Statistician General .....................................................................................................................................  5
+12. Acting Statistician General .......................................................................................................................................................... 5
+13. Other staff ......................................................................................................................................................................................... 5
+14. Oath of Secrecy ............................................................................................................................................................................... 5
+15. Authorized ofﬁcers .........................................................................................................................................................................  5
+16. Exemption from liability .............................................................................................................................................................. 6
+17. National Statistical System and its coordination ................................................................................................................ 6
+18. Mandate to collect ofﬁcial statistics ....................................................................................................................................... 6
+19. Delegation of powers to collect ofﬁcial statistics .............................................................................................................. 6
+20. Producers of ofﬁcial statistics .................................................................................................................................................... 6
+Part III – Collection and dissemination of information ........................................................................................................................  7
+21. The decennial Population and Housing Census ......................................................................................................................... 7
+22. Collection of statistics ......................................................................................................................................................................... 7
+23. Joint collections ...................................................................................................................................................................................... 7
+24. Sampling ................................................................................................................................................................................................... 7
+25. Establishment of Technical Committee ......................................................................................................................................... 7
+26. Principles guiding collection and dissemination of statistical information ..................................................................... 8
+27. Right of Bureau to challenge statistical information from other sources ......................................................................... 8
+28. Right to challenge statistics produced by Bureau .................................................................................................................... 9
+29. Right to publish ﬁndings .................................................................................................................................................................... 9
+ii
+30. Determination by Technical Committee ........................................................................................................................................ 9
+31. Restriction on disclosure of information ...................................................................................................................................... 9
+32. Exemption on disclosure .................................................................................................................................................................. 10
+33. Disclosure of unidentiﬁed information ....................................................................................................................................... 10
+34. Security of recorded information .................................................................................................................................................. 10
+35. Destruction of individual forms and returns ............................................................................................................................  10
+36. Power to obtain particulars ............................................................................................................................................................  11
+37. Access to public and other records ..............................................................................................................................................  11
+Part IV – Financial provisions ...................................................................................................................................................................... 11
+38. Funds of the Bureau .......................................................................................................................................................................... 11
+39. Estimates ................................................................................................................................................................................................ 11
+40. Accounts .................................................................................................................................................................................................. 12
+41. Audit ......................................................................................................................................................................................................... 12
+42. Annual Performance Report ............................................................................................................................................................ 12
+Part V – Offences and penalties ................................................................................................................................................................. 12
+43. Offences and penalties ..................................................................................................................................................................... 12
+Part VI – Miscellaneous provisions ............................................................................................................................................................ 13
+44. Regulations ............................................................................................................................................................................................ 13
+45. Repeal and savings ............................................................................................................................................................................  14
+46. Inconsistency with other legislation ............................................................................................................................................ 14
+First Schedule (Section 7(5)) ......................................................................................................................................................................... 14
+Second Schedule (Section 14) ......................................................................................................................................................................  16
+Third Schedule (Sections 22 and 24(1)) ...................................................................................................................................................  17
+iii
+Statistics Act (Chapter 351) 
+ Tanzania
+Tanzania
+Statistics Act
+Chapter 351
+Published in Tanzania Government Gazette 22 on 22 May 2015
+Assented to on 25 April 2015
+Commenced on 2 November 2015 by  Statistics Act (Date of Commencement) Notice, 2015
+[This is the version of this document at 30 November 2019.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 3) Act, 2018 (Act 8 of 2018) on 25 September 2018]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 3) Act, 2019 (Act 9 of 2019) on 30 June 2019]
+[GN. No. 491 of 2015; Acts Nos. 9 of 2015; 8 of 2018; 9 of 2019]
+An Act to repeal the Statistics Act, to establish the National Bureau of Statistics, and the Statistics
+Governing Board, to provide for the coordination of the National Statistical System, and to make better
+provisions in relation to their functions and for other related matters.
+Part I – Preliminary provisions
+1.
+Short title
+This Act may be cited as the Statistics Act.
+2.
+Application
+This Act shall apply to Mainland Tanzania in all matters speciﬁed in the Third Schedule and shall apply to
+Tanzania Zanzibar in respect of population and housing census.
+3.
+Interpretation
+In this Act unless the context otherwise requires—
+"agency or agencies" include research institutions, non governmental organizations, development
+partners or any other user or producer of statistics;
+"authorized ofﬁcer" means a person appointed as such under section 15;
+"Board" means the National Bureau of Statistics Board established under section 7;
+"Bureau" means the National Bureau of Statistics referred to in this Act;
+"census" means a statistical operation in which all units of the population are enumerated;
+"government institutions" includes ministries, government departments, regional administration and
+local government authorities;
+"international standards" means standards or guidelines for producing statistical information prescribed
+in the African Charter on Statistics, 2009, the Fundamental Principles of Ofﬁcial Statistics of the United
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Statistics Act (Chapter 351) 
+ Tanzania
+Nations, other standards issued by recognized international organizations and includes international best
+practices;
+"Minister" means the Minister responsible for statistics;
+"national standards" means standards or guidelines for producing statistical information issued by the
+Bureau;
+"National Statistical System" means a system coordinated by the Bureau which involves data providers,
+producers or users of statistics, research and training institutions;
+"ofﬁcial statistics" means statistics produced, validated, compiled and disseminated by or under the
+authority of the Bureau;
+"population and housing census" means a census conducted by Bureau under section 21;
+"respondent" means any person who supplies or is required to supply statistical information;
+"return" means any book, document, form, card, tape, disc or storage media in which the information
+required is entered or recorded or is required to be entered or recorded for statistical purposes under this
+Act;
+"sampling" means a statistical procedure by which information relating to a whole ﬁeld of inquiring is
+derived by applying statistical techniques to information obtained in respect of a proportion of the total
+number of persons or undertakings concerned in the ﬁeld of inquiry;
+"staff" means any staff employed by the Bureau;
+"statistical information" means any organized data obtained from census, surveys or administrative data;
+"statistical unit" means a section, division or department established in any Government institutions
+responsible for the execution of statistical functions;
+"statistician" means a person who possess a degree in statistics;
+"Statistician General" means the Chief Executive of the Bureau appointed under section 9;
+"statistics" means data required for the production of organized statistical information, obtained from
+census and statistical surveys or administrative records;
+"survey" means method of collecting data from a sample of population with a national, regional or district
+level coverage; and
+"undertaking" means any statistical activity by way of a trade or business whether or not the trade or
+business is carried out for proﬁt, and includes a Ministry or Government Department, statutory body, local
+government body, or any other form of organization or body of persons or any part thereof.
+[Acts Nos. 8 of 2018 ss. 21, 22; 9 of 2019 s. 56]
+Part II – The National Bureau of Statistics and the Governing Board
+(a) The National Bureau of Statistics
+4.
+Continuation of the Bureau
+(1)
+There shall continue to exist the National Bureau of Statistics known in its acronym as "NBS".
+(2)
+The Bureau shall be an autonomous public ofﬁce under the ministry responsible for Statistics.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Statistics Act (Chapter 351) 
+ Tanzania
+5.
+Integrity of Bureau
+In order to protect and enhance the integrity and impartiality of ofﬁcial statistics, the Bureau shall
+exercise professional independence in the way it collects, processes, analyses and disseminates ofﬁcial
+statistics.
+[Act No. 8 of 2018 s. 21]
+6.
+Functions of Bureau
+(1)
+The Bureau shall be the national statistics ofﬁce responsible for the production, coordination,
+supervision, and dissemination of ofﬁcial statistics, and for the custodianship of ofﬁcial statistics in
+the country.
+(2)
+Without prejudice to the generality of subsection (1), the Bureau shall—
+(a)
+in collaboration with the Ofﬁce of the Chief Government Statistician of Zanzibar, conduct
+population and housing census;
+(b)
+advise the Government and the public at large on all matters related to ofﬁcial statistics;
+(c)
+provide high quality, reliable and timely ofﬁcial statistics to the public;
+(d)
+organize and maintain a central depository of ofﬁcial statistical reports, publications,
+documents and data from within and outside the United Republic;
+(e)
+develop methods, standards, concepts and deﬁnitions for the production of ofﬁcial statistics;
+(f)
+regulate ofﬁcial statistics;
+(g)
+coordinate publishing of statistical information;
+(h)
+coordinate and supervise the National Statistical System in the country; and
+(i)
+perform all functions necessary or incidental to the objectives of the Bureau under this Act.
+(3)
+The Bureau may, in the performance of its functions, sub-contract other organizations or
+individuals under such terms and conditions as may be agreed upon by the contracting parties.
+(4)
+The Bureau shall, for functions which extend to Tanzania Zanzibar, perform such functions in
+collaboration with the ofﬁce of the Chief Government Statistician of the Revolutionary Government
+of Zanzibar.
+[Acts Nos. 8 of 2018 s. 21; 9 of 2019 s. 57]
+(b) Governing Board
+7.
+Establishment and composition of Board
+(1)
+There is established a Governing Board of the Bureau to be known as the National Bureau of
+Statistics Board.
+(2)
+The Board shall consist of—
+(a)
+a Chairman to be appointed by the President from amongst persons with knowledge and
+experience in statistics, mathematics, economics or business oriented management; and
+(b)
+eight members who are of, or above the rank of Principal ofﬁcers, to be appointed by the
+Minister, upon nomination by their respective organizations or institution as follows:
+(i)
+a representative from the Bank of Tanzania;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Statistics Act (Chapter 351) 
+ Tanzania
+(ii)
+a representative from the Ministry responsible for statistics;
+(iii)
+a representative from the Ofﬁce of the Attorney General;
+(iv)
+a representative from the Prime Minister’s Ofﬁce;
+(v)
+a representative from the Planning Commission;
+(vi)
+the Chairman of the Statistics Board of Zanzibar;
+(vii)
+a representative from higher learning institutions; and
+(viii)
+one member to be appointed from amongst the users or producers of statistics from
+private sector.
+(3)
+The Chief Government Statistician of Zanzibar shall be an ex-ofﬁcio member of the Board.
+(4)
+The Statistician General shall be a Secretary to the Board.
+(5)
+The provisions of the First Schedule shall apply with respect to the tenure and termination of
+membership, proceedings of the Board and other matters relating to the Board.
+8.
+Functions of Board
+Functions of the Board shall include to—
+(a)
+approve and monitor the implementation of policies pertaining to the Bureau;
+(b)
+approve the structure, career development plans, stafﬁng levels and terms and conditions of service
+for the staff of the Bureau;
+(c)
+approve the appointment of managerial staff;
+(d)
+approve disciplinary measures to be taken on the managerial staff of the Bureau;
+(e)
+approve the Bureau’s corporate plan, annual work programme and annual budget;
+(f)
+inform the Minister on the progress of the business of the Bureau on quarterly basis; and
+(g)
+perform any other functions as may be directed by the Minister in writing.
+9.
+Appointment of Statistician General
+(1)
+The President shall appoint a Statistician General of the Bureau on the recommendation of the
+Minister.
+(2)
+A person shall not qualify for recommendation for appointment as a Statistician General unless he
+possess a degree or above qualiﬁcation in the ﬁeld of statistics or economics or mathematics with at
+least ﬁve years experience in the statistics ﬁeld and with proven managerial ability.
+(3)
+The Statistician General shall hold the ofﬁce for a period of ﬁve years and shall, subject to his
+satisfactory performance, be eligible for re-appointment.
+(4)
+Subject to the provision of subsection (1), the Board shall make recommendation to the Minister on
+the appointment of the Statistician General.
+[Act No. 8 of 2018 s. 21]
+10.
+Termination of appointment
+The President may, upon the recommendation of the Minister, terminate the appointment of the
+Statistician General for—
+(a)
+misconduct;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Statistics Act (Chapter 351) 
+ Tanzania
+(b)
+failure or inability to perform the functions of his ofﬁce arising from inﬁrmity of body or mind; or
+(c)
+incompetency.
+[Act No. 8 of 2018 s. 21]
+11.
+Functions of the Statistician General
+The Statistician General shall be the Chief Executive Ofﬁcer of the Bureau and shall be responsible for the
+day-to-day activities of the Bureau including management of funds, property and business of the Bureau
+and for the administration of ofﬁcers and staff of the Bureau.
+[Act No. 8 of 2018 s. 21]
+12.
+Acting Statistician General
+(1)
+Where the ofﬁce of the Statistician General is vacant or if the Statistician General is unable for
+any reason to perform the functions of his ofﬁce, the Minister shall, appoint another person
+with appropriate knowledge or experience to act as a Statistician General during such vacancy or
+inability.
+(2)
+A person acting in terms of subsection (1) shall act for a period of not more than six months:
+Provided that, the Minister may for sufﬁcient reason extend such appointment for a further period
+not exceeding six months.
+(3)
+The provision of subsection (2) shall not apply if due to ofﬁcial duties the Statistician General
+is temporarily absent from his ofﬁce, in which case the Statistician General shall delegate the
+functions of his ofﬁce to one of the management staff.
+[Act No. 8 of 2018 s. 21]
+13.
+Other staff
+Subject to laws relating to recruitment, the Statistician General shall cause to be employed such number of
+other staff as he may consider necessary or desirable for the efﬁcient and effective exercise of powers and
+the discharge of functions of the Bureau.
+[Act No. 8 of 2018 s. 21]
+14.
+Oath of Secrecy
+(1)
+Any person other than staff of the Bureau who is employed in the execution of any duty relating to
+statistical production under this Act, shall, before assuming such duties, make and subscribe before
+a Commissioner for Oaths, an oath or afﬁrmation in the manner set out in the Second Schedule.
+(2)
+For the purposes of subsection (1), a person employed as an enumerator in a population and
+housing census, shall make a written declaration in Kiswahili or English languages and deliver or
+transmit the declaration to an authorized ofﬁcer or staff of the Bureau in the manner set out in the
+Second Schedule to this Act.
+15.
+Authorized ofﬁcers
+The Statistician General may, in writing, designate on temporary terms and conditions, such number of
+staff of the Bureau to be authorized ofﬁcer for the purpose of carrying out statistical activities under this
+Act as he may determine.
+[Act No. 8 of 2018 s. 21]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Statistics Act (Chapter 351) 
+ Tanzania
+16.
+Exemption from liability
+No act done by any ofﬁcer or employee of the Bureau if done or omitted to be done in good faith in the
+exercise or performance or purported exercise or performance of his duties or functions as an ofﬁcer or
+employee of the Bureau shall subject such an employee or ofﬁcer to any action, liability or demand of any
+kind.
+17.
+National Statistical System and its coordination
+(1)
+There shall be the National Statistical System also known by its acronym NSS, which shall be
+coordinated by the Bureau.
+(2)
+Subject to section 6, the Bureau shall coordinate the National Statistical System with a view to
+having an integrated statistical system to ensure optimal utilization of available resources.
+(3)
+In performing the coordination function under this section, the Bureau shall—
+(a)
+issue a code of practice for ofﬁcial statistics that sets out professional standard to be
+followed by government institution and agencies producing ofﬁcial statistics;
+(b)
+develop and maintain a comprehensive National Databank by using sectoral Databank
+developed by government institution and agencies;
+(c)
+set standards for the collection, analysis and publication of statistics to ensure uniformity in
+quality, adequacy of coverage and reliability of statistical information;
+(d)
+provide guidance and other assistance as may be required to other users or providers of
+statistics; and
+(e)
+promote cooperation and rationalization among users or producers of statistics so as to avoid
+duplication of efforts and ensure optimal utilization of scarce resources.
+[Act No. 8 of 2018 s. 23]
+18.
+Mandate to collect ofﬁcial statistics
+(1)
+Without prejudice to section 20, the Statistician General shall have powers to commence, vary or
+discontinue the collection of ofﬁcial statistics conducted through surveys or censuses.
+(2)
+A person, government institution or agency shall not authorise the commencement of the
+collection of ofﬁcial statistics through surveys or censuses except with the approval of the
+Statistician General.
+[Act No. 8 of 2018 s. 24]
+19.
+Delegation of powers to collect ofﬁcial statistics
+Notwithstanding the generality of section 18(2) and subject to guidelines issued by the Bureau, powers to
+collect and publish ofﬁcial statistics afforded to heads of government institutions pursuant to any written
+laws shall be deemed to be powers delegated to those institutions by the Statistician General.
+[Acts Nos. 8 of 2018 s. 25; 9 of 2019 s. 58]
+20.
+Producers of ofﬁcial statistics
+(1)
+Ofﬁcial statistics may be produced by—
+(a)
+the Bureau;
+(b)
+government institutions; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Statistics Act (Chapter 351) 
+ Tanzania
+(c)
+agencies.
+(2)
+The statistics produced under subsection (1)(c) shall qualify to be ofﬁcial statistics if they meet the
+criteria and standards set by the Bureau and approved by the Statistician General.
+[Act No. 8 of 2018 ss. 21, 26]
+Part III – Collection and dissemination of information
+21.
+The decennial Population and Housing Census
+(1)
+The President may, by Order published in the Gazette direct a Population and Housing Census to be
+taken in the United Republic or any part of the United Republic as may be speciﬁed in the Order.
+(2)
+The Order under subsection (1), may specify the date on or between which such census is to be
+taken, the information to be obtained in the census and the period within which the census is to be
+conducted.
+22.
+Collection of statistics
+(1)
+The Bureau may collect statistics relating to all or any of the matters speciﬁed in the Third Schedule
+to this Act.
+(2)
+The Bureau may cause to be published statistics collected pursuant to subsection (1).
+[Act No. 8 of 2018 ss. 21, 27]
+23.
+Joint collections
+(1)
+The Bureau may make an agreement with any agency to collect jointly ofﬁcial statistics as the need
+arises.
+(2)
+An employee of any agency, shall, if engaged in the joint collection of information or the processing
+of information collected in joint collection, make a declaration of secrecy similar to the declaration
+of secrecy prescribed under section 14 despite of any declaration of secrecy made under any other
+written law.
+[Act No. 8 of 2018 s. 21]
+24.
+Sampling
+(1)
+Statistics relating to all or any of the matters set out in the Third Schedule may be collected
+by sampling, in place of a complete enumeration, where the use of that method is considered
+appropriate.
+(2)
+Statistics collected under subsection (1) may also be used to test a questionnaire and a statistical
+procedure before ﬁnalization.
+(3)
+It shall not be a defence to a person who fails to ﬁll in a return or to answer any inquiry by reason
+that only a portion or a particular group of persons is required to ﬁll in the return or to answer the
+inquiry.
+[Acts Nos. 8 of 2018 s. 28; 9 of 2019 s. 59]
+25.
+Establishment of Technical Committee
+(1)
+There shall be established a Committee to be known as the Statistics Technical Committee which
+shall be responsible for determination of matters referred to it pursuant to the provisions of this
+Part.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Statistics Act (Chapter 351) 
+ Tanzania
+(2)
+The Technical Committee shall work on ad hoc basis and shall be composed of the following
+members who shall be appointed by the Minister:
+(a)
+Chairman;
+(b)
+two members who are knowledgeable on statistics from higher learning institutions or
+research institutions, one of whom shall be from outside the Country; and
+(c)
+two other members who are conversant with and possess expertise on matters relating to
+statistics and the subject to be determined, one of whom shall be from outside the Country.
+(3)
+For the purposes of this section, the Minister may make regulations prescribing—
+(a)
+modality of referring matters to the Technical Committee;
+(b)
+mode of publication of the ﬁndings of the Technical Committee;
+(c)
+appointment of members referred to under subsection (2)(c); and
+(d)
+procedures for conducting proceedings of the Technical Committee.
+(4)
+In discharging its mandate, the Technical Committee shall abide with the international standards,
+national standards and provisions of this Act.
+[24A]
+26.
+Principles guiding collection and dissemination of statistical information
+(1)
+Every person shall, subject to the provisions of this Act, have a right to collect and disseminate
+statistical information.
+(2)
+Any person who intends to disseminate collected statistical information pursuant to this section
+shall abide with international standards, national standards and the provisions of this Act
+governing statistical information.
+(3)
+Without prejudice to the generality of subsection (2), a person intending to disseminate statistical
+information shall, before disseminating such information, take into consideration—
+(a)
+professional considerations, scientiﬁc principles and professional ethics on the methods and
+procedures for the collection, processing, storage and presentation of statistical data;
+(b)
+the duty to present information in accordance with scientiﬁc standards on the sources,
+methods and procedures of statistics; and
+(c)
+the duty of ensuring objectivity and impartiality in reporting the results of statistical
+information.
+[24B]
+27.
+Right of Bureau to challenge statistical information from other sources
+(1)
+Notwithstanding the provisions of sections 24B, the Bureau shall have the right to challenge the
+misuse or misinterpretation of statistical information disseminated by any other person if such
+statistical information contains fundamental errors or does not abide with the principles speciﬁed
+under section 26(3).
+(2)
+In exercising the right under subsection (1), the Bureau may—
+(a)
+make a statement to the public pointing out the fundamental errors identiﬁed and principles
+not abided with; or
+(b)
+refer the matter to the Technical Committee for determination.
+[24C]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Statistics Act (Chapter 351) 
+ Tanzania
+28.
+Right to challenge statistics produced by Bureau
+Every person shall have the right to challenge ofﬁcial statistics produced by the Bureau by, subject to the
+procedure speciﬁed in the regulations, referring the matter to the Technical Committee for determination.
+[24D]
+29.
+Right to publish ﬁndings
+(1)
+A person who has different ﬁndings from ofﬁcial statistics disseminated by the Bureau shall, subject
+to the provisions of this Act, have the right to publish such ﬁndings and submit such ﬁndings to the
+Bureau.
+(2)
+Where the Bureau disagrees with the ﬁndings published under subsection (1), may challenge such
+ofﬁcial statistics by—
+(a)
+publishing a statement pointing out all areas of disagreement; or
+(b)
+referring the matter to the Technical Committee for determination.
+[24E]
+30.
+Determination by Technical Committee
+(1)
+Upon receipt of any matter referred to it pursuant to this Part, the Technical Committee shall
+determine and publish its ﬁndings accordingly.
+(2)
+The determination of the Technical Committee referred to under subsection (1) of the Technical
+Committee shall be ﬁnal and conclusive.
+(3)
+Notwithstanding subsection (1), where, before the Technical Committee determines the matter
+brought before it, the author of the information decides to withdraw publication of such
+information or agrees to correct the information to the extent of disagreement, the Technical
+Committee shall—
+(a)
+in the case of withdrawal, direct the author to publish his decision to withdrawal and give the
+reasons thereof; and
+(b)
+in the case of correction, cause the corrections made to the information be published.
+[24F]
+31.
+Restriction on disclosure of information
+(1)
+The following information shall not be published, admitted in evidence or shown to any person
+not employed in the execution of a duty under this Act unless the prior consent in writing thereto
+has been obtained from the person making such return or giving such answer, or in the case of a
+business or undertaking, from the person having the control, management or superintendence of
+such business or undertaking:
+(a)
+individual return or part thereof;
+(b)
+answer given to any question made for the purpose of this Act; and
+(c)
+report, abstract or any other document containing particulars in any such return or answer to
+enable the identiﬁcation of such particulars with any person, business or undertaking.
+(2)
+Subsection (1) shall not apply where—
+(a)
+the person, business or undertaking has published the return, answer, report, abstract or
+document and opened up a computerized data set for general access; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Statistics Act (Chapter 351) 
+ Tanzania
+(b)
+such return answer or report and such other documents required for the purpose of
+prosecution.
+32.
+Exemption on disclosure
+Notwithstanding section 31, the Bureau may disclose—
+(a)
+information available to the public under any enactment or public document;
+(b)
+information in the form of an index or list of the names and addresses of individual undertakings
+or businesses together with the telephone numbers at which they may be reached in relation
+to statistical matters, the industrial classiﬁcations allotted to them, the products they produce,
+manufacture, process, transport, store, purchase or sell, or the services they provide in the course of
+their business, and the number of persons engaged;
+(c)
+details of external trade, movement of ships and aircraft, and cargo handled at ports; or
+(d)
+information relating to a local authority or other statutory body.
+33.
+Disclosure of unidentiﬁed information
+(1)
+Subject to subsection (2), the Bureau may disclose information in the form of individual statistical
+record solely for bona ﬁde research or statistical purposes provided that—
+(a)
+all identifying information such as the name and address of a respondent has been removed;
+and
+(b)
+the information is disclosed in a manner that is not likely to enable the identiﬁcation of the
+particular person, undertaking or business to which it relates.
+(2)
+Every person to whom any statistical records are disclosed pursuant to this section shall—
+(a)
+not attempt to identify any particular person, undertaking or business;
+(b)
+use the information for research or statistical purposes only;
+(c)
+not disclose information to any other person or organization;
+(d)
+comply with any directions given by the Statistician General relating to the records.
+[Act No. 8 of 2018 s. 21]
+34.
+Security of recorded information
+The Bureau shall take all necessary steps to ensure the security and conﬁdentiality of the ofﬁcial statistics
+collected by the Bureau or made available to the Bureau by other agencies are kept in accordance with the
+provisions of this Act.
+[Act No. 8 of 2018 s. 21]
+35.
+Destruction of individual forms and returns
+(1)
+The Bureau or each agency shall account for and destroy all individual censuses and surveys forms
+and returns used for the purposes of this Act after the data have been processed, validated and
+published.
+(2)
+Individual censuses forms and surveys forms under sub-section (1) shall be destroyed within ﬁve
+years since the data was processed, validated and published.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Statistics Act (Chapter 351) 
+ Tanzania
+36.
+Power to obtain particulars
+(1)
+Where any census or a survey is being taken or any other statistics are being collected in accordance
+with the provisions of this Act, an authorized ofﬁcer or staff of the Bureau may, in the manner
+speciﬁed in subsection (2), require any person to supply him with such particulars as may be
+prescribed or such particulars as the Statistician General may consider necessary or desirable in
+relation to the taking of such census or the collection of such statistics.
+(2)
+A person who is required to supply any particulars pursuant to subsection (1) shall, to the best of
+his knowledge, information and belief, complete forms, make returns, answer questions and give
+all such information, in such manner and within such time as may be speciﬁed by the authorized
+ofﬁcer or staff of the Bureau.
+(3)
+An authorized ofﬁcer or staff of the Bureau may, at all reasonable times and upon production of his
+authorisation—
+(a)
+in relation to census or a survey, enter and inspect any premises including house; and
+(b)
+in relation to the collection of other statistics, enter and inspect any premises where
+activity for proﬁt or gain is carried on, and in either case may make such inquiries as may be
+necessary for the taking of the census or the collection of the statistics as the case may be.
+[Cap. 4 s. 8]
+37.
+Access to public and other records
+(1)
+Where the Statistician General is of the opinion that, the collection of statistics relating to any
+matter may be obtained from any Government institution, agency, or user or producer of statistics,
+he shall grant access to any authorized ofﬁcer or staff of Bureau for the purposes of getting the
+information required.
+(2)
+Subject to subsection (1), the information obtained shall be in relation to the collection of statistics
+which have been approved or directed for completion or collection of statistics.
+[Act No. 8 of 2018 s. 21]
+Part IV – Financial provisions
+38.
+Funds of the Bureau
+The funds and resources of the Bureau shall consist of—
+(a)
+sums as may be appropriated by Parliament for the Bureau;
+(b)
+moneys received for products provided and services rendered by the Bureau;
+(c)
+sums borrowed, received by or made available to the Bureau for the purposes of the discharge of its
+functions;
+(d)
+donations, grants and bequests as the Bureau may receive from any person or body of persons.
+39.
+Estimates
+(1)
+The Statistician General shall, not later than three months before the end of each ﬁnancial year,
+prepare and submit to the Board, the Business Plan and estimates of income and expenditure of the
+Bureau for the next ensuing ﬁnancial year.
+(2)
+The Board shall forward to the Minister the Business Plan and estimates prepared under subsection
+(1) for approval.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Statistics Act (Chapter 351) 
+ Tanzania
+(3)
+No expenditure shall be made out of funds of the Bureau unless such expenditure is part of the
+estimate of expenditure approved by the Minister under subsection (2).
+[Act No. 8 of 2018 s. 21]
+40.
+Accounts
+(1)
+The Bureau shall keep proper books of accounts.
+(2)
+Subject to any directions given by the Board, the Statistician General shall prepare in respect of
+each ﬁnancial year, and not later than three months after the close of the ﬁnancial year a statement
+which shall include a report on the performance of the Bureau during that ﬁnancial year.
+(3)
+The statement prepared under subsection (2) shall comprise of—
+(a)
+a balance sheet and a statement of income and expenditure of the Bureau in respect of that
+ﬁnancial year; and
+(b)
+any other information in respect of the ﬁnancial affairs of the Bureau as the Minister may, in
+writing, require.
+[Act No. 8 of 2018 s. 21]
+41.
+Audit
+(1)
+The accounts of the Bureau shall, in respect of each ﬁnancial year, be audited by the Controller and
+Auditor-General or by an Auditor appointed by the Controller and Auditor General.
+(2)
+The Statistician General shall, within three months after the close of each ﬁnancial year, submit to
+the Controller and Auditor General, for auditing the statement of accounts described in section 34
+of this Act.
+(3)
+The Statistician General shall as soon as possible but not later than two months after receiving
+the audited report from the Controller and Auditor General, submit to the Minister the audited
+ﬁnancial statements and a report of the auditor on these statements.
+[Act No. 8 of 2018 s. 21]
+42.
+Annual Performance Report
+The Board shall prepare and submit to the Minister within four months after the close of each ﬁnancial
+year, the annual report on the performance of the Bureau during that ﬁnancial year, and the Minister shall
+cause a copy of the report to be laid in the National Assembly.
+Part V – Offences and penalties
+43.
+Offences and penalties
+(1)
+Any person being an employee of the Bureau who—
+(a)
+by virtue of his employment becomes possessed of any information which might inﬂuence
+or affect the market value of any share or other security, interest, product or article and
+who, before such information is made public, directly or indirectly uses such information for
+personal gain;
+(b)
+without lawful authority publishes or communicates to any person otherwise than in the
+ordinary course of his employment any information acquired by him in the course of such
+employment;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Statistics Act (Chapter 351) 
+ Tanzania
+(c)
+deserts from his duty, or wilfully makes any declaration, statement or return in the
+performance of his duties, or compiles for issue any false statistics or information;
+(d)
+in the performance of his duties, obtains or seeks to obtain information that the person is
+not duly authorized to obtain that information;
+(e)
+asks, receives or takes, in respect of or in connection to his employment under this Act from
+any person other than a public ofﬁcer duly authorized thereto, any payment or reward,
+commits an offence and shall be liable, upon conviction, to a ﬁne of not less than two million
+shillings or to imprisonment for a term of not less than six months or to both.
+(2)
+Any person who, being in possession of any ofﬁcial statistics which to his knowledge has been
+disclosed in contravention of the provisions of this Act, publishes or communicates to any other
+person such information, commits an offence and shall be liable on conviction to a ﬁne of not less
+than ﬁve million shillings or to imprisonment for a term of not less than twelve months or to both.
+(3)
+Any person who—
+(a)
+hinders or obstructs any authorized ofﬁcer or staff of Bureau in the lawful performance of
+any duty or in the exercise of power conferred under this Act;
+(b)
+refuses or wilfully neglects to—
+(i)
+complete and supply within the time speciﬁed the particulars required in any return,
+form or other document left with or sent to him; or
+(ii)
+answer any question directed to him under this Act;
+(c)
+make in any return, form or other document completed by him under this Act, any statement
+which is untrue;
+(d)
+without lawful authority, destroys, defaces or mutilates any return, form or other document
+containing particulars collected under this Act;
+(e)
+not being an authorized ofﬁcer or staff of the Bureau assumes the duties of, or represents
+himself to be a staff of Bureau;
+(f)
+incites or counsels any other person not to participate in the activity relating to data
+collection under this Act;
+(g)
+does anything which he is not entitled to do under this Act;
+(h)
+refuses without reasonable cause to grant records or documents in accordance with sections
+36 and 37;
+(i)
+contravenes any provision of this Act, in respect of which no speciﬁc offence has been stated,
+commits an offence and shall be liable on conviction to a ﬁne of not less than one million
+shillings or to imprisonment for a term of not less than six months or to both.
+(4)
+[Ommitted.]
+[Acts Nos. 8 of 2018 ss. 21, 29; 9 of 2019 s. 60; Cap. 4 s. 8]
+Part VI – Miscellaneous provisions
+44.
+Regulations
+The Minister may, for the better carrying into effect of the provisions of this Act, make Regulations—
+(a)
+prescribing the manner in which the National Statistic System may be coordinated;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Statistics Act (Chapter 351) 
+ Tanzania
+(b)
+prescribing the fees and charges to be paid for any special information or report supplied, or any
+special statistical services rendered;
+(c)
+making addition to or deletion from or otherwise vary the matters speciﬁed in the Third Schedule;
+and
+(d)
+on all matters which are reasonably and in accordance with the laws regulating statistics in the
+country for the better performance of the provisions of this Act.
+45.
+Repeal and savings
+(1)
+[Repealed.]
+(2)
+Notwithstanding the provisions of subsection (1)—
+(a)
+anything done or any action taken or purported to have been done or taken under the
+repealed Act shall be deemed to have been done or taken under this Act;
+(b)
+all appointments made under the repealed Act and which have not been revoked immediately
+before coming into operation of this Act shall be deemed to have been made under this Act
+and shall remain in force until they are revoked or fresh appointments are made under this
+Act; and
+(c)
+all legal proceedings instituted or Orders made under the repealed Act shall continue and be
+deemed to be proceedings or Orders made under the provisions of this Act.
+[Cap. 351]
+46.
+Inconsistency with other legislation
+Where any provision of this Act is in conﬂict or is otherwise inconsistent with the provisions of any other
+written laws relating to ofﬁcial statistics, the provisions of this Act shall prevail to the extent of such
+inconsistency.
+First Schedule (Section 7(5))
+Provisions relating to the Board
+1.
+Tenure of appointment
+(1)
+Every member of the Board shall continue to hold the ofﬁce for a term of three years from the date
+of appointment and shall be eligible for re-appointment.
+(2)
+Notwithstanding sub-paragraph (1), a member may resign at anytime by giving notice in writing to
+the appointing authority and from the date speciﬁed in the notice or, if no date is so speciﬁed in the
+notice from the date of the receipt of the notice by the appointing authority; he shall cease to be a
+member.
+(3)
+A person who is a member by virtue of his ofﬁce shall cease to be a member upon ceasing to hold
+the ofﬁce by virtue of which he is a member.
+[Cap. 4 s. 8]
+2.
+Termination of appointment
+Where any member of the Board absents himself from three consecutive meetings of the Board without
+reasonable excuse, the Board shall advise the appointing authority of the fact and the appointing
+authority may terminate the appointment of such a member and appoint a new member in his place.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Statistics Act (Chapter 351) 
+ Tanzania
+3.
+Cessation of membership
+Where any member of the Board ceases to be a member by resignation or death or is unable to perform
+his functions as such member by reason of absence from the United Republic or by reason of any inﬁrmity
+of body or mind or where the appointing authority terminates his appointment under paragraph 2, the
+appointing authority may appoint another member in his place and the member so appointed shall,
+subject to the provisions of this Schedule, hold ofﬁce for the remaining term of his predecessor.
+[Cap. 4 s. 8]
+4.
+Vice-Chairman
+The Board shall elect one of its members to be a Vice-Chairman and any member elected as Vice-
+Chairman shall, subject to his continuing to be a member hold ofﬁce of Vice-Chairman for a term to be
+ﬁxed by the Board and shall be eligible for re-election after the end of that period.
+5.
+Power of Chairman and Vice-Chairman
+(1)
+The Chairman shall preside at all meetings of the Board.
+(2)
+Where at any meeting of the Board the Chairman is absent the Vice-Chairman shall preside.
+(3)
+In the absence of both the Chairman and Vice-Chairman at any meeting of the Board, the members
+present may, from amongst their number elect a temporary Chairman who shall preside at that
+meeting.
+(4)
+The Chairman, Vice-Chairman or temporary Chairman presiding at any meeting of the Board shall
+have a right to vote and in the event of an equality of votes, shall have a casting vote in addition to
+his deliberative vote.
+6.
+Meeting and procedure of Board
+(1)
+An ordinary meeting of the Board, shall be convened by the Chairman and the notice specifying the
+place, date and time of the meeting shall be sent to each member at his usual place of business or
+residence not less than fourteen days before the date of such meeting.
+(2)
+The Board shall ordinarily meet four times in a year, but the Chairman may convene an
+extraordinary meeting when the need to do so arise.
+(3)
+The Chairman of the Board may invite any person who is not a member to participate in the
+deliberations of the Board, such person shall not be entitled to vote.
+[Cap. 4 s. 8]
+7.
+Quorum
+The Chairman and three other members shall form a quorum for a meeting of the Board.
+8.
+Decision by circulation of papers
+(1)
+Notwithstanding the provision of paragraph 7, where the Chairman so directs, a decision may be
+made by the Board without a meeting by circulation of the relevant papers among all the members
+and the expression in writing of their views.
+(2)
+Subject to subparagraph (1), a member shall be entitled to require such decision be deffered and
+such matter be considered at a meeting of the Board.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Statistics Act (Chapter 351) 
+ Tanzania
+9.
+Minutes of meeting
+Minutes of each meeting of the Board shall be kept, and shall be conﬁrmed by the Board at the next
+meeting and signed by the Chairman at the meeting.
+10.
+Authentication of Seal
+The Seal of the Board shall not be afﬁxed to any deed, document and other instruments except in the
+presence of the Chairman and the Statistician General, or either the Chairman or the Statistician General
+and one other member of the Board as the Board may appoint in that behalf.
+[Act No. 8 of 2018 s. 21]
+11.
+Execution of document
+All documents to which the Board is a party other than documents required by law to be under seal and
+all decisions of the Board, may be signiﬁed under the hand of the Statistician General or other ofﬁcer
+authorized by the Statistician General in that behalf.
+[Act No. 8 of 2018 s. 21]
+12.
+Validity of proceedings
+No act or proceedings of the Board shall be invalid by reason of the number of members not being
+complete at the time of such act or proceedings or of any defect in the appointment of any member or the
+fact that any member was at the time disqualiﬁed or disentitled to act as such.
+13.
+Board to regulate proceedings
+Subject to the provisions of this Schedule the Board may regulate its proceedings.
+Second Schedule (Section 14)
+Oath of secrecy
+EITHER:
+I, _________________ do hereby make oath/solemnly afﬁrm that I shall faithfully and honestly fulﬁll my duties as
+__________ in conformity with the requirements of the Statistics Act and that I shall not, without due authority
+in that behalf disclose or make known any matter or thing which comes to my knowledge by reason of my
+employment as such.
+___________________________________________________
+DEPONENT
+Sworn/afﬁrmed before me this _____ day of ________ 20____
+___________________________________________
+Commissioner for Oaths
+OR:
+I, __________________________ do solemnly and sincerely declare that I will faithfully and honestly fulﬁll my duties as
+an enumerator in a population and housing census in conformity with the requirements of the Statistics Act and
+that I shall not, without due authority in that behalf declare or make known or make use of any matter or thing
+which comes to my knowledge by reason of my employment as such.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Statistics Act (Chapter 351) 
+ Tanzania
+___________________________________________
+DEPONENT
+Declared at ___________ this ____day of ____ 20____
+Before me:
+Name
+Qualiﬁcation ______________________
+Address ______________________
+Signature ______________________
+Third Schedule (Sections 22 and 24(1))
+Collection of statistics and sampling
+1.
+Civil Registration and Vital Statistics
+2.
+Migration
+3.
+External Trade, Balance of Payment and Tourism
+4.
+National Accounts
+5.
+Agriculture
+6.
+Construction
+7.
+Industry (Mining, Manufacturing, Electricity and Water)
+8.
+Labour Market
+9.
+Government Finance, Fiscal and Public Sector
+10.
+Poverty and Income Distribution
+11.
+Social, Education, Labour and Industrial matters including associations of employers, employees and other
+persons generally
+12.
+Banking, Insurance and Finance generally
+13.
+Commercial and Professional undertakings
+14.
+Distributive Trade
+15.
+Education and Health
+16.
+Transport and Communication in all forms such as land, water or air
+17.
+Injuries, Accidents and Compensation
+18.
+Stock of manufactured goods
+19.
+Sweepstakes, Lotteries, Charitable and other public collections of money
+20.
+Land tenure, Occupation and use of land
+21.
+Local Government Authorities
+22.
+Crime and Justice
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17
+Statistics Act (Chapter 351) 
+ Tanzania
+23.
+Environment
+24.
+Household based surveys
+25.
+Entrepreneurship
+26.
+Information, Communication and Technology
+27.
+Community, Social welfare and Personal services
+28.
+Gender
+29.
+Meteorology
+30.
+Business
+31.
+Price
+32.
+Energy
+33.
+Investment
+34.
+Water supply and Sanitation
+35.
+Research and Innovation Development
+36.
+Valuable items
+37.
+Governance
+38.
+Advertisement
+39.
+Establishment
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+18

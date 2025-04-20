@@ -1,0 +1,1111 @@
+Tanzania
+Cybercrimes Act, 2015
+Act 14 of 2015
+Legislation as at 22 May 2015
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 10 of 2024.
+There may have been updates since this ﬁle was created.
+PDF created on 12 March 2025 at 14:23.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2015/14/eng@2015-05-22
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Cybercrimes Act, 2015 (Act 14 of 2015)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title and commencement .......................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 1
+Part II – Provisions relating to offences and penalties ......................................................................................................................... 3
+4. Illegal access .............................................................................................................................................................................................. 3
+5. Illegal remaining ...................................................................................................................................................................................... 3
+6. Illegal interception .................................................................................................................................................................................. 3
+7. Illegal data interference ........................................................................................................................................................................  3
+8. Data espionage ......................................................................................................................................................................................... 4
+9. Illegal system interference ................................................................................................................................................................... 4
+10. Illegal device ........................................................................................................................................................................................... 5
+11. Computer-related forgery ...................................................................................................................................................................  5
+12. Computer-related fraud ....................................................................................................................................................................... 5
+13. Child pornography ................................................................................................................................................................................. 5
+14. Pornography ............................................................................................................................................................................................. 5
+15. Identity related crimes ........................................................................................................................................................................ 6
+16. Publication of false information ...................................................................................................................................................... 6
+17. Racist and xenophobic material ....................................................................................................................................................... 6
+18. Racist and xenophobic motivated insult ...................................................................................................................................... 6
+19. Genocide and crimes against humanity ........................................................................................................................................ 6
+20. Unsolicited messages ........................................................................................................................................................................... 7
+21. Disclosure of details of investigation ............................................................................................................................................ 7
+22. Obstruction of investigation .............................................................................................................................................................. 7
+23. Cyber bullying ......................................................................................................................................................................................... 7
+24. Violation of intellectual property rights ....................................................................................................................................... 7
+25. Principal offenders ................................................................................................................................................................................ 8
+26. Attempt ...................................................................................................................................................................................................... 8
+27. Conspiracy to commi offence ............................................................................................................................................................  8
+28. Protection of critical information infrastructure ........................................................................................................................ 8
+29. Offences relating to critical information infrastructure .......................................................................................................... 9
+Part III – Jurisdiction .......................................................................................................................................................................................... 9
+30. Jurisdiction ................................................................................................................................................................................................ 9
+ii
+Part IV – Search and seizure ........................................................................................................................................................................ 10
+31. Search and seizure ............................................................................................................................................................................. 10
+32. Disclosure of data ............................................................................................................................................................................... 10
+33. Expedited preservation ..................................................................................................................................................................... 11
+34. Disclosure and collection of trafﬁc data .................................................................................................................................... 11
+35. Disclosure and collection of content data ................................................................................................................................. 11
+36. Court order ............................................................................................................................................................................................  11
+37. Use of forensic tool ............................................................................................................................................................................ 12
+38. Hearing of application ......................................................................................................................................................................  12
+Part V – Liability of service providers ......................................................................................................................................................  12
+39. Monitoring obligation ........................................................................................................................................................................ 12
+40. Access provider ....................................................................................................................................................................................  13
+41. Hosting provider .................................................................................................................................................................................. 13
+42. Caching provider .................................................................................................................................................................................  13
+43. Hyperlink provider .............................................................................................................................................................................. 14
+44. Search engine provider ..................................................................................................................................................................... 14
+45. Take-down notiﬁcation ...................................................................................................................................................................... 14
+46. Other obligations not affected ......................................................................................................................................................  15
+Part VI – General provisions ......................................................................................................................................................................... 15
+47. Immunity ................................................................................................................................................................................................. 15
+48. Forfeiture of property ........................................................................................................................................................................ 15
+49. Offence by body corporate .............................................................................................................................................................. 15
+50. Compounding of offences ................................................................................................................................................................ 16
+51. Power to make regulations .............................................................................................................................................................  16
+Part VII – Consequential amendments .....................................................................................................................................................  16
+(a) – Amendment of the Electronic and Postal Communications Act, 2010 ........................................................................  16
+52. Construction ...................................................................................................................................................................................  16
+53. Amendment of section 124 ...................................................................................................................................................... 16
+(b) – Amendment of the Penal Code, Cap.16 .................................................................................................................................. 16
+54. Construction ...................................................................................................................................................................................  16
+55. Amendment of section 109 ...................................................................................................................................................... 16
+(c) – Amendment of the Anti-Money Laundering Act, Cap.423 ................................................................................................  17
+56. Construction ...................................................................................................................................................................................  17
+57. Amendment of section 3 ........................................................................................................................................................... 17
+(d) – Amendment of the Extradition Act, Cap.368 ........................................................................................................................ 17
+iii
+58. Construction ...................................................................................................................................................................................  17
+59. Amendment of the schedule ...................................................................................................................................................  17
+iv
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+Tanzania
+Cybercrimes Act, 2015
+Act 14 of 2015
+Published in Tanzania Government Gazette 22 on 22 May 2015
+Assented to on 25 April 2015
+Commenced on 1 September 2015
+[This is the version of this document as it was from 22 May 2015 to 10 October 2024.]
+An Act to make provisions for criminalizing offences related to computer systems and Information
+Communication Technologies; to provide for investigation, collection, and use of electronic evidence and
+for matters related therewith.
+ENACTED by Parliament of the United Republic of Tanzania.
+Part I – Preliminary provisions
+1.
+Short title and commencement
+This Act may be cited as the Cybercrimes Act, 2015 and shall come into operation on such date as the
+Minister may, by Notice published in the Gazette, appoint.
+2.
+Application
+Save for section 50, this Act shall apply to Mainland Tanzania as well as Tanzania Zanzibar.
+3.
+Interpretation
+In this Act, unless the context otherwise requires—
+“access” in relation to any computer system, means entry to, instruct, communicate with, store data in,
+retrieve data from, or otherwise make use of any of the resources of the computer system or network or
+data storage medium;
+“access provider” means a person who provides electronic data transmission service by transmitting
+information provided by or to a user of the service in a communication network or providing access to a
+communication network;
+“caching provider” means a person who provides an electronic data transmission service by automatic,
+intermediate or temporary storing information, for the purpose of making more efﬁcient the information's
+onward transmission to other users of the service upon their request;
+“child” means a person below the age of eighteen years;
+“child pornography” means pornographic material that depicts presents or represents:
+(a)
+a child engaged in a sexually explicit conduct;
+(b)
+a person appearing to be a child engaged in a sexually explicit conduct; or
+(c)
+an image representing a child engaged in a sexually explicit conduct;
+“computer system” means a device or combination of devices, including network, input and output
+devices capable of being used in conjunction with external ﬁles which contain computer programmes,
+electronic instructions, input data and output data that perform logic, arithmetic data storage and
+retrieval communication control and other functions;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+“computer data” means any representation of facts, concepts, information or instructions, in a form
+suitable for processing in a computer system, including a program suitable to cause a computer system to
+perform a function;
+"data storage medium" means any device, article or material from which computer data or information is
+capable of being stored or reproduced, with or without the aid of any other device or material;
+“device” includes—
+(a)
+a computer program, code, software or application;
+(b)
+component of computer system such as graphic card, memory card, chip or processor;
+(c)
+computer storage component;
+(d)
+input and output devices;
+“electronic communication” means any transfer of a sign, signal or computer data of any nature
+transmitted in whole or in part by a wire, radio, electromagnetic, photo electronic, photo optical system or
+in any other similar form;
+“forensic tool” means an investigative tool or device including software or hardware installed on or in
+relation to a computer system or part of a computer system and used to perform tasks which includes
+keystroke logging or collection of investigation information about a use of a computer or computer
+system;
+“hinder” in relation to a computer system includes—
+(a)
+causing electromagnetic interference to a computer system;
+(b)
+corrupting a computer system by any means; or
+(c)
+inputting, transmitting, damaging, deleting, deteriorating, altering or suppressing computer data;
+“hosting provider” means a person who provides an electronic data transmission service by storing
+information provided by a user of the service;
+“hyperlink” means a symbol, word, phrase, sentence or image that contains path to another source that
+points to and causes to display another document when executed;
+"intellectual property rights" means the rights accrued or related to copyright, patent, trade mark and
+any other related matters;
+“interception” in relation to a function of computer, includes acquiring, viewing, listening or recording
+any computer data communication through any other means of electronic or other means, during
+transmission through the use of any technical device;
+“law enforcement ofﬁcer” means a police ofﬁcer of the rank of Assistant Inspector or above or an
+investigator of equivalent rank of inspector and above, member of Tanzania Intelligence Service,
+prosecutor, or any authorized ofﬁcer of the authority responsible for regulation of communication or any
+other person authorised in any written law;
+“Minister” means the Minister for the time being responsible for Information and Communication
+Technology;
+“publish” means distributing, transmitting, disseminating, circulating, delivering, exhibit, exchanging,
+barter, printing, copying, selling or offering for sale, letting on hire or offering to let on hire, offering in
+any other way, or making available in any way;
+"property" means property of any kind, whether movable or immovable, tangible or intangible, and
+includes—
+(a)
+any currency either as a legal tender in the United Republic of Tanzania or not;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+(b)
+information, including an electronically produced program or data or copy thereof, human or
+computer-readable data; or
+(c)
+any right or interest in property;
+“racist and xenophobic material” means any material which advocates, promotes or incites hatred,
+discrimination or violence, against any person or group of persons based on race, colour, descent, national
+or ethnic origin or religion;
+“service provider” means a person or party that makes information system services available to third
+parties;
+Part II – Provisions relating to offences and penalties
+4.
+Illegal access
+(1)
+A person shall not intentionally and unlawfully access or cause a computer system to be accessed.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable, on conviction, to a ﬁne
+of not less than three million shillings or three times the value of the undue advantage received,
+whichever is greater or to imprisonment for a term of not less than one year or to both.
+5.
+Illegal remaining
+(1)
+A person shall not intentionally and unlawfully, remain in a computer system or continue to use a
+computer system after the expiration of time which hewas allowed to access the computer system.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable, on conviction to a ﬁne
+of not less than one million shillings or to imprisonment for a term of not less than one year or to
+both.
+6.
+Illegal interception
+(1)
+A person shall not intentionally and unlawfully—
+(a)
+intercept by technical means or by any other means—
+(i)
+a non-public transmission to, from or within a computer system;
+(ii)
+a non-public electromagnetic emission from a computer system;
+(iii)
+a non-public computer system that is connected to another computer system; or
+(b)
+circumvent the protection measures implemented to prevent access to the content of non-
+public transmission.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable, on conviction, to a ﬁne
+of not less than ﬁve million shillings or to imprisonment for a term of not less than one year or to
+both.
+7.
+Illegal data interference
+(1)
+A person who intentionally and unlawfully—
+(a)
+damages or deteriorates computer data;
+(b)
+deletes computer data;
+(c)
+alters computer data;
+(d)
+renders computer data meaningless, useless or ineffective;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+(e)
+obstructs, interrupts or interferes with the lawfuluse of computer data;
+(f)
+obstructs, interrupts or interferes with any person in the lawful use of computer data; or
+(g)
+denies access to computer data to any person authorized to access it,
+commits an offence and is liable on conviction, to a ﬁne of not less than ten million shillings or
+three times the value of undue advantage received, whichever is greater, or to imprisonment for a
+term of not less than three years or to both.
+(2)
+A person who—
+(a)
+communicates, discloses or transmits any computer data, program, access code or command
+to an unauthorized person;
+(b)
+internationally and unlawfully receives unauthorised computer data,
+commits an offence and is liable on conviction, to a ﬁne of not less than two million shillings or
+three times the value of the undue advantage received, whichever is greater, or to imprisonment for
+a term of not less than one year or to both.
+(3)
+A person who intentionally and unlawfully destroys or alters any computer data, where such data is
+required to be maintained by law or is an evidence in any proceeding under this Act by—
+(a)
+mutilating, removing or modifying the data, program or any other form of information
+existing within or outside a computer system;
+(b)
+activating, installing or downloading a program that is designed to mutilate, remove or
+modify data, program or any other form of information existing within or outside a computer
+system; or
+(c)
+creating, altering, or destroying a password, personal identiﬁcation number, code or method
+used to access a computer system,
+commits an offence and is liable on conviction to a ﬁne of not less than twenty million shillings or
+three times the value of undue advantage received, whichever is greater, or to imprisonment for a
+term of not less than one year or to both.
+8.
+Data espionage
+(1)
+Without prejudice to the National Security Act, a person shall not obtain computer data protected
+against unauthorized access without permission.
+[Cap. 47]
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction to a ﬁne
+of not less than twenty million shillings or three times the value of undue advantage received,
+whichever is greater, or to imprisonment for a term of not less than ﬁve years or to both.
+9.
+Illegal system interference
+A person who intentionally and unlawfully hinders or interferes with—
+(a)
+the functioning of a computer system; or
+(b)
+the usage or operation of a computer system,
+commits an offence and is liable on conviction, to a ﬁne of not less than two million shillings or three
+times of value the undue advantage received, whichever is greater, or to imprisonment for a term of not
+less than one year or to both.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+10.
+Illegal device
+(1)
+A person shall not unlawfully deal with or possess:
+(a)
+a device, including a computer program, that is designed or adapted for the purpose of
+committing an offence;
+(b)
+a computer password, access code or similar data by which the whole or any part of a
+computer system is capable of being accessed with the intent that it be used by any person
+for the purpose of committing an offence.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction, to a ﬁne of
+not less than ten million shillings or three times the value of undue advantage received, whichever
+is greater, or to imprisonment for a term of not less than three years or to both.
+11.
+Computer-related forgery
+(1)
+A person shall not intentionally and unlawfully input, alter, delay transmission or delete computer
+data, resulting in unauthentic data, with the intent that it be acted upon as if it were authentic,
+regardless of whether or not the data is readable or intelligible.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction to a ﬁne
+of not less than twenty million shillings or three times the value of undue advantage received,
+whichever is greater, or to imprisonment for a term of not less than seven years or to both.
+12.
+Computer-related fraud
+(1)
+A person shall not cause a loss of property to another person by—
+(a)
+any input, alteration, deletion, delaying transmission or suppression of computer data; or
+(b)
+any interference with the functioning of a computer system, with fraudulent or dishonest
+intent.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction, to a ﬁne
+of not less than twenty million shillings or three times the value of undue advantage received,
+whichever is greater, or to imprisonment for a term of not less than seven years or to both
+13.
+Child pornography
+(1)
+A person shall not—
+(a)
+publish child pornography, through a computer system; or
+(b)
+make available or facilitate the access of child pornography through a computer system.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction, to a ﬁne of
+not less than ﬁfty million shillings or three times the value of undue advantage received, whichever
+is greater, or to imprisonment for a term of not less than seven years or to both.
+(3)
+A person who is convicted for an offence under this section may, in addition to any other
+punishment, be adjudged to compensate a person injured by the offence.
+14.
+Pornography
+(1)
+A person shall not publish or cause to be published through a computer system or through any
+other information and communication technology:
+(a)
+pornography; or
+(b)
+pornography which is lascivious or obscene.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction, in the case
+of publication of—
+(a)
+pornography, to a ﬁne of not less than twenty million shillings or to imprisonment for a term
+of not less than seven years or to both; and
+(b)
+pornography which is lascivious or obscene, to a ﬁne of not less than thirty million shillings
+or to imprisonment for a term of not less than ten years or to both.
+15.
+Identity related crimes
+(1)
+A person shall not, by using a computer system impersonate another person.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction, to a ﬁne
+of not less than ﬁve million shillings or three times the value of undue advantage received by that
+person, whichever is greater, or to imprisonment for a term of not less than seven years or to both.
+16.
+Publication of false information
+Any person who publishes information or data presented in a picture, text, symbol or any other form in a
+computer system knowing that such information or data is false, deceptive, misleading or inaccurate, and
+with intent to defame, threaten, abuse, insult, or otherwise deceive or mislead the public or councelling
+commission of an offence, commits an offence, and shall on conviction be liable to a ﬁne of not less than
+ﬁve million shillings or to imprisonment for a term of not less than three years or to both.
+17.
+Racist and xenophobic material
+(1)
+A person shall not, through a computer system—
+(a)
+produce racist or xenophobic material for the purposes of distribution;
+(b)
+offer or make available racist or xenophobic material; or
+(c)
+distribute or transmit racist or xenophobic material.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction to a ﬁne
+of not less than three million shillings or to imprisonment for a term of not less than one year or to
+both.
+18.
+Racist and xenophobic motivated insult
+(1)
+A person shall not insult another person through a computer system on the basis of race, colour,
+descent, nationality, ethnic origin or religion.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction to a ﬁne
+of not less than three million shillings or to imprisonment for a term of not less than one year or to
+both.
+19.
+Genocide and crimes against humanity
+(1)
+A person shall not unlawfully publish or cause to be published, through a computer system, a
+material which incites, denies, minimises or justiﬁes acts constituting genocide or crimes against
+humanity.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction to a ﬁne of
+not less than ten million shillings or to imprisonment for a term of not less than three years or to
+both.
+(3)
+For the purpose of this section, “genocide” shall have a meaning ascribed to it under the
+Convention on the Prevention and Punishment of the Crime of Genocide, 1948.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+20.
+Unsolicited messages
+(1)
+A person shall not, with intent to commit an offence under this Act—
+(a)
+initiate the transmission of unsolicited messages;
+(b)
+relay or retransmit unsolicited messages, or
+(c)
+falsify header information in unsolicited messages;
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction to a ﬁne
+of not less than three million shillings or three times the value of undue advantage received,
+whichever is greater or to imprisonment for a term of not less than one year or to both.
+(3)
+For the purpose of this section, “unsolicited messages” means any electronic message which is not
+solicited by the recipient.
+21.
+Disclosure of details of investigation
+(1)
+A person shall not knowingly and unlawfully disclose details of a criminal investigation, which
+requires conﬁdentiality.
+(2)
+A person who contravenes subsection (1) commits an offence and, is liable on conviction to a ﬁne
+of not less than ten million shillings or to imprisonment for a term of not less than three years or to
+both.
+22.
+Obstruction of investigation
+(1)
+A person who intentionally and unlawfully destroy, delete, alter, conceal, modify, renders computer
+data meaningless, ineffective or useless with intent to obstruct or delay investigation commits
+an offence and on conviction, is liable to a ﬁne of not less than three million shillings or to
+imprisonment for a term not less than one year or both.
+(2)
+A person who intentionally and unlawfully prevents the execution or fails to comply with an order
+issued under this Act, commits an offence and is liable, on conviction, to a ﬁne of not less than
+three million shillings or to imprisonment for a term of not less than one year or to both.
+23.
+Cyber bullying
+(1)
+A person shall not initiate or send any electronic communication using a computer system to
+another person with intent to coerce, intimidate, harass or cause emotional distress.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction to a ﬁne of
+not less than ﬁve million shillings or to imprisonment for a term of not less than three years or to
+both.
+24.
+Violation of intellectual property rights
+(1)
+A person shall not use a computer system with intent to violate intellectual property rights
+protected under any written law.
+(2)
+A person who contravenes subsection (1) commits an offence and in case the infringement is on—
+(a)
+non-commercial basis, is liable to a ﬁne of not less than ﬁve million shillings or to
+imprisonment for a term of not less than three years or both; or
+(b)
+commercial basis, is liable to a ﬁne of not less than twenty million shillings or to
+imprisonment for a term of not less than ﬁve years or to both, in addition, be liable to pay
+compensation to the victim of the crime as the court may deem just.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+25.
+Principal offenders
+(1)
+Any person who—
+(a)
+does an act or makes an omission which constitutes an offence;
+(b)
+does or omits to do any act for the purpose of enabling or aiding another person to commit
+an offence;
+(c)
+aids or abets another person in committing an offence;
+(d)
+counsels or procures any other person to commit an offence,
+is deemed to have taken part in committing the offence, and shall be charged as a person who
+committed an offence.
+(2)
+A person who procures another to do or omit to do any act of such a nature that, if he had himself
+done the act or made the omission, the act or omission would have constituted an offence on his
+part, commits an offence of the same kind and is liable to the same punishment as if he had himself
+had done the act or the omission.
+26.
+Attempt
+(1)
+Where a person, intends to commit an offence, puts his intention into execution by means adapted
+to its fulﬁlment, and manifests his intention by some overt act, but does not fulﬁl his intention to
+such extent as to commit the offence, he is deemed to have attempted to commit the offence.
+(2)
+For the purposes of this section, it is immaterial—
+(a)
+except so far as regards to punishment, whether—
+(i)
+the offender does all that is necessary on his part for completing the commission of
+the offence; or
+(ii)
+the complete fulﬁlment of his intention is prevented by circumstances independent of
+his will; or
+(iii)
+he desists of his own motion from further execution of his intention;
+(b)
+that by reason of circumstances not known to the offender it is impossible to commit the
+offence.
+(3)
+A person who attempts to commit an offence under this Act is guilty of an offence and is liable on
+conviction to a ﬁne not less than one million shillings or to imprisonment for a term not less than
+six month or to both.
+27.
+Conspiracy to commi offence
+Any person who conspires with another person to commit an offence under this Act, commits an offence,
+and is liable on conviction to a ﬁne of not less than one million shillings or to imprisonment for a term of
+not less than one year or to both.
+28.
+Protection of critical information infrastructure
+(1)
+The Minister may, by order published in the Gazette, designate a computer system as critical
+information infrastructure.
+(2)
+The order under subsection (1) may prescribe guidelines or procedures in respect of—
+(a)
+registration, protection or preservation of critical information infrastructure;
+(b)
+general management of critical information infrastructure;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+(c)
+access to, transfer and control of data in any critical information infrastructure;
+(d)
+integrity and authenticity of data or information contained in any critical information
+infrastructure;
+(e)
+methods to be used in the storage or archiving data or information in critical information
+infrastructure;
+(f)
+disaster recovery plans in the event of loss of the critical information infrastructure or any
+part of critical information infrastructure;
+(g)
+manner and procedure for carrying out audit and inspection on any critical information
+infrastructure; and
+(h)
+any other matter that is relevant for adequate protection, management and control of data
+and other resources in a critical information infrastructure.
+(3)
+For the purpose of this section, “critical information infrastructure” includes assets, devices,
+computer system, or networks, whether physical or virtual so vital to the United Republic of
+Tanzania that their incapacitation affect national security or the economy and social well being of
+citizens.
+29.
+Offences relating to critical information infrastructure
+Where a person commits an offence under this Act or any written law in relation to critical information
+infrastructure, that person shall be liable, on conviction to a ﬁne not less than one hundred million
+shillings or three times the loss occasioned or to imprisonment for a term not less than ﬁve years or to
+both.
+Part III – Jurisdiction
+30.
+Jurisdiction
+(1)
+The courts shall have jurisdiction to try any offence under this Act where an act or omission
+constituting an offence is committed wholly or in part—
+(a)
+within the United Republic of Tanzania;
+(b)
+on a ship or aircraft registered in the United Republic of Tanzania;
+(c)
+by a national of the United Republic of Tanzania;
+(d)
+by a national of the United Republic of Tanzania who resides outside the United Republic
+of Tanzania, if the act or omission would equally constitute an offence under a law of that
+country; or
+(e)
+by any person, irrespective of his nationality or citizenship, or location, when the offence is:
+(i)
+committed using a computer system, device or data located within United Republic of
+Tanzania; or
+(ii)
+directed against computer system, device or data or person located in United Republic
+of Tanzania.
+(2)
+In this section the term “court” means court of competent jurisdiction.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+Part IV – Search and seizure
+31.
+Search and seizure
+(1)
+Police ofﬁcer incharge of a police station or a law enforcement ofﬁcer of a similar rank, upon being
+satisﬁed that there are reasonable grounds to suspect or believe that a computer system—
+(a)
+may be used as evidence in proving an offence; or
+(b)
+is acquired by any person as a result of an offence,
+may issue an order authorizing a law enforcement ofﬁcer to:
+(i)
+enter into any premise and search or seize a device or computer system;
+(ii)
+secure the computer data accessed; or
+(iii)
+extend the search or similar accessing to another system where a law enforcement ofﬁcer
+conducting a search has grounds to believe that the data sought is stored in another computer
+system or part of it.
+(2)
+The search under this section shall be conducted in accordance with the relevant laws regulating
+the conduct of search and seizure.
+(3)
+Where a device or computer system is removedor rendered inaccessible following a search or a
+seizure, the law enforcement ofﬁcer shall, at the time of the search or as soon as practicable after
+the search—
+(a)
+prepare a list of items seized or rendered inaccessible and time of seizure; and
+(b)
+issue a copy of that list to the person having control of the computer system.
+(4)
+A person having custody or control of the computer system may request from a law enforcement
+ofﬁcer a permission to access or copy computer data on the system after seizure.
+(5)
+Without prejudice to subsection (4), the law enforcement ofﬁcer may refuse to give access or
+provide a copy of the information if he has reasonable grounds to believe that giving the access or
+providing the copy—
+(a)
+would constitute an offence; or
+(b)
+would prejudice—
+(i)
+investigation in connection with the search;
+(ii)
+another ongoing investigation; or
+(iii)
+any criminal proceedings that are pending or that may be instituted in relation to any
+investigation.
+(6)
+In this section “premise” includes land, buildings, vessel or aircraft.
+32.
+Disclosure of data
+(1)
+Where the disclosure of data is required for the purposes of a criminal investigation or the
+prosecution of an offence, a police ofﬁcer in charge of a police station or a law enforcement ofﬁcer
+of a similar rank may issue an order to any person in possession of such data compelling him to
+disclose such data
+(2)
+The order issued under subsection (1) shall be granted to a law enforcement ofﬁcer who shall serve
+the order to the person in possession of the data.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+(3)
+Where the disclosure of data cannot be done under subsection (1), the law enforcement ofﬁcer may
+apply to the court for an order compelling:
+(a)
+a person to submit speciﬁed data that is in that person’s possession or control; or
+(b)
+a service provider offering its services to submit subscriber information in relation to such
+services in that service provider’s possession or control.
+(4)
+Where any material to which an investigation relates consists of data stored in a computer system
+or device, the request shall be deemed to require the person to produce or give access to it in a form
+in which it is legible and can be taken away.
+33.
+Expedited preservation
+(1)
+Where there is a reasonable ground to believe that a computer data that is required for the purpose
+of investigation is vulnerable to loss or modiﬁcation, the police ofﬁcer incharge of a police station
+or a law enforcement ofﬁcer of a similar rank may issue an order requiring the person in control of a
+device or computer data to preserve the device or computer data for a period not exceeding fourteen
+days.
+(2)
+The court may, on application, extend the order made under section 35 for such period as the court
+may deem necessary.
+34.
+Disclosure and collection of trafﬁc data
+(1)
+Where there is a reasonable ground that a computer data is required for the purpose of
+investigation, a police ofﬁcer in charge of a police station or a law enforcement ofﬁcer of a similar
+rank may issue an order to any person in possession of the data for—
+(a)
+disclosure, collection or recording of the trafﬁc data associated with a speciﬁed
+communication during a speciﬁed period; or
+(b)
+permitting and assisting the law enforcement ofﬁcer to collect or record that data.
+(2)
+For the purposes of this section, “trafﬁc data” means—
+(a)
+information relating to communication by means of a computer system;
+(b)
+the information generated by computer system that is part of the chain of communication;
+and
+(c)
+information that shows the communication’s origin, destination, route, time, size, duration
+or the type of underlying service.
+35.
+Disclosure and collection of content data
+Where there is a reasonable ground to suspect or believe that the content of an electronic communication
+is required for the purposes of investigation, a police ofﬁcer incharge of a police station or a law
+enforcement ofﬁcer of a similar rank may issue an order—
+(a)
+to collect, record, permit or assist the relevant authority to collect or record content data associated
+with speciﬁed communications transmitted by means of a computer system; or
+(b)
+to collect or record the computer data through technical means.
+36.
+Court order
+Where the disclosure or preservation of data, under sections 31, 32, 33, 34 and 35, as the case may be, can
+not be done without the use of force or due to resistance from the part holding data or evidential value of
+data can be preserved through the order of the court, a law enforcement ofﬁcer may apply to court for an
+order for the disclosure or preservation.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+37.
+Use of forensic tool
+(1)
+Where a law enforcement ofﬁcer is satisﬁed that essential evidence cannot be collected under this
+Part, he may apply to the court for an order to authorise the use of a forensic tool.
+(2)
+The application under subsection (1) shall contain—
+(a)
+the name and address of the suspect;
+(b)
+a description of the targeted computer system; and
+(c)
+a description of the intended measures, purpose, extent and duration of the utilization.
+(3)
+The law enforcement ofﬁcer shall ensure that any modiﬁcation made to the computer system or
+computer data of the suspect are limited to the investigation and that any changes reversed after
+the completion of the investigation is restored into the system.
+(4)
+During investigation, the law enforcement ofﬁcer shall log—
+(a)
+the technical means used and time and date of the application;
+(b)
+the identiﬁcation of the computer system and details of the modiﬁcation undertaken within
+the investigation;
+(c)
+any information obtained;
+(5)
+The information obtained under this section shall be protected against any modiﬁcation,
+unauthorized deletion and unauthorized access.
+(6)
+The authorization under this section shall be valid for a period of fourteen days.
+(7)
+The court may, on application, extend the period under subsection (6) for a further period of
+fourteen days or to such other period as it deems necessary.
+(8)
+Where the installation process requires a site visit, the requirements of section 30 shall apply.
+(9)
+In addition to the order granted under subsection (1), the court may, on application, order the
+service provider to support the installation process of the forensic tool.
+(10)
+The Minister may, by notice published in the Gazette, prescribe offences under which the court may
+grant an order for utilization of a forensic tool.
+38.
+Hearing of application
+The proceedings for hearing of an application under this part shall be exparte and in camera.
+Part V – Liability of service providers
+39.
+Monitoring obligation
+(1)
+When providing services in accordance with the provisions of this Part, a service provider shall not
+—
+(a)
+monitor the data which the service provider transmit or store; or
+(b)
+actively seek facts or circumstances indicating an unlawful activity.
+(2)
+The Minister may prescribe procedures for service providers to—
+(a)
+inform the competent authority of alleged illegal activities undertaken or information
+provided by recipients of their service; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+(b)
+avail competent authorities, at their request, withinformation enabling the identiﬁcation of
+recipients of their service.
+(3)
+A service provider shall not be liable for disclosure, by a third party, of data lawfully made available
+to the third party upon proving that—
+(a)
+the third party acted without the knowledge of the service provider; or
+(b)
+the service provider exercised due care and skill to prevent the disclosure of such data.
+(4)
+Where a service provider has knowledge of illegal information, or activity he shall—
+(a)
+remove the information in the computer system within the service providers control;
+(b)
+suspend or terminate services in respect of that information or activity; and
+(c)
+notify appropriate law enforcement authority of the illegal activity or information, relevant
+facts and the identity of the person for whom the service provider is supplying services in
+respect of the information.
+40.
+Access provider
+(1)
+An access provider shall not be liable for providing access, transmitting or operating computer
+system in respect of third-party material in the form of electronic communication to which he
+merely provides access to or for operating facilities via a computer system under his control,
+provided that he—
+(a)
+does not initiate the transmission;
+(b)
+does not select the receiver of the transmission; or
+(c)
+does not select or modify the information contained in the transmission.
+(2)
+The transmission and provision of access referred to in subsection (1) include the automatic,
+intermediate and transient storage of the information transmitted in so far as this takes place—
+(a)
+for the purpose of carrying out the transmission in the information system;
+(b)
+in a manner that makes it inaccessible to a person other than the anticipated recipient; and
+(c)
+for a period no longer than is reasonably necessary for the transmission.
+41.
+Hosting provider
+(1)
+A hosting provider is not liable for information stored at the request of a user of the service, on
+condition that the hosting provider—
+(a)
+immediately removes or disables access to the information after receiving an order from any
+competent authority or court to remove speciﬁc illegal information stored; or
+(b)
+upon becoming aware of illegal information stored in means than a competent authority,
+shall immediately inform the relevant authority.
+(2)
+The provision of subsection (1) shall not apply where the user of the service is acting under the
+authority or control of the hosting provider.
+42.
+Caching provider
+A caching provider shall not be liable for the storage of information provided that the caching provider:
+(a)
+does not modify the information;
+(b)
+complies with conditions of access to the information;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+(c)
+complies with rules regarding the updating of the information;
+(d)
+does not interfere with the lawful use of the technology widely recognised and used in the industry,
+to obtain data on the use of the information; and
+(e)
+acts immediately to remove or to disable access to the information it has stored upon obtaining
+actual knowledge of the fact that the information at the initial source of the transmission has
+been removed from the network, or access to it has been disabled, or that a court or the relevant
+authority has ordered such removal or disablement.
+43.
+Hyperlink provider
+A hyperlink provider is not liable for the information linked provided that the hyperlink provider:
+(a)
+immediately removes or disables access to the information after receiving an order to do so from
+the relevant authority; and
+(b)
+upon becoming aware of the speciﬁc illegal information stored by other ways than an order from a
+public authority, immediately informs relevant authority.
+44.
+Search engine provider
+(1)
+A search engine provider is not liable for search results, on condition that the search engine
+provider—
+(a)
+does not initiate the transmission;
+(b)
+does not select the receiver of the transmission; and
+(c)
+does not select or modify the information contained in the transmission.
+(2)
+For the purpose of this section, “a search engine provider” is a person who makes or operates a
+search engine whtih creates an index of internet related content or makes available electronic tools
+to search for information provided by third party.
+45.
+Take-down notiﬁcation
+(1)
+A person may, through a take-down notiﬁcation, notify the service provider of—
+(a)
+any data or activity infringing the rights of the recipient or of a third party;
+(b)
+any unlawful material or activity; or
+(c)
+any other matter conducted or provided contrary to the provisions of any written law.
+(2)
+For purposes of this part, a takedown notiﬁcation shall be in a permanent medium addressed by the
+complainant to the service provider or its designated agent and shall include—
+(a)
+the full names and address of the complainant;
+(b)
+the signature of the complainant;
+(c)
+identiﬁcation of the right that has allegedly been infringed;
+(d)
+identiﬁcation of the material or activity that is claimed to be the subject of unlawful activity;
+(e)
+the remedial action required to be taken by the service provider in respect of the complaint;
+(f)
+a statement that the complainant is acting in good faith; and
+(g)
+a statement by the complainant that the information in the take-down notiﬁcation is to his
+knowledge true or correct
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+(3)
+A person who lodges a notiﬁcation of unlawful activity with a service provider knowing that it
+materially misrepresents the facts, commits an offence and is liable, on conviction, to a of ﬁne not
+less than ﬁve million shillings or to imprisonment of a term of not less than one year or to both.
+(4)
+A service provider who fails to take action on the take-down notiﬁcation received under this
+section, shall be charged as a person who initiated the contents of subsection (1).
+(5)
+Any person who communicates a take-down notiﬁcation to a service provider and the service
+provider fails to act upon the notiﬁcation, the person may notify a competent authority of the
+failure to take-down and the competent authority may take down or order the service provider to
+act on the take down notiﬁcation or take any other measures to resolve the matter.
+(6)
+A service provider shall not be liable for a takedown done in compliance to a notiﬁcation under this
+Act.
+46.
+Other obligations not affected
+This Part shall not affect obligation of a service provider that—
+(a)
+has been formed by an agreement;
+(b)
+is acting as such under a licensing or other regulatory regime established under any written law;
+(c)
+has been imposed by law or by order of a court to remove, block or deny access to any electronic
+communication or to terminate or prevent unlawful activity.
+Part VI – General provisions
+47.
+Immunity
+(1)
+Notwithstanding any other law to the contrary, anything done by law enforcement ofﬁcer in the
+execution of functions conferred upon such law enforcement ofﬁcer under this Act, render such law
+enforcement ofﬁcer personally liable for such matter or thing.
+(2)
+A person shall not be liable in respect of the performance of any act or omission where such act or
+omission was done in good faith and without negligence in accordance with the provisions of this
+Act.
+48.
+Forfeiture of property
+(1)
+In addition to a penalty imposed under this Act, the court may order forfeiture of any—
+(a)
+property constituting traceable proceeds of such offence; and
+(b)
+device or property used or intended to be used to commit or to facilitate the commission of
+the offence.
+(2)
+In addition to an order that may be made under subsection (1), the court may order the convicted
+person to pay the victim of the offence such compensation as the Court may deem just.
+49.
+Offence by body corporate
+If a corporate body is convicted of an offence under this Act, every person who, at the time of commission
+of the offence was—
+(a)
+a director, ofﬁcer or is otherwise concerned with the management of, the corporate body; or
+(b)
+knowingly authorised or permitted the act or omission constituting the offence, is deemed to have
+committed the same offence unless every such person proves that the commission of the offence
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+took place without his consent or that he exercised due diligence to prevent the commission of
+offence and may be proceeded against and punished accordingly.
+50.
+Compounding of offences
+(1)
+Without prejudice to any other law in force in Mainland Tanzania, the Director of Public
+Prosecutions may, at any time prior to the commencement of court proceedings and subject to a
+voluntary admission of the commission of offence under this Act, compound the offence and order
+that person to pay a sum of money speciﬁed by him but not exceeding the amount of ﬁne prescribed
+for any of such offence.
+(2)
+The compounding order under subsection (1) shall be—
+(a)
+in writing, specifying the offence committed, the sum of money to be paid and the date for
+payment and have attached the written admission referred to in sub-section (1);
+(b)
+ﬁnal and not subject to any appeal; and
+(c)
+enforced in the same manner as an order of the High Court.
+51.
+Power to make regulations
+The Minister may make regulations with respect to any matter which, by this Act, is required to be
+prescribed or which is necessary for giving effect to this Act.
+Part VII – Consequential amendments
+(a) – Amendment of the Electronic and Postal Communications Act, 2010
+52.
+Construction
+This Part shall be read as one with the Electronic and Postal Communications Act, hereinafter referred to
+as the “principal Act”.
+[No. 3 of 2010]
+53.
+Amendment of section 124
+The principal Act is amended in section 124, by—
+(a)
+deleting the marginal note and substituting for it the following “Establishment of the National
+Computer Emergency Response Team”
+(b)
+deleting sub-section 3.
+(b) – Amendment of the Penal Code, Cap.16
+54.
+Construction
+This Part shall be read as one with the Penal Code, hereinafter referred to as the “principal Act”.
+[cap. 16]
+55.
+Amendment of section 109
+The principal Act is amended in section 109, by:
+(a)
+designating sectin 109 as section 109(1);
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Cybercrimes Act, 2015 (Act 14 of 2015) 
+ Tanzania
+(b)
+inserting the word “device” immediately after the word “document” that appears in subsection (1)
+as renamed.
+(c) – Amendment of the Anti-Money Laundering Act, Cap.423
+56.
+Construction
+This Part shall be read as one with the AntiMoney Laundering Act, hereinafter referred to as the principal
+Act.
+[cap.423]
+57.
+Amendment of section 3
+The principal Act is amended in section 3, by—
+(a)
+inserting a new paragraph (r) immediately after paragraph (q) appearing in the deﬁnition of the
+term “predicate offence” as follows:
+“(r)
+offences under Cyber Crimes Act, 2015” and
+(b)
+renaming paragraphs (r) to (y) as paragraphs (s) to (z).
+(d) – Amendment of the Extradition Act, Cap.368
+58.
+Construction
+This Part may be cited as the Extradition Act, and shall be read as one with the Extradition Act, hereinafter
+referred to as the principal Act.
+[cap.368]
+59.
+Amendment of the schedule
+The principal Act is amended in the Schedule by adding immediately after the heading “slave dealings” the
+following:
+“Cybercrimes Offences under the Cybercrimes Act, 2015.”
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17

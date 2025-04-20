@@ -1,0 +1,365 @@
+Tanzania
+Appellate Jurisdiction Act
+Chapter 141
+Legislation as at 30 November 2019
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 11 of 2023.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 14:57.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1979/15/eng@2019-11-30
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Appellate Jurisdiction Act (Chapter 141)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title .................................................................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 1
+3A. Overriding objective of Act ...............................................................................................................................................................  2
+3B. Duty to uphold objective ...................................................................................................................................................................  2
+Part II – Jurisdiction of the Court of Appeal ............................................................................................................................................. 2
+4. Jurisdiction of Court of Appeal ........................................................................................................................................................... 2
+Part III – Appeals to the Court of Appeal .................................................................................................................................................. 3
+5. Appeals in civil cases ............................................................................................................................................................................. 3
+6. Appeals in criminal cases ..................................................................................................................................................................... 4
+Part IV – Appeals and reservations on questions relating to the Constitution ............................................................................ 5
+7. Appeals to Court of Appeal for constitutional interpretation .................................................................................................. 5
+8. Reservation of questions ....................................................................................................................................................................... 5
+Part V – Miscellaneous provisions and repeals .......................................................................................................................................  5
+9. Presence of appellant in criminal cases .......................................................................................................................................... 5
+10. Power to admit to bail or postpone ﬁne ...................................................................................................................................... 6
+11. Extension of time by High Court ..................................................................................................................................................... 6
+12. Chief Justice may make rules ...........................................................................................................................................................  6
+13. Omitted ...................................................................................................................................................................................................... 6
+14. Application of this Act ......................................................................................................................................................................... 6
+15. Repeal of R.L. .......................................................................................................................................................................................... 6
+ii
+Appellate Jurisdiction Act (Chapter 141) 
+ Tanzania
+Tanzania
+Appellate Jurisdiction Act
+Chapter 141
+Commenced on 1 September 1979
+[This is the version of this document as it was at 30 November 2019 to 30 November 2023.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 3) Act, 2002 (Act 25 of 2002) on 20 December 2002]
+[Amended by Written Laws (Miscellaneous Amendments) Act, 2016 (Act 3 of 2016) on 8 July 2016]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 3) Act, 2018 (Act 8 of 2018) on 25 September 2018]
+[G.N. No. 98 of 1979; Acts Nos. 15 of 1979; 17 of 1993; 32 of 1994; 10 of 1999; 25 of 2002; 3 of 2016; 8 of 2018]
+An Act to provide for appeals to the Court of Appeal of the United Republic of Tanzania.
+Part I – Preliminary provisions
+1.
+Short title
+This Act may be cited as the Appellate Jurisdiction Act.
+2.
+Application
+This Act shall apply throughout the United Republic.
+[Act No. 16 of 1984]
+3.
+Interpretation
+(1)
+In this Act, unless the context requires otherwise—
+"Constitution" means the Constitution of the United Republic or the Constitution of Zanzibar, as
+the case may be;
+[Cap. 2]
+"Court of Appeal" means the Court of Appeal of the United Republic of Tanzania established by
+Article 117 of the Constitution of the United Republic;
+"High Court" means the High Court of Tanzania or the High Court of Zanzibar, as the case may be;
+"judgment" includes a decree, an order, a sentence or decision, or the grounds for any of them.
+(2)
+For the purposes of this Act, reference to any provision of any procedural or substantive enactment
+applicable to Mainland Tanzania shall be construed to include reference to a like or similar
+provision of a corresponding procedural or substantive enactment by the House of Representatives
+applicable to Zanzibar in relation to the matters to which the former enactment relates.
+(3)
+For the purposes of this Act, reference to a court subordinate to the High Court shall be construed
+to include a court subordinate to the High Court of Zanzibar corresponding to the court referred to
+in this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Appellate Jurisdiction Act (Chapter 141) 
+ Tanzania
+(4)
+For the purposes of this Act, reference to the Director of Public Prosecutions or to any other
+public ofﬁcer on whom any power or function is conferred or imposed under this Act in relation
+to Mainland Tanzania shall, subject to subsection (5), be construed as including reference to a
+public ofﬁcer holding ofﬁce under the Revolutionary Government of Zanzibar and exercising or
+discharging powers or functions in relation to Zanzibar corresponding to those exercisable or
+discharged by the Director of Public Prosecutions or other public ofﬁcer referred to in this Act.
+(5)
+The provisions of subsection (4) shall not apply to the interpretation of the designation "Chief
+Justice".
+3A.
+Overriding objective of Act
+(1)
+The overriding objective of this Act shall be to facilitate the just, expeditious, proportionate and
+affordable resolution of all matters governed by this Act.
+(2)
+The Court shall, in the exercise of its powers under this Act or the interpretation of any of its
+provisions, seek to give effect to the overriding objective speciﬁed in subsection (1).
+[Act No. 8 of 2018 s. 4]
+3B.
+Duty to uphold objective
+(1)
+For the purpose of furthering the overriding objective speciﬁed in section 3A, the Court shall handle
+all matters presented before it with a view to attaining the following—
+(a)
+Just determination of the proceedings;
+(b)
+efﬁcient use of the available judicial and administrative resources including the use of
+suitable technology; and
+(c)
+timely disposal of the proceedings in the Court at a cost affordable by the respective parties.
+(2)
+A party to proceedings before the court or an advocate for such a party shall have the duty to assist
+the Court to further the overriding objective and to that effect, participate in the processes of the
+Court and comply with directions and orders of the Court.
+(3)
+The Chief Justice may make rules for better carrying out the provisions of sections 3A and 3B.
+[Act No. 8 of 2018 s. 4]
+Part II – Jurisdiction of the Court of Appeal
+4.
+Jurisdiction of Court of Appeal
+(1)
+The Court of Appeal shall have jurisdiction to hear and determine appeals from the High Court and
+from subordinate courts with extended jurisdiction.
+(2)
+For all purposes of and incidental to the hearing and determination of any appeal in the exercise
+of the jurisdiction conferred upon it by this Act, the Court of Appeal shall, in addition to any other
+power, authority and jurisdiction conferred by this Act, have the power of revision and the power,
+authority and jurisdiction vested in the court from which the appeal is brought.
+(3)
+Without prejudice to subsection (2), the Court of Appeal shall have the power, authority and
+jurisdiction to call for and examine the record of any proceedings before the High Court for the
+purpose of satisfying itself as to the correctness, legality or propriety of any ﬁnding, order or any
+other decision made thereon and as to the regularity of any proceedings of the High Court.
+(4)
+The Court of Appeal shall have the power to review its own decisions.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Appellate Jurisdiction Act (Chapter 141) 
+ Tanzania
+(5)
+The Court of Appeal may in accordance with this Act, the Tanzania Court of Appeal Rules or any
+other law for the time being in force providing for appeals to the Court summarily reject any appeal.
+[G.N. No. 368 of 2009]
+(6)
+The power conferred upon the court by subsection (2) and (5) and the power to examine the records
+of any proceedings pursuant to subsection (3), shall not be exercised by a single judge of the court.
+[Acts Nos. 17 of 1993 s. 2; 32 of 1994 sch.; 3 of 2016 s. 4]
+Part III – Appeals to the Court of Appeal
+5.
+Appeals in civil cases
+(1)
+In civil proceedings, except where any other written law for the time being in force provides
+otherwise, an appeal shall lie to the Court of Appeal—
+(a)
+against every decree, including an ex parte or preliminary decree made by the High Court in a
+suit under the Civil Procedure Code, in the exercise of its original jurisdiction;
+(b)
+against the following orders of the High Court made under its original jurisdiction, that is to
+say—
+(i)
+an order superseding an arbitration where the award has not been completed within
+the period allowed by the High Court;
+(ii)
+an order on an award stated in the form of a special case;
+(iii)
+an order modifying or correcting an award;
+(iv)
+an order ﬁling or refusing to ﬁle an agreement to refer to arbitration;
+(v)
+an order staying or refusing to stay a suit where there is an agreement to refer to
+arbitration;
+(vi)
+an order ﬁling or refusing to ﬁle an award in an arbitration without the intervention of
+the High Court;
+(vii)
+an order under section 95 of the Civil Procedure Code, which relates to the award of
+compensation where an arrest or a temporary injunction is granted;
+[Cap. 33]
+(viii)
+an order under any of the provisions of the Civil procedure Code, imposing a ﬁne or
+directing the arrest or detention, in civil prison, of any person, except where the arrest
+or detention is in execution of a decree;
+[Cap. 33]
+(ix)
+any order speciﬁed in rule 1 of Order XLIII in the Civil Procedure Code or in any rule
+of the High Court amending, or in substitution for, the rule;
+[Cap. 33]
+(c)
+with the leave of the High Court or of the Court of Appeal, against every other decree, order,
+judgment, decision or ﬁnding of the High Court.
+(2)
+Notwithstanding the provisions of subsection (1)—
+(a)
+except with the leave of the High Court, no appeal shall lie against—
+(i)
+any decree or order made by the consent of the parties; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Appellate Jurisdiction Act (Chapter 141) 
+ Tanzania
+(ii)
+any decree or order as to costs only where the costs are in the discretion of the High
+Court;
+(b)
+except with the leave of the Court of Appeal, a party who does not appeal against a
+preliminary decree shall not dispute its correctness in an appeal against the ﬁnal decree;
+(c)
+no appeal shall lie against any decision or order of the High Court in any proceedings under
+Head (c) of Part III of the Magistrates’ Courts Act unless the High Court certiﬁes that a point
+of law is involved in the decision or order;
+[Cap. 11]
+(d)
+no appeal or application for revision shall lie against or be made in respect of any
+preliminary or interlocutory decision or order of the High Court unless such decision or order
+has the effect of ﬁnally determining the suit.
+[Acts Nos. 10 of 1999 sch.; 25 of 2002 sch.; 3 of 2016 s. 4A; Cap. 33]
+6.
+Appeals in criminal cases
+(1)
+Any person convicted on a trial held by the High Court or by a subordinate court exercising
+extended powers may appeal to the Court of Appeal—
+(a)
+where he has been sentenced to death, against conviction on any ground of appeal; and
+(b)
+in any other case—
+(i)
+against his conviction on any ground of appeal; and
+(ii)
+against the sentence passed on conviction unless the sentence is one ﬁxed by law.
+(2)
+Where the Director of Public Prosecutions is dissatisﬁed with any acquittal, sentence or order made
+or passed by the High Court or by a subordinate court exercising extended powers he may appeal to
+the Court of Appeal against the acquittal, sentence or order, as the case may be, on any ground of
+appeal.
+(3)
+Where, in proceedings under the proviso to subsection (1) of section 26 of the Penal Code relating
+to the conviction of a woman who is pregnant, the High Court or a subordinate court exercising
+extended powers has found that the woman in question is not pregnant, the woman may appeal to
+the Court of Appeal against the ﬁnding.
+[Cap. 16]
+(4)
+An appeal shall lie to the Court of Appeal against any directions of the High Court or of a
+subordinate court exercising extended powers for the release of a person detained in proceedings
+for those directions in the nature of habeas corpus under section 390 of the Criminal Procedure Act
+against a refusal to give those directions.
+[Cap. 20]
+(5)
+An appeal shall lie to the Court of Appeal from any order of the High Court awarding costs under
+section 350 of the Criminal Procedure Act and the Court of Appeal shall have power to award the
+costs of the appeal as it shall deem reasonable.
+(6)
+Any person sentenced by the High Court in pursuance of the provisions of section 171 of the
+Criminal Procedure Act may appeal to the Court of Appeal against the sentence, unless it is one
+ﬁxed by law; but if the High Court imposes a sentence which the court which committed the
+offender had power to impose no appeal shall lie against such sentence.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Appellate Jurisdiction Act (Chapter 141) 
+ Tanzania
+(7)
+Either party—
+(a)
+to proceedings under Part X of the Criminal Procedure Act may appeal to the Court of Appeal
+on a matter of law (not including severity of sentence) but not on a matter of fact;
+[Cap. 20]
+(b)
+to proceedings of a criminal nature under Head (c) of Part III of the Magistrates’ Courts Act,
+may, if the High Court certiﬁes that a point of law is involved, appeal to the Court of Appeal,
+[Cap. 11]
+but where the order appealed against is a declaratory order, the determination of the Court of
+Appeal on it shall also have effect only as a declaratory order.
+Part IV – Appeals and reservations on questions relating to the Constitution
+7.
+Appeals to Court of Appeal for constitutional interpretation
+An appeal shall lie to the Court of Appeal on any question relating to the interpretation of the
+Constitution.
+8.
+Reservation of questions
+Where, in the course of any proceedings in a subordinate court (other than a subordinate court with
+extended powers), it appears to the magistrate that the determination of any issue or other matter in
+the proceedings involves a substantial question as to the interpretation of the Constitution, he may, at
+any time before judgment is pronounced, reserve that question for determination by the High Court;
+and where a magistrate so reserves that question, he may continue the hearing of the proceedings in
+respect of all or any other issues or matters in the proceedings or he may adjourn the hearing pending the
+determination of the question by the High Court.
+Part V – Miscellaneous provisions and repeals
+9.
+Presence of appellant in criminal cases
+(1)
+An appellant in any criminal cause or matter shall have no right to be present—
+(a)
+at the hearing or determination of an application for leave to appeal out of time or as a
+pauper or for a certiﬁcate that the case is a ﬁt case for appeal, except where the rules of the
+High Court provide that he shall have the right to be present or where the High Court or the
+subordinate court concerned gives him leave to be present;
+(b)
+at the hearing or determination of an appeal by the Court of Appeal except in so far as the
+rules of the Court of Appeal provide that he shall have the right to be present or where the
+Court of Appeal gives him leave to be present.
+(2)
+An appellant who has no right to be present and is not given leave to be present at the hearing of
+his application for leave to appeal or for a certiﬁcate that the case is a ﬁt case for appeal or at the
+hearing of his appeal, may present his case and argument in writing.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Appellate Jurisdiction Act (Chapter 141) 
+ Tanzania
+10.
+Power to admit to bail or postpone ﬁne
+The High Court or, where an appeal lies from a subordinate court exercising extended powers, the
+subordinate court concerned, may, if it thinks ﬁt, pending the determination of an appeal from the High
+Court or the subordinate court concerned to the Court of Appeal—
+(a)
+admit the appellant to bail in the same circumstances in which the court would have given bail
+under section 368 of the Criminal Procedure Act;
+[Cap. 20]
+(b)
+postpone the payment of a ﬁne.
+11.
+Extension of time by High Court
+(1)
+Subject to subsection (2), the High Court or, where an appeal lies from a subordinate court
+exercising extended powers, the subordinate court concerned, may extend the time for giving notice
+of intention to appeal from a judgment of the High Court or of the subordinate court concerned,
+for making an application for leave to appeal or for a certiﬁcate that the case is a ﬁt case for appeal,
+notwithstanding that the time for giving the notice or making the application has already expired.
+(2)
+In criminal cases, in the case of a sentence of death, no extension of time shall be granted after the
+issue of the warrant for the execution of that sentence.
+12.
+Chief Justice may make rules
+The Chief Justice may, either on his own motion or upon the advice of, and after consultation with, the
+Chief Justice of Zanzibar, make rules of court regulating appeals to the Court of Appeal and other matters
+incidental to the making, hearing or determination of those appeals.
+[Act No. 16 of 1984]
+13.
+Omitted
+Transitional provisions.
+14.
+Application of this Act
+Application of this Act notwithstanding Article 80 of the Treaty for East African Co-operation, etc.
+15.
+Repeal of R.L.
+Repeals the Appellate Jurisdiction Ordinance and the Appellate Jurisdiction Act.
+[Caps. 451; 507]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6

@@ -1,0 +1,839 @@
+Tanzania
+Public Health (Sewerage and Drainage) Act
+Chapter 336
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Chapter 430.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:56.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1953/44/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Public Health (Sewerage and Drainage) Act (Chapter 336)
+Contents
+Part I – Preliminary provisions (ss. 1-3) .....................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+3. Application of the Act ............................................................................................................................................................................ 3
+Part II – Public sewers (ss. 4-8) ..................................................................................................................................................................... 3
+4. Provision of public sewers and sewage disposal works ............................................................................................................ 3
+5. Public sewers to vest in the Authority ............................................................................................................................................  3
+6. Duty of Authority to keep map showing public sewers ............................................................................................................  3
+7. Power of Authority to alter or close public sewers ..................................................................................................................... 3
+8. Certain matters not to be passed into sewers or drains ........................................................................................................... 4
+Part III – Connections with public sewers (ss. 9-12) .............................................................................................................................  4
+9. Rights of owners and occupiers within area of Authority to drain into public sewers ................................................... 4
+10. Use of public sewers by owners or occupiers outside the area of an Authority ............................................................. 5
+11. Sewer connections in streets and through private land ......................................................................................................... 5
+12. Procedure in regard to making communication with public sewers ..................................................................................  5
+Part IV – Drainage and latrines of new buildings (ss. 13-14) ............................................................................................................  6
+13. New buildings to be provided with any necessary drains .....................................................................................................  6
+14. Latrine accommodation to be provided for new buildings .................................................................................................... 6
+Part V – Drainage and latrines of existing buildings (ss. 15-19) ......................................................................................................  7
+15. Provisions as to drainage of existing buildings ......................................................................................................................... 7
+16. Replacement of earth closets, by water closets ........................................................................................................................ 7
+17. Buildings having insufﬁcient latrines or latrines so defective as to require reconstruction ....................................... 7
+18. Buildings having defective latrines capable of repair ............................................................................................................. 8
+19. Drainage of buildings in combination into the existing public sewer ............................................................................... 8
+Part VI – General provisions (ss. 20-32) ..................................................................................................................................................... 9
+20. Payment of advances for defraying drainage expenses .......................................................................................................... 9
+21. Provisions as to appeals against and the enforcement of, notices requiring execution of works ............................. 9
+22. Execution of works ............................................................................................................................................................................. 10
+23. Certain expenses recoverable from owners or occupiers to be a charge on the premises; power to accept
+payment by instalment ............................................................................................................................................................................. 10
+24. Powers to make a charge in respect of establishment expenses .....................................................................................  11
+25. Recovery of expenses ........................................................................................................................................................................ 11
+26. Powers of entry and closing of streets ....................................................................................................................................... 12
+27. Protection of Authority and its ofﬁcers from personal liability .......................................................................................... 12
+ii
+28. Liability of director, secretary or manager of company ........................................................................................................ 12
+29. Proceedings against several persons ........................................................................................................................................... 12
+30. Prosecutions .......................................................................................................................................................................................... 12
+31. Power of Authority outside its area ............................................................................................................................................. 12
+32. Service of notices ................................................................................................................................................................................ 13
+Part VII – Rules (ss. 33-34) ........................................................................................................................................................................... 13
+33. Rules ........................................................................................................................................................................................................  13
+34. Rules made under this Act to prevail .........................................................................................................................................  14
+iii
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+Tanzania
+Public Health (Sewerage and Drainage) Act
+Chapter 336
+Published in Tanzania Government Gazette
+Commenced on 1 August 1955
+[This is the version of this document as it was at 31 July 2002 to 8 June 2008.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Ord. No. 44 of 1953; R.L. Cap. 336]
+An Act to make better provision for the preservation of public health by means of sewerage, drainage
+and sanitation.
+Part I – Preliminary provisions (ss. 1-3)
+1.
+Short title
+This Act may be cited as the Public Health (Sewerage and Drainage) Act.
+2.
+Interpretation
+(1)
+In this Act, unless the content otherwise requires—
+"Authority" means, in the case of a municipality to which the provisions of this Act have been
+applied, the municipal council, and, in the case of a township to which the provisions of this Act
+have been applied, the town council or township authority, as the case may be, and, in the case
+of an area, other than a municipality or township, to which the provisions of this Act have been
+applied, such ofﬁcer or authority as the Minister may by notice in the Gazette declare to be the
+Authority for the purposes of this Act;
+"cesspool" means a tank or receptacle for the reception of soil water or waste water or both for
+which no outlet is provided;
+"Chief Inspector" means the Chief Inspector of Factories appointed under the Factories Act1;
+"drain" means any pipe, duct or channel, whether open or closed together with its appurtenances
+used or intended to be used for the drainage of buildings within the same curtilage and under the
+same ownership and made merely for the purpose of communicating therefrom with a sewer or with
+a cesspool or other like receptacle for drainage and includes any pipe, duct or channel, whether
+open or closed, used or intended to be used for the drainage of land;
+"earth closet" means a closet in which faecal matter is deposited, or may be deposited, into a
+movable receptacle;
+"factory" has the meaning assigned to it in the Factories Act;
+"foul water" means soil water and waste water;
+1
+Cap. 297
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+"lateral drain" means that portion, including the intercepting trap, if any, and sewer connection, of
+a system of drains or sewers which—
+(a)
+in the case of a sewer for foul matter lies between the intercepting chamber and the sewer; or
+(b)
+in the case of a sewer for storm water lies between the last inspection chambers and the
+sewer, or, if there be no inspection chamber, between the curtilage of the premises and the
+sewer;
+"latrine" includes privy, urinal, earth closet and water closet;
+"prejudicial to health" means injurious or likely to cause injury to health;
+"private sewer" means a sewer which is not a public sewer;
+"privy" means a closet for the reception of faecal matter into a non-movable receptacle and
+includes pit latrine and bore-hole latrine;
+"public sewer" means any sewer vested in or constructed by or on behalf of or under the control of
+the Authority;
+"septic tank" means a tank or receptacle for the reception of soil water or waste water or both for
+the efﬂuent from which an outlet is provided;
+"sewer" does not include a drain as deﬁned in this Act but, save as aforesaid, includes all sewers,
+drains, pipes, ducts, or channels, whether open or closed, used for the drainage of buildings or land;
+"soil water" means any discharge from water closets or urinals and all water containing
+excremental liquid or substance;
+"storm water" includes surface or rain water;
+"waste water" means liquid waste of a non-excremental nature but does not include storm water;
+"water closet" means latrine accommodation used, adapted or intended to be used in connection
+with a water carriage system and comprising provision for the ﬂushing of the receptacle by means
+of water;
+"workplace" does not include a factory or workshop but save as aforesaid includes any place in
+which persons are employed otherwise than in domestic service;
+"workshop" means any building or part of a building or any premises in which manual labour is
+exercised for the purposes of trade.
+(2)
+Any reference in this Act to a drain, sewer, or other sewage disposal works shall be construed as
+including a reference to any manholes, ventilating shafts, pumping stations or other accessories
+belonging to that drain, sewer, or other sewage disposal works.
+(3)
+For the purposes of this Act, a building or proposed building shall not be deemed to have a public
+sewer available unless—
+(a)
+there is or there is in course of construction within one hundred feet of the curtilage of
+the building or proposed building, and at a level which makes it reasonably practicable to
+construct a drain to communicate therewith, a public sewer or other sewer which the owner
+of the building or proposed building is, or will be, entitled to use; and
+(b)
+the intervening land is land through which he is entitled to construct a drain:
+Provided that, for the purpose of this deﬁnition, the limit of one hundred feet shall not apply if
+the Authority undertakes to bear so much of the expenses reasonably incurred in constructing a
+drain to communicate with a public sewer as may be attributable to the fact that the distance of the
+public sewer exceeds one hundred feet as aforesaid.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+3.
+Application of the Act
+The provisions of this Act shall apply to such municipalities or townships or other areas as the Minister
+may by notice in the Gazette from time to time declare.
+Part II – Public sewers (ss. 4-8)
+4.
+Provision of public sewers and sewage disposal works
+(1)
+An Authority may within its area and also, subject to the prior approval of the Minister, outside its
+area—
+(a)
+construct and maintain a public sewer—
+(i)
+in, on, under, or over any street, or under or through any cellar or vault below any
+street; and
+(ii)
+in, on, under, or over any land, or in, on or under any building not forming part of
+a street, after giving reasonable notice to every owner or occupier of such land or
+building; and
+(b)
+construct and maintain sewage disposal works on any public land or land acquired or lawfully
+appropriated for the purpose.
+(2)
+In the exercise of its powers under subparagraph (ii) of paragraph (a) of subsection (1), the
+Authority shall not be liable to pay any compensation to an owner or occupier of any private land
+but shall make good, or, at its option, shall pay for any damage done or occasioned by reason of the
+exercise of the said powers.
+5.
+Public sewers to vest in the Authority
+Notwithstanding the provision of any other law, all public sewers within the area of an Authority and all
+public sewers outside the area of an Authority which such Authority has constructed or is maintaining
+under the provisions of section 4, shall vest in such Authority.
+6.
+Duty of Authority to keep map showing public sewers
+(1)
+Every Authority shall keep deposited at its ofﬁces for inspection by any person at all reasonable
+hours, free of charge, a map showing and distinguishing all public sewers and other public sewage
+disposal works existing or in the course of construction within its area or under its control.
+(2)
+Where some of the public sewers are reserved for foul water only, or for storm water only, the map
+referred to in this section shall show also the purposes which each sewer is intended to serve.
+7.
+Power of Authority to alter or close public sewers
+An Authority may alter the size and course of any public sewer vested in it, or may discontinue and
+prohibit the use of any such public sewer, either entirely, or for the purpose of foul water drainage, or for
+the purpose of storm water drainage, but, before any person who is lawfully using the public sewer for
+any purpose is deprived by the Authority of the use of the public sewer for that purpose, the Authority
+shall provide a public sewer equally effective for his use for that purpose and shall at its expense make his
+drains or sewers to communicate with the public sewer so provided.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+8.
+Certain matters not to be passed into sewers or drains
+(1)
+No person shall throw, empty or turn, or suffer or permit to be thrown or emptied or to pass, into
+any sewer or into any drain—
+(a)
+any matter likely to injure the sewer or drain, or to interfere with the free ﬂow of its content,
+or to effect prejudicially the treatment and disposal of its contents; or
+(b)
+any chemical refuse or waste steam, or any liquid of a temperature higher than one hundred
+and ten degrees Fahrenheit, being refuse or steam which, or a liquid which, when so heated,
+is, either alone or in combination with the contents of the sewer or drain, dangerous, or the
+cause of a nuisance, or prejudicial to health; or
+(c)
+any petroleum spirit, or carbide or calcium except, subject to the provisions of paragraphs (a)
+and (b) of this subsection, into a drain specially constructed for the purpose.
+(2)
+Where separate public sewers are provided for foul water and for storm water no person shall
+discharge or permit to be discharged, either directly or indirectly—
+(i)
+soil water or waste water into a sewer provided for storm water; or
+(ii)
+except with the approval of the Authority, storm water into a sewer provided for foul water.
+(3)
+A person who contravenes any of the provisions of this section shall be guilty of an offence and
+liable to a ﬁne not exceeding one thousand shillings and to a further ﬁne not exceeding one
+hundred shillings for each day on which the offence continues after conviction therefor.
+(4)
+In this section the expression "petroleum spirit" means any—
+(a)
+crude petroleum; or
+(b)
+oil made from petroleum, or from coal, shale peat or other bituminous substance; or
+(c)
+such product of petroleum or mixture containing petroleum, as, when tested in the manner
+prescribed by or under the Petroleum (Consolidation) Act2, gives off an inﬂammable vapour
+at a temperature of less than seventy-three degrees Fahrenheit.
+Part III – Connections with public sewers (ss. 9-12)
+9.
+Rights of owners and occupiers within area of Authority to drain into public sewers
+Subject to the provisions of this section and section 12, the owner or occupier of any premises, or the
+owner of any private sewer, within the area of an Authority shall be entitled to have his drains or private
+sewer made to communicate with any available public sewer of that Authority, and thereby to discharge
+foul water and storm water from those premises or that private sewer:
+Provided that nothing in this section shall entitle any person—
+(a)
+to discharge directly or indirectly into any public sewer—
+(i)
+any matter from a manufacturing process or any matter from a factory, other than domestic
+sewage or storm water except by agreement with the Authority; or
+(ii)
+any matter the discharge of which into public sewers is prohibited under this Act or any
+other law; or
+(b)
+to have his drains or private sewer made to communicate directly with a storm water overﬂow
+sewer; or
+2
+18 and 19 Geo. 5, c. 32
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+(c)
+to have his drains or private sewer made to communicate with a public sewer provided for foul
+water unless and until he satisﬁes the Authority that the premises to be drained have a sufﬁcient
+water supply available; or
+(d)
+to have his drains or private sewer made to communicate with any public sewer if such sewer is
+situated in excess of one hundred feet of the curtilage of the premises.
+10.
+Use of public sewers by owners or occupiers outside the area of an Authority
+Subject as hereinafter provided, the owner or occupier of any premises and the owner of any private sewer
+outside the area of an Authority shall have the like rights with respect to drainage into the available public
+sewers of the Authority as he would have had under section 9 if his premises or private sewer were situate
+within its area and the provisions of that section shall apply accordingly:
+Provided that, without prejudice to the prohibition contained in section 9 against the discharge of certain
+matters into public sewers or into some public sewers or the right of an Authority under section 12 to
+refuse to permit a communication to be made on any of the grounds set out in subsection (1) of that
+section and to require the drain or private sewer to be laid open for inspection the Authority may, in the
+case of a drain or private sewer from premises outside its area, refuse to permit a communication to be
+made except under such reasonable terms and conditions as may be prescribed or as the Minister may
+approve. Such terms and conditions may include—
+(a)
+compliance with any reasonable requirements of the Authority that the premises to be drained shall
+be sanitary or in a proper state of repair; and
+(b)
+such reasonable payment or periodical payment as, subject to any special or general directions of
+the Minister, the Authority may see ﬁt to impose.
+11.
+Sewer connections in streets and through private land
+For the purpose of making or maintaining a communication with a public sewer it shall be lawful for an
+Authority to construct or repair a lateral drain or, with the prior consent of the Authority and in such
+manner as it may approve, for the owner of any building to construct or repair a drain or private sewer,
+as the case may be, in, on, under or over any land or building, but where such land or building does
+not form part of a street such Authority or owner shall give to every owner or occupier of such land or
+building reasonable notice and shall be liable to make good or, at the option of the Authority or the owner
+undertaking the works, to pay for any damage done or occasioned by reason of the exercise of the said
+power:
+Provided that the works intended to be carried out in exercise of the powers herein conferred shall not
+interfere unduly with the amenities or future development of the land or building or any adjacent land or
+buildings and, in case of dispute, a person aggrieved may appeal to a subordinate court in the manner set
+forth in subsections (6) and (7) of section 21.
+12.
+Procedure in regard to making communication with public sewers
+(1)
+A person who wishes or who is required to have his drains or private sewer made to communicate
+with a public sewer shall give to the Authority notice of his proposals in writing in such manner as
+may be prescribed and at any time within twenty one days of the receipt thereof the Authority may
+by notice to him refuse to make the communication if it appears to the Authority that the mode
+of construction of the drain or private sewer is not in conformity with the rules in force governing
+the same or that the condition of the drain or private sewer or the matter carried or to be carried
+thereby is such that the making of the communication would be prejudicial to the sewerage system
+of the Authority and for the purpose of examining the mode of construction and condition of the
+drain or private sewer the Authority may, if necessary, require it to be laid open for inspection.
+(2)
+If no such notice as aforesaid is served on such person, the Authority shall, with all reasonable
+despatch, cause the communication to be made by means of a lateral drain to the public sewer in
+such manner as may be prescribed or as the Authority may decide, but it shall not be obligatory on
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+the Authority to make the communication until the estimated cost of the work has been paid to it or
+security for payment has been given to its satisfaction.
+(3)
+If any payment so made to the Authority exceeds the expenses reasonably incurred by it in the
+execution of the work, the excess shall be repaid by it and, if and so far as those expenses are not
+covered by the payments made to it, the Authority may recover the expenses or the balance thereof,
+from the person for whom the work was done.
+(4)
+For the purposes of this section, the making of the communication between a drain or private sewer
+and a public sewer includes all such work as involves the breaking open of a street and the taking of
+any steps which the Authority may consider necessary for repairing, relaying and safeguarding any
+pipes, drains, lines or any other works which may be or are liable to be disturbed or damaged by or
+in the course of making such communication.
+(5)
+Any lateral drain so constructed shall vest in the Authority (but shall not thereby become a public
+sewer) and the maintenance, repair and renewal of the same from time to time shall be carried out
+by the Authority at the expense of the owner of the premises served by such drain.
+(6)
+Any person (other than a person lawfully acting on behalf of an Authority) who causes a drain
+or sewer to communicate with a public sewer and any person who fails to comply with or acts in
+contravention of any of the provisions of this section, shall be guilty of an offence and liable to a
+ﬁne not exceeding one thousand shillings, and whether proceedings have or have not been taken
+in respect of that offence, the Authority may close any communication made in contravention of
+any of such provisions, and recover from the offender any expenses reasonably incurred by it in so
+doing.
+Part IV – Drainage and latrines of new buildings (ss. 13-14)
+13.
+New buildings to be provided with any necessary drains
+(1)
+Where plans of a building or of an extension of a building are, in accordance with any building
+rules, deposited with an Authority, the Authority shall reject the plans unless either the plans show
+that satisfactory provision for drainage of the building or of the extension, as the case may be, will
+be made or the Authority is satisﬁed that in the case of that particular building or extension it may
+properly dispense with any provision for drainage.
+(2)
+Except in cases where the Authority is satisﬁed that in the case of any particular building or
+extension it may properly dispense with any provision for drainage, for the purposes of subsection
+(1), "satisfactory provision for drainage" means that the drainage system and appliances of the
+building comply with any law for the time being in force relating to the same and that the drainage
+systems of the premises connect either directly or indirectly with available public sewers, or, if
+there be no such sewers, discharge into cesspools or other places which the Authority may approve.
+14.
+Latrine accommodation to be provided for new buildings
+Where plans of a building or of an extension of a building are, in accordance with any building rules,
+deposited with an Authority, the Authority shall reject the plans unless either the plans and the
+prescribed particulars deposited therewith show that the prescribed or sufﬁcient and satisfactory latrine
+accommodation will be provided, or the Authority is satisﬁed that in the case of a particular building or
+extension it may properly dispense with the provision of latrine accommodation:
+Provided that—
+(i)
+unless a sufﬁcient water supply and public sewer are available, the Authority shall not reject the
+plans on the ground only that the proposed latrine accommodation consists of or includes an earth-
+closet or earth-closets or a privy or privies of a type approved by the Authority; and
+(ii)
+if the plans and the deposited particulars show that the proposed building or extension is likely
+to be used as a factory, workshop, workplace, club, place of entertainment or other place in which
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+persons of both sexes or different races will be employed, or will be in attendance, the Authority
+shall reject the plans, unless either it is satisﬁed after consultation with the Chief Inspector that
+sufﬁcient and satisfactory separate latrine accommodation for persons of each sex and race will
+be provided, or that in the circumstances, of the particular case it may properly dispense with the
+provision of such separate accommodation.
+Part V – Drainage and latrines of existing buildings (ss. 15-19)
+15.
+Provisions as to drainage of existing buildings
+(1)
+If it appears to an Authority that in the case of any building—
+(a)
+satisfactory provisions for drainage has not been, and ought to be, made; or
+(b)
+any appliance provided for the building is defective or insufﬁcient; or
+(c)
+any appliance provided for the building is in such a condition as to be prejudicial to health or
+a nuisance; or
+(d)
+any appliance formerly used for the drainage of the building, but no longer used therefor, is
+prejudicial to health or a nuisance,
+it shall by notice require the owner of the building to make satisfactory provision for drainage of
+the building, or, as the case may be, require either the owner or the occupier of the building to
+take such action and to do such work as may be necessary for connecting the drainage system to
+the sewer or for altering, renewing, repairing, or cleansing any existing appliance, or for ﬁlling up,
+removing or otherwise rendering innocuous any disused appliance.
+(2)
+Except in cases where the Authority is satisﬁed that in the case of any particular building it may
+properly dispense with any provision for drainage, for the purpose of subsection (1), "satisfactory
+provision for drainage" means that the drainage system and appliances of the building comply
+with any law for the time being in force relating to the same and that the drainage systems of the
+premises connect either directly or indirectly with available public sewers, or, if there be no such
+sewers, discharge into cesspools or other places which the Authority may approve.
+(3)
+In this section "appliance" means any cesspool, septic tank, private sewer, drain, soil pipe, rain
+waterpipe, wastepipe, sink or other appliance for drainage.
+16.
+Replacement of earth closets, by water closets
+If any existing building in the area of an Authority has a sufﬁcient water supply and a public sewer is
+available, the Authority, may, subject to the provisions of subsection (3) of section 2, by notice to the
+owner of the building require that any latrines, other than water closets, provided for, or in connection
+with, the building shall be replaced by water closets and that the owner shall make an application
+within a speciﬁed time to have his drains made to communicate with a public sewer under section 12,
+notwithstanding that the latrines are not insufﬁcient in number and are not prejudicial to health or a
+nuisance.
+17.
+Buildings having insufﬁcient latrines or latrines so defective as to require
+reconstruction
+If it appears to an Authority—
+(a)
+that any building is without sufﬁcient latrine accommodation; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+(b)
+that any latrines provided for or in connection with a building are in such a state as to be prejudicial
+to health or a nuisance and cannot without reconstruction be put into a satisfactory condition,
+the Authority shall by notice to the owner of the building require him to provide the building with such
+latrines or additional latrines, or such substituted latrines, as the Authority may approve and may consider
+necessary:
+Provided that, unless a sufﬁcient water supply and public sewer are available, the Authority shall not
+require the provision of a water closet except in substitution for an existing watercloset:
+Provided further that where a sufﬁcient water supply, but no public sewer, is available the Authority may
+require the provision of a watercloset or waterclosets together with all necessary drainage discharging into
+a septic tank or other place which the Authority may approve.
+18.
+Buildings having defective latrines capable of repair
+(1)
+If it appears to an Authority that any latrines provided for or in connection with a building are in
+such a state as to be prejudicial to health or a nuisance, but that they can without reconstruction be
+put into a satisfactory condition, the Authority shall by notice require the owner or the occupier of
+the building to execute such works, or take such steps by cleansing the latrines or otherwise, as may
+be necessary for that purpose.
+(2)
+In so far as such a notice requires a person to take any steps other than the execution of works, he
+shall, if he fails to comply with the notice, be guilty of an offence and liable to a ﬁne not exceeding
+one hundred shillings and to a further ﬁne not exceeding forty shillings for each day on which the
+offence continues after conviction therefor:
+Provided that in any proceedings under this subsection it shall be open to the defendant to question the
+reasonableness of the Authority's requirements, or of its decision to address the notice to him and not to
+the occupier or, as the case may be, to the owner of the building.
+19.
+Drainage of buildings in combination into the existing public sewer
+(1)
+Where an Authority might under this Act require each of two or more buildings to be drained
+separately into an existing public sewer, but it appears to the Authority that those buildings may be
+drained more economically or advantageously in combination, the Authority may require that the
+buildings be drained in combination into the existing public sewer by means of a private sewer to be
+constructed either by the owners of the buildings in such manner as the Authority may direct, or if
+the Authority so elects, by the Authority on behalf of the owners:
+Provided that an Authority shall not, except by agreement with the owners concerned, exercise the
+powers conferred by this subsection in respect of any building for the drainage of which plans have
+been previously passed by the Authority.
+(2)
+An Authority which makes such a requirement as aforesaid shall ﬁx the proportions in which the
+expenses of constructing, and of maintaining and repairing, the private sewer are to be borne by the
+owners concerned, or, in a case in which the distance of the existing public sewer from the curtilage
+of any of the buildings in question is or exceeds one hundred feet, the proportions in which those
+expenses are to be borne by the owners concerned and the Authority, and shall forthwith give notice
+in writing of the decision to each owner affected.
+(3)
+An owner aggrieved by a decision of an Authority may appeal in the manner set forth in subsections
+(6) and (7) of section 21. Subject to any such appeal, any expenses reasonably incurred in
+constructing, or in maintaining or repairing, the private sewer shall be borne in the proportions
+so ﬁxed, and those expenses, or, as the case may be, contributions thereto, may be recovered
+accordingly by the person, whether the Authority or owners, by whom they were incurred in the
+ﬁrst instance.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+(4)
+A sewer constructed by an Authority under this section shall not be deemed to be a public sewer
+by reason of the fact that the expenses of its construction are in the ﬁrst instance defrayed by the
+Authority, or by reason of the fact that some part of those expenses is borne by it.
+Part VI – General provisions (ss. 20-32)
+20.
+Payment of advances for defraying drainage expenses
+(1)
+In any case where it shall appear to an Authority that the owner or occupier of any premises is
+unable to make a present payment of the amount of the expenses necessary to be incurred for
+the drainage and sewerage and latrine accommodation of such premises and the communication
+thereof with an available public sewer, the Authority may, subject to any general or special
+directions of the Minister in that behalf, make an agreement in the prescribed form with such owner
+or occupier for the advance of a sum of money for such necessary expenses and at such interest
+thereon as may be prescribed and for its repayment in such and in so many instalments as the
+Authority may determine.
+(2)
+Any sum of money so advanced shall be a charge on the premises and all estates and interests
+therein in respect of which the advance is made and the provisions of section 23 shall apply mutatis
+mutandis as if the sum advanced were expenses incurred by an Authority under this Act.
+21.
+Provisions as to appeals against and the enforcement of, notices requiring execution
+of works
+(1)
+The provisions of this section and of section 22 shall, subject to any express modiﬁcations speciﬁed
+in the section under which the notice is given, apply with respect to appeals against, and the
+enforcement of, notices requiring the execution of works under section 15, section 16, section 17,
+section 18 or section 19, and any appeal under section 11 or section 19 of this Act.
+(2)
+Any such notice shall be in writing and shall indicate the nature of the works to be executed, and
+state the time within which they are to be executed.
+(3)
+A person served with such a notice as aforesaid may appeal in the manner hereinafter provided on
+any of the following grounds which are appropriate in the circumstances of the particular case—
+(a)
+that the notice or requirement is not justiﬁed by the terms of the law under which it purports
+to have been given or made;
+(b)
+that the works required by the notice to be executed are unreasonable in character or extent;
+(c)
+that the time within which the works are to be executed is not reasonably sufﬁcient for the
+purpose;
+(d)
+that the notice might lawfully have been served on the occupier of the premises in question
+instead of on the owner, or on the owner instead of on the occupier, and that it would have
+been equitable for it to have been so served.
+(4)
+Where the grounds upon which an appeal under this section is brought include a ground speciﬁed
+in paragraph (d) of subsection (3), the appellant shall serve a copy of his notice of appeal on each
+other person referred to, and in the case of any appeal under this section may serve a copy of his
+notice of appeal on any other person having an estate or interest in the premises in question, and
+on the hearing of the appeal an order may be made with respect to the person by whom any work is
+to be executed or as to the proportions in which any expenses which may become recoverable by the
+Authority are to be borne by the appellant and such other person.
+(5)
+In the exercise of the powers conferred by subsection (4), regard shall be had as between an owner
+and an occupier to the terms and conditions, whether contractual or statutory, of the tenancy and
+to the nature of the works required.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+(6)
+Any appeal in pursuance of this section shall be referred to the court of a District Magistrate
+or Resident Magistrate exercising jurisdiction in the place where the premises are situated in
+pursuance of any rules made in that behalf by the High Court.
+(7)
+The time within which any such appeal may be brought shall be twenty-one days from the date on
+which notice requiring the works was served upon the person desiring to appeal.
+22.
+Execution of works
+(1)
+Subject to a right of appeal, if any person required by a notice to execute works fails to execute the
+works indicated within the time thereby limited, the Authority may itself execute the works and
+recover from that person the expenses reasonably incurred by it in so doing and, without prejudice
+to its rights to exercise that power, he shall be liable to a ﬁne not exceeding one hundred shillings,
+and to a further ﬁne not exceeding forty shillings for each day on which the default continues after
+conviction therefor.
+(2)
+In proceedings by an Authority against the person served with the notice for the recovery of any
+expenses which the authority is entitled to recover from him it shall not be open to him to raise any
+question which he could have raised on an appeal against such notice.
+23.
+Certain expenses recoverable from owners or occupiers to be a charge on the premises;
+power to accept payment by instalment
+(1)
+Where an Authority has incurred expenses for the repayment of which the owner or occupier of the
+premises in respect of which the expenses were incurred is liable under this Act or under any rule
+to which the provisions of subsection (3) of section 33 apply or by agreement with the Authority,
+those expenses, together with interest from the date of service of a demand for the expenses, may
+be recovered by the Authority from the person who is the owner or occupier of the premises at the
+date when the works are completed, or, if he has ceased to be the owner or occupier of the premises
+before the date when a demand for the expenses is served, either from him or from the person
+who is the owner or occupier at the date when the demand is served, and as from the date of the
+service of a notice on the Registrar pursuant to subsection (3), the expenses and interest accrued
+due thereon shall, until recovered, be a charge on the premises and on all estates and interests
+therein. The charge hereby created shall be deemed to extend to any expenses lawfully paid to the
+Registrar in connection with the entry or ﬁling or withdrawal of the notice of a charge in pursuance
+of the other provisions of this section.
+(2)
+The charge created by subsection (1) shall be in favour of the Authority and the Authority shall have
+all the powers and remedies conferred on mortgagees by any law for the time being in force.
+(3)
+The Authority shall, prior to the commencement of any work the cost of which will constitute a
+charge on land on or in respect of which the same is done, serve on the Registrar a notice stating
+that such work is about to be commenced and specifying the property that will be the subject of
+such charge and thereupon the Registrar shall enter such notice in the appropriate folio of the land
+register or ﬁle the same in the appropriate register for the registration of documents, as the case
+may be. Any person acquiring any estate or interest in any land in respect of which a notice has
+been so entered or ﬁled shall be deemed to have actual notice thereof.
+(4)
+On the completion of such work the Authority shall serve on the Registrar a further notice
+specifying the amount in respect of which such land by virtue of subsection (1) stands charged and
+thereupon the Registrar shall protect the interest of the Authority in such manner as shall appear to
+him appropriate.
+(5)
+In making any entry or ﬁling any document pursuant to subsection (4) the Registrar shall accept as
+conclusive the statement in writing relating to such charge of any duly constituted ofﬁcer of any
+Authority.
+(6)
+The Registrar shall cancel any memorial in the land register relating to a notice served on him
+under the provisions of subsection (3) or subsection (4) on receipt of a statement signed by the
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+Authority that all amounts secured by the charge have been paid, or ﬁle any such statement in the
+appropriate register of documents, whichever may be appropriate.
+(7)
+Any person having any registered interest in land in respect of which any such entry or notice
+appears on the land register or appropriate register of documents or any interest protected by the
+entry of a caveat may summon the Authority to appear before the High Court and show cause why
+such notice or entry should not be removed from the land register and such Court may make such
+order in the premises either ex parte or otherwise and as to costs as it deems ﬁt.
+(8)
+An Authority may agree that any expenses recoverable by it under this section shall be payable with
+interest by instalment within such period as it thinks ﬁt, until the whole amount is paid. Any such
+instalment and interest, or any part thereof, may be recovered from the owner or occupier for the
+time being of the premises in respect of which the expenses were incurred, and, if recovered from
+the occupier and the owner is liable, may be deducted by the occupier from the rent of the premises:
+Provided that an occupier shall not be required to pay at any one time any sum in excess of the
+amount which was due from him on account of rent at, or has become due from him on account
+of rent since, the date on which he received a demand from the Authority together with a notice
+requiring him not to pay rent to his landlord without deducting the sum so demanded.
+(9)
+The rate of interest chargeable under subsection (1) and subsection (8) shall be such rate as the
+Minister may determine.
+(10)
+Every Authority shall keep at its ofﬁces a register of all expenses incurred and advances made under
+this section, and shall show in such register the total amounts thereof, the instalment in which the
+same are payable, the land or premises in respect of which the same have been incurred or made,
+and the balances for the time being outstanding; and shall keep such register open at all reasonable
+times to the inspection of any person, free of charge. Such register and any extract therefrom,
+certiﬁed by any person authorised by the Authority in that behalf, shall, in any proceedings for the
+recovery of such expenses, advances or interest thereon or any instalment thereof, be prima facie
+evidence of the matters contained therein.
+(11)
+In this section, the expression "Registrar" means the Registrar of Titles in any matter relating to
+registered land, or the Registrar of Documents in any matter relating to unregistered land.
+24.
+Powers to make a charge in respect of establishment expenses
+Where under this Act an Authority is empowered to execute works and to recover from any person the
+expenses incurred by it in so doing, it may include in, and recover as part of, the expenses an additional
+sum to cover customs duties and other charges and departmental expenses on such scale or in such
+manner as may be prescribed or as the Minister may direct.
+25.
+Recovery of expenses
+(1)
+Any sum which an Authority is entitled to recover under this Act and with respect to the recovery of
+which no other provision is made, may be recovered either summarily as a civil debt, or as a simple
+contract debt in any court of competent jurisdiction.
+(2)
+The time within which summary proceedings may be taken for the recovery of any such sums shall,
+except where otherwise expressly provided, be reckoned from the date of the service of a demand
+therefor.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+26.
+Powers of entry and closing of streets
+(1)
+In the exercise of any powers and the performance of any duties conferred or imposed by this Act
+an Authority or any ofﬁcer thereof or any person acting on behalf of or under the direction of such
+Authority may—
+(a)
+enter any lands or premises at all reasonable times after notice to the owner or occupier and
+remain for such period as may reasonably be necessary for the performance of any inspection
+or work;
+(b)
+examine, open up or cause to be opened up and examined any sanitary convenience,
+sewer, drain, cesspool, soil-pipe, water-pipe or any other ﬁtting or thing connected with
+the drainage system of any building or any land as may reasonably be necessary for the
+performance of any inspection or work;
+(c)
+temporarily close any street or thoroughfare to vehicular or pedestrian trafﬁc or both and
+break open the surface of such street or thoroughfare for such period as may reasonably be
+necessary for the performance of any inspection or work.
+(2)
+Any person who fails or refuses to allow any person seeking to enter any lands or premises
+under subsection (1) to enter such lands or premises or obstructs or hinders such person in the
+performance of any duties under this Act shall be guilty of an offence and liable on conviction to a
+ﬁne not exceeding three hundred shillings.
+27.
+Protection of Authority and its ofﬁcers from personal liability
+No matter or thing done and no contract entered into by any Authority, and no matter or thing done by
+any ofﬁcer of any such Authority or by any person acting on behalf or under the authority or direction
+of such Authority, shall, if the matter or thing were done or the contract entered into bona ﬁde for the
+purpose of executing this Act, subject any such Authority, ofﬁcer or person as aforesaid to any action,
+liability, claim or demand whatsoever.
+28.
+Liability of director, secretary or manager of company
+Where a contravention of any of the provisions of this Act or any rules made hereunder is committed by
+any company or corporation any director, secretary or manager thereof may be prosecuted and may be
+held liable for such contravention and the consequences thereof.
+29.
+Proceedings against several persons
+Where proceedings under this Act are competent against several persons in respect of the joint act or
+default of such persons, it shall be sufﬁcient to proceed against one or more of them without proceeding
+against the others.
+30.
+Prosecutions
+An Authority may itself or by any of its ofﬁcers, or by any person generally or specially authorised in
+writing by such Authority, sue for any sum recoverable under this Act, or prosecute for any contravention
+of, offence against, or default in complying with, any provision of this Act or any rule made hereunder, if
+the contravention, offence, or default is alleged to have been committed within or to affect its area, or to
+affect any public sewer vested in it outside its area.
+31.
+Power of Authority outside its area
+Nothing in any law shall be construed as preventing any Authority from exercising any power or
+performing any duty under this Act by reason only that in exercising such power or performing such duty it
+must do some act or thing or incur expenditure outside its areas.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+32.
+Service of notices
+(1)
+Notices and other documents under this Act may be authenticated by the signature of any ofﬁcer or
+person authorised by an Authority.
+(2)
+Notices and other documents required or authorised to be served under this Act may be served by
+delivering the same to or at the residence of the person to whom they are respectively addressed,
+or where addressed to the owner or occupier of the premises by delivering the same, or a true copy
+thereof, to some person on the premises, or if there is no person on the premises who can be served,
+by ﬁxing the same, on some conspicuous part of the premises; they may also be served by post
+by a prepaid letter, and if served by post shall prima facie be deemed to have been served at the
+time when the letter containing the same would be delivered in the ordinary course of post, and
+in proving such service it shall be sufﬁcient to prove that the notice, order or other document was
+properly addressed and put in the post.
+(3)
+No defect in the form of any notice or order made under this Act shall invalidate or render unlawful
+the administrative action taken or be a ground for exception to any legal proceedings which may
+be taken in the matter to which such notice or order relates, provided the requirements thereof are
+substantially and intelligibly set forth.
+Part VII – Rules (ss. 33-34)
+33.
+Rules
+(1)
+The Minister may make rules for the better carrying out of the purposes and provisions of this Act,
+and, without prejudice to the generality of the foregoing, in respect of any of the following matters
+—
+(a)
+the protection of public sewers;
+(b)
+private and public sewers and the supervision and maintenance thereof, and the
+communications and connections between drains and sewers, and between sewers;
+(c)
+the drainage of land, public places, streets and premises, and the disposal of foul water and
+storm water and subsoil water;
+(d)
+the plans, execution, construction, inspection and testing of drainage and sewerage works,
+and latrine accommodation, and the materials to be used in the construction thereof;
+(e)
+the giving of notices, and the making of and adherence to plans, sections, speciﬁcations and
+written particulars in relation to sewerage and drainage works, latrine accommodation and
+sanitary conveniences;
+(f)
+any forms, charges and fees relating to the subject matter of this Act and any rules made
+hereunder;
+(g)
+the prescribing of any matter which is to be or may be prescribed under this Act.
+(2)
+Rules made under this section may prescribe penalties for an offence consisting of the breach
+or contravention of such rules not exceeding three hundred shillings, and, if the offence is of a
+continuing nature, a further ﬁne not exceeding forty shillings for each day during which the offence
+continues.
+(3)
+Rules under this section may provide that if any work to which such rule applies contravenes such
+rule—
+(i)
+the Authority, without prejudice to its right to take proceedings for a ﬁne in respect of the
+contravention, may by notice require the owner either to pull down or remove the work or to
+effect such alterations therein as may be necessary to make it comply with such rule; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Public Health (Sewerage and Drainage) Act (Chapter 336) 
+ Tanzania
+(ii)
+if a person to whom such a notice has been given fails to comply with that notice before the
+expiration of such time as may therein be stated or such longer period as the Authority may
+allow the Authority may pull down or remove the work in question or effect such alterations
+therein as may be necessary and may recover from him the expenses reasonably incurred by
+it in so doing.
+(4)
+No such notice as is mentioned in subsection (3) of this section shall be given after the expiration
+of twelve months from the date of the completion of the whole of the work authorised, and, in
+any case where plans were deposited, it shall not be open to the Authority to give such a notice
+on the ground that the work contravenes any building rule, if either the plans were passed by the
+Authority, or notice of their rejection was not given within the prescribed period from the deposit
+thereof, and if the work has been executed in accordance with the plans and of any requirements
+made by the Authority as a condition of passing the plans.
+34.
+Rules made under this Act to prevail
+If any rule or by-law relating to sewerage, drainage or sanitation made under the Local Government
+(Urban Authorities) Act3, or the Local Government (District Authorities) Act4, conﬂicts with or is
+inconsistent with or repugnant to any rule made under this Act the rule made under this Act shall prevail.
+3
+Cap. 288
+4
+Cap. 287
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14

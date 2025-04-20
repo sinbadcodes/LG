@@ -1,0 +1,1652 @@
+Tanzania
+Firearms and Ammunition Control Act, 2015
+Chapter 223
+Legislation as at 22 May 2015
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 12 of 2019, Act 6 of 2020.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 15:14.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2015/2/eng@2015-05-22
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Firearms and Ammunition Control Act, 2015 (Chapter 223)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title and commencement .......................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 1
+Part II – Administrative provisions ............................................................................................................................................................... 3
+(a) – National focal point .......................................................................................................................................................................... 3
+4. National focal point ......................................................................................................................................................................... 3
+(b) – Arms management and control committee .............................................................................................................................. 4
+5. Establishment of the committee ................................................................................................................................................. 4
+6. Composition of the committee ....................................................................................................................................................  4
+7. Functions of the Committee .......................................................................................................................................................... 4
+(c) – Registrar of ﬁrearms .......................................................................................................................................................................... 5
+8. Registrar of ﬁrearms, powers and functions ........................................................................................................................... 5
+9. Establishment of the central ﬁrearms registry ......................................................................................................................  5
+Part III – Possession of ﬁrearms and ammunition .................................................................................................................................. 6
+(a) – Licence or permit to possess ﬁrearms ....................................................................................................................................... 6
+10. Application for a licence or permit .........................................................................................................................................  6
+11. Qualiﬁcations .................................................................................................................................................................................... 7
+12. Certiﬁcate of competency ............................................................................................................................................................ 7
+13. Reciprocal recognition of ﬁrearms licences issued in neighbouring countries ........................................................  8
+14. Separate licence for each ﬁrearm ............................................................................................................................................  8
+15. Licence to possess ﬁrearms in a private collection ........................................................................................................... 8
+16. Licence to possess ﬁrearms for business purposes ...........................................................................................................  8
+17. Temporary permit to possess a ﬁrearm .................................................................................................................................. 9
+18. Manufacturer’s identiﬁcation serial number ......................................................................................................................... 9
+19. National identiﬁcation mark ....................................................................................................................................................... 9
+20. Unlawful possession of a ﬁrearm .......................................................................................................................................... 10
+(b) – Licence or permit to possess ammunition ............................................................................................................................. 10
+21. Unlawful possession of ammunition ....................................................................................................................................  10
+22. Authorisation of number of ammunition to be possessed ...........................................................................................  10
+23. Prohibition from using certain classes of ammunition .................................................................................................. 11
+24. Permit to possess ammunition in a private collection ................................................................................................... 11
+25. Permit to possess ﬁrearms and ammunition by a public collector ............................................................................ 11
+(c) – Persons unﬁt to possess ﬁrearms .............................................................................................................................................. 11
+ii
+26. Persons unﬁt to possess ﬁrearms ..........................................................................................................................................  11
+(d) – Deposit and storage of ﬁrearm and ammunition ................................................................................................................ 12
+27. Deposit and storage of ﬁrearms and ammunition ...........................................................................................................  12
+28. Record keeping by importer ..................................................................................................................................................... 12
+29. Withdrawal from approved ﬁrearms warehouse or police station, etc. .................................................................... 13
+30. Powers of the inspector general of police on storage of ﬁrearms ............................................................................. 13
+31. Provisions in relation to Tanzania Zanzibar ....................................................................................................................... 13
+Part – Dealers, manufacturers, gunsmiths and brokers licences and permits ............................................................................ 14
+(a) – Dealers ................................................................................................................................................................................................. 14
+32. Dealer’s permit .............................................................................................................................................................................. 14
+33. Conditions imposed on dealers .............................................................................................................................................. 14
+34. Change of premises ....................................................................................................................................................................  14
+35. Duties of a dealer ........................................................................................................................................................................ 14
+36. Firearms disposal on ceasing to carry on business ......................................................................................................... 15
+37. Application of other laws .......................................................................................................................................................... 15
+(b) – Manufacturers, Gunsmiths and Brokers ..................................................................................................................................  15
+38. Prohibition of manufacture of ﬁrearms or ammunition ................................................................................................. 15
+39. Repair of ﬁrearms ........................................................................................................................................................................  15
+40. Approval of the armament control advisory board ......................................................................................................... 15
+41. Gunsmith's permit conditions .................................................................................................................................................. 16
+42. Broker’s permit .............................................................................................................................................................................. 16
+43. Issuance of a brokers permit ................................................................................................................................................... 16
+44. Approval of the Armament Control Advisory Board ........................................................................................................ 16
+Part V – Import, export, transit, and transport of ﬁrearms and ammunition ............................................................................. 16
+(a) – Import, Export, Transit and Transport of Firearms and Ammunition ............................................................................ 16
+45. Import, export and on transit ........................................................................................................................................................ 16
+(b) – Transportation of ﬁrearms and ammunition .........................................................................................................................  17
+49. Transporter’s permit ....................................................................................................................................................................  17
+50. Conditions for transporting ﬁrearms ....................................................................................................................................  17
+51. Transporter’s duties .....................................................................................................................................................................  17
+52. Application of other laws .........................................................................................................................................................  18
+Part VI – Search and seizure ........................................................................................................................................................................ 18
+53. Search and seizure ............................................................................................................................................................................. 18
+54. Immunity ................................................................................................................................................................................................  18
+iii
+Part VII – Disposal of ﬁrearms ....................................................................................................................................................................  18
+55. Firearms disposal in case of death .............................................................................................................................................. 18
+56. Forfeiture of ﬁrearms connected with offence ........................................................................................................................  18
+57. Forfeiture of ﬁrearms or ammunition without an apparent owner ................................................................................... 19
+Part VIII – Miscellaneous provisions .........................................................................................................................................................  19
+58. The Central Firearms Registry ofﬁces .......................................................................................................................................... 19
+59. Safe custody of ﬁrearms and ammunition ................................................................................................................................  19
+60. “Offences and penalties” .................................................................................................................................................................. 19
+61. Safe keeping of ﬁrearms or ammunition ...................................................................................................................................  19
+62. Reporting of loss of ﬁrearms or ammunition ........................................................................................................................... 20
+63. Presumption ..........................................................................................................................................................................................  20
+64. Amnesty for surrender of ﬁrearms ...............................................................................................................................................  20
+65. Firearm-free zones .............................................................................................................................................................................. 20
+66. Veriﬁcation of records of ﬁrearms or ammunition .................................................................................................................. 20
+67. Joint operations .................................................................................................................................................................................... 21
+68. Information sharing and mutual assistance .............................................................................................................................. 21
+69. Classiﬁcation of non-lethal weapons .......................................................................................................................................... 21
+70. Imitation ﬁrearms ...............................................................................................................................................................................  21
+71. Fees ..........................................................................................................................................................................................................  21
+72. Power to make regulations .............................................................................................................................................................  22
+73. Repeal ...................................................................................................................................................................................................... 23
+74. Savings,and transitional provisions .............................................................................................................................................. 23
+Part IX – Consequential amendments to the Local Government (inance) Act, Cap 290 .........................................................  23
+75. Construction ..........................................................................................................................................................................................  23
+76. Amendment of section 7 .................................................................................................................................................................. 23
+First Schedule (Made under section 7(2)) ................................................................................................................................................  23
+Second Schedule (Made under sections 11(1)(f)and 26(1)) ...............................................................................................................  25
+Third Schedule (Made under section 13(2)) ............................................................................................................................................ 25
+Fourth Schedule (Made under section 46) ..............................................................................................................................................  25
+iv
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+Tanzania
+Firearms and Ammunition Control Act, 2015
+Chapter 223
+Published in Tanzania Government Gazette 22 on 22 May 2015
+Assented to on 25 April 2015
+Commenced on 1 September 2015
+[This is the version of this document as it was from 22 May 2015 to 19 September 2019.]
+An Act to provide for the general control and management of ﬁrearms and ammunition; and for
+licensing, possession, importation, exportation, transit, dealing in, brokering and tracing of ﬁrearms
+and ammunition; to repeal and replace the Arms and Ammunitions Act and to provide for other related
+matters.
+ENACTED by Parliament of the United Republic of Tanzania.
+Part I – Preliminary provisions
+1.
+Short title and commencement
+This Act may be cited as the Firearms and Ammunition Control Act, 2015 and shall come into operation on
+such date as the Minister may, by notice published in the Gazette, appoint.
+2.
+Application
+(1)
+This Act shall apply to Mainland Tanzania and Tanzania Zanzibar to all ﬁrearms except armaments.
+(2)
+The Minister may, in consultation with relevant authority in Tanzania Zanzibar, by notice published
+in the Gazette, exempt from the application of this Act any category of ﬁrearms or ammunition.
+3.
+Interpretation
+In this Act, unless the context otherwise requires—
+“airgun” means any device manufactured to discharge a bullet or any other projectile of a calibre of less
+than 5.6 mm (22 calibre), by means of compressed gas and not by means of a burning propellant;
+“approved ﬁrearms warehouse” means storage facility of ﬁrearms approved by the Registrar;
+“armaments” has the meaning ascribed to it under the Armaments Control Act;
+[Cap 246]
+“ammunition” means a primer or complete cartridge including the cartridge case, unﬁred primer,
+propellant, bullets, and projectiles that are used in ﬁrearms and anything which the Minister may, by
+notice published in the Gazette, declare to be an ammunition;
+“amnesty” means an immunity against prosecution for the unlawful possession of a ﬁrearm or
+ammunition granted pursuant to section 64;
+“antique ﬁrearm” means a ﬁrearm manufactured before the 1st of January 1900;
+“authorized ofﬁcer” means a police ofﬁcer or any other ofﬁcer designated as such by the Registrar to
+assist in the implementation of this Act;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+“Armaments Control Advisory Board” has the meaning ascribed to it under the Armaments Control Act;
+[Cap. 246]
+“broker” means a person who acts—
+(a)
+for a commission, advantage or cause, whether pecuniary or otherwise;
+(b)
+to facilitate the transfer, documentation or payment in respect of any transaction relating to the
+buying or selling of small arms and light weapons; or
+(c)
+as an intermediary between any manufacturer or supplier of, or a dealer in small arms and light
+weapons and any buyer or recipients thereof;
+“Central Firearms Registry” means the Registry established under section 9;
+“Committee” means the Arms Management and Control Committee established under section 5;
+“Company” means the company established under the Companies Act;
+[Cap. 212]
+“dealer” means any person authorised under this Act to trade in ﬁrearms and ammunition;
+“end-user certiﬁcate” means a document used in the international sale of ﬁrearms and ammunition
+specifying that the buyer is the ﬁnal recipient of the ﬁrearm;
+“explosive” means—
+(a)
+any substance or a mixture of substances, in a solid or liquid form, which is capable of producing an
+explosion;
+(b)
+a pyrotechnic substance in a solid or liquid form, or a mixture of such substances, designed to
+produce an effect by heat, light, sound, gas or smoke or a combination of these as the result of non-
+detonative self-sustaining exothermic chemical reaction, including pyrotechnic substances which
+do not evolve gases;
+(c)
+any particle or device containing one or more substances contemplated in paragraph (a), but does
+not include thunderstorms;
+substances contemplated in paragraph (a), but does not include thunderstorms;
+(d)
+any plastic explosive; or
+(e)
+any other substance or particle which the Minister may from time to time by notice in the Gazette
+declare to be an explosive;
+“explosives magazine” means any building or part thereof, or any structure, licenced under this Act for
+the storage of explosives;
+“ﬁrearm” includes small arms, light weapons, muzzle loading guns and antique ﬁrearms except
+armaments;
+“ﬁrearm free zone” means a zone designated as such pursuant to section 65;
+“gunsmith” means a person who is authorized in terms of this Act to repair a ﬁrearm;
+“imitation explosive” means anything that has the appearance of an explosive, but which is not capable
+of operating as such and cannot by superﬁcial examination be identiﬁed as an explosive;
+“light weapons” includes portable weapons designed for use by several persons saving as crew, any
+machine guns, automatic cannons howitzers motors of less than 100 mm caliber, grenade launchers, anti
+tank weapons, recoilless guns, shoulder ﬁre rockets, aircraft weapons and launchers;
+“licence” means a document issued to an applicant to own, import, export, manufacture, deal, or do any
+act licenced under this Act;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+“manufacturer” means a person who engages himself in the making or processing of any ﬁrearms,
+ammunition or any part thereof into components by any process, the conversion of any kind of explosive
+into another kind and the alteration, testing or repairing of any explosive, and the word “manufacture”
+shall be construed accordingly;
+“Minister” means the Minister for the time being responsible for Home Affairs;
+“National Focal Point” means the National Focal Point designated as such under section 4;
+P{refersTo #term-plastic_explosive} “plastic explosive” means any explosive in ﬂexible, malleable, elastic
+or sheet form which is—
+(a)
+formulated with one or more high explosives which in their pure form have a vapour pressure of
+less than 10-4 Pa at a temperature of 25°C;
+(b)
+formulated with any binder material; and
+(c)
+as a mixture, ﬂexible or malleable at normal room temperature;
+“permit” means a document issued to a person authorizing him to perform a particular function under
+this Act;
+“police ofﬁcer” has the meaning ascribed to it by the Police Force and Auxiliary Police Act;
+[Cap 322]
+“private collector” means a member of an accredited collector's institution who collects ﬁrearms or
+ammunition, and who is not a public collector;
+“protocol” means protocol referred to under section 46;
+“public collector” means a person who collects ﬁrearms or ammunition for display to the public and is
+accredited as such;
+“private security company” means a private company registered under the Companies Act to render
+security services and which has been approved by the Inspector General of Police;
+[Cap 212]
+“private security industry” means private entities or organizations providing security services;
+“Registrar” means the Registrar of Firearms referred to in section 8;
+“small arms” includes light machine guns, submachine guns, machine pistols, full automatic riﬂes,
+assault riﬂes and semi automatic riﬂes.
+Part II – Administrative provisions
+(a) – National focal point
+4.
+National focal point
+(1)
+For the purpose of administration and implementation of this Act, the Inspector General of Police
+shall be designated as the National Focal Point.
+(2)
+The National Focal Point shall be the national point of contact and liaison ofﬁcer between the
+United Republic and other states on all matters relating to the implementation of the national
+program of action on the control of ﬁrearms and ammunition.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+(b) – Arms management and control committee
+5.
+Establishment of the committee
+There is established a Committee to be known as the Arms Management and Control Committee.
+6.
+Composition of the committee
+(1)
+The Committee shall compose of seventeen members to be appointed as follows—
+(a)
+the Inspector General of Police who shall be the Chairman of the Committee;
+(b)
+the Commissioner of Police Zanzibar;
+(c)
+a representative from Ministry responsible for Home Affairs;
+(d)
+a representative from Ofﬁce of President of the United Republic of Tanzania;
+(e)
+a representative from the Ministry responsible for defence;
+(f)
+a representative from Tanzania Peoples Defence Forces;
+(g)
+a representative from the private security industry;
+(h)
+a representative from dealers’ association;
+(i)
+a representative from hunters’ association;
+(j)
+two representatives from Ministry of Regional Administration and Special Units of the
+Revolutionary Government of Zanzibar;
+(k)
+a representative from Prison Service;
+(l)
+a state attorney from the Attorney General’s Chambers;
+(m)
+a representative from Ministry responsible for wildlife conservation;
+(n)
+a representative from Ministry responsible for trade and industry;
+(o)
+a representative from civil societies; and
+(p)
+a representative from civil societies dealing with ﬁrearms and ammunition control.
+(2)
+The Inspector General of Police shall, in consultation with the relevant authority in Zanzibar,
+appoint a senior police ofﬁcer to be the Secretary to the Committee.
+(3)
+All members except the Chairman of the Committee shall be appointed by the Minister after
+consultation with the relevant authority in Zanzibar.
+(4)
+All members appointed under this section shall be Tanzania citizens of at least senior rank.”
+(5)
+Notwithstanding subsection (1), the Committee may co-opt any person to its meetings in order to
+assist the Committee in arriving at a decision.
+7.
+Functions of the Committee
+(1)
+The Committee shall perform advisory functions in respect of all matters regarding management
+and control of ﬁrearms and ammunition.
+(2)
+Without prejudice to the generality of subsection (1), the Committee shall advise the Minister on
+the—
+(a)
+coordination of all activities relating to small arms and light weapons at national level;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+(b)
+coordination of the implementation of international and regional agreement on the
+prevention, combating and eradication of illicit and proliferation of small arms and light
+weapons;
+(c)
+harmonization of legislation in conformity with international and regional instruments
+related to the control and management of ﬁrearms and ammunition;
+(d)
+mechanism for control of ﬁrearms and ammunition;
+(e)
+coordination and implementation of the National Policy on Control of Firearms and
+Ammunition;
+(f)
+accreditation of institutions designated to provide training on the use of ﬁrearms;
+(g)
+coordination and support of the activities of non-governmental organizations, associations
+and dealers engaged in the control of ﬁrearms;
+(h)
+coordination of research on illicit small arms and light weapons; and
+(i)
+awareness raising and information management and communication.
+(3)
+The tenure, quorum, termination of membership, proceedings and other matters in relation to the
+Committee shall be as set out in the First Schedule to this Act.
+(4)
+The Committee may, upon prescribed terms and conditions, establish such number of sub
+committees to perform speciﬁc functions as may be determined by the Committee.
+(c) – Registrar of ﬁrearms
+8.
+Registrar of ﬁrearms, powers and functions
+(1)
+There shall be a Registrar of ﬁrearms who shall be appointed by the Inspector General of Police
+after consultation with the Commissioner of Police in Tanzania Zanzibar.
+(2)
+The powers and functions of the Registrar shall be to—
+(a)
+grant licence, permit and certiﬁcates under this Act.
+(b)
+renew, suspend or cancel any licence or permit issued under this Act;
+(c)
+establish and maintain the Central Firearms Database; and
+(d)
+conduct any investigation or enquiry which he deems necessary in order to exercise his
+powers or carry out his duties in terms of this Act.
+(3)
+The Registrar may, except for the powers to withdraw ﬁrearms and ammunition deposited in the
+warehouses, police stations or any other place which may be prescribed under this Act, issuance of
+certiﬁcates, end user certiﬁcate, permits or licence forimporting, exporting or on transit ﬁrearms
+and ammunitions, delegate in writing, to any authorized ofﬁcer any of the powers or functions
+conferred under this Act.
+(4)
+The delegation made under subsection (3) shall not exclude or bar the Registrar from exercising or
+performing the same powers or functions.
+(5)
+The Registrar shall, in the performance of functions relating to issuance of manufacturing or
+assemble permit, gunsmith permit or broker permit, consult the Armament Control Advisory Body.
+9.
+Establishment of the central ﬁrearms registry
+(1)
+There is hereby established a Central Firearms Registry in which there shall be kept registers in the
+manner and form to be prescribed in the regulations.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+(2)
+The registers shall contain the following—
+(a)
+the names, address and other particulars of the owner;
+(b)
+the details particulars and purposes of the ﬁrearms; and
+(c)
+details and particulars of the:
+(i)
+dealer;
+(ii)
+gunsmith;
+(iii)
+broker;
+(iv)
+transporter;
+(v)
+importer;
+(vi)
+exporter; and
+(vii)
+manufacturer.
+(d)
+and such other information as may be required for that purpose.
+Part III – Possession of ﬁrearms and ammunition
+(a) – Licence or permit to possess ﬁrearms
+10.
+Application for a licence or permit
+(1)
+A person shall not possess a ﬁrearm unless he has obtained a licence or permit under this Act.
+(2)
+An application for the possession of a ﬁrearm under this Part shall be made to the Registrar through
+relevant defence and security committees established under the National Security Council Act and
+shall be in the form set out in the regulations.
+(3)
+The Registrar shall issue a licence or permit for shotgun, pistols or riﬂes and any other type of
+ﬁrearm as the Armament Control Advisory Board may specify.
+(4)
+Without prejudice to subsection (3), the Registrar shall not issue a licence or permit for the
+possession or use any ﬁrearm which is an automatic silencer.
+(5)
+Where an applicant for a licence to possess a ﬁrearm is a company, the application shall be made by
+the chief executive ofﬁcer in the manner to be prescribed in the regulations.
+(6)
+A ﬁrearm in respect to which a permit has been issued shall be used on an accredited shooting
+range in accordance with the rules of that shooting range and in accordance with such conditions as
+the Registrar may impose.
+(7)
+A person shall not use, for security or any other purposes, a ﬁrearms licence issued in the name of
+another person.
+(8)
+The regulations made under subsection (5) shall prescribe—
+(a)
+the manner in which the chief executive ofﬁcer shall transfer a ﬁrearm to his employees;
+(b)
+the manner and form in which a licence under this Part shall be issued, suspended, cancelled
+or renewed;
+(c)
+the types and number of ﬁrearms a person can posses;
+(d)
+the carrying, handling and custody of ﬁrearms; and
+(e)
+any fees to be paid.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+11.
+Qualiﬁcations
+(1)
+A person shall not be issued with a licence to possess a ﬁrearm unless he—
+(a)
+is not less than 25 years old;
+(b)
+has obtained a certiﬁcate of competency;
+(c)
+is a Tanzanian citizen or a holder of a Tanzanian residence permit;
+(d)
+is mentally stable and not inclined to violence;
+(e)
+is not dependent on any substance which has an intoxicating or narcotic effect;
+(f)
+has not been convicted, whether in or outside the United Republic of Tanzania, of any of the
+offences set out in the Second Schedule to this Act; and
+(g)
+has not been declared unﬁt to possess a ﬁrearm due to old age, recklessness or any other
+disability;
+(2)
+Without prejudice to subsection (1)(c), a permit to possess ﬁrearms may be issued to the following:
+(a)
+a guard of a Head of State on ofﬁcial visit in the United Republic;
+(b)
+international tourists on hunting activities in the United Republic;
+(c)
+escort of prisoners; and
+(d)
+any other person to whom the Minister may, by regulations, prescribe.
+12.
+Certiﬁcate of competency
+(1)
+An applicant for a ﬁrearms’ licence or permit shall undergo—
+(a)
+a competency training on the use and safe handling of ﬁrearms at an approved government
+or private institution; and
+(b)
+shooting range classes at an approved government or private institution.
+(2)
+The Registrar shall issue a certiﬁcate of competency to an applicant who has successfully completed
+and passed the training.
+(3)
+The applicant shall be tested theoretically and practically in safe handling and use of the speciﬁc
+classes of ﬁrearms as may be directed by the Registrar
+(4)
+A certiﬁcate of competency holder shall be required to undergo a ﬁrearms-testing after every ﬁve
+years or as the Registrar may specify and shall pay such fees as speciﬁed in the regulations.
+(5)
+Notwithstanding the requirements of this section, applicants for a ﬁrearms licence with military
+background are exempted from undergoing theoretical and practical training on the safe handling
+of ﬁrearms.
+(6)
+The Minister may, in consultation with the relevant authority in Tanzania Zanzibar, make
+regulations—
+(a)
+designating the government institutions that shall be responsible for providing competency
+training on the use and safe handling of ﬁrearms;
+(b)
+prescribing the guidelines and curriculum that shall govern competency training and testing
+on ﬁrearms;
+(c)
+prescribing the procedures, qualiﬁcations and experience of persons conducting the
+competency training and testing on ﬁrearms; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+(d)
+prescribing any other matter relating to institutions; and conducting competency training on
+the use and safe handling of ﬁrearms.
+13.
+Reciprocal recognition of ﬁrearms licences issued in neighbouring countries
+(1)
+The Minister may, if he is satisﬁed that reciprocal provisions have been made by the Governments
+of the countries speciﬁed in the Third Schedule or by any other foreign government for the
+recognition by or under the law in force in the said countries of ﬁrearms licences granted under this
+Act, by Order declare that ﬁrearms licence or ﬁrearms certiﬁcate corresponding to ﬁrearms licence
+under this Act and issued under such law, shall, on being endorsed by an authorized ofﬁcer, have
+the same effect and validity in the United Republic as if it were a ﬁrearms licence granted under this
+Act.
+(2)
+The Minister may, by Notice publish in the Gazette amend the Third Schedule by adding such other
+country with reciprocal recognition.
+(3)
+For the purpose of the provision of subsection (1), the countries with reciprocal agreement are as
+speciﬁed in the Third Schedule.
+(4)
+A diplomat who arrives in the United Republic with ﬁrearms and ammunition shall apply for
+endorsement of a ﬁrearms licence issued in a foreign state, to the Ministry of Foreign Affairs.
+(5)
+After endorsement under subsection (4), the diplomat shall make application of the ﬁrearm in
+accordance with this Act.
+14.
+Separate licence for each ﬁrearm
+The Registrar shall issue a separate licence for each ﬁrearm.
+15.
+Licence to possess ﬁrearms in a private collection
+(1)
+A ﬁrearm approved for collection under the Antiquities Act shall, subject to the provisions of this
+Act, be stored in a private collection.
+(2)
+A person who intends to own a ﬁrearm in a private collection shall apply for a licence to the
+Registrar.
+(3)
+The application in subsection (2) shall be accompanied by the approval of the Director of
+Antiquities.
+(4)
+The holder of a licence issued under this section shall—
+(i)
+store the ﬁrearm at the place speciﬁed in the licence; and
+(ii)
+display the ﬁrearm in accordance with such safety measures as may be prescribed by the
+Registrar.
+[Cap. 333]
+16.
+Licence to possess ﬁrearms for business purposes
+(1)
+The Registrar may issue a licence to possess a ﬁrearm for business purposes which include—
+(a)
+a private company or any other institution;
+(b)
+a person who is licenced as a hunter under the relevant laws; or
+(c)
+any person who is licenced to use ﬁrearms for such other business purpose which the
+Minister may approve.
+(2)
+A person or company in respect of which a licence is issued shall use such licence for the purposes
+speciﬁed in the licence.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+(3)
+Subject to subsection (2), the holder of a licence issued under this section may only provide the
+ﬁrearm for use by another person possessing a certiﬁcate of competency, other than to a person
+possessing a temporary permit.
+(4)
+Subject to this section private company or any other institution which holds a licence to possess a
+ﬁrearm for business use may only provide the ﬁrearm to a private security ofﬁcer in its service who
+holds a certiﬁcate of competency.
+(5)
+Subsections (3) and (4) shall be implemented in accordance with the procedure to be prescribed in
+the regulations.
+(6)
+A holder of a licence issued under this section shall—
+(a)
+keep a register of all ﬁrearms in his possession containing such information as may be
+prescribed in the regulations; and
+(b)
+store and transport the ﬁrearms and ammunitions in the manner to be prescribed by the
+regulations.
+(7)
+The holder of a licence issued under this Act shall, at the request of an authorized ofﬁcer, produce
+for inspection—
+(a)
+any ﬁrearm in his possession or under his control; and
+(b)
+every licence issued in terms of this section.
+(8)
+The Minister may, in consultation with the Minister for Defense specify the types of ﬁrearms that
+may be possessed by a private company or an individual.
+17.
+Temporary permit to possess a ﬁrearm
+(1)
+Subject to sections 10 and 11, the Registrar may issue a permit to possess a ﬁrearm—
+(a)
+for such period as the Registrar may determine; and
+(b)
+subject to such conditions as may be prescribed and imposed by the Registrar.
+(2)
+The Registrar may at any time cancel the permit issued in subsection (1) where the terms of the
+conditions speciﬁed in the licence have been violated.
+(3)
+The Registrar shall submit an annual report to the Inspector General of Police containing such
+information in respect of all permits issued under this section, as may be prescribed in the
+regulations.
+(4)
+A person to whom a permit has been issued under this section shall dispose of or store the ﬁrearm
+subject to such conditions to be imposed by the Registrar.
+18.
+Manufacturer’s identiﬁcation serial number
+A ﬁrearm licence shall not be issued to any person unless the ﬁrearm bears the manufacturer's serial
+number or any other identiﬁcation mark by which the ﬁrearm can be identiﬁed.
+19.
+National identiﬁcation mark
+(1)
+Every small arms and light weapons shall be marked with a national identiﬁcation code to be
+determined by the Committee.
+(2)
+The Registrar shall engrave the national identiﬁcation code on ﬁrearms.
+(3)
+An owner of a ﬁrearm which was licenced before the coming into force of this Act shall submit the
+ﬁrearm to the Registrar for marking.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+(4)
+Subject to subsection (3), the Registrar shall, issue directives specifying the time within which an
+owner shall present his ﬁrearm for marking and may prescribe sanctions for failure to comply with
+the requirements of the direction.
+(5)
+A person shall not erase, alter or in any other manner tamper with the manufacturer's serial
+number or any other identiﬁcation code mark on a ﬁrearm with the intention of changing its
+identity.
+(6)
+An owner of a ﬁrearm shall immediately report to the Registrar of any ﬁrearm that has been erased,
+altered or tampered with in any manner as to render it illegible.
+(7)
+The Registrar may, subject to sub section (6), direct in writing that such ﬁrearm be marked in
+accordance with this section.
+(8)
+A person who contravenes subsections (4) and (5) commits an offence and is liable upon conviction,
+to a ﬁne not exceeding ten million shillings or imprisonment for a term not exceeding ﬁve years or
+to both.
+20.
+Unlawful possession of a ﬁrearm
+(1)
+A person shall not possess any ﬁrearm or ﬁrearm part unless he—
+(a)
+holds a dealer's, manufacturer's or a gunsmith’s licence or an import, export, on-transit or
+transporter's permit issued under this Act; or
+(b)
+is authorised to do so under any other written law.
+(2)
+A person who contravenes this section commits an offence and is liable upon conviction, to
+imprisonment for a term of ﬁve years.
+(3)
+The Minister may, in consultation with the relevant authority in Tanzania Zanzibar and by notice
+published in the Gazette, prohibit or restrict the acquisition, disposal, possession or use of ﬁrearm
+or ﬁrearm part where it is—
+(a)
+in the interest of public safety; or
+(b)
+desirable for the maintenance of peace and order.
+(4)
+For purposes of this section, “ﬁrearm part” means the slide, bolt or breech-block of a ﬁrearm.
+(b) – Licence or permit to possess ammunition
+21.
+Unlawful possession of ammunition
+A person shall not possess any ammunition unless he—
+(a)
+holds a valid dealer's or gunsmith's licence or an import, export, on transit or transporter's permit;
+or
+(b)
+is otherwise authorised to do so under any other written law.
+22.
+Authorisation of number of ammunition to be possessed
+(1)
+A holder of a ﬁrearm licence shall not possess more than the authorised ammunition for which he is
+licenced to keep.
+(2)
+The limitation under subsection (1) shall not apply to a holder of a licence authorised to possess
+ammunition bought and discharged at an accredited shooting range.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+23.
+Prohibition from using certain classes of ammunition
+The Minister may, in consultation with the relevant authority in Tanzania Zanzibar and by notice
+published in the Gazette, prohibit or restrict the acquisition, disposal, possession or use of ammunition of
+a speciﬁed class if it is—
+(a)
+in the interest of public safety; or
+(b)
+desirable for the maintenance of peace and order.
+24.
+Permit to possess ammunition in a private collection
+(1)
+The Registrar shall approve ammunition to be collected by an accredited collector’s institution.
+(2)
+The ammunition collected under subsection (1) may be stored in a private collection.
+(3)
+The Registrar may issue a permit to possess ammunition in a private collection in the manner to be
+prescribed by the regulations.
+(4)
+A private collector shall not possess more than 200 rounds of ammunition of any caliber or
+discharge any ammunition unless with the approval of the Registrar.
+(5)
+The holder of a permit issued in terms of this section—
+(a)
+shall store the ammunition at the place speciﬁed in the permit; and
+(b)
+may display the ammunition in accordance with such safety measures as may be prescribed
+in the regulations.
+25.
+Permit to possess ﬁrearms and ammunition by a public collector
+(1)
+The Registrar may in consultation with the Director of Antiquities issue a licence or permit to a
+public collector to possess ﬁrearms and ammunition for a public collection.
+(2)
+The holder of a permit issued in subsection (1) shall not possess more than 200 rounds of
+ammunition of any particular calibre unless the Registrar approves a higher number in writing.
+(3)
+A ﬁrearm and ammunition in respect of which a permit has been issued under this section shall be
+displayed—
+(a)
+in an accredited museum; and
+(b)
+in accordance with such safety measures as may be prescribed in the regulations.
+(4)
+The holder of a permit issued under this section shall not discharge any ammunition in his
+collection.
+(c) – Persons unﬁt to possess ﬁrearms
+26.
+Persons unﬁt to possess ﬁrearms
+(1)
+The Registrar may, upon conducting an investigation, declare a person, being an applicant for
+licence or permit, to posses ﬁrearms or ammunition or such a holder of a licence or permit, unﬁt to
+possess a ﬁrearm if—
+(a)
+the person's mental condition, inclination to violence or dependence on any narcotic
+intoxicating substance;
+(b)
+it is proved that the person is dangerous to himself or other persons;
+(c)
+the person has failed to take the prescribed steps for the safekeeping of the ﬁrearm;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+(d)
+the person has provided false or misleading information regarding that ﬁrearm contrary to
+this Act; or
+(e)
+the person is convicted of any of offences set out in the Second Schedule to this Act.
+(2)
+Where the investigations in subsection (1) have been ﬁnalized and the Registrar is satisﬁed that
+there are strong reasons to believe that a person is unﬁt to possess a ﬁrearm, he shall—
+(a)
+issue notice in writing which shall be delivered to the person, requiring the person to appear
+before him at a time and place set out in the notice to show cause as to why he should not be
+declared unﬁt to possess a ﬁrearm; and
+(b)
+where the person to whom the notice in subsection 2(a) has been issued fails to appear for
+no reasonable grounds, within the time and place speciﬁed in the notice, declare him unﬁt to
+possess a ﬁrearms.
+(3)
+The certiﬁcate of competency, licence and permit issued to any person who is declared unﬁt in
+terms of this section shall cease to be valid from the date of the declaration.
+(4)
+A person who is declared unﬁt in terms of this section shall, as soon as practicable, surrender to the
+nearest police station—
+(a)
+the certiﬁcate of competency, licence and permits issued to him; and
+(b)
+the ﬁrearms and ammunition in his possession.
+(5)
+Where a person has surrendered his ﬁrearm or ammunition in terms of subsection (4), it shall be
+disposed of within such period and in such manner as the Registrar may determine.
+(d) – Deposit and storage of ﬁrearm and ammunition
+27.
+Deposit and storage of ﬁrearms and ammunition
+(1)
+An importer of ﬁrearms and ammunition shall, after—
+(a)
+obtaining a permit from an authorized ofﬁcer; and
+(b)
+conforming to any directions regarding transportation of ﬁrearms and ammunition;
+immediately deposit the ﬁrearms and ammunition in an approved ﬁrearms warehouse or police
+station, at his own expense.
+(2)
+Subsection (1) shall not apply to ﬁrearms and ammunition imported by or for use by the
+Government.
+(3)
+Notwithstanding subsection (1), the Registrar may, in relation to Tanzania Zanzibar, and in
+consultation with the Commissioner of Police Tanzania Zanzibar, prescribe any other place where
+ﬁrearms and ammunition may be deposited, and such place may include a police station.
+28.
+Record keeping by importer
+(1)
+Every importer of ﬁrearms and ammunition shall, as soon as practicable, after the deposit made
+under section 27, before the withdrawal of any ﬁrearm or ammunition or any part thereof and
+every package of ammunition, keep records of any ﬁrearm, ammunition or any part thereof, in the
+prescribed manner.
+(2)
+An importer depositing a ﬁrearm or ammunition shall supply such information for the purposes of
+enabling the record keeping effected as may be required by the ofﬁcer in charge of the warehouse,
+police station or as may be prescribed by the Registrar.
+(3)
+All ﬁrearms and ammunition imported for business purposes shall be registered on the date they
+were ﬁrst deposited in a public warehouse or police station.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+29.
+Withdrawal from approved ﬁrearms warehouse or police station, etc.
+(1)
+The ﬁrearms or ammunition deposited in approved ﬁrearms warehouse or police station or any
+other place prescribed by the Registrar, shall not be withdrawn except with a permit signed by the
+Registrar.
+(2)
+A permit shall not be granted for the withdrawal of any ﬁrearms or ammunition unless the Registrar
+is satisﬁed that they are—
+(a)
+for dispatch to places designated by the Minister where the inhabitants are allowed to carry
+or possess ﬁrearms under the control and responsibility of Local Government Authorities for
+the purposes of defense against, robbers, dangerous animals or rebbels;
+(b)
+for dispatch to another approved ﬁrearm warehouse or police station; or.
+(c)
+for individuals who can show that they require the ﬁrearms and ammunition for
+thelegitimate personal use
+(3)
+The permit shall specify the place to and time within which the ﬁrearms and ammunition are to be
+dispatched after withdrawal and the place in which they are to be secured in the interval.
+(4)
+The Registrar may limit the quantity of ﬁrearms and ammunition permitted to be withdrawn at any
+one time.
+(5)
+Before permitting the withdrawal of ﬁrearms and ammunition, the Registrar may require such
+security to be given as he thinks ﬁt so as to ensure that the provisions of this Act are complied with.
+(6)
+Every permit for the withdrawal of ﬁrearms or ammunition shall specify the mark, number and
+description of the ﬁrearms and ammunition.
+30.
+Powers of the inspector general of police on storage of ﬁrearms
+(1)
+Without prejudice to any provisions of any law in relation to storage of ﬁrearms and ammunition,
+the Inspector-General of Police may issue directives on how to store ﬁrearms or ammunition which
+come into the hands of the police and may charge fees for such storage.
+(2)
+The Inspector General of Police may make an application to a Resident Magistrate for a forfeiture
+order of the ﬁrearms or ammunition where they have been stored for a period of up to eighteen
+months or where payment of the fees in subsection (1) has not been effected within a period of two
+months from the date of storage.
+(3)
+Where in relation to an application made under subsection (2) the Resident Magistrate is satisﬁed
+that—
+(a)
+reasonable steps have been taken to bring the application to the notice of the person who
+appears to be the owner of the ﬁrearms or ammunition; and
+(b)
+such person has had reasonable opportunity to pay the fees or to lawfully dispose of the
+ﬁrearms or ammunition, and fails, the Resident Magistrate shall order the ﬁrearms or
+ammunition to be forfeited to the Government.
+31.
+Provisions in relation to Tanzania Zanzibar
+(1)
+Notwithstanding section 8, the Commissioner of Police for Tanzania Zanzibar shall be the Registrar
+for Tanzania Zanzibar.
+(2)
+The ﬁrearms licence granted in Mainland Tanzania shall not be valid for the same purposes in
+relation to same or other ﬁrearms and ammunition in Tanzania Zanzibar, unless it is endorsed by
+the Registrar or an authorised ofﬁcer.
+(3)
+The provision of subsection (2) shall apply mutatis mutandis to Mainland Tanzania.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+(4)
+A person may carry, possess or use any ﬁrearm or ammunition in Tanzania Zanzibar but he shall
+keep or store the ﬁrearms and ammunition in accordance with the directives of the Registrar after
+such use.
+Part – Dealers, manufacturers, gunsmiths and brokers licences and permits
+(a) – Dealers
+32.
+Dealer’s permit
+(1)
+The Registrar shall not issue a permit to deal in any ﬁrearms, other than non-automatic ﬁrearms
+unless he has consulted and obtained approval from the Armament Control Advisory Board.
+(2)
+A person who wishes to deal in any ﬁrearms or ammunitions business shall—
+(a)
+obtain a dealer’s permit;
+[Cap. 212]
+(b)
+where the applicant is a company, be registered pursuant to the Companies Act.
+(3)
+Any application for a permit to deal in ﬁrearm or ammunition business shall be made to the
+Registrar in a form prescribed out in the regulations.
+33.
+Conditions imposed on dealers
+The Minister may, in consultation with the relevant authority in Tanzania Zanzibar, make regulations
+prescribing for the—
+(a)
+conditions in respect of the issuance of a dealer's permit;
+(b)
+conditions which the Registrar- shall impose on dealers;
+(c)
+speciﬁcations in respect of the business premises of a dealer;
+(d)
+procedure for renewal of a dealer’s permit;
+(e)
+procedure for suspension and cancellation of dealer’s permit.
+34.
+Change of premises
+(1)
+A dealer shall carry on ﬁrearms or ammunition business on the premises speciﬁed in the dealer's
+permit.
+(2)
+Where a dealer wishes to change his place of business, he shall make an application to obtain a
+permit for that purpose.
+(3)
+The application for change of place of business shall be lodged with the Registrar in the manner to
+be prescribed by the regulations.
+(4)
+Where the Registrar is satisﬁed, with the application for change of place of business, he may
+endorse the existing licence or issue a new licence setting out the conditions for the change that he
+deems necessary to impose.
+35.
+Duties of a dealer
+(1)
+A dealer shall keep such registers at his business premises, as may be prescribed in the regulations,
+containing the information speciﬁed in the dealer's permit.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+(2)
+A dealer shall ensure that his dealer's permit is placed at a conspicuous place within his place of
+business at all times.
+(3)
+A dealer shall, upon the request of the Registrar, produce for inspection—
+(a)
+any ﬁrearms or ammunition that the dealer may have in stock;
+(b)
+his dealer's permit; and
+(c)
+any other records which the authorized ofﬁcer may require for the purposes of conducting
+the inspection under this Act.
+(4)
+An authorised dealer shall submit to the Registrar a return on the business transactions carried out
+within a prescribed period of time and in the prescribed form.
+36.
+Firearms disposal on ceasing to carry on business
+Where a person who holds a licence issued in terms of Part III, ceases to carry on business for any reason,
+he shall keep the ﬁrearms and ammunition in his possession in safe custody at a place to be designated by
+the Registrar.
+37.
+Application of other laws
+A permit issued under this Part shall not exempt the permit holder from complying with the provisions of
+any other written laws regulating business licensing.
+(b) – Manufacturers, Gunsmiths and Brokers
+38.
+Prohibition of manufacture of ﬁrearms or ammunition
+(1)
+A person shall not manufacture or assemble ﬁrearms or ammunition in the United Republic of
+Tanzania except in accordance with the terms of the permit issued by the Armament Control
+Advisory Board.
+(2)
+Notwithstanding the provision of subsection (1), the Board may issue manufacturing permit,
+provided that the applicant meet the required terms and conditions.
+39.
+Repair of ﬁrearms
+(1)
+A person shall not repair a ﬁrearm unless he is a holder of a gunsmith's permit issued under this
+Act.
+(2)
+Subject to subsection (1), a person shall not—
+(a)
+alter the mechanism of a ﬁrearm so as to enable the discharging of more than one shot with
+a single depression of the trigger;
+(b)
+alter the caliber or the barrel length of a ﬁrearm.
+(3)
+All ﬁrearms shall be repaired at Government arsenals or by a licenced gunsmith.
+40.
+Approval of the armament control advisory board
+Notwithstanding any provision of this Act, the Registrar shall not issue a gunsmith’s permit unless the
+applicant is approved by the Armament Control Advisory Board.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+41.
+Gunsmith's permit conditions
+The Minister may, in consultation with relevant authority in Tanzania Zanzibar, prescribe—
+(a)
+the manner in respect of the issuance, suspension, cancellation or renewal of a gunsmith's permit;
+(b)
+conditions which the Registrar may attach to the gunsmith’s permit; and
+(c)
+speciﬁcations in respect of the business premises of a gunsmith.
+42.
+Broker’s permit
+A person shall not act for others in negotiating or arranging contracts, purchases, sales or the transfer of
+ﬁrearms and ammunition in return for a fee, commission or other consideration unless that person is a
+holder of a broker's permit issued under this Act.
+43.
+Issuance of a brokers permit
+The Minister may, in consultation with the relevant authority in Tanzania Zanzibar prescribe—
+(a)
+procedure for issuance, suspension, cancellation or renewal of a broker's permit;
+(b)
+the conditions to which the Registrar may attach to the broker's permit; and
+(c)
+speciﬁcations in respect of the business premises of a broker.
+44.
+Approval of the Armament Control Advisory Board
+Notwithstanding any provision of this Act, a brokers’ permit shall not be issued to operate in the United
+Republic of Tanzania unless the broker is approved by the Armament Control Advisory Board.
+Part V – Import, export, transit, and transport of ﬁrearms and ammunition
+(a) – Import, Export, Transit and Transport of Firearms and Ammunition
+45.
+Import, export and on transit
+(1)
+A person shall not import into or export from or carry on transit any ﬁrearms or ammunition
+through the United Republic of Tanzania without a permit.
+(2)
+A person shall not import ﬁrearms or ammunition unless—
+(a)
+they are for personal use;
+(b)
+he has obtained an end-user certiﬁcate from the Registrar; and
+(c)
+he is a licenced dealer under this Act.
+(3)
+A person importing or exporting ﬁrearms or ammunition on transit, through the United Republic
+of Tanzania, whether for trade or personal use, shall obtain a separate permit for each consignment
+that is imported or exported.
+(4)
+The imported ﬁrearms or ammunition shall be landed at the designated points of entry as
+prescribed in the Customs (Management and Tariff) Act.
+[Cap 403]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+46.
+Transit licence for contiguous states
+Notwithstanding anything contained in this Act, a transit permit for the importation of arms
+or ammunition, whether in whole or in parts to contiguous states, may be granted, suspended,
+refused, renewed or cancelled by the Minister in accordance with the provisions of Article 10 of the
+Convention referred to in the Fourth Schedule.
+47.
+Permit conditions
+The Minister may, in consultation with the relevant authority of Tanzania Zanzibar, make
+regulations prescribing for—
+(a)
+procedure for issuance, suspension, cancellation or renewal of an import, export, or in-
+transit permits;
+(b)
+conditions which the Registrar shall impose on the holder of a permit;
+(c)
+qualiﬁcations to be possessed by a permit applicant; and
+(d)
+identiﬁcation marks.
+48.
+Inspection
+(1)
+The holder of a permit issued in terms of this Part, shall at the request of the Registrar,
+produce for inspection—
+(a)
+any ﬁrearms or ammunition in his possession or under his control;
+(b)
+his permit; and
+(c)
+any records that may be kept by him in terms of this Act.
+(2)
+A dealer shall keep and maintain records in relation to the importation or sale of ﬁrearms
+and ammunition in the manner to be prescribed by the Registrar.
+(b) – Transportation of ﬁrearms and ammunition
+49.
+Transporter’s permit
+(1)
+A person shall not transport any ﬁrearm or ammunition unless he obtains a transporter's permit.
+(2)
+An application for a transporter’s permit shall be made to the Registrar in the prescribed form, as
+set out in the regulations.
+50.
+Conditions for transporting ﬁrearms
+The Minister may, in consultation with the relevant authority in Tanzania Zanzibar, prescribe—
+(a)
+procedure for issuance, suspension, cancellation or renewal of a transporter’s permit;
+(b)
+the conditions in a permit; and
+(c)
+qualiﬁcations of a permit holder.
+51.
+Transporter’s duties
+(1)
+The holder of a transporter’s permit shall, at the request of any authorized ofﬁcer, produce for
+inspection—
+(a)
+any ﬁrearms or ammunition in his possession or under his control;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+(b)
+his permit; and
+(c)
+any register or records that may be kept by him; and
+(d)
+any other information which may be relevant to the inspection.
+(2)
+A transporter shall keep and maintain records of all ﬁrearms or ammunition transported in the
+manner to be prescribed by the Registrar and shall make available any required information to the
+authorized ofﬁcer.
+52.
+Application of other laws
+A permit issued under this Part shall not exempt the person to whom it is issued from complying with any
+of the provisions of any other written laws regulating business licensing.
+Part VI – Search and seizure
+53.
+Search and seizure
+(1)
+Notwithstanding the provision of any written law to the contrary, an authorized ofﬁcer who
+reasonably suspects any ﬁrearm or ammunition to be illegally held, may, at any time in the course
+of his ofﬁcial duty—
+(a)
+stop and search any person, motor vehicle, carriage, vessel or aircraft during taxing out; and
+(b)
+enter, search and seize any ﬁrearm or ammunition in any premises.
+(2)
+Where an authorised ofﬁcer executing a search warrant has reasonable grounds to believe that any
+ﬁrearms or ammunition found in any premises, ship or vehicle are being kept, conveyed, landed or
+sold in contravention of this Act, he may seize the ﬁrearms or ammunition until such a time when
+the court has determined whether or not the ﬁrearms or ammunition are liable to be forfeited or
+not.
+(3)
+The provisions of Part II of the Criminal Procedure Act relating to search and seizure, shall apply
+mutatis mutandis to this Act.
+[Cap. 20]
+54.
+Immunity
+No suit, prosecution or other legal proceedings shall lie against the Registrar or any other authorised
+ofﬁcer exercising any powers or discharging any functions or performing any duties under this Act, for
+anything done in good faith under this Act.
+Part VII – Disposal of ﬁrearms
+55.
+Firearms disposal in case of death
+Where a ﬁrearm licence holder dies or ceases to exist while still in possession of a ﬁrearm, the ﬁrearm in
+question shall be disposed by the registrar in the manner to be prescribed in the regulations.
+56.
+Forfeiture of ﬁrearms connected with offence
+Any ﬁrearm or ammunition which is connected with an offence shall, where the court thinks ﬁt, be
+forfeited to the Government.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+18
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+57.
+Forfeiture of ﬁrearms or ammunition without an apparent owner
+(1)
+Any ﬁrearm or ammunition found in any building, vessel, aircraft or place without any apparent
+owner may, be ordered by the court to be forfeited to the Government.
+(2)
+Where a ﬁrearm or ammunition has been forfeited by the Government, by a court order, it shall be
+disposed of in the manner and within the time speciﬁed in the destruction order of the court:
+(3)
+A disposal order shall not be executed by the Government where an appeal is pending against the
+order or until such time the statutory appeal period elapses without an appeal being instituted
+against the order.
+Part VIII – Miscellaneous provisions
+58.
+The Central Firearms Registry ofﬁces
+(1)
+The Central Firearms Registry shall be at Police Headquarters with its Sub-registry in Zanzibar at a
+place that is equivalent to the Police Head Quarters of Mainland Tanzania.
+(2)
+The Central Arms Registry shall be under the control of the Inspector-General of Police or such
+other ofﬁcers as the Minister may appoint, for recording all permits and licences issued.
+(3)
+The Registrar shall transmit to the Central Arms Registry, at the beginning of every month, a record
+of permits and licences issued by him during the preceding month.
+59.
+Safe custody of ﬁrearms and ammunition
+(1)
+A person having in his possession, control or custody of any ﬁrearms or ammunition shall—
+(a)
+take reasonable precaution to prevent the ﬁrearms or ammunition from falling into the
+possession, control or custody of unauthorized person; and
+(b)
+comply with such security measures, both with regard to the safe custody of the ﬁrearm or
+ammunition and the conditions in which the ﬁrearm or ammunition shall be kept, as the
+Registrar may prescribe.
+(2)
+In any proceedings under this section or any regulation concerning the duty to take security
+measures, the burden of proof shall lie on the person charged.
+(3)
+For the purposes of this section “unauthorized person” means any person who is not authorized to
+possess ﬁrearms or ammunition under this Act.
+60.
+“Offences and penalties”
+(1)
+A person who contravenes any provision o this Act, commits an offence and is liable, except where
+penalty is provided for a similar offence in any othe relevant law, to a ﬁne not exceeding ﬁfteen
+millio shillings or to imprisonment for a term not exceeding te years or to both.
+(2)
+Where a person who is convicted unde subsection (1) holds a permit for the possession of ﬁrearm
+or ammunition, such permit shall be cancelled o suspended and the ﬁrearms or ammunition be
+forfeited fo a period which the court deems ﬁt.
+61.
+Safe keeping of ﬁrearms or ammunition
+A person who fails to keep a ﬁrearm or ammunition that is in his lawful possession in safe custody
+commits an offence and is liable, upon conviction, to a ﬁne not exceeding two million shillings or to
+imprisonment for a term not exceeding one year or to both.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+19
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+62.
+Reporting of loss of ﬁrearms or ammunition
+(1)
+Whenever a ﬁrearm or ammunition which is in the lawful possession of any person is lost, stolen
+or destroyed, the person shall, immediately but not later than seven working days after becoming
+aware of the loss, theft or destruction of the ﬁrearm or ammunition, report such loss, theft
+or destruction in person or through a person authorized by him in writing, stating clearly the
+particulars of the ﬁrearm or ammunition, the time and place and circumstances under which it got
+lost, stolen or destroyed as the ofﬁcer may require.
+(2)
+A person who contravenes subsection (1) commits an offence and is liable on conviction to a ﬁne
+not less than ﬁve million shillings or to imprisonment for a term not exceeding twelve months or to
+both.
+63.
+Presumption
+Subject to section 62, where it is proven that the accused person was at any time lawfully in possession
+of or is the holder of a licence or is authorized to possess the ﬁrearm or ammunition alleged to have been
+lost, stolen or destroyed, it shall be sufﬁcient evidence that—
+(a)
+such ﬁrearm or ammunition has been lost, stolen or destroyed, if it is proven that he has failed to
+produce the ﬁrearm or ammunition upon the request to do so by any regulation and fails to show
+reasonable grounds for such failure;
+(b)
+he has has failed to report the loss, theft or destruction of the ﬁrearm as required.
+64.
+Amnesty for surrender of ﬁrearms
+(1)
+The Minister may, in consultation with the relevant authority in Tanzania Zanzibar, and by notice
+published in the Gazette—
+(a)
+for the purpose of surrendering illegally possessed ﬁrearms; and
+(b)
+to maintain law and order, declare an amnesty to any person found in unlawful possession of
+a ﬁrearm or ammunition.
+(2)
+The notice in subsection (1) shall specify the person to whom amnesty is granted, the period, area
+and conditions of amnesty.
+(3)
+A person who surrenders a ﬁrearm or ammunition under this section shall not be prosecuted.
+65.
+Firearm-free zones
+(1)
+The Minister may, in consultation with the relevant authority in Tanzania Zanzibar, declare any
+area, premises or categories of premises to be a ﬁrearm-free zone.
+(2)
+An authorized ofﬁcer may, where he has reason to believe that a ﬁre arm is kept in a ﬁrearm free
+zone—
+(a)
+search any building or premises;
+(b)
+search any person present in a ﬁrearm-free zone; and
+(c)
+seize any ﬁrearm or ammunition found in the ﬁrearm-free zone; or
+(d)
+arrest any person who contravenes the notice in subsection (1).
+66.
+Veriﬁcation of records of ﬁrearms or ammunition
+The Minister may in consultation with the relevant authority in Tanzania Zanzibar; and where it is in the
+public interest so to do, require any or all licence holders to verify their records of ﬁrearms or ammunition.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+20
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+67.
+Joint operations
+For the purposes of combating illicit proliferation of ﬁrearms and ammunition, the Inspector General of
+Police may, in consultation with the Minister authorize any person to participate in any regional joint
+operations.
+68.
+Information sharing and mutual assistance
+The Inspector General of Police may, for the purposes of combating illicit proliferation of ﬁrearms and
+ammunition—
+(a)
+upon request made by the appropriate authority of a foreign state, disclose to that authority any
+information in his possession; and
+(b)
+receive and act upon any information, obtained in the course of investigations, relating to a ﬁrearm
+or ammunition unlawfully possessed.
+69.
+Classiﬁcation of non-lethal weapons
+(1)
+The following weapons shall not be regarded as lethal weapons—
+(a)
+any captive bolt gun manufactured for use in an abattoir in the humane killing of animals;
+(b)
+a tranquilizer ﬁrearm;
+(c)
+a paintball gun;
+(d)
+a ﬂare gun;
+(e)
+ﬁreworks;
+(f)
+teaser gun;
+(g)
+a deactivated ﬁrearm; and
+(h)
+any other device which the Minister may, in consultation with the relevant authority in
+Tanzania Zanzibar and by notice in the Gazette, exempt.
+(2)
+Without prejudice to any other relevant law regulating importation of ﬁrearms and ammunition,
+the Minister may, make regulations for the importation of non-lethal ﬁrearm.
+70.
+Imitation ﬁrearms
+(1)
+An imitation ﬁrearm or toy gun shall, notwithstanding that it is not loaded or is otherwise
+incapable of discharging any shot, bullet or other missile, be deemed to be an offensive weapon or
+instrument for the purposes of section 286 of the Penal Code.
+[Cap. 16]
+(2)
+For the purposes of this section, the expression “imitation ﬁrearm” or “toy gun” means anything
+which has the appearance of a ﬁrearm of any description.
+(3)
+The Minister may, in consultation with the relevant authorities in Tanzania Zanzibar, make
+regulations prescribing procedures for importation of imitation ﬁrearms or toy gun.
+71.
+Fees
+The Registrar shall. in respect of services rendered under this Act, charge such amount of fees as may be
+prescribed in the regulations.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+21
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+72.
+Power to make regulations
+(1)
+The Minister may, in consultation with the relevant authority in Tanzania Zanzibar, make
+regulations—
+(i)
+prescribing—
+(i)
+the persons to whom any licence or permit shall be issued;
+(ii)
+the form in which a licence or permit shall be;
+(iii)
+terms and conditions under which any licence or permit shall be issued;
+(iv)
+fees to be paid in respect of the licence or permit; and
+(v)
+the revocation of any licence or permit;
+(ii)
+regulating the stamping, marking, numbering, and registering of ﬁrearms and ammunition;
+(iii)
+prescribing for the establishment and regulation of public and private warehouses for the
+purposes of this Act;
+(iv)
+regulating and monitoring private security companies;
+(v)
+prohibiting or regulating the possession, sale, purchase and transfer of gunpowder and caps
+by or from local authorities and persons acting on behalf of local authorities;
+(vi)
+prescribing the form and manner in which any register or records required by this Act should
+be or any regulations under it shall be kept and their inspection;
+(vii)
+restricting and regulating the transport of ﬁrearms and ammunition;
+(viii)
+prescribing fees, rent, and charges for the use of public warehouses and the manner in which
+they may be recovered;
+(ix)
+prescribing the security measures, both with regard to the safe custody of ﬁrearms and
+ammunition and the condition in which they shall be kept, be taken by any person having in
+his possession, control or custody of any ﬁrearms or ammunition;
+(x)
+the determination and payment of fees payable in respect of the issuance or renewal of any
+certiﬁcate of competency, licence or permit or in respect of anything else for which a fee may
+be charged in terms of this Act;
+(xi)
+prescribing for the safe custody of the ﬁrearms and ammunition possessed by security guard
+companies, institutions and other private companies;
+(xii)
+the security of any premises at which dealers, manufacturers, gunsmiths, importers and
+exporters of ﬁrearms and ammunition, persons who use ﬁrearms for business purposes,
+including precautions and procedures to be taken to prevent the theft or unlawful use of
+ﬁrearms and ammunition in the possession ofsuch persons;
+(xiii)
+precautions to be taken in respect of the carriage, use, safe custody or destruction of ﬁrearms
+and ammunition;
+(xiv)
+the surrender and disposal of certiﬁcate of competency, licences, permits or permits issued
+under this Act which have been suspended, revoked or cancelled or which have expired;
+(xv)
+the training, testing and such other measures as may be necessary to ensure the competency
+of persons who may possess and use ﬁrearms;
+(xvi)
+prescribing the procedures for disposal of ﬁrearms and ammunition under this Act; and
+(xvii)
+for any other matter which the Minister may deem necessary for better execution of this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+22
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+(2)
+The regulations made under this Act may provide for a penalty for contravention of any of the
+provisions made under it.
+(3)
+In exercising the powers under this section, the Minister may, in consultation with the relevant
+authority in Tanzania Zanzibar, make regulations speciﬁcally relating to Tanzania Zanzibar.
+73.
+Repeal
+The Arms and Ammunition Act is hereby repealed.
+[Cap. 223]
+74.
+Savings,and transitional provisions
+Notwithstanding the repeal of the Arms and Ammunition Act—
+(a)
+all subsidiary legislation made under the Act, which are in operation on the day of coming into
+force of this Act, shall be deemed to be subsidiary legislation made under this Act, and shall remain
+in force until revoked by regulations or rules made under this Act.
+(b)
+all ofﬁcers appointed under it to perform functions in relation to the control of the manufacture,
+importation, safe storage, carriage, export or other dealings in the arms and ammunition, shall
+continue to perform those functions in so far under this Act relates to them unless their tenure of
+ofﬁce expires or their appointment is sooner terminated, whichever takes place earlier, or they are
+reappointed and shall, for that purpose, be deemed to have been appointed under this Act.
+Part IX – Consequential amendments to
+the Local Government (inance) Act, Cap 290
+75.
+Construction
+This Part shall be read as one with the Local Government (Finance) Act, hereafter referred to as the
+“principal Act”.
+76.
+Amendment of section 7
+The principal Act is amended in section 7 by—
+(a)
+deleting subsection (1)(1); and
+(b)
+renumbering paragraphs (m) to (z) as (l) to (y) respectively.
+First Schedule (Made under section 7(2))
+Proceedings and matters relating to the Committee
+1.
+Tenure of ofﬁce
+(1)
+Every member of the Committee shall hold ofﬁce for a Period of four years and shall be eligible for
+re-appointment for another one term.
+(2)
+The Minister may amend or vary the list of members of the Committee.
+(3)
+In appointing members of the Committee, the Minister shall take into consideration, gender
+balance and the balance in composition of the members from Mainland Tanzania and Tanzania
+Zanzibar.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+23
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+2.
+Appointment of a temporary member
+(1)
+Where a member is by reason of illness, inﬁrmity or absence from the United Republic of Tanzania,
+unable to attend any meeting of the Committee without reasonable, the appointing authority may
+appoint a person in his place and such person shall cease to hold ofﬁce on the assumption of ofﬁce
+of the substantive member.
+(2)
+Where the member fails to resume ofﬁce within six months, the Minister shall conﬁrm the member
+appointed in sub paragraph (1) into ofﬁce.
+3.
+Vice-chairman
+The Committee shall elect from amongst its members a Vice-Chairman and to hold ofﬁce for a term of one
+year, from the date of his election, and he shall be eligible for re-election for another one term.
+4.
+Power of Chairman and Vice-Chairman
+(1)
+The Chairman shall preside at all meetings of the Committee.
+(2)
+Where at any meeting of the Committee the Chairman is absent, the Vice-Chairman shall preside.
+(3)
+In the absence of both the Chairman and the ViceChairman at any meeting of the Committee, the
+members present may appoint, from amongst themselves a temporary Chairman who shall preside
+at that meeting.
+5.
+Meetings and procedure of Committee
+(1)
+The Committee shall meet not less than four times in every year and at any additional times which
+may be ﬁxed by the Chairman or, in his absence from the United Republic of Tanzania or unable for
+any reason to act, the Vice-Chairman.
+(2)
+The Chairman and, in his absence, the Vice-Chairman, may, and upon application in writing by
+at least ﬁve members, convene a special meeting of the Committee at any time.(3) The Executive
+Secretary of the Committee shall give to ach member an adequate notice of the time and place of
+each meeting.
+6.
+Quorum
+At any meeting of the Committee not less than one half of the members in ofﬁce for the time being shall
+constitute a quorum.
+7.
+Decisions of committee
+All questions at a meeting of the Committee shall be determined by a consensus.
+8.
+Record of Proceedings of Committee
+(1)
+The Committee shall cause minutes of all proceedings of
+meetings of the Committee to be entered into a book kept for that purpose.
+(2)
+Any minutes purporting to be approved and signed by the hairman of, the next succeeding meeting
+of the Committee shall be evidence that the meeting was duly convened.
+9.
+Absence from three consecutive meetings
+Where any member absents himself from three consecutive meetings of the Committee without
+reasonable cause, the Committee shall notify the appointing authority of the fact and the appointing
+authority may terminate the appointment of the member and appoint another member in his place where
+it deems ﬁt to do so.
+10.
+Proceedings of the committee
+The Committee may regulate its own proceedings.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+24
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+Second Schedule (Made under sections 11(1)(f)and 26(1))
+Crimes and offences giving rise to unﬁtness to possess ﬁrearms
+(1)
+Offences under the Prevention of Terrorism Act.
+(2)
+Offences under the Drug and Preventions of Illicit Trafﬁc in Drugs Act.
+(3)
+Offences under the Penal Code.
+(4)
+Offences under the Anti-Money Laundering Act.
+(5)
+Offences under the Wildlife Conservation Act.
+(6)
+Any conspiracy, incitement or attempt to commit any of offences referred to in this Schedule.
+Third Schedule (Made under section 13(2))
+Countries with reciprocal recognition
+(a)
+Kenya;
+(b)
+Uganda;
+(c)
+Rwanda;
+(d)
+Burundi;
+(e)
+Democratic Republic of Congo;
+(f)
+Republic of Congo;
+(g)
+Zambia;
+(h)
+Malawi;
+(i)
+Zimbabwe; or
+(j)
+Mozambique.
+Fourth Schedule (Made under section 46)
+Convention article 10 of the protocol on illicit trafﬁcking ﬁrearm
+Protocol against the Illicit Manufacturing of and Trafﬁcking in Firearms, Their Parts and Components and
+Ammunition, supplementing the United Nations Convention against Transnational Organized Crime, G.A. res.
+255, Nov. 15, 2000, U.N. Doc. A/RES/55/255 (2001), not yet entered into force.
+Article 10
+General requirements for export, import and transit licensing or authorization systems
+(1)
+Each State Party shall establish or maintain an effective system of export and import licensing or
+authorization, as well as of measures on international transit, for the transfer of ﬁrearms, their parts and
+components and ammunition.
+(2)
+Before issuing export licences or authorizations for shipments of ﬁrearms, their parts and components and
+ammunition, each State Party shall verify:
+(a)
+That the importing States have issued import licences or authorizations; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+25
+Firearms and Ammunition Control Act, 2015 (Chapter 223) 
+ Tanzania
+(b)
+That, without prejudice to bilateral or multilateral agreements or arrangements favouring
+landlocked States, the transit States have, at a minimum, given notice in writing, prior to shipment,
+that they have no objection to the transit.
+(3)
+The export and import licence or authorization and accompanying documentation together shall contain
+information that, at a minimum, shall include the place and the date of issuance, the date of expiration,
+the country of export, the country of import, the ﬁnal recipient, a description and the quantity of the
+ﬁrearms, their parts and components and ammunition and, whenever there is transit, the countries of
+transit. The information contained in the import licence must be provided in advance to the transit States.
+(4)
+The importing State Party shall, upon request, inform the exporting State Party of the receipt of the
+dispatched shipment of ﬁrearms, their parts and components or ammunition.
+(5)
+Each State Party shall, within available means, take such measures as may be necessary to ensure that
+licensing or authorization procedures are secure and that the authenticity of licensing or authorization
+documents can be veriﬁed or validated.
+(6)
+States Parties may adopt simpliﬁed procedures for the temporary import and export and the transit of
+ﬁrearms, their parts and components and ammunition for veriﬁable lawful purposes such as hunting, sport
+shooting, evaluation, exhibitions or repairs.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+26

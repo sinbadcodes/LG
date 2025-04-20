@@ -1,0 +1,1543 @@
+Tanzania
+Pharmacy Act, 2011
+Chapter 311
+Legislation as at 10 June 2011
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 15:10.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2011/1/eng@2011-06-10
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Pharmacy Act, 2011 (Chapter 311)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short tittle .................................................................................................................................................................................................. 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – Establishment of the Pharmacy Council ................................................................................................................................... 3
+3. Establishment of the Pharmacy Council .........................................................................................................................................  3
+4. Functions of the Council ....................................................................................................................................................................... 4
+5. Powers of the Council ............................................................................................................................................................................ 5
+6. Pharmacy Committee and its composition ..................................................................................................................................... 5
+7. Disciplinary Committee and its composition .................................................................................................................................  5
+8. Establishment of other committees .................................................................................................................................................. 6
+9. Meetings of committees ........................................................................................................................................................................ 6
+10. Funds and resources of the Council ............................................................................................................................................... 6
+11. Remuneration of the members of the Council ........................................................................................................................... 7
+12. Registrar and his responsibilities ....................................................................................................................................................  7
+13. Secretariat ................................................................................................................................................................................................  7
+Part III – Registration, enrolment and enlisting of pharmaceutical personnel ............................................................................  8
+14. Examination and qualiﬁcations ........................................................................................................................................................ 8
+15. Registers of Pharmacists ..................................................................................................................................................................... 8
+16. Qualiﬁcation for registration as Pharmacist ................................................................................................................................ 8
+17. Internship training ................................................................................................................................................................................. 8
+18. Provisional registration .......................................................................................................................................................................  9
+19. Temporary registration ......................................................................................................................................................................... 9
+20. Certiﬁcate of registration .................................................................................................................................................................... 9
+21. Restriction on use of title .................................................................................................................................................................. 9
+22. Application for retention in the Register ................................................................................................................................... 10
+23. Roll of Pharmaceutic Technicians ................................................................................................................................................. 10
+24. Enrolment of Pharmaceutical Technicians ................................................................................................................................. 10
+25. Certiﬁcate of enrolment ...................................................................................................................................................................  10
+26. Application for retention in the Roll ........................................................................................................................................... 11
+27. List of Pharmaceutical Assistants .................................................................................................................................................. 11
+28. Enlisting of Pharmaceutical Assistants ....................................................................................................................................... 11
+29. Certiﬁcate of enlisting ....................................................................................................................................................................... 11
+30. Application for retention in the List ............................................................................................................................................ 11
+31. Publication of registered, enrolled and enlisted persons ....................................................................................................  12
+ii
+32. Registrar may call for information ...............................................................................................................................................  12
+33. Publication as sufﬁcient evidence of registration, enrolment or listing ......................................................................... 12
+Part IV – Registration of premises and issuance of permit for business in medicines ............................................................ 12
+34. Registration of premises ..................................................................................................................................................................  12
+35. Changes of business ownership or any other change ..........................................................................................................  13
+36. Application for permits ..................................................................................................................................................................... 13
+37. Types of permits and revocation, suspension and cancellation of permits .................................................................... 13
+38. Pharmacy practice ............................................................................................................................................................................... 14
+39. Rational use of medicines ............................................................................................................................................................... 14
+40. Minister may allow a permit to be issued ................................................................................................................................  15
+41. Exception when supplying and dispensing medicines .......................................................................................................... 15
+42. Council to issue dispensing certiﬁcates .....................................................................................................................................  15
+43. Restriction on pharmacy business and use of title ................................................................................................................ 16
+44. Conditions for body corporate to become authorized seller of medicine and pharmaceutical products ............. 16
+Part V – General provisions .......................................................................................................................................................................... 17
+45. Penalties for professional misconduct ........................................................................................................................................ 17
+46. Restriction on promotion and advertisement of medicines, medical devices or herbal medicines ....................... 18
+47. Appointment of supervisory ofﬁcers ............................................................................................................................................  18
+48. Cancellation or suspension of certiﬁcates ................................................................................................................................. 19
+49. Procedure for cancellation or suspension .................................................................................................................................. 19
+50. Reinstatement to the Register etc ................................................................................................................................................ 19
+51. Appeals .................................................................................................................................................................................................... 19
+52. Inspection ............................................................................................................................................................................................... 19
+53. Offences and penalties ..................................................................................................................................................................... 20
+54. Idemnity of liability ............................................................................................................................................................................ 20
+55. Regulations ............................................................................................................................................................................................ 20
+56. Rules ........................................................................................................................................................................................................  21
+57. Repeal and savings ............................................................................................................................................................................. 21
+Part VI – Consequential amendments ....................................................................................................................................................... 22
+58. Construction ..........................................................................................................................................................................................  22
+59. Amendment of section 21 ............................................................................................................................................................... 22
+60. Repeals .................................................................................................................................................................................................... 22
+Schedule (Made under section 3(3)) ........................................................................................................................................................... 22
+iii
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+Tanzania
+Pharmacy Act, 2011
+Chapter 311
+Published in Tanzania Government Gazette 4 on 10 June 2011
+Assented to on 3 June 2011
+Commenced on 1 November 2011 by  Pharmacy (Commencement Date) Notice, 2011
+[This is the version of this document from 10 June 2011.]
+An Act to establish the Pharmacy Council and to provide for the functions, management of the Council;
+to provide for regulation and control of the pharmacy profession and practice and to provide for other
+related matters.
+ENACTED by Parliament of the United Republic of Tanzania.
+Part I – Preliminary provisions
+1.
+Short tittle
+This Act may be cited as the Pharmacy Act, 2011 and shall come into operation on such date as the
+Minister may, by notice in the Gazette, appoint.
+2.
+Interpretation
+In this Act, unless the context otherwise requires—
+“advertisement” means communication, whether in a publication or by the display of any notice or
+by means of any catalogue, price list, letter, as a circular or addressed to a particular person, or by the
+exhibition of a photograph or a cinematograph ﬁlm, or by way of sound recording, sound broadcasting, or
+television or any other means or communication;
+“authorized seller of medicines” means a person, other than a person lawfully authorized to conduct a
+retail pharmacy business who may sell pharmaceutical products pursuant to section 44;
+“business of a pharmacy” includes professional pharmacy practice and any activity carried on by a
+person in relation to medicines, medical device or herbal medicines;
+“certiﬁcate” means a certiﬁcate issued by the Council under this act;
+“certiﬁcate of enrolment” means the certiﬁcate issued to a Pharmaceutical Technician under section 25;
+“certiﬁcate of enlisting” means the certiﬁcate issued to Pharmaceutical Assistant under section 29;
+“certiﬁcate of registration” means the certiﬁcate issued to a Pharmacist under section 16;
+“committee” means any committee established under section 8;
+“Council” means the Council established under section 3;
+“dispense” means the supply of medicines or medicine products in accordance with the prescription
+lawfully given by a medical practitioner;
+“distribution” means a business of dealing in human medicines or medical devices in bulk or wholesale
+but does not include importers of human medicines, medical devices, food, cosmetics and veterinary
+medicines;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+“distributor” means a person who buys medicines or medical devices from importers or local
+manufacturers and who sells in bulk or wholesale to retailers, and includes importers;
+“herbal medicine” means any labelled preparation in a pharmaceutical dosage that contain an active
+ingredient and one or more substances of natural origin that are derived from plants;
+“inspector” means an inspector appointed, authorized or recognized as such under this Act;
+“Intern Pharmacist” means any person registered as such under section 17;
+“label” means any tag, brand, mark, pictorial or other descriptive matter, written, printed, stencilled,
+marked, embossed or impressed on or attached to a container of medicines, medical devices or herbal
+medicines;
+“List” means a List of Pharmaceutical Assistants maintained under section 27;
+“medicine or pharmaceutical products” means any substance or mixture of substances manufactured
+for treatment of diseases or for use in the diagnosis or prevention of diseases, disorders or abnormal
+physical or mental state or the symptoms thereof, in man or animal;
+“medical device” means an instrument, apparatus, implement, medical equipment, machine,
+contrivance, implant, in-vitro reagent or other similar or related articles, including any component, part
+or accessory which is—
+(a)
+recognized in the Ofﬁcial National Form;
+(b)
+ular Pharmacopoeia or any of their supplement;
+(c)
+intended for use in diagnosis of diseases or other conditions, or in cure, mitigation, treatment or
+prevention of disease in man or animal; or
+(d)
+intended to affect the structure, any function of the body of man or animal and which docs not
+achieve any of its principal intended purposes through chemical action within such body of man or
+animal and which is not dependent upon being metabolized for achievement of any of its principals
+intended purposes;
+“medical practitioner” means a person who is registered as practitioner under the Medical Practitioners
+and Dentists Act; Cap 152
+“member” means a person appointed to be a member of the Pharmacy Council and includes the Chairman
+and Vice-Chairman;
+“Minister” means the Minister for the time being responsible for matters relating to health services;
+“pharmacy” means any approved premises wherein or from which any service pertaining to practice of
+a pharmacist is provided, and shall include a community pharmacy, consultant pharmacy, institutional
+pharmacy, or wholesale pharmacy;
+“pharmacy practice” means any acts pertaining to the scope of practice of a pharmacist, pharmaceutical
+technician or pharmaceutical assistant as approved by the Council;
+“pharmacist” means a person registered under section 16;
+“Pharmaceutical Technician” means a person enrolled under section 24;
+“Pharmaceutical Assistant” means a persons enlisted under section 28;
+“premises” includes a land, building, structure, basements and a vessel and in relation to any building
+includes a part of a building any cartilage, forecourt or yard, and in relation to a vessel includes a ship,
+boat, air craft, and a carriage or receptacle of any kind, whether open or closed or place of storage used in
+connection with any service pertaining to practice of a pharmacist;
+“prescription” means a lawfully written direction by a medical practitioner or veterinary doctor for the
+preparation and dispensation of a medicine by a Pharmacist;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+“prescription medicine” means any medicine product required to be dispensed only upon a prescription
+given by medical practitioner, veterinary surgeon or any other person approved by the Minister;
+“professional misconduct” means any conduct which is in breach of the Code of Conduct prescribed
+under this Act done, by a person who is registered, enrolled or enlisted under this Act;
+“provisional certiﬁcate” means a certiﬁcate issued under section 18;
+“Register” means a Register maintained under this Act;
+“Registrar” means the Registrar of the Council appointed under section 12;
+“retail pharmacy business” includes the retail sale of medicines products but does not include a
+professional practice carried by a medical practitioner or veterinarian;
+“Roll” means a Roll maintained under section 23 of this Act;
+“superintendent” means a Pharmacist In-Charge who supervises a pharmacy and is registered as such by
+the Council under this Act;
+“supervisory ofﬁcer” means a person appointed under section 47 to be a supervisory ofﬁcer over
+pharmacy practice;
+“unﬁt to practice” means incapability, incompetency or unsuitability to—
+(a)
+continue to be registered, enrolled or enlisted in terms of the Act; or
+(b)
+perform acts forming part of the scope of practice of his category of registration, enrollment or
+enlistment as a result of a physical or mental condition;
+“veterinarian” means a person registered under the Veterinary Act;
+[Cap.319]
+“wholesale pharmacy” means a pharmacy that buys medicines, medical devices or cosmetics from
+importers and sell in bulk to retail pharmacy;
+“wholesaler” means a person who buys medicine, medical devices or cosmetics from importers or local
+manufacturers and sells in bulk to the retailer.
+Part II – Establishment of the Pharmacy Council
+3.
+Establishment of the Pharmacy Council
+(1)
+There is hereby established a council to be known as the Pharmacy Council
+(2)
+The Council shall be a body corporate and shall—
+(a)
+have perpetual succession and an ofﬁcial seal;
+(b)
+in its corporate name be capable of holding, purchasing or otherwise acquiring in any other
+way any movable or immovable property and disposing of any of its property;
+(c)
+subject to the provisions of the Government Loans, Guarantees and Grants Act, have power
+to borrow such sums as it may require for its purpose; and
+[Cap 134]
+(d)
+in its corporate name, be capable of suing or being sued.
+(3)
+The Schedule to this Act shall govern the appointment of members to the Council, constitution,
+procedures and other matters relating to the Council.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+(4)
+The Minister may, upon advice of the Council and by order published in the Gazelle, amend, vary or
+replace all or any of the provisions of the Schedule to this Act.
+4.
+Functions of the Council
+The Council shall be the sole authority for registering, enrolling and listing of Pharmacists,
+Pharmaceutical Technicians and Pharmaceutical Assistants respectively, and shall, in addition, perform
+the following functions—
+(a)
+advise the Minister on matters relating to pharmacy practice;
+(b)
+safeguard and promote the provision of pharmaceutical services in compliance with norms and
+values, in both public and private sectors, with goals of achieving deﬁnite therapeutic outcomes for
+the health and quality of life of a client;
+(c)
+uphold and safeguard the acceptable standards of pharmacy practice in both public and private
+sectors;
+(d)
+establish, develop, maintain and control acceptable standards—
+(i)
+in pharmaceutical education, training and continuing professional development;
+(ii)
+for the registration of a person who provides one or more or all of the services which form
+part of the scope of practice of the category in which such a person is registered;
+(iii)
+in the practice of the various categories of persons required to be registered under this Act;
+and
+(iv)
+of professional conduct required for persons to be registered under this Act;
+(e)
+enquire into any query relating to a pharmacy practice raised by the public;
+(f)
+maintain and enhance the dignity of the pharmacy profession and the integrity of a person
+practicing the profession;
+(g)
+regulate standards and practices of the pharmacy profession;
+(h)
+promote interest in, and advancement of the pharmacy profession;
+(i)
+in collaboration with the Tanzania Commission for Universities and the National Accreditation
+Council for Technical Education, evaluate academic and practical qualiﬁcations for Pharmacists,
+Pharmaceutical Technicians and Pharmaceutical Assistants for the purpose of registration,
+enrolment or enlisting under this Act;
+(j)
+foster cooperation between the Council and other institutions or organizations, dealing with the
+pharmacy profession;
+(k)
+(k)
+ensure proper collection of fees payable under this Act;
+(l)
+keep and maintain registers, Rolls and Lists for the registration, enrollment and enlisting of
+Pharmacists, Pharmaceutical Technicians, Pharmaceutical Assistants and Intern Pharmacists;
+(m)
+administer the accounts and assets of the Council or any assets to be held in trust for the beneﬁt of
+the Council;
+(n)
+prescribe the scope of practice of the persons registered, enrolled and enlisted under this Act;
+(o)
+regulate activities of Pharmacists, Pharmaceutical Technicians and Pharmaceutical Assistants;
+(p)
+ensure that training in pharmacy at any institution in Tanzania guarantees the necessary
+knowledge and skills needed for the efﬁcient pharmacy practice;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+(q)
+pay any member of the Council, committee, staff or any person entrusted with any task under this
+Act, such allowance as it may determine;
+(r)
+determine the fees payable to the Council for services performed by the Council under this Act;
+(s)
+promote rational use of medicines; and
+(t)
+carry out such other functions as may be conferred upon the Council by any other written law.
+5.
+Powers of the Council
+The Council shall have powers to—
+(a)
+appoint any ofﬁcer or inspector to perform any duty or act on behalf of the Council;
+(b)
+prescribe and determine powers and duties of ofﬁcers and inspectors appointed pursuant to
+paragraph (a);
+(c)
+remove any name from the Register, Roll or List subject to such conditions as the Council may
+impose;
+(d)
+consider any matter affecting the pharmacy profession, and take such action in connection
+therewith as the Council may consider necessary;
+(e)
+delegate any of its powers to any ofﬁcer, inspector or organization;
+(f)
+require any person registered, enrolled or enlisted under this Act or involved in pharmacy practice
+or offering pharmaceutical education or training to furnish the Council with the information it
+requires;
+(g)
+inquire into any matter, complaint, charge or allegation of improper or disgraceful conduct against
+any person registered, enrolled, enlisted or any other person or premises registered under this Act
+which is brought to the attention of Council; and
+(h)
+approval of Institution and curriculum for the training of pharmacy education.
+6.
+Pharmacy Committee and its composition
+(1)
+There shall be established a committee to be known as the Pharmacy Committee whose functions
+shall be to prescribe and evaluate qualiﬁcations for registration, enrolment and enlisting and
+evaluate application for premises registration under this Act and making recommendations to the
+Council.
+(2)
+The Pharmacy Committee shall consist of a Chairman to be appointed from amongst members of
+the Council and four other members to be appointed by the Council.
+7.
+Disciplinary Committee and its composition
+(1)
+There shall be a committee to be known as the Disciplinary Committee whose function shall be
+to conduct preliminary investigation into any case where it is alleged that a registered, enrolled
+or enlisted person has misbehaved in his capacity as a Pharmacist, Pharmaceutical Technician, or
+Pharmaceutical Assistant, or should for any reason be the subject of proceeding before the Council.
+(2)
+The Disciplinary Committee shall consist of a Chairman to be appointed from amongst members of
+the Council and four other members to be appointed by the Council.
+(3)
+The procedure for conducting an inquiry under this Act shall be prescribed in the regulations.
+(4)
+The Council may, in connection with the complaint, charge or allegation, seek information from
+any person, including the person against whom the complaint, charge or allegation has been
+lodged.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+(5)
+In the case of a complaint, charge or allegation which forms or is likely to form a criminal case, the
+Council shall adjourn the holding of the inquiry until such case has been concluded by the court of
+competent jurisdiction.
+8.
+Establishment of other committees
+(1)
+The Council may establish a number of other committees to carry out any special or general
+functions determined by the Council and may delegate to any such committee such functions as the
+Council may consider necessary.
+(2)
+Each committee may co-opt as a member of such committee any person who is not, a member
+of the Council and any of such members so co-opted may or may not be an ofﬁcer in the public
+service.
+9.
+Meetings of committees
+(1)
+A Chairman of a committee shall convene a meeting of the committee of which he is the Chairman.
+(2)
+The Council may, at any time, direct a Chairman of any committee to convene a meeting of his
+committee and such Chairman shall, as soon as practicable, comply with such directions.
+(3)
+Each committee shall keep minutes of its meetings, inform the Council of its activities and conduct
+its proceedings in such manner as the Council may direct.
+10.
+Funds and resources of the Council
+(1)
+The funds and resources of the Council shall consist of—
+(a)
+such sums as may be appropriated by Parliament for the purpose of the Council;
+(b)
+all fees payable under this Act;
+(c)
+such donations, grants, bequeaths, and loans as the Council may, from time to time, receive
+from any person or organization;
+(d)
+proceeds derived from sale of Council’s properties; and
+(d)
+any other source of income identiﬁed by the Council and legally obtained.
+(2)
+The funds and resources of the Council shall be applied for the purposes for which the Council is
+established and in accordance with the directions of the Council.
+(3)
+The Council shall keep proper accounts and other records relating to the funds and resources.
+(4)
+The Council shall—
+(a)
+establish one or more separate accounts in a credible commercial bank into which all monies
+received by the Council shall be paid in and out;
+(b)
+prepare annual estimates of income and expenditure and adhere to any such estimates;
+(c)
+ensure that the operations of the Council are exercised in an economical and efﬁcient
+manner;
+(d)
+manage the resources of the Council in a prudent manner;
+(e)
+prepare and publish an annual report which shall include—
+(i)
+an account of the operations of the Council during the year covered by the report;
+(ii)
+a set of audited accounts;
+(iii)
+such other matters as may be prescribed;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+(f)
+appoint such full-time and part-time staff as seems to the Council to be appropriate and
+necessary to ensure that the matters referred to it in this section are implemented;
+(g)
+take all such other action which shall advance the objects and purposes of the Council.
+(5)
+Where the Minister is of the opinion that the Council is not carrying out its functions in a proper
+and reputable manner, he shall give it such directives in writing to ensure that it is carrying out its
+functions as speciﬁed.
+(6)
+The accounts of the Council shall be audited on an annual basis by the Controller and Auditor-
+General or by a ﬁrm of auditors certiﬁed by the Controller and Auditor-General.
+(7)
+The Council shall, not later than six months after the end of the ﬁnancial year, submit to the
+Minister a copy of audited accounts and annual report and activities of the Council in respect of
+that year.
+(8)
+The Minister shall, within the period of six months after the accounts have been audited, lay the
+audited accounts and aqdit report before the National Assembly.
+11.
+Remuneration of the members of the Council
+(1)
+Members of the Council and the Secretariat shall be paid from the funds of the Council such
+allowances as the Council may determine with the approval of the Minister.
+(2)
+In determining the allowances, the Council shall make provision for reimbursement of any expenses
+incurred in connection with the business of the Council.
+12.
+Registrar and his responsibilities
+(1)
+The Minister shall appoint a registered Senior Pharmacist in the public service to be the Registrar of
+the Council.
+(2)
+The Registrar shall be the Secretary to the Council.
+(3)
+Subject to provisions of this Act, the Registrar shall be responsible to the Council for the
+administration and management of its affairs.
+(4)
+There shall be a Deputy Registrar appointed by the Minister, who shall assist the Registrar in his
+day to day activities and, on such other functions as may be prescribed by the Council.
+(5)
+Subject to subsection (3), in the absence of the Deputy Registrar, any other ofﬁcer of the Council
+shall carry out the functions of the Registrar in his behalf as the Chairman of the Council may, in
+writing, designate.
+13.
+Secretariat
+(1)
+There shall be a Secretariat of the Council which shall consist of the Registrar, Deputy Registrar and
+such number of ofﬁcers or staff as the Council may determine.
+(2)
+The ofﬁcers and staff of the Council shall be the Government employees for the performance of the
+functions of the Council.
+(3)
+The ofﬁcer and staff of the Council shall be paid remuneration or allowances on such terms as the
+Council may determine, subject to approval of the Minister.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+Part III – Registration, enrolment and enlisting of pharmaceutical personnel
+14.
+Examination and qualiﬁcations
+(1)
+The Council shall conduct professional examination for registration, enrolment or enlistment of
+candidates as Pharmacists, Pharmaceutical Technicians or Pharmaceutical Assistant.
+(2)
+If an applicant is registered, enrolled or enlisted under this Act he shall, upon payment of
+the prescribed fees, be entitled to practice as a Pharmacist, Pharmaceutical Technician or
+Pharmaceutical Assistant.
+15.
+Registers of Pharmacists
+(1)
+The Registrar shall keep registers of Pharmacists in the prescribed forms.
+(2)
+The Registrar shall, as soon as practicable and after the Council has accepted any person for
+registration, enter in the respective register in respect of the person, the following particulars—
+(a)
+his name and address;
+(b)
+the date of registration;
+(c)
+his qualiﬁcations and status of his registration; and
+(d)
+such other particulars as the Council may direct.
+(3)
+All changes in the particulars registered under subsection (2) shall be entered in the register by the
+Registrar.
+(4)
+The Registrar may rectify, save for any substantive error, any clerical or typographical error in the
+registers or other document containing extract from the registers.
+16.
+Qualiﬁcation for registration as Pharmacist
+(1)
+A person shall not be entitled to provide services as a Pharmacist, unless he is duly registered under
+this Act.
+(2)
+A person shall be entitled, upon making an application to the Council in the prescribed manner, to
+be registered as a Pharmacist under this section and offer his services if he satisﬁes the Council that
+—
+(a)
+he holds a pharmacy degree or any other qualiﬁcation recognised by the Council as being
+equivalent to a pharmacy degree;
+(b)
+he has complied with such additional requirements relating to the acquisition of practical
+experience as a pharmacist; and
+(c)
+his professional and general conduct render him ﬁt and proper person to be registered as
+Pharmacist.
+17.
+Internship training
+(1)
+A Pharmacist shall not be registered unless the Council is satisﬁed that he has undergone
+internship training for a period of one year.
+(2)
+The Council may extend the period for internship for a further period of up to two years.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+18.
+Provisional registration
+(1)
+A person who is not entitled to be registered by reason only of the fact that he has not complied
+with the additional requirements referred to in section 16 (2) (b) shall, if, upon application in
+the prescribed manner, he satisﬁes the Council that he has secured an offer for employment or
+training in an institution or facility approved by the Council for the purposes of complying with the
+additional requirements, be entitled to be provisionally registered for a duration provided under the
+regulation made under this Act.
+(2)
+A person who is provisionally registered shall be deemed to be registered as far as is necessary
+to enable him to be employed for the purpose stated in subsection (1) of this section in such
+institution or facility approved by the Council as shall be speciﬁed in the certiﬁcate of provisional
+registration.
+(3)
+The Registrar shall maintain a separate register in which he shall enter the particulars of those
+persons provisionally registered.
+19.
+Temporary registration
+(1)
+Where a person satisﬁes the Council that—
+(a)
+he is not ordinarily resident in Tanzania;
+(b)
+he is or intends to be employed in Tanzania for the express purpose of carrying out a speciﬁc
+assignment in research or teaching ;
+(c)
+he is or immediately before entering Tanzania was practicing as a Pharmacist and that he is
+eligible for registration under section 16 of this Act; and
+(d)
+his professional and general conduct renders him ﬁt and proper to be registered,
+the Council may direct that he be registered under this section for the duration of the speciﬁc
+assignment or for the period which the Council may specify, in either case the period shall not
+exceed twelve months.
+(2)
+The Council shall require any person applying for registration under this section to appear before
+the Pharmacy Committee and to produce documents relating to his assignment or employment.
+(3)
+Registration of a person under this section shall continue only while he is engaged on the speciﬁc
+assignment or for the period speciﬁed by the Council and on his ceasing to be so engaged or on
+expiration of the period, his registration shall cease to have effect.
+(4)
+In case of doubt as to the cessation of engagement of a person mentioned under subsection (3) on
+the speciﬁc assignment or as to the expiry of the period speciﬁed by the Council.
+(5)
+Notwithstanding sub-section (4) a person aggrieved by the decision of the Council may appeal to
+the Minister.
+20.
+Certiﬁcate of registration
+The Registrar shall, upon the registration of a Pharmacist and on payment of the prescribed fee, issue a
+certiﬁcate of registration in the prescribed form.
+21.
+Restriction on use of title
+(1)
+A person other than a Pharmacist shall not, on or after the commencement of this Act, assume,
+take, exhibit or in any way make use of any title, emblem or description which suggest that he is a
+Pharmacist.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+(2)
+A person who contravenes the provisions of this section shall be guilty of an offence and upon
+conviction shall be liable to a ﬁne of not less than one million shillings or to imprisonment for a
+term not exceeding two years or to both.
+(3)
+For the purpose of subsection (1), the use of any of the titles “pharmacist”, “druggist”,
+“pharmaceutics”, “apothecary”, “apothek”, or “pharmaceutical chemist” or any similar word or
+combination of words in any language, shall bedeemed to suggest that the person is or persons are
+pharmacists.
+22.
+Application for retention in the Register
+(1)
+Every registered person shall, before the 31st December of each year, ﬁle information to the Council
+in the prescribed manner for the retention of his name in the register.
+(2)
+An application under subsection (1) shall be accompanied by a prescribed fee.
+(3)
+The Council may remove from the relevant register any registered person who does not comply with
+the provisions of subsections (1) and (2).
+23.
+Roll of Pharmaceutic Technicians
+(1)
+The Registrar shall keep a Roll of Pharmaceutical Technicians in the prescribed forms.
+(2)
+As soon as practicable and after the Council has accepted any person for enrolment, the Registrar
+shall enter in the Roll in respect of that person the following particulars—
+(a)
+his name and address;
+(b)
+the date of enrolment;
+(c)
+his qualiﬁcations; and
+(d)
+such other particulars as the Council may, from time to time direct.
+(3)
+All changes of the particulars of person enrolled under subsection (2) shall be entered in the Roll by
+the Registrar.
+(4)
+The Registrar may rectify, save for any substantive error, any clerical or typographical error in the
+Roll or other documents containing extract from the Roll.
+24.
+Enrolment of Pharmaceutical Technicians
+(1)
+A person shall be entitled, upon making an application to the Council in the prescribed manner, to
+be enrolled under this section and to offer his services if he satisﬁes the Council that—
+(a)
+he is a Pharmaceutical Technician who is a holder of a diploma in pharmaceutical sciences
+or any other qualiﬁcation recognized by the Council as being equivalent to a diploma in
+Pharmaceutical sciences offered in Tanzania;
+(b)
+he has complied with such additional requirements relating to the acquisition of practical
+experience as a Pharmaceutical Technician, as the Minister may, after consultation with the
+Council, prescribe by regulations made under this Act; and
+(c)
+his professional and general conduct render him a ﬁt and proper person to be enrolled.
+(2)
+An applicant aggrieved by the decision of the Council under this section may appeal to the Minister
+within thirty days after receipt of the decision.
+25.
+Certiﬁcate of enrolment
+Upon enrolment of a Pharmaceutical Technician and on payment of the prescribed fee, the Registrar shall
+issue a certiﬁcate of enrolment in the prescribed form.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+26.
+Application for retention in the Roll
+(1)
+Every enrolled person shall, before the 31st December of each year, ﬁle information to the Council in
+the prescribed manner for the retention of his name in the Roll.
+(2)
+An application under subsection (1) shall be accompanied by a prescribed fee.
+(3)
+The Council may remove from the Roll any enrolled person who does not comply with the
+provisions of subsections (1) and (2) of this section.
+27.
+List of Pharmaceutical Assistants
+(1)
+The Registrar shall keep a List of Pharmaceutical Assistants in the prescribed form.
+(2)
+As soon as practicable after the Council has accepted any person for enlisting, the Registrar shall
+enter in the List in respect of that person the following particulars—
+(a)
+his name and address;
+(b)
+the date of enlisting;
+(c)
+his qualiﬁcations; and
+(d)
+such other particulars as the Council may direct.
+(3)
+All changes in the particulars enlisted under subsection shall be entered in the List by the Registrar.
+(4)
+The Registrar may rectify, save for any substantive error, any clerical or typographical error in the
+List or other documents containing extract from the List.
+28.
+Enlisting of Pharmaceutical Assistants
+(1)
+A person shall not be entitled to provide service as a Pharmaceutical Assistant unless he is duly
+enlisted under this Act.
+(2)
+A person shall be entitled, upon making an application to the Council in the prescribed manner, to
+be enlisted under this section and to offer his services if he satisﬁes the Council that—
+(a)
+he holds a certiﬁcate in pharmaceutical sciences or any other qualiﬁcation recognized by the
+Council as being equivalent to a certiﬁcate in pharmaceutical sciences;
+(b)
+he has complied with such additional requirements relating to the acquisition of practical
+experience as a Pharmaceutical Assistant, as the Minister may, after consultation with the
+Council, prescribe by regulations made under this Act;
+(c)
+his professional and general conduct render him ﬁt and proper to be enlisted.
+29.
+Certiﬁcate of enlisting
+Upon the enlisting of a Pharmaceutical Assistant and on payment of the prescribed fee, the Registrar shall
+issue a certiﬁcate of enlisting in the prescribed form.
+30.
+Application for retention in the List
+(1)
+Every enlisted person shall, before the 31st December of each year, ﬁle information to the Council in
+the prescribed manner for the retention of his name in the List.
+(2)
+An application under subsection (1) shall be accompanied by the prescribed fee.
+(3)
+The Council may remove from the List any enlisted person who does not comply with the provisions
+of subsections (1) and (2).
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+31.
+Publication of registered, enrolled and enlisted persons
+(1)
+The Registrar shall, by notice, cause to be published in the Gazette, as soon as may be practicable
+after registering, enrolling or enlisting the particulars entered in the Register, Roll or List in respect
+of each person and subject to the direction of the Council, any amendment or deletion of the
+particulars in the Register, Roll or List.
+(2)
+The Registrar shall, by notice, cause to be published in the Register, Roll or Gazette, at least once
+each year, the particulars entered in the List in respect of all persons remaining on the Register,
+Roll or List at close of the previous year.
+32.
+Registrar may call for information
+The Registrar shall, on his own motion or if requested by the Council, and if he considers it necessary
+for the furtherance of the objectives and purposes of this Act, require any person registered, enrolled or
+enlisted under this Act, by a registered letter submitted to the last known address of the person, to furnish
+any information relating to his practice as a Pharmacist, Pharmaceutical Technician or Pharmaceutical
+Assistant or any other matter which may be speciﬁed in the letter.
+33.
+Publication as sufﬁcient evidence of registration, enrolment or listing
+(1)
+A publication under section 31 shall be sufﬁcient evidence that the person mentioned in it is
+registered, enrolled or enlisted under this Act, and the deletion from the Register, Roll or List of the
+name of any person notiﬁed by the publication, or the absence of the name of any person from that
+publication, shall be sufﬁcient evidence that, that person is not registered, enrolled or enlisted or
+that the validity of his registration, enrolment or enlisting has ceased to have effect.
+(2)
+The Registers, Rolls and Lists and their copies or extracts from them which purport to have
+been certiﬁed under the hand of the Registrar shall be received in a court, tribunal or any body
+authorized to receive as sufﬁcient evidence of the facts stated therein.
+Part IV – Registration of premises and issuance of permit for business in medicines
+34.
+Registration of premises
+(1)
+A person shall not sell, dispense or supply medicinal products except in premises registered under
+this Act.
+(2)
+An application for registration or renewal of registration of premises shall be made to the Council
+in the prescribed form, and shall be accompanied by such fee as the Council may prescribe.
+(3)
+The Registrar or any person in his behalf shall—
+(a)
+keep a register of all premises registered under this section;
+(b)
+register premises if he is satisﬁed that the requirements to be complied with by the applicant
+as prescribed by the Council from time to time have been complied with; or
+(c)
+have powers to approve the location and name of the proposed premises.
+(4)
+The Council may, for good cause, refuse to register or cause to be removed from the register, any
+premises which is or has become unsuitable for purposes for which they were registered.
+(5)
+A person who contravenes the provisions of subsection (1) commits an offence and upon conviction
+shall be liable to a ﬁne not exceeding ten million shillings or imprisonment for a term not exceeding
+two years or to both.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+35.
+Changes of business ownership or any other change
+(1)
+Every business owner shall, in writing notify the Council in the case of any change of ownership of
+the business or the change of registered premises.
+(2)
+Subject to subsection (1), the registration of premises under this Act shall cease to have effect upon
+expiration of thirty days from the date of changing the ownership of the business of medicines and
+related medical supplies.
+36.
+Application for permits
+(1)
+A person shall not sell, dispense or supply medicinal products unless he has obtained a permit
+issued under this Act.
+(2)
+An application for a permit shall be made to the Council in the prescribed form, and shall be
+accompanied by such fee as the Minister may prescribe.
+(3)
+The Council shall not issue a permit to sell medicines and related medical supplies under this
+section unless the Council is satisﬁed—
+(a)
+that the premises in respect of which the application relates shall be stored, meets the
+prescribed standards;
+(b)
+that the equipment are available for storing the medicines and related medical supplies;
+(c)
+with the suitability of the equipment and facilities which are used for distributing the
+medicines and related medical supplies; and
+(d)
+with the arrangements made or to be made for securing the safe keeping, and the
+maintenance of adequate records in respect of medicines and related medical supplies stored
+in or distributed from those premises.
+(4)
+A separate permit under this section shall be required in respect of each set of premises in which
+the business is carried on.
+37.
+Types of permits and revocation, suspension and cancellation of permits
+(1)
+The Registrar shall, subject to sub section (2) and upon an application made to, and on approval by
+the Council, issue the following pharmacy permits for—
+(a)
+retail;
+(b)
+distribution;
+(c)
+institutional; or
+(d)
+any other business as the Council may deem ﬁt for the purpose of this Act.
+(2)
+Where the Council is satisﬁed that the applicant is a ﬁt and proper person to carry on type of
+business set out in subsection (1) and the premises in which the business is to be conducted meets
+the prescribed standards, it shall, issue a permit appropriate to such business subject to such
+general or special conditions as the Council may consider to be appropriate to impose.
+(3)
+A permit issued under subsection (1) shall be in the form and manner as set out in the regulations
+made under this Act.
+(4)
+Where the Council considers that the applicant is not ﬁt and proper person to be issued with a
+permit to carry on any business speciﬁed under this section it shall refuse to issue the permit, as
+the case may be.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+(5)
+The Council may, subject to the provisions of this Act and upon satisfaction that the terms and
+conditions of issuance of permit have been violated—
+(a)
+revoke, suspend or cancel the permit, as the case may be; and
+(b)
+direct the Registrar—
+(i)
+to notify the person whose permit has been revoked, suspended or cancelled; and
+(ii)
+to delete the name of the person whose permit has been revoked, suspended or
+cancelled, as the case may be.
+38.
+Pharmacy practice
+The Council shall, for the purposes of pharmacy practice, prescribe—
+(a)
+the scope of practice of persons registered, enrolled or enlisted under this Act or the services or acts
+which shall, for purposes of this Act, be deemed to be services or acts pertaining to the pharmacy
+profession and the conditions under which the services may be provided;
+(b)
+the services to be provided in the various categories of pharmacies, and the conditions under which
+the services shall be provided;
+(c)
+rules relating to—
+(i)
+Code of Conduct for Pharmacists, Pharmaceutical Technicians and Pharmaceutical Assistants
+registered, enrolled or enlisted under this Act;
+(ii)
+Good Pharmacy Practice;
+(iii)
+the services for which a Pharmacist may levy fees and guidelines for levying such fees;
+(d)
+the titles or trading names under which a pharmacy may be conducted; and
+(e)
+matters relating to the investigation and inspection of the pharmacy practice and the conduct of
+the business of a pharmacist.
+39.
+Rational use of medicines
+(1)
+The Council shall, for purposes of rational use of medicines, prescribe roles of pharmaceutical
+personnel relating to—
+(a)
+pharmaceutical care;
+(b)
+accessibility, sustainability, affordability, efﬁcacy, safety and quality of medicines;
+(c)
+self medications;
+(d)
+policy perspective changes;
+(e)
+pharmaceutical public health;
+(f)
+research and communication; and
+(g)
+any other act relating to appropriate use of medicines.
+(2)
+For the purposes of ensuring the rational use of medicines, no person shall sell by retail or supply in
+circumstances corresponding to retail sale or administer other than to himself, a medicine product
+of a description or a class speciﬁed by order made by the Minister and published in the Gazette,
+except in accordance with a prescription made by an appropriate practitioner.
+(3)
+In this section “appropriate practitioner” means a medical practitioner, dentist, veterinarian, or any
+other person as the Minister, may by Order published in the Gazette, specify.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+(4)
+A person who contravenes the provisions of subsection (2) commits an offence and on conviction
+shall be liable to a ﬁne not exceeding ﬁve million or to imprisonment for term not exceeding twelve
+months or to both.
+40.
+Minister may allow a permit to be issued
+(1)
+Where public interest require and upon advice by the Council, the Minister may, notwithstanding
+any of the provisions of this Act relating to dispensing of medicines by order published in the
+Gazette, allow any persons or group of person to be permitted by the Council to dispense such
+medicines as may be speciﬁed.
+(2)
+The Minister may, in addition to any other conditions, require an applicant for a permit to possess
+speciﬁed qualiﬁcations or training, as the case may be.
+41.
+Exception when supplying and dispensing medicines
+(1)
+A medical practitioner, dentist or veterinary surgeon or a member of the staff of a hospital, health
+centre, dispensary or similar institution who has been authorized to do so by the general or special
+order of the Minister, on the advise of the Council, may supply or dispense a prescription medicine
+for the purpose of medical, dental or veterinary treatment as the case may be, subject to the
+following conditions:
+(a)
+the medicine shall be distinctly labeled with the name and address of the person by whom it
+is supplied or dispensed;
+(b)
+the following particulars shall, within twenty four hours after the medicine has been
+supplied or dispensed, be entered in a book used regularly for the purpose, and which shall
+be called the Prescription Book—
+(i)
+the date on which the medicine was supplied or dispensed;
+(ii)
+the name, strength and the quantity supplied;
+(iii)
+the name and address of the person to whom the medicine was supplied;
+(iv)
+the name and address of the person by whom the prescription was made; and
+(v)
+name and address of a prescriber or prescribing health facility.
+(2)
+Where an authorized seller of medicines supplies a prescription medicines shall enter its particulars
+in a Prescription Book kept in accordance with the provisions of this section.
+(3)
+Any person to whom subsection (1) applies and who supplies or dispenses any prescription
+medicine in a manner contrary to this section, commits an offence and upon conviction is liable to
+a ﬁne of not more than one million shillings or to imprisonment, for term not exceeding six months
+or to both.
+42.
+Council to issue dispensing certiﬁcates
+(1)
+The Council may, if it is in the public interest and upon an application and subject to such
+conditions as may be prescribed, issue a dispensing certiﬁcate to a practicing medical practitioner
+or dentist or veterinary surgeon to dispense medicines.
+(2)
+Upon application to the Council pursuant to subsection (1), the Council may issue a dispensing
+certiﬁcate subject to such conditions as it may deem necessary.
+(3)
+The Council may, if it is satisﬁed that the applicant did not or is not fulﬁlling any condition given,
+may suspend, revoke or withdraw the dispensing certiﬁcate issued under subsection (1).
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+43.
+Restriction on pharmacy business and use of title
+(1)
+A person shall not carry the business of pharmacist unless that person is a pharmacist or is in
+association with a pharmacist.
+(2)
+No person other than a Pharmacist shall manufacture for sell, supply or dispense any medicine
+except under the immediate supervision of a Pharmacist.
+(3)
+A permit to practice and a certiﬁcate of registration of a Pharmacist having control of the business
+shall be conspicuously exhibited in the premises.
+(4)
+Where the body is an association—
+(a)
+a copy of the certiﬁcate of its registration under the Business Name (Registration) Act or the
+Companies Act or any other charter or instrument establishing such association, shall be
+lodged with the Council;
+[Cap 208 and 222]
+(b)
+the business shall be under the management of the Pharmacist in charge who shall be a
+Pharmacist;
+(c)
+in each set of premises for the retail sale of medicines, the business shall be headed by the
+Pharmacist in-charge.
+(5)
+For the purpose of subsection (3), the use of any of the titles “pharmacist”, “druggist”, “dispensing
+chemist”, “pharmaceutist” or “drug chemist” or a similar word or combination of words in any
+language, shall be deemed to suggest the owner of the business or the person having control of the
+business on such a premises is a Pharmacist.
+(6)
+Nothing in this section shall apply to emergency supply of medicine for use within twenty four
+hours to a particular person for a treatment by a qualiﬁed medical practitioner, a dentist for the
+purpose of medical, veterinary surgeons for veterinary treatment.
+(7)
+Any person who contravenes the provisions of this section, commits an offence and shall be liable
+upon conviction—
+(a)
+in case such person is an individual, to a ﬁne of not less than one million shillings or to
+imprisonment for a term not less than six months or to both;
+(b)
+in case such a person is an association, ﬁrm or body corporate, to a ﬁne of not less than ﬁve
+million shillings.
+44.
+Conditions for body corporate to become authorized seller of medicine and
+pharmaceutical products
+(1)
+Any body corporate carrying on business involving sale of drugs shall be an authorized seller of
+medicines within the meaning of this Act, if—
+(a)
+with regard to the keeping, selling, dispensing and compounding of medicines the business
+is under the management of a superintendent who—
+(i)
+is a Pharmacist;
+(ii)
+has signed and submitted to the Registrar a statement in writing on behalf of the body
+corporate stating his name and specifying whether or not he is a member of that body;
+and
+(iii)
+is not at that time acting in similar capacity for any other body;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+(b)
+in each set of premises for the sell of medicines, the business is carried on either under the
+personal supervision of the superintendent or subject to his directions under the personal
+control of another Pharmacist;
+(c)
+the name and certiﬁcate of registration of the superintendent or of some other Pharmacist
+having control of the business is conspicuously exhibited in the premises.
+(2)
+Where—
+(a)
+body corporate which is an authorized seller of drugs has been convicted of an offence under
+this Act; or
+(b )
+any member of the body corporate or any of its ofﬁcer or any ofﬁcer employed by it in
+carrying on the business, has been convicted of any criminal offence, or has been guilty
+of misconduct which, in the opinion of the Council, renders him or would, if he were a
+Pharmacist, render him unﬁt to be on the register, the Council may inquire into the matter
+and may, subject to this Act, direct that—
+(i)
+the body corporate cease to be an authorized seller of medicines, and be disqualiﬁed
+for a period to be speciﬁed in the directions from being an authorized seller of
+medicines; or
+(ii)
+any or all of the premises of medicines and the body corporate be removed from the
+register of premises and be disqualiﬁed for such period as the Council may direct.
+(3)
+The Council may, either on its own motion or on application by the body corporate concerned,
+direct the cessation of any disqualiﬁcation imposed under this Act.
+Part V – General provisions
+45.
+Penalties for professional misconduct
+(1)
+Where—
+(a)
+a registered, enrolled or enlisted person is found by the Council to be guilty of professional
+misconduct;
+(b)
+a registered, enrolled or enlisted person is convicted by any court in Tanzania or elsewhere
+for an offence which, in the opinion of the Council is incompatible with the status of a
+Pharmacist, Pharmaceutical Technician or Pharmaceutical Assistant; or
+(c)
+the name of any such person has been fraudulently registered, enrolled or listed,
+the Council shall direct the Registrar to—
+(i)
+cancel, suspend or remove his name from the Register, Roll or List;
+(ii)
+impose any other penalty depending on the nature and the gravity of the professional
+misconduct committed by such person.
+(2)
+The Council may, defer further its decision as to the giving of a direction under the provisions of
+subsection (l)(c) until subsequent meeting of the Council, but—
+(a)
+no decision shall be deferred under this subsection for a period exceeding one year in the
+aggregate; and
+(b)
+no person shall be a member of the Council for the purposes of reaching a decision which has
+been deferred or further deferred unless he was present; as a member of the Council when
+the decision was deferred.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+(3)
+For the purposes of subsection (1), a person shall not be treated as guilty as mentioned under
+paragraph (b) of subsection (1) unless the conviction stands at a time when no appeal or further
+appeal is pending or may be brought in connection with that conviction.
+(4)
+Where the Council gives a direction under subsection (1), the Council shall cause a notice of the
+direction to be served on the person to whom it relates.
+(5)
+A direction of the Council under subsection (1) shall take effect—
+(a)
+where no appeal under this section is brought against the direction; or
+(b)
+where an appeal is brought and is subsequently withdrawn or struck out for want of
+prosecution.
+(6)
+A person whose name is removed from a Register, Roll or List pursuant to a direction of the Council
+under this section shall not be entitled to be registered in that register, Roll or List again except in
+pursuance of a direction in that behalf given by the Council on the application of that person.
+46.
+Restriction on promotion and advertisement of medicines, medical devices or herbal
+medicines
+(1)
+A person shall not promote and advertise medicines, medical devices or herbal medicines in
+a manner that is false, misleading, deceptive or that is likely to create erroneous impression
+regarding its character, value, quantity, composition, merit, safety or efﬁcacy, as the case may be.
+(2)
+A person shall not carry out any promotional activities on medicines, medical devices or herbal
+medicines in relation to pharmacy practice without a written approval of the Council.
+(3)
+A person shall not advertise or sell by retail any medicines, medical devices or herbal medicines in
+connection with any bonus, offer or discount.
+(4)
+Notwithstanding the provisions of subsections (1), (2) and (3), an advertisement shall not include
+the following:
+(a)
+words forming part of a sound recording or embodied in a sound-track associated with a
+cinematograph ﬁlm;
+(b)
+words broadcast by way of sound broadcasting or television or transmitted to subscribers to a
+diffusion service; and
+(c)
+anything spoken in public.
+(5)
+Any person who contravenes the provisions of this section commits an offence and shall, upon
+conviction be liable, where such person is—
+(a)
+an individual, to a ﬁne of not less than two million shillings and not more than ten million
+shillings or to imprisonment for a term of not less than six months but not more than three
+years or to both; or
+(b)
+a body corporate or an association, to a ﬁne of not less than ﬁve million shillings but not
+more than ﬁfteen million shillings.
+47.
+Appointment of supervisory ofﬁcers
+(1)
+The Minister may, after consultation with the Council and by notice published in the Gazette,
+appoint such registered, enrolled or enlisted persons to be supervisory ofﬁcers at the district and
+regional levels.
+(2)
+A person appointed in accordance with subsection (1) shall perform supervisory functions of
+pharmacy practice and any other functions as the Council may direct.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+18
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+48.
+Cancellation or suspension of certiﬁcates
+(1)
+The Council may, subject to section 50 and if it is satisﬁed that the terms and conditions of
+registration, enrolment or enlisting have been violated—
+(a)
+cancel or suspend the certiﬁcate; and
+(b)
+direct the Registrar—
+(i)
+to notify the person whose certiﬁcate has been cancelled or suspended; and
+(ii)
+to remove the name of the person whose certiﬁcate has been cancelled from the
+Register, the Roll or the List.
+(2)
+A person aggrieved by decision of the Council under subsection (1) may appeal to the Minister
+within a period of seven days.
+49.
+Procedure for cancellation or suspension
+(1)
+Where a registered, enrolled or enlisted person is in violation of the terms and conditions of his
+registration, enrolment or enlisting, the Registrar shall, on the direction of the Council, serve to
+that person a notice in writing specifying the nature of default.
+(2)
+Upon receipt of the notice under subsection (1), the person to whom the notice is served shall make
+representation in writing to the Registrar on the rectiﬁcation of the default.
+(3)
+Where the person under subsection (2) fails to rectify the default within the time speciﬁed in the
+notice or fails to make representation satisfactory to the Registrar, the Registrar shall recommend
+to the Council for cancellation or suspension of the certiﬁcate issued to that person.
+(4)
+The Council shall, if it is satisﬁed with the recommendations made under subsection (3), direct the
+Registrar to cancel or suspend the Certiﬁcate of Registration, Certiﬁcate of Enrolment or Certiﬁcate
+of Enlisting for a period as the Council may consider appropriate.
+(5)
+A cancellation or suspension of a certiﬁcate made under subsection (4) shall not exceed a oeriod of
+twelve months.
+50.
+Reinstatement to the Register etc
+(1)
+A person whose certiﬁcate has been cancelled or suspended shall be required to apply for
+reinstatement of his registration, enrolment or enlisting.
+(2)
+An applicant for reinstatement may make an application within two years of cancellation or
+suspension otherwise such applicant shall be required to apply afresh as if he had never been
+registered.
+(3)
+The Council may appoint a senior pharmaceutical personnel to monitor a person who has been
+suspended, cancelled or removed from the Register, Roll or List and such senior pharmaceutical
+personnel may be required by the Council to make a report or any recommendation to the Council.
+51.
+Appeals
+(1)
+A person who is aggrieved by any decision of the Council under this Act, may, at any time within
+thirty days after receiving the notice of decision of the Council appeal to the Minister.
+(2)
+Any appeal against the decision of the Minister shall lay to the High Court.
+52.
+Inspection
+(1)
+The Council may, for the purpose of ensuring compliance with the provisions of this Act, conduct or
+cause to be conducted inspection in any premises or pharmacy.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+19
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+(2)
+The Minister shall, upon advice of the Council, make regulations prescribing for—
+(a)
+appointment or designation, powers and qualiﬁcations of inspectors; and
+(b)
+conducting of inspections for the purpose of this Act.
+53.
+Offences and penalties
+(1)
+Unless otherwise exempted under this Act, a Pharmacist who uses a licence in respect of which fees
+are in arreas for more than one year—
+(a)
+a for or in expectation of reward practices or holds himself out as a Pharmacist; or
+(b)
+without reasonable excuse takes or uses any name, title, addition or description implying
+that he is authorised by law to practice as a pharmacist;
+(c)
+for the purpose of procuring the registration of any name, qualiﬁcation or other matter;
+(i)
+makes a statement which he believes to be false in a material particular; or
+(ii)
+recklessly makes a statement which is false in a material particular, commits an
+offence.
+54.
+Idemnity of liability
+Nothing done by any member of the Council, the Registrar or any other person empowered to perform any
+function under this Act shall, if done in good faith in execution or purported execution of his functions
+under this Act, render the member, the Registrar or that other person authorised to perforin functions
+under this Act personally liable for the matter or things done.
+55.
+Regulations
+The Minister may, upon advice of the Council, make regulations with respect of any of the following
+matters or for any of the following purposes—
+(a)
+the manner in which additional requirements relating to practical experience referred to in section
+16, 24 or 28 may be conducted;
+(b)
+the conduct of inquiry by the Council, and the attendance of witnesses and production of evidence
+at the inquiry under this Act, including the power to take evidence on oath;
+(c)
+grounds for suspension or cancellation of registration, enrolment or enlisting granted under this
+Act;
+(d)
+disciplinary procedures for Pharmacists, Pharmaceutical Technicians and Pharmaceutical
+Assistants;
+(e)
+the pharmacy practice;
+(f)
+the conduct of business of a pharmacy, including the premises, medicines and related medical
+supplies;
+(g)
+any fees payable under this Act;
+(h)
+the conditions of services of staff appointed by the Council;
+(i)
+the information to be furnished to the Registrar by Pharmacists, Pharmaceutical Technicians and
+Pharmaceutical Assistants who are owners or managers of pharmacies carrying on business as
+Pharmacists;
+(j)
+the minimum requirements of the curricula and the duration of the course of study for a basic
+degree, diploma, certiﬁcate in Pharmacy or any other certiﬁcate to be issued under this Act;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+20
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+(k)
+the registration of Pharmacists, enrolment of Pharmaceutical Technicians and enlisting of
+Pharmaceutical Assistants by the Council;
+(l)
+the training, education or other qualiﬁcations required for registration, enrolment or enlistment of
+Pharmacist, Pharmaceutical Technician or Pharmaceutical Assistant;
+(m)
+the persons required to be enrolled as Pharmaceutical Technicians or enlisted as Pharmaceutical
+Assistants and conditions under which such persons shall be required to be so enrolled or enlisted;
+(n)
+supplementary training or refresher courses to be undertaken by any person registered, enrolled or
+enlisted under this Act, and control thereof;
+(o)
+prescribing functions, conduct and powers of supervisory ofﬁcers;
+(p)
+promotion and advertisement of medicines, medical devices and herbal medicines;
+(q)
+specialties in respect of which registered persons may apply for registration; and
+(r)
+anything which is required or permitted to be prescribed under this Act.
+56.
+Rules
+(1)
+The Council may, with approval of the Minister, make rules for the better carrying out of its
+functions under this Act and, without prejudice to the generality of the power conferred by this
+section, the Council may by such rules—
+(a)
+prescribe qualiﬁcations which shall be recognized as entitling the holder to registration,
+enrolment or enlisting under this Act;
+(b)
+prescribe ethics for the practice of the profession of pharmacy;
+(c)
+prescribe standards of professional conduct of pharmacists;
+(d)
+provide for and regulate the manner of giving assistance to members of the public on matters
+touching upon, ancillary or incidental to the practice of the profession of pharmacy; and
+(e)
+prescribe anything which, in the opinion of the Council is incidental or ancillary to the
+performance of its functions or the exercise of its powers under this Act.
+(2)
+Rules made by the Council under this section shall be published in the Gazette.
+57.
+Repeal and savings
+(1)
+The Pharmacy Act is hereby repealed.
+(2)
+Notwithstanding the repeal under subsection (1)—
+(a)
+every person who, immediately before the commencement of this Act, was registered in the
+Register of Pharmacists under the repealed Act, and is resident in Tanzania, shall be deemed
+to have been registered under this Act; and
+(b)
+any premises registered or business of pharmacist permitted under the repealed provisions
+of the Tanzania Food, Drugs and Cosmetics Act, shall be deemed to have been done under
+the provisions of this Act;
+[Cap. 219]
+(c)
+any subsidiary legislation made or directives issued under the repealed Act, shall be deemed
+to have been doneunder the provisions of this Act.
+(3)
+Every person deemed by subsection (1) to be registered under this Act shall within twelve months
+after the date of coming into operation of this Act, be required to submit to the Council particulars
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+21
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+of his registration in such form as shall be prescribed and be issued with a certiﬁcate of registration
+prepared in accordance with the provisions of this Act.
+[Cap. 311]
+Part VI – Consequential amendments
+58.
+Construction
+This Part shall be read as one with the Tanzania Food, Drugs and Cosmetics Act hereinafter referred to as
+the principal Act.
+[Cap. 219}]
+59.
+Amendment of section 21
+The principal Act is amended in section 21 by
+(a)
+deleting subsection (1) and substituting for it the following:
+"(1)
+The Authority shall, subject to subsection (2) and upon application, issue the
+following licences or permits:
+(a)
+manufacturing licence;
+(b)
+wholesale licence;
+(c)
+retail licence in food, cosmetics and veterinary medicines and
+veterinary devices;
+(d)
+any other licence and permit as the Authority may deem ﬁt for the
+purposes of this Act.
+(2)
+The word “wholesale licence” as used in subsection (1) (b) means a licence for
+dealing in wholesale in the business relating to food, cosmetics or veterinary
+medicines, and includes importation of human medicines and medical devices."
+(b)
+renumbering subsection (2) to (4) as subsection (3) to (5)
+60.
+Repeals
+The principal Act is amended by repealing section 24, 26, 27, 47, 48 and 74.
+Schedule (Made under section 3(3))
+1.
+Composition of the Council
+(1)
+The Council shall consist of the following members appointed by the Minister:
+(a)
+a Chairman appointed from amongst persons registered as pharmacists from private sector,
+have contributed towards the promotion and development of the pharmacy practice;
+(b)
+the Chief Pharmacist from the Ministry of Health and Social Welfare;
+(c)
+representative from the Pharmaceutical Society of Tanzania;
+(d)
+a Principal from a public higher learning institution that offers training in pharmacy;
+(e)
+a representative of the Attorney General;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+22
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+(f)
+one enrolled or enlisted Pharmaceutical Technicians recommended from the Tanzania
+Pharmaceutical Technicians Association; and
+(g)
+one person from the public whose qualiﬁcations and experience can assist the Council and
+the development of the pharmacy profession.
+(2)
+The Council may co-opt any person to attend its meetings but the person shall not have a right to
+vote
+2.
+Vice Chairman
+The members shall elect one of their numbers to be the Vice-Chairman of the Council and any member
+elected as Vice-Chairman shall, subject to his continuing to be a member, hold ofﬁce for a term of one year
+from the date of his election, but shall be eligible for re­-election.
+3.
+Tenure of ofﬁce
+(1)
+A member shall, unless his appointment is terminated by the Minister, or he ceases in any other
+way to be a member, hold ofﬁce for a period of three years and shall be eligible for reappointment.
+(2)
+Members appointed by virtue of their ofﬁce shall cease to be members upon ceasing to hold the
+ofﬁce entitling appointment to the Council.
+(3)
+A member of the Council shall cease to be a member if—
+(a)
+the Minister, in the public interest, terminates his membership after giving written notice to
+the member to show cause why his membership should not be terminated;
+(b)
+ceases to hold the position entitled his appointment;
+(c)
+he fails without good cause to attend three consecutive meetings of the Council;
+(d)
+he is convicted of a criminal offence for a term of or beyond six months;
+(e)
+he becomes mentally ill; or
+(f)
+he is disqualiﬁed to practice under this Act.
+4.
+Meetings of the Council
+(1)
+The Council shall ordinarily meet at such times and places as it deems necessary for transaction of
+its business, but shall meet at least once in every three months.
+(2)
+The Chairman or in his absence, the Vice-Chairman, may at any time call a special meeting upon a
+written request by a majority of the members.
+(3)
+The Chairman, or in his absence the Vice Chairman, shall preside at every meeting of the Council
+and in the absence of both, the Chairman and Vice Chairman, the members present shall appoint a
+member from amongst themselves to preside over the meeting.
+5.
+Absent members to be represented
+If a member of the Council who is a member by virtue of his ofﬁce is unable for any reason to attend any
+meeting of the Council he may nominate another person from his organization to represent him in the
+meeting.
+6.
+Quorum
+The quorum at any meeting of the Council shall be half of the members.
+7.
+Votes
+(1)
+Subject to sub-paragraph (2), matters proposed at a meeting of the Council shall be decided by a
+majority of the votes of the members present and voting and in the event of an equality of votes, the
+person presiding shall have a casting vote in addition to his deliberative vote.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+23
+Pharmacy Act, 2011 (Chapter 311) 
+ Tanzania
+2.
+Decision of the Council
+A decision may be made by the Council without a meeting by circulation of the relevant papers
+among the members and the expression of the views of the members in writing but any member
+may require that the decision be deferred and the subject matter be considered at a meeting of the
+council.
+8.
+Minutes of meeting
+(1)
+The Council shall cause to be recorded and kept minutes of all business conducted or transacted
+at the meeting and the minutes of each meeting of the Council shall be read and conﬁrmed or
+amended and conﬁrmed at the next meeting of the Council and signed by the person presiding and
+the Secretary to the meeting.
+(2)
+Any minutes purporting to be signed by the person presiding and the Secretary at a meeting of the
+Council shall in the absence of proof of error be deemed to be a correct record of the meeting whose
+minutes they purport to be.
+9.
+Vacancies etc, not to invalidate proceedings
+The Validity of any Act or proceeding of the Council shall not be affected by any vacancy among its
+members or by any defect in the appointed of any of them.
+10.
+Council may regulate it own proceedings
+Subject to the provisions of this Schedule, the Council may regulate its own proceedings.
+11.
+Proof of documents
+Any document purporting to be under the hand of the Registrar as to any resolution of the Council or as
+having been issued on behalf of the Council, shall be receivable in all courts or tribunals or other bodies
+authorised to receive evidence and shall unless the contrary is shown, be deemed, without further proof, to
+be sufﬁcient evidence of what is contained in the document.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+24

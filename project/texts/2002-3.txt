@@ -1,0 +1,751 @@
+Tanzania
+Records and Archives Management Act, 2002
+Chapter 309
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 13 of 2015.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:53.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2002/3/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Records and Archives Management Act, 2002 (Chapter 309)
+Contents
+Part I – Preliminary provisions (ss. 1-4) .....................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+3. Application .................................................................................................................................................................................................. 2
+4. Reckoning of time .................................................................................................................................................................................... 2
+Part II – Records and Archives Management Department (ss. 5-8) .................................................................................................. 3
+5. Establishment of Department .............................................................................................................................................................  3
+6. Functions of the Department .............................................................................................................................................................. 3
+7. The Records and Archives Management Advisory Board ........................................................................................................... 3
+8. The Director ...............................................................................................................................................................................................  4
+Part III – Responsibilities for public records and archives (ss. 9-15) ............................................................................................... 5
+9. Responsibility of heads of public and parastatal ofﬁces for records ....................................................................................  5
+10. Responsibility of heads of public and parastatal ofﬁces for the management of semi-current records ................. 5
+11. Responsibility of the Director for records and archives .......................................................................................................... 6
+12. Responsibility of the Director for semi-current records .......................................................................................................... 6
+13. Responsibility of the Director for preservation of all public records .................................................................................  7
+14. Records of local authorities ............................................................................................................................................................... 7
+15. Places of deposit ...................................................................................................................................................................................  8
+Part IV – Access to public records (s. 16) ..................................................................................................................................................  8
+16. Thirty years rule ....................................................................................................................................................................................  8
+Part V – Financial provisions (ss. 17-20) .................................................................................................................................................... 9
+17. Funds and resources of the Department ......................................................................................................................................  9
+18. Fees ............................................................................................................................................................................................................. 9
+19. Accounts .................................................................................................................................................................................................... 9
+20. Annual estimates ................................................................................................................................................................................... 9
+Part VI – Offences and penalties (ss. 21-22) ............................................................................................................................................ 9
+21. Removal, destruction or mutilation ................................................................................................................................................ 9
+22. Illegal export ........................................................................................................................................................................................... 9
+Part VII – Legal provisions (ss. 23-24) ...................................................................................................................................................... 10
+23. Validity of public records ................................................................................................................................................................. 10
+24. Copyright ................................................................................................................................................................................................  10
+Part VIII – Miscellaneous provisions (ss. 25-31) ...................................................................................................................................  10
+25. Statutory deposit ................................................................................................................................................................................. 10
+26. Private records ...................................................................................................................................................................................... 10
+ii
+27. Export of historical documents ...................................................................................................................................................... 11
+28. Regulations ............................................................................................................................................................................................ 11
+29. Transitional provisions ......................................................................................................................................................................  11
+30. Deferment of transfers ...................................................................................................................................................................... 11
+31. Repeals and savings ..........................................................................................................................................................................  11
+Schedule ................................................................................................................................................................................................................ 12
+iii
+Records and Archives Management Act, 2002 (Chapter 309) 
+ Tanzania
+Tanzania
+Records and Archives Management Act, 2002
+Chapter 309
+Published in Tanzania Government Gazette 17 on 26 April 2002
+Assented to on 28 March 2002
+Commenced on 1 August 2002 by  Records and Archives
+Management Act (Date of Commencement) Notice, 2002
+[This is the version of this document as it was at 31 July 2002 to 31 August 2015.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[G.N. No. 398 of 2002; Act No. 3 of 2002]
+An Act to establish the Records and Archives Management Department to provide for the proper
+administration and better management of public records and archives throughout their life cycle, to
+repeal the Records (Disposal) Ordinance 1, and the National Archives Act 2, and for connected matters.
+WHEREAS it is necessary to improve the arrangements for the life-circle management of the public records
+and archives of the United Republic of Tanzania as an essential component of effective administration and
+accountable government;
+AND WHEREAS to ensure that public ofﬁces create adequate records of their actions and transactions, that those
+records are properly maintained for so long as there is a continuing need for them;
+AND WHEREAS that the disposal of those for which there is not further need is effected in an authorised and
+timely manner; and to identify and safeguard those records which are of enduring value and which should be
+preserved as archives and made available for public consultation;
+NOW THEREFORE BE IT ENACTED:
+Part I – Preliminary provisions (ss. 1-4)
+1.
+Short title
+This Act may be cited as the Records and Archives Management Act.
+2.
+Interpretation
+In this Act, unless the context otherwise requires:
+"Advisory Board" means the Records and Archives Management Advisory Board;
+"archival repository" means a building or part of a building in which archives are preserved and made
+available for consultation;
+1
+R.L. Cap. 9
+2
+R.L. Cap. 591
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Records and Archives Management Act, 2002 (Chapter 309) 
+ Tanzania
+"archives" means records of enduring value selected for permanent preservation;
+"current records" means records regularly used for the conduct of the current business of an institution or
+individual;
+"Department" means the Records and Archives Management Department established under section 5 of
+this Act;
+"Director" means the Director of the Records and Archives Management Department;
+"heads of public ofﬁces" means ministers or other persons responsible for directing public ofﬁces;
+"Minister" means the Minister responsible for the Records and Archives Management;
+"National Archives" means the archival repository in which archives of the central institutions of the
+United Republic of Tanzania are preserved and made available for consultation;
+"non-current records" means records no longer needed for current business;
+"place of deposit" means a place appointed as such under section 15 of this Act;
+"private records" means records other than public records speciﬁed in the Schedule to this Act;
+"public ofﬁce" means any institution, body or individual which creates, receives or maintains public
+records;
+"public records" means the records speciﬁed in the Schedule to this Act;
+"records" means recorded information regardless of form or medium created, received and maintained by
+any institution or individual in the pursuance of its legal obligations or in the transaction of its business
+and providing evidence of the performance of those obligations or that business;
+"records centre" means a building designated for the low-cost storage, maintenance and communication
+of semi-current records pending their eventual disposal;
+"retention and disposal schedule" means a document describing the recurring records of an institution
+or an administrative unit thereof, specifying which records should be preserved permanently as having
+enduring values as archives and authorising on a continuing basis and after the lapse of retention
+periods or the occurrence of speciﬁed actions or events, the disposal by destruction or other means of the
+remaining records;
+"semi-current records" means records required only infrequently for the conduct of current business;
+for the purposes of this Act ﬁles and other assemblies of records on which no action has been recorded for
+three years shall be regarded as semi-current records.
+3.
+Application
+This Act shall extend to Tanzania Zanzibar in relation to records of the Government, Parliament and Court
+of Appeal of the United Republic.
+4.
+Reckoning of time
+(1)
+Any period of time speciﬁed by this Act shall run from the ﬁrst day of January in the next year after
+that in which the records were created.
+(2)
+Where records created on different dates are for administrative purposes kept together on one ﬁle
+or other assembly all the records on that ﬁle or assembly shall be treated for the purposes of this
+Act as having been created when the latest of those records was created.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Records and Archives Management Act, 2002 (Chapter 309) 
+ Tanzania
+Part II – Records and Archives Management Department (ss. 5-8)
+5.
+Establishment of Department
+(1)
+There is hereby established a Records and Archives Management Department (hereinafter referred
+to as "the Department") for the United Republic of Tanzania.
+(2)
+The Records and Archives Management Department shall have an ofﬁcial seal of a design approved
+by the Minister.
+(3)
+The Seal of the Department shall be kept in the custody of the Director and may be used for the
+purposes of the Department and for the purposes of any place of deposit for which no separate seal
+is provided.
+(4)
+The ofﬁcial seal of the Records and Archives Management Department and any seal provided under
+this Act for the purposes of any place of deposit shall be judicially noticed.
+(5)
+The Department shall be responsible to the Minister, who shall be advised by the Records and
+Archives Management Advisory Board (hereafter referred to as "the Advisory Board").
+6.
+Functions of the Department
+(1)
+The Department shall contribute to the efﬁciency, effectiveness and economy of the Government of
+the United Republic by—
+(a)
+ensuring that public ofﬁces follow good record keeping practices;
+(b)
+establishing and implementing procedures for the timely disposal of public records of no
+continuing value;
+(c)
+advising on best practices and established standards in record keeping in the public service;
+and
+(d)
+establishing and implementing procedures for the transfer of public records of enduring
+value for preservation in the National Archives or such other archival repository as may have
+been established under this Act.
+(2)
+The Department shall preserve and make available for consultation public records selected for
+preservation in the National Archives or any other archival repository under the control of the
+Director.
+(3)
+The Department shall occupy and utilise such buildings as may be necessary for the discharge of its
+functions and these shall include a records centre or centres for the proper keeping of semi-current
+records. Public ofﬁces may set up their own records centre for the proper keeping of semi-current
+records, subject to the approval of the Director who shall have a right to inspect such centres.
+(4)
+The Department shall be entitled to receive one copy of every publication produced by the
+Parliament, government and higher courts of the United Republic and of every publication and
+dissertation produced on the basis of archival research carried out in the United Republic, without
+making any payment in respect of such publications and dissertations.
+7.
+The Records and Archives Management Advisory Board
+(1)
+There is hereby established a Records and Archives Management Advisory Board for the
+Department referred to in this Act as the Advisory Board.
+(2)
+The Advisory Board shall consist of—
+(a)
+a Chairman appointed by the President;
+(b)
+the Director of the Department;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Records and Archives Management Act, 2002 (Chapter 309) 
+ Tanzania
+(c)
+the Director of the National Archives of Zanzibar;
+(d)
+one member representing the Ministry responsible for ﬁnance;
+(e)
+one member representing the Ministry responsible for legal affairs;
+(f)
+one member representing the Ministry responsible for education and culture;
+(g)
+not more than ﬁve other members including—
+(i)
+one member from Zanzibar appointed by the Minister in consultation with the
+Minister in Zanzibar responsible for archives;
+(ii)
+two women members, appointed by the Minister who have experience and ability in
+records management or archival research or such other experience or qualiﬁcations as
+to enable them make a useful contribution to the work of the Advisory Board.
+(3)
+The appointed members of the Advisory Board shall serve for a term of three years and shall be
+eligible for re-appointment for one further term.
+(4)
+The Advisory Board shall be responsible for—
+(a)
+advising the Minister generally on matters relating to the management of the public records
+and archives of the United Republic;
+(b)
+advising and supporting the Director of the Records and Archives Management Department;
+(c)
+such other matters as this Act may speciﬁcally assign to it or the Minister may direct.
+(5)
+The Advisory Board shall meet as often as it considers necessary, but not less than once a year. The
+quorum of its meetings shall be seven members.
+(6)
+Members of the Advisory Board shall elect one of its members to be a Vice-Chairman and the
+Advisory Board shall regulate its own meetings.
+(7)
+Members of the Advisory Board shall be paid such allowance as may be determined by the Minister
+in consultation with the Minister responsible for ﬁnance.
+8.
+The Director
+(1)
+There shall be a Director of the Records and Archives Management Department and the ofﬁce of the
+Director and of other staff of the Records and Archives Management Department shall be ofﬁces in
+the service of the United Republic.
+(2)
+The Director shall be responsible for—
+(a)
+implementing the general policy established by the Minister;
+(b)
+management of the day-to-day activities of the Department;
+(c)
+such other matters as this Act may speciﬁcally assign to him or the Minister may direct.
+(3)
+Within six months after the end of each ﬁscal year the Director shall submit to the Minister a report
+on the activities of the Department during that year.
+(4)
+The Director and any person acting on his behalf or under his direction who requires to have access
+to or custody of public records which are classiﬁed as conﬁdential or secret shall satisfy any security
+requirements applicable to, and take any oath of secrecy required to be taken by, person who
+normally have access to such public records.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Records and Archives Management Act, 2002 (Chapter 309) 
+ Tanzania
+Part III – Responsibilities for public records and archives (ss. 9-15)
+9.
+Responsibility of heads of public and parastatal ofﬁces for records
+Heads of public ofﬁces shall be responsible for creating and maintaining adequate documentation of
+the functions and activities of their respective public ofﬁces through the establishment of good records
+keeping practices, including—
+(a)
+creating and managing current records within appropriate ﬁling systems;
+(b)
+drafting retention and disposal schedules relating to records speciﬁc to each public ofﬁce, with the
+assistance of the Director of the Department;
+(c)
+implementing retention and disposal schedules issued in accordance with paragraphs (d) and (e) of
+section 11 of this Act;
+(d)
+transferring semi-current records into the custody of the Director, except in so far as they may
+remain classiﬁed as conﬁdential or secret on grounds of—
+(i)
+national security;
+(ii)
+maintenance of public order;
+(iii)
+safeguarding the revenue; or
+(iv)
+protection of personal privacy,
+and deferment of their transfer for a further speciﬁed period has been approved by the Minister by
+regulation under section 28 of this Act; and
+(e)
+appointing a qualiﬁed ofﬁcer who shall be a co-ordinator of records management activities in the
+department or ministry.
+10.
+Responsibility of heads of public and parastatal ofﬁces for the management of semi-
+current records
+Heads of public ofﬁces shall be responsible for co-operation with the Director in the management of semi-
+current records and in particular for—
+(a)
+maintaining the integrity of all semi-current records returned temporarily under paragraph (b) of
+section 12 of this Act;
+(b)
+approving access by third parties, other than authorised personnel of the Department and of the
+public ofﬁce which created them or its successor in function, or as provided for in subsection (4) of
+section 6 of this Act;
+(c)
+maintaining semi-current records whose transfer has been deferred under paragraph (d) of section
+9 of this Act in conditions comparable to those provided by the Director in records centres under his
+control;
+(d)
+implementing retention and disposal schedules relating to semi-current records whose transfer
+has been deferred under paragraph (d) of section 9 of this Act and transferring records of enduring
+value into the custody of the Director or to such other place of deposit as may have been appointed
+under section 15 of this Act not later than twenty years from their creation, except in so far as
+further deferment of transfer for a speciﬁed period may have been approved by regulations made in
+accordance with section 28 of this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Records and Archives Management Act, 2002 (Chapter 309) 
+ Tanzania
+11.
+Responsibility of the Director for records and archives
+The Director shall be responsible for the co-ordination of record keeping work in public ofﬁces, parastatal
+organisation with powers of inspection, and in particular for—
+(a)
+providing professional assistance, advice and guidance on the establishment and management of
+ﬁling systems;
+(b)
+establishing and ensuring compliance with standards for the management of public records;
+(c)
+making arrangements for the necessary training of records staff in public ofﬁces;
+(d)
+drawing up general retention and disposal schedules for approval and issue by the Minister, which
+schedules shall be sufﬁcient authority for taking the action speciﬁed at the due date;
+(e)
+agreeing with the heads of public ofﬁces retention and disposal schedules relating to records
+speciﬁc to each such ofﬁce for approval and issue by the Minister, which schedules shall be
+sufﬁcient authority for taking the action speciﬁed at the due date;
+(f)
+ensuring that the provisions of retention and disposal schedules are implemented;
+(g)
+authorising the disposal of public records other than as provided for by retention and disposal
+schedules;
+(h)
+ensuring that retention and disposal schedules are reviewed and amended periodically as may be
+necessary, the review of each schedule to take place ten years after it was issued or earlier, at the
+Director's discretion.
+12.
+Responsibility of the Director for semi-current records
+The Director shall accept custody of semi-current records which have been scheduled for further retention
+and shall in particular—
+(a)
+maintain such records within a records centre and provide therein—
+(i)
+separate and secure storage accommodation for the maintenance of semi-current records
+which are classiﬁed as conﬁdential or secret;
+(ii)
+facilities for the consultation of semi-current records by duly authorised ofﬁcers of the public
+ofﬁce which created them or its successor in function;
+(b)
+return semi-current records temporarily from his custody to the public ofﬁce which created them or
+to its successor in function for the purposes of current administration;
+(c)
+implement retention and disposal schedules in respect of semi-current records in his custody;
+(d)
+appraise and dispose appropriately of semi-current records which are in his custody and are not
+covered by disposal schedules;
+(e)
+arrange the transfer of records of enduring values into his custody or to such other place of deposit
+as may have been appointed under section 15 of this Act not later than twenty years from their
+creation;
+(f)
+inspect and advise the Minister on the suitability of premises in which it is proposed that records
+whose transfer has been deferred under subsection (9)(d) above should be held.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Records and Archives Management Act, 2002 (Chapter 309) 
+ Tanzania
+13.
+Responsibility of the Director for preservation of all public records
+(1)
+The Director shall be responsible for the preservation of all public records of enduring values other
+than any whose transfer may have been deferred under paragraph (d) of section 10 of this Act or
+which are held in a place of deposit appointed under section 15 of this Act, and shall in particular—
+(a)
+take charge of the National Archives;
+(b)
+provide therein and in any other archival repositories under his control suitable conditions
+for the preservation and consultation of their holdings;
+(c)
+arrange and describe those holdings and provide appropriate guides, lists, indexes and other
+ﬁnding aids to facilitate access to them;
+(d)
+ensure that reasonable facilities are available to the public for inspecting and obtaining
+copies of public records in the National Archives or any other archival repository under his
+control, insofar as such records are open to inspection under section 16 of this Act;
+(e)
+ensure that reasonable facilities are available to duly authorised ofﬁcers of the public ofﬁce
+which created them or its successor in function for inspecting and obtaining copies of public
+records in the National Archives or any other archival repository under his control.
+(2)
+The Director may do all such things as appear to him necessary or expedient for maintaining the
+utility of the National Archives and any other archival repository under his control, and may in
+particular—
+(a)
+prepare publications, and sell them and other publications or publications or objects related
+to the public records;
+(b)
+prescribe rules to be observed by those wishing to consult public records in the National
+Archives or any other archival repository under his control;
+(c)
+arrange exhibitions and lend public records for exhibitions elsewhere subject to conditions
+which he may specify, except that loans outside the United Republic may not be made
+without the assent of the Minister on the advice of the Advisory Board;
+(d)
+dispose of public records in his custody if it seems to him that they are not of enduring value,
+subject to the agreement of the head of the public ofﬁce in which they were created or its
+successor in function or of the Minister on the advice of the Advisory Board;
+(e)
+accept private records for safekeeping and acquire private records by gift, bequest or deposit;
+(f)
+enter into arrangements with other institutions for the joint management of conservation
+and restoration, reprographic or other technical facilities.
+14.
+Records of local authorities
+(1)
+The Director shall establish a network of branch ofﬁces of the Department each serving one or more
+regions of the United Republic.
+(2)
+The head of each such branch ofﬁce shall be responsible to the Director for implementing the
+general policy of government in respect of public records of local authorities in the regions which
+that branch ofﬁce serves.
+(3)
+In respect of public records created, received and maintained by local authorities the
+responsibilities set out under sections 9 and 10 of this Act shall be those of the heads of such local
+authorities and the responsibilities set out under sections 11, 12 and 13 shall be those of the heads
+of the appropriate branch ofﬁces of the Department.
+(4)
+Records centres and archival repositories established in the regions shall be regarded as being
+under the control of the Director of the Records and Archives Management Department and the
+public records therein as being in his custody for the purposes of this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Records and Archives Management Act, 2002 (Chapter 309) 
+ Tanzania
+(5)
+Where there is no archival repository within the regions served by a branch ofﬁce of the
+Department, the Director may direct the transfer of archives to the National Archives or to any
+other archival repository under his control until such time as an archival repository to serve those
+regions may be established.
+15.
+Places of deposit
+(1)
+Where it appears to the Minister on the advice of the Advisory Board that a place other than the
+National Archives or another archival under the control of the Director—
+(a)
+affords suitable facilities for the safekeeping and preservation of public records of permanent
+value and for their consultation by the public; and
+(b)
+is adequately and independently funded for those purposes,
+he may appoint it as a place of deposit for speciﬁed public records.
+(2)
+Before the Minister makes such an appointment, and periodically thereafter, the Director shall
+inspect the proposed place of deposit and report to the Minister and the Advisory Board on its
+suitability.
+(3)
+The authority responsible for the public records in a place of deposit shall prepare appropriate
+guides, lists, indexes and other ﬁnding aids to those records and submit copies to the Director.
+(4)
+If a place of deposit fails to maintain facilities or to submit copies of its ﬁnding aids or ceases to be
+adequately funded, the Minister on the advice of the Advisory Board may revoke its appointment.
+Part IV – Access to public records (s. 16)
+16.
+Thirty years rule
+(1)
+Subject to any written law prohibiting or limiting the disclosure of information in any public
+record, public records in the National Archives, in any other archival repository under the control
+of the Director or in a place of deposit appointed under section 15 of this Act, shall be available for
+public inspection after the expiration of a period of thirty years from their creation, calculated as
+prescribed in subsection (2) of section 4 of this Act, except in so far as a longer or shorter period
+may have been prescribed by the Minister by regulations made in accordance with section 28 of
+this Act at the request of the head of the public ofﬁce which created the records or its successor in
+function.
+(2)
+At the expiration of the period of thirty years prescribed in subsection (1) above, any records which
+have been classiﬁed as conﬁdential or secret shall cease to be so classiﬁed and to be subject to the
+National Security Act 3 except in so far as they may fall into the categories speciﬁed in subsection
+(3) and a longer period than thirty years has been prescribed under subsection (1).
+(3)
+A longer period than thirty years may be prescribed under subsection (1) only when there is a
+continuing need to restrict public access on grounds of—
+(a)
+national security;
+(b)
+maintenance of public order;
+(c)
+safeguarding the revenue; or
+(d)
+protection of the privacy of living individuals.
+3
+Cap. 47
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Records and Archives Management Act, 2002 (Chapter 309) 
+ Tanzania
+(4)
+Public records to which members of the public had access before transfer into the custody of the
+Director or to a place of deposit appointed under section 14 of the Act shall continue to be open to
+public inspection irrespective of their age.
+Part V – Financial provisions (ss. 17-20)
+17.
+Funds and resources of the Department
+The funds of the Department shall include any sums which may—
+(a)
+be appropriated by Parliament for the purposes of the Department;
+(b)
+be payable to the Department by way of donations, gifts or bequests;
+(c)
+accrue to the Department by way of sales, fees or other payments for services rendered by the
+Department.
+18.
+Fees
+Fees may be charged for the supply of copies, the certiﬁcation of copies, the consultation of records
+and the provision of other services by the staff of the Department. Such fees shall be as prescribed by
+regulations made under section 28 of this Act, under which it may authorise the remission or reduction of
+the fees in prescribed cases.
+19.
+Accounts
+(1)
+The Director shall cause to be kept proper books of accounts and records in respect of the receipt
+and expenditure of funds accruing to the Department.
+(2)
+The books and accounts of the Department shall be audited each year by the Ofﬁce of the Controller
+and Auditor-General.
+20.
+Annual estimates
+The Director shall, not later than three months before the end of each ﬁnancial year, prepare and submit
+to the Minister details estimates of income and expenditure of the Department for the next ﬁnancial year.
+Part VI – Offences and penalties (ss. 21-22)
+21.
+Removal, destruction or mutilation
+Any person who removes any public record from a public ofﬁce without proper authorisation or who
+destroys any public record except as provided for in sections 9 to 13 of this Act who wilfully mutilates any
+public record in a public ofﬁce, in the National Archives or any other archival repository under the control
+of the Director or in a place of deposit appointed under section 15 of this Act, commits an offence and is
+liable on summary conviction to a ﬁne not exceeding ﬁve hundred thousand shillings or to imprisonment
+for a term not exceeding twelve months or to both such imprisonment and ﬁne.
+22.
+Illegal export
+Any person who contravenes the provisions of section 27 of this Act, commits an offence and shall be
+liable on summary conviction to a ﬁne of ﬁve hundred thousand shillings or to imprisonment for a term
+not exceeding twelve months or to both such imprisonment and ﬁne and the records or documents shall be
+put at the disposal of the Director, who may take them into his custody, whereupon the provisions of this
+Act relating to public records shall have effect on any which are not already public records.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Records and Archives Management Act, 2002 (Chapter 309) 
+ Tanzania
+Part VII – Legal provisions (ss. 23-24)
+23.
+Validity of public records
+(1)
+The legal validity of any public record shall not be affected by its removal under the provisions
+of this Act, or the National Archives Act 4, to the custody of the Director or to a place of deposit
+appointed under section 15 of this Act.
+(2)
+A copy of or extract from a public record in the custody of the Director examined and certiﬁed as
+a true and authentic copy by an ofﬁcer authorised by him and bearing the seal of the Department
+shall be admissible as evidence in any proceedings without any further or other proof thereof if the
+original record would have been admissible as evidence in those proceedings.
+24.
+Copyright
+(1)
+In making available for inspection or providing copies of public records in his custody, the Director
+shall not be in breach of any private copyright therein.
+(2)
+The provision of copies of public records by the Director does not involve the transfer of any
+copyrights therein to the recipients.
+(3)
+The public action of facsimile copies, verbatim transcripts or literal translations of public records
+in the custody of the Director in which copyright of the Government of the United Republic subsists
+is prohibited except with the consent of the Director and subject to such conditions as he may
+require and to the payment of such fees as may be prescribed by regulations made in accordance
+with section 18 of this Act.
+Part VIII – Miscellaneous provisions (ss. 25-31)
+25.
+Statutory deposit
+(1)
+Public ofﬁces shall deposit in the National Archives two copies of every publication which they
+issue.
+(2)
+Nothing in this Act shall abrogate any existing right of the Director to receive records under any
+other provision for statutory deposit.
+26.
+Private records
+(1)
+Where it appears to the Minister that any private records, or any part of them, are of national
+importance, and that it is in the public interest that they be acquired, he may, after consultation
+with the owner of the private records and subject to the following provisions of this section, acquire
+them, or any part of them, and declare them to be public records shall have effect.
+(2)
+The United Republic shall, after consultation with the Minister responsible for ﬁnance, pay full and
+fair compensation in respect of the private records so acquired after consultation with the owner.
+(3)
+The amount of compensation shall be payable in such manner and in such instalments as shall be
+determined by the Minister responsible for ﬁnance after consultation with the person entitled to
+that compensation.
+(4)
+The compensation shall constitute a charge on and be paid out of the Consolidated Fund.
+4
+R.L. Cap. 9.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Records and Archives Management Act, 2002 (Chapter 309) 
+ Tanzania
+27.
+Export of historical documents
+(1)
+The export from the United Republic of public or private records which relate to Tanzania and are
+of historical value is prohibited except in accordance with the terms of a licence to export issued by
+the Director with the approval of the Minister.
+(2)
+A licence issued under the provisions of subsection (1) shall specify each document to which the
+licence relates and contain such conditions as the Director may prescribe.
+(3)
+For the purposes of sections 26 and 27 of this Act, the Director may establish a register of private
+records and archives within the United Republic.
+28.
+Regulations
+(1)
+The Minister may make regulations providing for the better carrying out of the objects and
+purposes of this Act.
+(2)
+All regulations made under this Act shall be issued by the Minister on the submission of the
+Director and on the advice of the Advisory Board.
+29.
+Transitional provisions
+Records and other materials in the custody of the Director of the National Archives on the day before
+the coming into operation of this Act are hereby transferred to the custody of the Director of the Records
+and Archives Management Department subject to any terms and conditions that were applicable to those
+records and other materials on that day.
+30.
+Deferment of transfers
+The Director may defer the acceptance of transfers of semi-current records and archives into his custody if
+accommodation for them is not available or other arrangements for their reception cannot be made.
+31.
+Repeals and savings
+(1)
+The Records (Disposal) Ordinance 5, and the National Archives Act 6, and any Rules and Regulations
+made thereunder are hereby repealed, saving that any Rules under the Records (Disposal)
+Ordinance 7, in force at the time of coming into operation of this Act shall continue in force until
+superseded by retention and disposal schedules issued under paragraphs (d) and (e) of section 11 of
+this Act.
+(2)
+All references in other Acts and Regulations to the National Archives of the United Republic or to
+the Director of the National Archives shall be construed as applying to the Records and Archives
+Management Department or to the Director thereof and all references to the Records (Disposal)
+Ordinance 8, the National Archives Act 9, shall be construed as referring to this Act.
+5
+R.L. Cap. 591
+6
+R.L. Cap. 9
+7
+R.L. Cap. 591
+8
+R.L. Cap. 591
+9
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Records and Archives Management Act, 2002 (Chapter 309) 
+ Tanzania
+Schedule
+Save for the records of the Public Trustee or of the Administrator-General which relate to individual trusts or
+estates, the following are public records—
+1.
+The records and archives belonging to the United Republic created, received and maintained:
+(a)
+in the ofﬁces of the President and of the Cabinet;
+(b)
+by any ministry, department, commission, committee, ofﬁce or other body under the Government
+of the United Republic or by the Minister or any other ofﬁcer or employee thereof;
+(c)
+by any post representing the Government of the United Republic outside the country or any ofﬁcer
+serving in such a post;
+(d)
+by any information or unit of the armed forces of the United Republic or any ofﬁcer of such a
+formation or unit;
+(e)
+by the Parliament or Electoral Commission or any committee or ofﬁcer thereof;
+(f)
+by the Court of Appeal, High Court or any other court or tribunal with jurisdiction within the United
+Republic or by any Judge, Management or other ofﬁcer of such a court;
+(g)
+by any local authority or ofﬁcer thereof;
+(h)
+by any predecessor or successor of any of the institutions, bodies or individuals designated in (a) to
+(g) above;
+(i)
+by any other body or individual so designated by the Minister by regulations made in accordance
+with section 28 of this Act.
+2.
+The records created, received and maintained:
+(a)
+by any public corporation or parastatal organisation established by or under any written law other
+than the Companies or by any ofﬁcial or employee thereof;
+(b)
+by any company or other body corporate established under the Companies Act 10 in which the
+Government of the United Republic or a public corporation or a parastatal organisations owns ﬁfty
+percent or more of the issued share capital or by any ofﬁcial or employee thereof.
+3.
+All public archives within the meaning of the National Archives Act 11, in the custody of the National
+Archives of the United Republic, including its regional ofﬁces, at the time of coming into operation of this
+Act.
+4.
+Any private records:
+(a)
+taken into custody of the Director under the provisions of section 21(2) of this Act;
+(b)
+acquired under the provisions of section 26 of this Act.
+R.L. Cap. 9
+10
+Cap. 212
+11
+R.L. Cap. 9
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12

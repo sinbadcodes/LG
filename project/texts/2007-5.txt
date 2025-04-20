@@ -1,0 +1,818 @@
+Tanzania
+Law School of Tanzania Act, 2007
+Act 5 of 2007
+Legislation as at 11 October 2024
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:18.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2007/5/eng@2024-10-11
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Law School of Tanzania Act, 2007 (Act 5 of 2007)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title and commencement .......................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 2
+Part II – The Law School .................................................................................................................................................................................  2
+4. Establishment of the School ...............................................................................................................................................................  2
+5. Functions of the School ........................................................................................................................................................................ 3
+6. Establishment of branches and campuses .....................................................................................................................................  3
+7. Directorates of the School .................................................................................................................................................................... 3
+8. Functions of the Directors .................................................................................................................................................................... 4
+9. Establishment of Practical Traing and Examination Committee ............................................................................................. 4
+10. Functions of the Examination Committee ...................................................................................................................................  4
+11. Admission and fees ............................................................................................................................................................................... 4
+12. Practical legal training ........................................................................................................................................................................ 5
+Part III – Administration ................................................................................................................................................................................... 5
+13. Appointment of the Principal ...........................................................................................................................................................  5
+13A. Deputy Principals ................................................................................................................................................................................ 6
+14. Employment of staff ............................................................................................................................................................................. 6
+15. Establishment of the Governing Board ......................................................................................................................................... 6
+16. Powers and duties of Governing Board ......................................................................................................................................... 7
+17. Remuneration ........................................................................................................................................................................................... 7
+18. Delegation of powers by the Governing Board .......................................................................................................................... 8
+19. Indemnity of members ........................................................................................................................................................................  8
+20. Rules for school administration ....................................................................................................................................................... 8
+Part IV – Financial provisions ......................................................................................................................................................................... 8
+21. Funds of the School ............................................................................................................................................................................. 8
+22. Annual budget estimates .................................................................................................................................................................... 9
+23. Accounts and audit ............................................................................................................................................................................. 10
+24 Financial report ....................................................................................................................................................................................  10
+25. Investments of the School ..............................................................................................................................................................  10
+Part V – Miscellaneous provisions .............................................................................................................................................................. 10
+26. Amendments of the Schedule ........................................................................................................................................................ 10
+27. By-laws ....................................................................................................................................................................................................  10
+28. Transitional provisions ......................................................................................................................................................................  11
+ii
+Part VI – Transitional and consequential amendments ...................................................................................................................... 11
+29. Construction ..........................................................................................................................................................................................  11
+30. Amendment of section 5 .................................................................................................................................................................. 11
+Schedule (Made under section 15(4)) ........................................................................................................................................................ 11
+iii
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+Tanzania
+Law School of Tanzania Act, 2007
+Act 5 of 2007
+Published in Tanzania Government Gazette 14 on 6 April 2007
+Assented to on 30 March 2007
+Commenced on 2 May 2007
+[This is the version of this document from 11 October 2024.]
+[Amended by Rectiﬁcation of Printing Errors (The Enactment Numbers of Acts of
+Parliament) Order, 2008 (Government Notice 358 of 2008) on 28 November 2008]
+[Amended by Written Laws (Miscellaneous Amendments) Act, 2009 (Act 3 of 2009) on 20 March 2009]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 3) Act, 2020 (Act 6 of 2020) on 19 June 2020]
+[Amended by Law School of Tanzania (Amendment) Act, 2024 (Act 7 of 2024) on 11 October 2024]
+[Act renumbered, from Act 13 of 2007 to Act 5 of 2007, by section 2 Government Notice 358 of 2008]
+An Act to establish the Law School of Tanzania; to provide for its functions, management and control
+and to provide for related matters.
+Enacted by Parliament of the United Republic of Tanzania.
+Part I – Preliminary provisions
+1.
+Short title and commencement
+(1)
+This Act may be cited as the Law School of Tanzania Act, 2007.
+(2)
+This Act shall come into operation on such date as the Minister may, by notice in the Gazette,
+appoint.
+2.
+Application
+(1)
+This Act shall apply to every person desiring to practice law in the United Republic, either as a state
+attorney, a magistrate or as an advocate of the High Court of Tanzania and courts subordinate to it.
+[subsection (1), previously unnumbered, numbered by section 43(a) of Act 6 of 2020 and substituted by
+section 2 of Act 7 of 2024]
+(2)
+Notwithstanding subsection (1), the Chief Justice may, upon application, exempt from the
+requirements of subsection (1)—
+(a)
+any Law Ofﬁcer;
+(b)
+any judicial ofﬁcer of the rank of senior ofﬁcer and above;
+(c)
+any legally qualiﬁed lawyer in the public service of the rank equivalent to senior State
+Attorney or above;
+who holds the professional qualiﬁcations set out in section 8(1)(a) of the Advocates Act.
+[Cap. 341]
+[subsection (2) added by section 43(b) of Act 6 of 2020]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+(3)
+The Chief Justice may make rules prescribing for—
+(a)
+procedures and manner of application for exemption;
+(b)
+practical experience necessary for exemption; and
+(c)
+modality of scrutinising the applications.
+[subsection (3) added by section 43(b) of Act 6 of 2020]
+3.
+Interpretation
+In this Act, unless the context requires otherwise—
+"Committee" means the Practical Legal Training and Examination Committee established under section 9
+and includes a sub-committee;
+"Council" means the Council of legal Education established under section 5A of the Advocates Act;
+[Cap. 431]
+"Directorate" means a Directorate of the School pursuant to the provisions of section 7;
+"degree" means an award of a bachelor degree in law of a full academic and, or professional qualiﬁcation
+and competence upon successful completion of a duration of not less than three years for full time
+students and live years for distance learners;
+"Governing Board" means the Board established by section 15;
+"member" means a member of the Governing Board and committee;
+"Minister" means the Minister responsible for legal affairs;
+"practical legal training" means a training programme managed by the School aimed at imparting to a
+candidate practical legal skills, knowledge, ethics and etiquette;
+"Principal" means the Principal of the School appointed under section 13;
+"School" means the Law School of Tanzania established under section 4;
+"specialised training" means practical training for non-legal graduates and specialised tailor-made
+training offered by the Law School of Tanzania.
+[deﬁnition of "specialised training" added by section 3 of Act 7 of 2024]
+Part II – The Law School
+4.
+Establishment of the School
+(1)
+There is hereby established a School to be known as The Law School of Tanzania.
+(2)
+The School shall be a body corporate and shall—
+(a)
+have perpetual succession and an ofﬁcial seal;
+(b)
+in its corporate name be capable of suing and being sued;
+(c)
+be capable of entering into contract, holding, purchasing or otherwise acquiring in any other
+way, movable properly or immovable property and disposing of any of its property; and
+(d)
+have power to borrow money or properly as may be required for efﬁcient and proper
+performance of its functions.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+5.
+Functions of the School
+The functions of the School shall be to—
+(a)
+offer, conduct, manage and impart practical legal training programmes as may be prescribed by the
+Council;
+(b)
+promote and provide opportunities and facilities for the study of and for the training in legal
+practice and allied subjects;
+(c)
+conduct examinations and grant awards of the Governing Board in practical legal training and allied
+subjects;
+(d)
+sponsor, arrange and provide facilities for conferences, seminars, workshops, meetings and
+consultations on matters relating to legal practice and allied subjects;
+(e)
+arrange for the publication and general dissemination of materials produced in connection with the
+work and activities of the Governing Board;
+(f)
+conduct legal research in priority areas as determined by the Governing Board;
+(g)
+apply research ﬁndings for the betterment of practical legal training, literature and for continued
+enrichment of the curriculum and leaching;
+(h)
+provide consultancy services in legal matters to the Government, public and private organizations,
+individuals and other clients within and outside Tanzania;
+(i)
+arrange for publication and dissemination of legal practice literature generated from the activities
+of the School as may be determined by the Governing Board;
+(j)
+sponsor and provide facilities for short courses and seminars according to internal and public
+demand;
+(k)
+provide other specialised training in the legal sector;
+[paragraph (k) inserted by section 4(a) of Act 7 of 2024]
+(l)
+establish relationship or association with other colleges, and institutions both nationally and
+internationally; and
+[paragraph (l), previously paragraph (k), renumbered by section 4(b) of Act 7 of 2024]
+(m)
+do such acts and things and enter into contracts and transactions as are, in the opinion of the
+Governing Board, expedient or necessary for efﬁcient and proper performance of the functions of
+the School.
+[paragraph (m), previously paragraph (l), renumbered by section 4(b) of Act 7 of 2024]
+6.
+Establishment of branches and campuses
+The School may for the purposes of extending its services establish branches and campuses as it deems ﬁt.
+7.
+Directorates of the School
+(1)
+The School shall have such number and kind of directorates as the Governing Board may determine.
+(2)
+The Governing Board shall, alter determining which directorates should be established, appoint a
+Director for each directorate.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+8.
+Functions of the Directors
+The functions of Directors shall be prescribed in the the Scheme of Service of the School.
+[section 8 amended by section 5 of Act 7 of 2024]
+9.
+Establishment of Practical Traing and Examination Committee
+(1)
+There shall be a Practical Legal Training and Examination Committee which shall consist of—
+(a)
+one member from Judiciary;
+(b)
+one member from Tanganyika Law Society;
+(c)
+one member from Attorney Generals’ Chambers; and
+(d)
+two Dean of the Faculties of Law or Schools of Law, one from the University of Dar es Salaam
+and one representing private universities;
+[paragraph (d) substituted by section 6(a)(i) of Act 7 of 2024]
+(e)
+one member from the institution responsible for regulating technical and vocational
+education and training.
+[paragraph (e) added by section 6(a)(ii) of Act 7 of 2024]
+(2)
+The Deputy Principal responsible for training shall be a Secretary to the Committee.
+[subsection (2) amended by section 6(b) of Act 7 of 2024]
+(3)
+Members of the Committee shall be appointed by the Governing Board.
+(4)
+The tenure of ofﬁce of members of the Committee shall be three years and may be renewed for one
+further term.
+[subsection (4) amended by section 6(c) of Act 7 of 2024]
+10.
+Functions of the Examination Committee
+The functions of the Committee shall be to—
+(a)
+conduct all examinations;
+(b)
+satisfy itself with regard to the content and standard of the relevant course of study offered by the
+School;
+(c)
+advise the Governing Board on the standards of proﬁciency to be obtained in each examination
+conducted at the School;
+(d)
+recommend to the Governing Board the names of the candidates who have the standards of
+proﬁciency required; and
+(e)
+advise the Governing Board on matters relating to the practical legal training, code of conduct and
+etiquette of the legal profession.
+11.
+Admission and fees
+(1)
+A person is eligible to undertake a programme of practical legal training conducted by the School
+for the purposes of this Act if that person has obtained—
+(a)
+a bachelor degree in law; or
+(b)
+other qualiﬁcations from an accredited institution which the Council considers to be
+equivalent to a bachelor degree in law.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+(2)
+The qualiﬁcations of students to be considered for admission in specialised training shall be as
+prescribed in the relevant training curriculum.
+[subsection (2) inserted by section 7(a) of Act 7 of 2024]
+(3)
+All students admitted to the School shall pay fees as prescribed by Governing Board from time to
+time.
+[subsection (3), previously subsection (2), renumbered by section 7(b) of Act 7 of 2024]
+12.
+Practical legal training
+(1)
+The practical legal training requirement for purpose of this Act shall be a completion of a
+programme of study at the School for a period of not less than one academic year.
+(2)
+A student who completes the programme referred to under subsection (1) shall be awarded a Post
+Graduate Diploma in Legal Practice.
+(3)
+The Post-graduate Diploma in Legal Practice issued by the School shall, upon the clearance by the
+Chief Justice, qualify and entitle the holder to practice as an advocate of the High Court and courts
+subordinate thereto or employment in the public service.
+Part III – Administration
+13.
+Appointment of the Principal
+(1)
+The Minister shall, upon recommendation of the Governing Board, appoint a person who is suitable
+to be a principal of the school.
+(2)
+Before making recommendations, the Governing Board, shall consult the Attorney General.
+(3)
+The Principal appointed under subsection (1) shall hold ofﬁce upon such terms and conditions as
+max be speciﬁed in relation to his ofﬁce.
+(4)
+The Principal shall—
+(a)
+be the Chief executive and Accounting Ofﬁcer of the School and shall be responsible to the
+Governing Board for overall coordination of the School;
+(b)
+exercise such functions of the School as the Governing Board max delegate to enable him to
+transact all the day-to-day business of the School;
+(c)
+subject to any directions or restrictions given or imposed by the Governing Board, have the
+power to exercise supervision and control over acts and proceedings in relation to all stall of
+the School and to decide upon questions relating to the terms and conditions of service of
+the staff of the School, having due regard to the Schemes of Service.
+(d)
+propose to the Governing Board policies, programmes and operations relating to practical
+legal training, development, upkeep, maintenance and development of the School’s assets
+and facilities,
+(e)
+supervise the management of the Schools ﬁnances including budgeting, and control of
+expenditure;
+(f)
+promote staff and students welfare, good relations between the School and the Government,
+the public, other institutions and bodies within and outside the country; and
+(g)
+undertake and promote other activities of interest to the School as the Governing Board may
+direct.
+(5)
+In the exercise of the powers vested in him under this section, the Principal shall comply with
+directions given to him by the Governing Board and shall not without the prior approval of the
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+Governing Board depart or permit departure from the approved estimates of expenditure or the
+approved establishment of the School or the normal procedure in dealing with any particular
+matter.
+(6)
+Without prejudice to the provisions of the preceding subsection, the Governing Board may enter
+into an agreement with any other institution for the provision of practical legal training for the
+purposes of this Act.
+13A.
+Deputy Principals
+(1)
+There shall be two Deputy Principals of the School to be appointed by the Governing Board, one
+responsible for training affairs and other for administrative affairs.
+(2)
+The Deputy Principal responsible for training affairs shall be the immediate assistant of, and
+accountable to the Principal for all matters pertaining to the training activities of the School.
+(3)
+The Deputy Principal responsible for administrative affairs shall be the immediate assistant of, and
+accountable to the Principal for all matters pertaining to the administrative activities of the School.
+(4)
+The Deputy Principals shall hold ofﬁce for a term of four years and may be eligible for re-
+appointment.
+[section 13A inserted by section 8 of Act 7 of 2024]
+14.
+Employment of staff
+The Governing Board may, from time to time appoint on such terms and conditions such practical training
+instructors and administrative staff of the School as it may consider necessary for the proper performance
+of the functions of the School.
+15.
+Establishment of the Governing Board
+(1)
+There is hereby established a Governing Board of the School which shall consist of the following
+members:
+(a)
+Deputy Attorney General, who shall be the Chairman;
+(b)
+Registrar of the Court of Appeal;
+(c)
+Director responsible for legal services from the Ministry responsible for legal affairs;
+(d)
+the President of Tanganyika Law Society;
+(e)
+the Dean of School of Law of the University of Dar es Salaam;
+(f)
+the Doyen of the Public Bar Association;
+(g)
+Dean of Faculty of Law or School of Law from any private university;
+(h)
+one member representing Tanganyika Law Society;
+(i)
+one member representing the Trade Union of the School; and
+(j)
+one member who possess at least a bachelor degree in the ﬁeld of ﬁnance, planning, human
+resources or administration obtained from recognized higher education institution and of
+proven experience of not less than three years in practice.
+[subsection (1) amended by section 20(a) and (b) of Act 3 of 2009 and substituted by section 9(a) of Act 7
+of 2024]
+(2)
+The Principal shall be the Secretary of the Governing Board.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+(3)
+Members of the Governing Board referred to in paragraphs (g) to (j) of subsection (1) shall be
+appointed by the Minister.
+[subsection (3) amended by section 9(b) of Act 7 of 2024]
+(4)
+The Schedule to this Act, shall have effects as to the tenure of ofﬁce, termination of their
+appointments, the proceedings of the Governing Board and other matters in relation to the
+Governing Board and its members.
+16.
+Powers and duties of Governing Board
+(1)
+The Governing Board shall have powers to give directions on matters relating to the management of
+the School.
+(2)
+The Governing Board shall make rules for regulation of its activities.
+(3)
+Subject to the provisions of this Act, the governance and control of the School shall be vested in the
+Governing Board.
+(4)
+Without prejudice to the generality of subsection (3), the Governing Board shall have powers to—
+(a)
+administer the properties of the School, both movable and immovable;
+(b)
+administer funds and other assets of the School;
+(c)
+consider and approve the annual budget estimates any supplementary budget, the annual
+balance sheet and any statement of accounts;
+(d)
+signify the acts of the School by using the ofﬁcial seal;
+(e)
+advise the Attorney General on all matters relating to examinations;
+(f)
+on behalf of the School receive gifts, donations, grants or other monies and make
+disbursements to other persons or bodies;
+(g)
+employee ofﬁcers and staff of the School;
+(h)
+provide for the welfare of the students and the staff of the School;
+(i)
+formulate Schemes of service for ofﬁcers and staff of the School;
+(j)
+prescribe fees and other charges of the School;
+(k)
+establish directorates within the School;
+(l)
+establish committees and sub-committees as may deemed necessary;
+(m)
+approve examination results recommended by the Committee;
+(n)
+decide on matters relating to pass or fail of candidate and matters related thereto; and
+(o)
+exercise such powers as is necessary for the effective performance of the functions of the
+School and for the purpose of this Act.
+17.
+Remuneration
+Members of the Governing Board shall be entitled to and be paid such remuneration, as may be prescribed
+by the relevant authority.
+[section 17 amended by section 10 of Act 7 of 2024]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+18.
+Delegation of powers by the Governing Board
+(1)
+Except for matters speciﬁed under subsection (4) of section 16, the Governing Board may, by writing
+and subject to such terms, conditions and restrictions as it may specify, delegate to any Committee
+performance of its functions or person the exercise of, and powers conferred or imposed by this Act.
+(2)
+Where any delegation is so made, the delegated function, power or duly may be performed or
+exercised by the person so delegated.
+(3)
+The delegation made under subsection (1) shall be made by ofﬁce and not by name and in even case
+where delegation is so made, each successive holder of the ofﬁce in question and any person who
+occupies or performs the duly of that ofﬁce shall, without any further authority, perform or exercise
+the delegated function, power or duty in accordance with the delegation made by the Governing
+Board.
+(4)
+The Governing Board may revoke a delegation made by it under this section.
+(5)
+No delegation made under this section shall prevent the Governing Board from performing or
+exercising the power, function or duty so delegated.
+(6)
+A delegation made under this section shall he published in the Gazette and upon its publication,
+shall be judicially noticed and presumed to be in force unless the contrary is printed.
+(7)
+The Governing Board shall not have powers to delegate its power of delegation.
+19.
+Indemnity of members
+An act or omission done by any member of the Governing Board, Committee or ofﬁcer of the School shall
+not, if done bona ﬁde in the execution of the functions conferred upon such member or ofﬁcer by this Act
+or by Rules made under this Act, render such member or ofﬁcer personally liable for such act or omission.
+20.
+Rules for school administration
+(1)
+The Governing Board may after consultation with the Attorney General, make rules—
+(a)
+governing practical legal training and the management of the school;
+(b)
+prescribing enrolment fees and other charges;
+(c)
+prescribing the terms and conditions of service, including the appointment, dismissal,
+salaries and retirement beneﬁts of the members of the staff of the School; and
+(d)
+regulating discipline among members of staff and students.
+(2)
+The Governing Board may consult with other institutions providing legal training on matters
+relating to implementation of the programmes of the School.
+(3)
+Where any rule made under this section is not published in the Gazette, the Governing Board shall
+in such manner as it may determine, bring or cause the rule to be brought to the notice of any
+person who is likely to be affected by the Rules.
+Part IV – Financial provisions
+21.
+Funds of the School
+The funds and resources of the School shall consist of—
+(a)
+fees payable to the School;
+(b)
+such sums as may be appropriated by Parliament for the purposes of the School;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+(c)
+such sums as the Governing Board may from time to time borrow for the purposes of the School;
+(d)
+such sums as may be received by the School through donations, grants, contributions,
+endorsements and such other similar ﬁnancial inputs; and
+(e)
+such sums as may, in any manner become payable to or vested in the School as a result or in the
+course of discharging its functions.
+22.
+Annual budget estimates
+(1)
+In this Act "ﬁnancial year" means any period not exceeding twelve consecutive months designated
+in that behalf by the Governing Board.
+(2)
+At least two months before the commencement of any ﬁnancial year budgeting circle, the principal
+shall prepare or cause to be prepared for the consideration of the Governing Board estimates of the
+revenue and expenditure of the School for the ensuing ﬁnancial year.
+(3)
+The Governing board shall, after receiving the estimates report under subsection (2), consider and
+adopt the estimates subject to such modiﬁcations and amendments as the Governing Board may
+consider appropriate.
+(4)
+The annual budget estimates shall contain provisions for all the estimated expenditure for the
+ensuing ﬁnancial year and in particular—
+(a)
+the payment of salaries, allowances and other charges in respect of the staff and the
+Governing Board and the Committee;
+(b)
+the payment of construction, improvement, maintenance and replacement of any building or
+other immovable property of the School;
+(c)
+the proper maintenance and replacement of the furniture, equipment and other supplies of
+the School;
+(d)
+the management and implementation of practical training programmes; and
+(e)
+the creation of such reserve fund to meet future contingent liabilities as the Governing Board
+may think ﬁt.
+(5)
+No expenditure shall be incurred for the purposes of the School except in accordance with the
+provisions of the annual budget estimates or any supplementary budget estimates adopted by the
+Governing Board.
+(6)
+A copy of the annual budget and of every supplementary budget estimate, if any shall, immediately
+after the Governing Board adoption be forwarded to the Minister.
+(7)
+the Minister shall, upon receipt of the annual budget estimates or any supplementary budget
+estimates, approve or disapprove the same or may approve subject to such amendments as he may
+deem ﬁt.
+(8)
+Where the Minister has approved any annual budget estimates or any supplementary budget
+estimates, such budget estimates shall he binding on the Governing Board which subject to
+subsection (9) shall conﬁne the disbursement within the items and the amounts contained in the
+budget estimates or supplementary budget estimates as approved by the Minister.
+(9)
+The Governing Board may—
+(a)
+make disbursement with the sanction in writing of the Minister notwithstanding that such
+disbursement is not provided for in any budget:
+(b)
+transfer a sum from the amount of expenditure provided for in any budget in respect of any
+item, to any other item contained in such budget; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+(c)
+adjust expenditure limits to take account of circumstances not reasonably foreseeable at
+the time the budget was prepared, subject to submission of supplementary budget to the
+Minister within two months of such alteration of expenditure.
+23.
+Accounts and audit
+(1)
+The Governing Board shall cause to be provided and kept proper books of accounts and records
+with respect to the receipt and expenditure of money by and other ﬁnancial transactions of the
+School, and shall cause to be made for every ﬁnancial year a balance sheet showing the details of
+the income and expenditure of the School and all its assets and liabilities.
+(2)
+Within three months after the close of each ﬁnancial year the accounts including the balance sheet
+of the School in respect of that ﬁnancial year shall he submitted to and audited by the Controller
+and Auditor General.
+(3)
+Such audited balance sheet shall be placed before a meeting of the Governing Board and, if adopted
+by the Governing Board shall be endorsed with a certiﬁcate that it has been so adopted.
+(4)
+As soon as the counts of the School have been audited and in any case not later than six months
+after the close of the ﬁnancial year, the Governing Board shall submit to the Minister a copy of the
+audited statement of the accounts together with a copy of the report made by the auditor on the
+statements of accounts.
+24
+Financial report
+(1)
+The Minister after receiving the report, lay it before the National Assembly.
+(2)
+The report shall contain—
+(a)
+a copy of the edited accounts of the School;
+(b)
+a copy of the edited report, if any; and
+(c)
+a copy of the report regarding the activities of the School in the preceeding ﬁnancial year.
+25.
+Investments of the School
+The Governing Board shall, with the approval of the minister responsible for the ﬁnance, have power to
+invest the fund of the School
+Part V – Miscellaneous provisions
+26.
+Amendments of the Schedule
+The Minister may, by order published in the Gazette, amend, vary or alter the Schedule.
+27.
+By-laws
+(1)
+The Governing Board may, with the approval of the Minister, make By-laws for the better carrying
+out of the purposes of this Act.
+(2)
+Without prejudice to the generality of subsection (1), the Governing Board may make By-laws—
+(a)
+prescribing awards which may be conferred or granted by the School;
+(b)
+prescribing the conditions which may be satisﬁed before the grant of particular award;
+(c)
+prescribing instruction for programmes to be provided by the School;
+(d)
+regulating the conduct of examinations; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+(e)
+ﬁxing the duration and number of practical training terms.
+28.
+Transitional provisions
+Upon commencement of this Act, law graduates who have undergone internship programme conducted
+by the ofﬁce of the Attorney General or externship programme conducted under the auspices of the
+University of Der es Salaam shall be exempted from the requirements of this Act.
+Part VI – Transitional and consequential amendments
+29.
+Construction
+This Part shall be read as one with the Advocates Act hereinafter referred to as the "principal Act".
+[Cap. 341]
+30.
+Amendment of section 5
+The principal Act is amended by inserting the following provisions immediately after section 5B:
+"5C.
+Establishment of the Permanent Secretariat
+(1)
+There shall be a Permanent Secretariat which shall be responsible for the
+day to day administration and management of the Council.
+(2)
+During the interim period, the Permanent Secretariat shall be responsible
+for allocation of law graduates from accredited universities for purposes of
+undertaking practical legal training."
+(3)
+The "interim period" referred to in Subsection (2) means a period
+commencing from the date of coming into operation of the law School of
+Tanzania Act, 2007 up to a date on which the conduct of practical legal
+training shall commence."
+5D.
+Functions of the Permanent Secretarial in relation to the Law School
+The functions of the Permanent Secretariat shall be to provide logistical and
+technical support to the Council in monitoring and control of practical legal training
+programme in Tanzania.
+Schedule (Made under section 15(4))
+Matters related to the Governing Board
+1.
+Tenure of ofﬁce
+(1)
+Subject to the provisions of this Schedule even member of the Governing Board shall hold ofﬁce for
+a period of three years from the date of his appointment but may be eligible for re-appointment for
+another period of three years.
+(2)
+Notwithstanding subparagraph (1) of this paragraph, a member may resign at any time by giving
+notice in writing to the appointing authority and from the date speciﬁed in the notice or, if no date
+is so speciﬁed in the notice, from the date of the receipt of the notice by the appointing authority;
+he shall cease to be a member.
+(3)
+A person who is a member by virtue of his holding some other ofﬁce shall cease to be a member
+upon his cessation to hold the ofﬁce by virtue of which he is a member.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+2.
+Termination of appointment
+Where any member of the Governing Board absents himself from three consecutive meetings of the
+Governing Board without reasonable excuse, the Governing Board shall advise the appointing authority
+who may terminate the appointment of such a member and appoint a new member in his place.
+3.
+Where a member ceases to be a member
+Where any member of the Governing Board ceases to be such a member by resignation or death or is
+unable to perform his functions as such member by reason of his absence from the United Republic or by
+reason of any inﬁrmity of body or mind or where the appointing authority terminates his appointment
+under paragraph 2, the appointing authority may appoint another member in his place and the member so
+appointed shall, subject to the provisions of this Schedule, hold ofﬁce for the remainder of the term of his
+predecessor.
+4.
+Temporary member
+Where any member of the Governing Board other than chairman is by reason of illness, inﬁrmity or
+absence from the United Republic or is unable to attend any meeting of the Governing Board, the
+appointing authority may appoint a temporary member in his place and such temporary member shall
+cease to hold ofﬁce upon resumption of the substantive member.
+5.
+Vice-chairman
+The Governing Board shall elect one of its members to be a Vice-Chairman, and any member elected as a
+Vice Chairman shall, subject to his continuing to be a member hold ofﬁce of Vice-Chairman for a term to
+be ﬁxed by the Governing Board, and shall be eligible for re-election after the end of that period.
+6.
+Power of Chairman and Vice-Chairman
+(1)
+The chairman shall preside at all meetings of the Governing Board.
+(2)
+Where at any meeting of the Governing Board the Chairman is absent the Vice-Chairman shall
+preside.
+(3)
+In the absence of both the Chairman and Vice-Chairman at any meeting of the Governing Board the
+members present may from amongst their number elect a temporary Chairman who shall preside at
+that meeting.
+(4)
+The Chairman, Vice-Chairman or temporary Chairman presiding at any meeting of the Governing
+board shall have a vote and in the event of an equality of votes, shall have a casting vote in addition
+to his deliberative vote.
+7.
+Meeting and procedure of the Governing Board
+(1)
+Subject to any general or speciﬁc direction of the Chairman, the Governing Board shall meet not
+less than four times during every ﬁnancial year and at such additional times as may ﬁxed by the
+Chairman or if he is absent from the United Republic or unable for any reason to act, the Vice-
+Chairman shall preside over the meetings.
+(2)
+The Secretary to the Governing Board shall give to each member of the Board fourteen days notice
+of the time, date and place of every meeting of the Governing Board.
+8.
+Quorum
+One half of the total number of members shall form a quorum for a meeting of the Governing Board but
+certain decisions may require a high number of members.
+9.
+Decision by vote
+Subject to the provisions relating to a casting vote, all questions at the meeting of the Governing Board
+shall be determined by the majority of the votes of the members present; and if any member refuses or
+fails to vote on any question, he shall be deemed to have cast a negative vote.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Law School of Tanzania Act, 2007 (Act 5 of 2007) 
+ Tanzania
+10.
+Decision by circulation of papers
+(1)
+Notwithstanding the provisions of this Schedule decisions may be made by the Governing Board
+without a meeting by circulation of the relevant papers among the members and the expression of
+the views of the majority thereof in writing.
+(2)
+Any member of the Governing Board shall be entitled to require that any decision made under
+subparagraph (1) be deferred and the subject matter be considered at a meeting of the Governing
+Board.
+11.
+Seal of the School
+(1)
+The seal of the School shall be of such shape, size and form as the Governing Board may determine
+(2)
+The seal shall be authorized by the signature of the Principal or any other ofﬁcer of the School
+authorized by the Principal in that behalf.
+12.
+Execution of document
+All documents to which the School is a party other than documents required by law to be under seal and
+all decisions of the Governing Board, may be signed under the hand of the Principal or other ofﬁcer of the
+School authorized by the Principal in that behalf.
+13.
+Records of proceedings of the Governing Board
+(1)
+Minutes in proper form of each meeting of the Governing Board shall be kept and shall be conﬁrmed
+by the Governing Board at the meeting and signed by the Chairman of the meeting.
+(2)
+The Governing Board shall cause minutes of all proceedings of meetings of the Governing Board to
+be entered in a book kept for that purpose.
+14.
+Proceedings not to be invalidated by irregularity
+No act or proceeding of the Governing Board shall be invalid by reason of the number of members not
+being complete at the time of such act or proceedings or of any defect in the appointment of any member
+or the fact that any member was at the time disqualiﬁed or disentitled to act as such.
+15.
+Governing Board to regulate its proceedings
+Subject to the provisions of this Schedule the Governing board may regulate its own proceedings.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13

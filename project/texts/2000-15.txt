@@ -1,0 +1,634 @@
+Tanzania
+Tax Revenue Appeals Act
+Chapter 408
+Legislation as at 30 November 2019
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 3 of 2021, Act 5 of 2022, Act 6 of 2024.
+There may have been updates since this ﬁle was created.
+PDF created on 25 February 2025 at 09:55.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2000/15/eng@2019-11-30
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Tax Revenue Appeals Act (Chapter 408)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title .................................................................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 1
+Part II – Establishment of the Tax Revenue Appeals Board and Tax Revenue Appeals Tribunal ............................................ 2
+4. Establishment and composition of Board ....................................................................................................................................... 2
+5. Tenure of ofﬁce of Chairman and members ..................................................................................................................................  2
+6. Secretary of Board ................................................................................................................................................................................... 3
+7. Jurisdiction of Board ................................................................................................................................................................................ 3
+7A. Appeal against tax assessment ........................................................................................................................................................ 3
+8. Establishment and composition of Tribunal ..................................................................................................................................  3
+9. Tenure of ofﬁce of Chairman and members ..................................................................................................................................  4
+10. Registrar of Tribunal ............................................................................................................................................................................. 4
+11. Jurisdiction of Tribunal ........................................................................................................................................................................ 4
+Part III – Objection to tax assesment .........................................................................................................................................................  4
+12. *** ................................................................................................................................................................................................................. 4
+13. *** ................................................................................................................................................................................................................. 4
+14. *** ................................................................................................................................................................................................................. 4
+15. Finality of assessment ......................................................................................................................................................................... 5
+Part IV – Appeals generally ............................................................................................................................................................................. 5
+16. Right of appeal to Board and to Tribunal .................................................................................................................................... 5
+17. Powers of Board and Tribunal ........................................................................................................................................................... 6
+Part V – Proceedings of the Board and Tribunal ..................................................................................................................................... 6
+18. Procedure on hearing ........................................................................................................................................................................... 6
+19. Appeals affecting two or more persons ........................................................................................................................................ 7
+20. Opinion of members ............................................................................................................................................................................  7
+21. Disclosure of interest ........................................................................................................................................................................... 7
+22. Hearing ...................................................................................................................................................................................................... 7
+23. Witnesses .................................................................................................................................................................................................. 8
+24. Enforcement of decisions of Board and Tribunal ......................................................................................................................  8
+25. Appeal to Court of Appeal ................................................................................................................................................................. 8
+26. Costs ...........................................................................................................................................................................................................  8
+Part VI – Offences and penalties ..................................................................................................................................................................  9
+27. Offences and penalties ........................................................................................................................................................................ 9
+ii
+Part VII – Financial and miscellaneous provisions ................................................................................................................................. 9
+28. Sources of funds of Board and Tribunal ....................................................................................................................................... 9
+29. Accounts and audit ...............................................................................................................................................................................  9
+30. Remuneration .......................................................................................................................................................................................... 9
+Part VIII – General provisions ...................................................................................................................................................................... 10
+31. Indemnity of Chairman, members of Board and Tribunal .................................................................................................... 10
+32. Seal of Board or Tribunal ................................................................................................................................................................  10
+33. Minister may make rules .................................................................................................................................................................. 10
+34. Transitional provisions ......................................................................................................................................................................  10
+35. Savings .................................................................................................................................................................................................... 10
+iii
+Tax Revenue Appeals Act (Chapter 408) 
+ Tanzania
+Tanzania
+Tax Revenue Appeals Act
+Chapter 408
+Commenced on 1 June 2001
+[This is the version of this document as it was at 30 November 2019 to 30 June 2021.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Amended by Finance Act, 2005 (Act 13 of 2005) on 1 July 2005]
+[Amended by Finance Act, 2006 (Act 6 of 2006) on 1 July 2006]
+[Amended by Finance Act, 2007 (Act 16 of 2007) on 1 July 2007]
+[Amended by Tax Administration Act (Chapter 438) on 1 August 2015]
+[Amended by Written Laws (Miscellaneous Amendments) Act, 2016 (Act 3 of 2016) on 8 July 2016]
+[G.N. No. 126 of 2001; Acts Nos. 15 of 2000; 15 of 2004; 13 of 2005; 6 of 2006; 16 of 2007; 10 of 2015; 3 of 2016]
+An Act to provide for the establishment of the Tax Revenue Appeals Board and the Tax Revenue Appeals
+Tribunal and to provide for related matters
+Part I – Preliminary provisions
+1.
+Short title
+This Act may be cited as the Tax Revenue Appeals Act.
+2.
+Application
+This Act shall apply to Mainland Tanzania as well as to Tanzania Zanzibar.
+3.
+Interpretation
+In this Act unless the context otherwise requires—
+"Act" means the Tax Revenue Appeals Act;
+"appellant" means any person who lodges an appeal before the Board or the Tribunal;
+"assessment" means an assessment of tax as determined or ascertained in each of the respective tax law;
+"Board" means the Tax Revenue Appeals Board established under section 4(1);
+"Commissioner General" means the Commissioner General appointed under section 16 of the Tanzania
+Revenue Authority Act and includes any person appointed as Commissioner in respect of any tax;
+[Cap. 399]
+"Court of Appeal" means the Court of Appeal established by Article 117(1) of the Constitution of the
+United Republic;
+[Cap. 2]
+"High Court" means the High Court of Tanzania or the High Court of Zanzibar;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Tax Revenue Appeals Act (Chapter 408) 
+ Tanzania
+"member" in respect of members of the Board, or the Tribunal means the Chairman, Vice-Chairman and
+other members appointed under sections 4(2)(c) and 8(2)(c);
+"Minister" means the Minister responsible for ﬁnance;
+"party" means a person or his duly authorised agent who refers a matter or dispute to the Board or lodges
+an appeal in the Tribunal and includes the Commissioner General or a person authorised on that behalf;
+"Register" means the Register kept by the Registrar of the Tribunal or the Secretary of the Board in which
+all particulars relating to application or appeals are entered;
+"Registrar" means the Registrar of the Tax Revenue Appeals Tribunal appointed under section 10(1);
+"revenue" means taxes, duties, fees, levies, ﬁnes or other monies imposed by or collected under the law or
+the speciﬁed provisions of the laws set out in the First Schedule to the Tanzania Revenue Authority Act;
+[Cap 399]
+"Secretary" means the Secretary of the Tax Revenue Appeals Board appointed under section 6(1) of the
+Act;
+"tax" means any revenue collected or due under any written law; and
+"Tribunal" means the Tax Revenue Appeals Tribunal established under section 8(1).
+[Acts Nos. 6 of 2006; 16 of 2007 s. 24; Cap. 408]
+Part II – Establishment of the Tax Revenue
+Appeals Board and Tax Revenue Appeals Tribunal
+4.
+Establishment and composition of Board
+(1)
+There is established a Board to be known as the Tax Revenue Appeals Board.
+(2)
+The Board shall consist of—
+(a)
+a Chairman who shall be appointed by the Minister;
+(b)
+three Vice-Chairmen who shall be appointed by the Minister, one of whom shall be from
+Tanzania Zanzibar;
+(c)
+not more than twelve other members who shall be appointed by the Minister from each
+region who shall sit in the Board for the purposes of hearing and determining any appeal
+originating in the region from which they are appointed.
+(3)
+A person may be appointed to be—
+(a)
+Chairman if he is a principal legal ofﬁcer or a person having adequate knowledge of taxation;
+(b)
+member of the Board if he has knowledge of, and experience in, taxation law, commercial or
+ﬁnancial matters.
+(4)
+Where any appointment relates to a person from Tanzania Zanzibar, the Minister shall consult the
+Minister responsible for ﬁnance in the Revolutionary Government of Zanzibar.
+[Act No. 3 of 2016 s. 24]
+5.
+Tenure of ofﬁce of Chairman and members
+(1)
+Subject to subsection (2), the ofﬁce of Chairman, Vice Chairman and members of the Board shall
+become vacant upon the occurrence of any one of the following events—
+(a)
+resignation;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Tax Revenue Appeals Act (Chapter 408) 
+ Tanzania
+(b)
+in relation to a member other than a Chairman and Vice Chairman, absence without a
+reasonable cause from three consecutive sessions of the Board;
+(c)
+death or inability to perform his functions by reason of sickness;
+(d)
+conviction of an offence against section 21(3) of this Act.
+(2)
+A member of the Board shall, unless his appointment is sooner terminated, hold ofﬁce for a term of
+three years and shall be eligible for reappointment for one additional term.
+6.
+Secretary of Board
+(1)
+The Minister shall appoint a suitable person, from amongst senior judicial ofﬁcers or law ofﬁcers
+from the Government or public sector to be the Secretary of the Board.
+(2)
+The Secretary of the Board shall perform all administrative and judicial functions as provided for
+under this Act and as may be assigned to him by the Chairman of the Board.
+[Acts Nos. 16 of 2007 s. 25; 3 of 2016 s. 25]
+7.
+Jurisdiction of Board
+The Board shall have sole original jurisdiction in all proceedings of a civil nature in respect of disputes
+arising from revenue laws administered by the Tanzania Revenue Authority.
+[Act No. 16 of 2007 s. 26]
+7A.
+Appeal against tax assessment
+The Board shall not entertain any appeal arising from assessment of tax unless part VII of the Tax
+Administration Act is complied with.
+[Cap. 438; Acts Nos. 16 of 2007 s. 27; 10 of 2015 s. 107]
+8.
+Establishment and composition of Tribunal
+(1)
+There is established a Tribunal to be known as the Tax Revenue Appeals Tribunal.
+(2)
+The Tribunal shall consist of—
+(a)
+a Chairman who shall be appointed by the President after consultation with the Chief
+Justice;
+(b)
+three Vice-Chairmen who shall be appointed by the President, one of whom shall be from
+Tanzania Zanzibar;
+(c)
+not more than ten other members who shall be appointed by the Minister.
+(3)
+A person may be appointed to be—
+(a)
+Chairman if he holds or has previously held or is qualiﬁed for appointment to a higher
+judicial ofﬁce in the United Republic;
+(b)
+member of the Tribunal if he has knowledge of, and experience in, taxation law, commercial
+or ﬁnancial matters.
+(4)
+Where any appointment relates to a person from Tanzania Zanzibar, the appointing authority shall
+consult the President of Zanzibar.
+[Act No. 3 of 2016 s. 26]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Tax Revenue Appeals Act (Chapter 408) 
+ Tanzania
+9.
+Tenure of ofﬁce of Chairman and members
+(1)
+Subject to subsection (2), the ofﬁce of Chairman, Vice Chairman or members of the Tribunal shall
+become vacant upon the occurrence of any one of the following events—
+(a)
+resignation;
+(b)
+in relation to a member other than a Chairman or Vice Chairman, absence without a
+reasonable cause from three consecutive sessions of the Tribunal;
+(c)
+death or inability to perform his functions by reason of sickness;
+(d)
+cessation to be a judge, and, in the case of a Vice-Chairman and a member, cessation to
+practise on disciplinary grounds conﬁrmed by the body authorised by law to take disciplinary
+measures against a person possessing qualiﬁcation in relation to which such Vice-Chairman
+or a member was qualiﬁed to be appointed as such; or
+(e)
+conviction of an offence against section 21(3) of this Act.
+(2)
+A member of the Tribunal shall, unless his appointment is sooner terminated, hold ofﬁce for three
+years and shall be eligible for re-appointment for one additional term.
+10.
+Registrar of Tribunal
+(1)
+The Minister shall appoint a public ofﬁcer, being a judicial ofﬁcer or law ofﬁcer, to be the Registrar
+of the Tribunal.
+(2)
+The Registrar shall perform all administrative and judicial functions as provided for under this Act
+and as may be assigned to him by the Chairman of the Tribunal.
+[Acts Nos. 16 of 2007 s. 28; 3 of 2016 s. 27]
+11.
+Jurisdiction of Tribunal
+(1)
+The Tribunal shall have sole jurisdiction in all appeals arising from decision of the Board on
+disputes on which original jurisdiction is conferred on the Board.
+(2)
+Notwithstanding subsection (1), the Tribunal shall exercise general powers of supervision over the
+Board in the exercise of its powers under this Act and may in that respect, call for and inspect the
+records of any proceedings before the Board and may revise any decision thereof.
+Part III – Objection to tax assesment
+12.
+***
+[Repealed by Act No. 10 of 2015 s. 108]
+13.
+***
+[Repealed by Act No. 10 of 2015 s. 108]
+14.
+***
+[Repealed by Act No. 10 of 2015 s. 108]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Tax Revenue Appeals Act (Chapter 408) 
+ Tanzania
+15.
+Finality of assessment
+(1)
+Where in relation to any assessment—
+(a)
+no notice of objection has been given; or
+(b)
+a notice of objection has been given and—
+(i)
+the assessment has been amended under subsection (1) of section 52 of the Tax
+Administration Act;
+(ii)
+a notice of objection has been given and the assessment has been amended under
+subsection (3) of section 52 of Tax Administration Act in such a way that no appeal
+will be available against the amendment;
+(iii)
+an appeal has not been preferred against any determination of an objection by the
+Commissioner General; or
+(iv)
+the objection has been ﬁnally determined on assessment of tax on an appeal,
+the assessment as made, or as amended, or as determined on appeal, as the case may be, shall be
+ﬁnal and conclusive.
+(2)
+Nothing in this section shall prevent the Commissioner General from making any additional
+assessment which does not involve re-opening of any matter that has been determined on an
+appeal or an assessment.
+(3)
+When any fraud or any gross or wilful neglect has been committed by or on behalf of any person
+in connection with or in relation to any tax, duty or levy the Commissioner General may make an
+additional assessment on that person notwithstanding that it involves re-opening a matter which
+has been determined on such appeal.
+[Acts Nos. 15 of 2004 s. 59; 16 of 2007 s. 31; 10 of 2015 s. 109; Cap. 4 s. 8; Cap. 438]
+Part IV – Appeals generally
+16.
+Right of appeal to Board and to Tribunal
+(1)
+Any person who is aggrieved by an objection decision of the Commissioner General made under the
+Tax Administration Act may appeal to the Board.
+(2)
+Deleted
+(3)
+The Board shall not entertain an appeal pursuant to this section unless—
+(a)
+a notice of appeal is served upon the Commissioner General within thirty days following the
+date on which a notice of ﬁnal determination of assessment of tax or any other decision by
+the Commissioner General in accordance with subsection (1) is served on the appellant; and
+(b)
+the appeal is lodged with the Board within forty-ﬁve days following the date on which the
+notice of ﬁnal determination of assessment of tax or any other decision by the Commissioner
+General in accordance with subsection (1) is served on the appellant.
+(4)
+A party who is aggrieved by the decision of the Board may appeal against that decision to the
+Tribunal within thirty days from the date of service of the decision and proceedings of the Board
+and shall serve to the opposite party the notice of intention to appeal within ﬁfteen days from the
+date of the decision.
+(5)
+The Board or Tribunal, may extend the limit of time set under subsection (3) or subsection (4) of
+this section if it is satisﬁed that the failure by a party to give notice of appeal, lodge an appeal or to
+effect service to the opposite party was occasioned by absence from the United Republic, sickness or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Tax Revenue Appeals Act (Chapter 408) 
+ Tanzania
+other reasonable cause, subject to such terms and conditions as to costs as it may consider just and
+appropriate.
+(6)
+Where an objector prefers an appeal to the Board or to the Tribunal, any tax deposited pursuant to
+section 51 (5) of the Tax Administration Act shall continue to remain deposited with Commissioner
+General pending the ﬁnal determination of the appeal.
+[Cap. 438]
+[Cap. 438; Acts Nos. 15 of 2004 s. 60; 16 of 2007 s. 32; 10 of 2015 s. 110]
+17.
+Powers of Board and Tribunal
+(1)
+The Board and the Tribunal shall respectively have the power—
+(a)
+to take evidence on oath;
+(b)
+to resolve any complaint or appeal by mediation, conciliation or arbitration;
+(c)
+to issue warrants of arrest for failure to comply with summons;
+(d)
+to order payment of costs in relation to any matter referred to the Board or the Tribunal;
+(e)
+to dismiss any matter before it; and
+(f)
+to adjourn the hearing of any proceedings before it.
+(2)
+Notwithstanding subsection (1), the Board or the Tribunal shall have the power to summon and
+hear any witness and receive evidence in the manner and to the same extent as if it were a court
+exercising civil jurisdiction in a civil case and the provisions of the Civil Procedure Code, relating
+to summoning of witnesses, the taking of testimony on oath, and noncompliance with a witness
+summons shall apply in relation to an appeal before the Board but the Tribunal may not admit any
+fresh evidence save in the circumstance in which the High Court may admit fresh evidence on a ﬁrst
+appeal in a civil case.
+[Cap. 33]
+Part V – Proceedings of the Board and Tribunal
+18.
+Procedure on hearing
+(1)
+Proceedings of the Board and Tribunal shall be of judicial nature and shall be conducted on such
+occasions and at the places as the Chairman may direct.
+(2)
+In every proceedings before the Board and before the Tribunal—
+(a)
+the appellant shall appear either in person or by his duly authorised agent on the day and
+at the time ﬁxed for hearing of the appeal but if it is proved to the satisfaction of the Board
+or Tribunal, as the case may be, that owing to absence of the appellant from the United
+Republic, or due to sickness or any other reasonable cause, he is prevented from attending
+or cause to be represented at the hearing of the appeal on the date and the time ﬁxed for
+hearing, the Board or the Tribunal, as the case may be, may adjourn the hearing of the appeal
+for such reasonable time as it may think appropriate;
+(b)
+the onus of proving that the assessment or decision in respect of which an appeal is preferred
+is excessive or erroneous shall be on the appellant;
+(c)
+the appellate authority may conﬁrm, reduce, increase or annul the assessment concerned or
+make such other order thereon as it may think ﬁt;
+(d)
+the costs of the appeal shall be in the discretion of the appellate authority;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Tax Revenue Appeals Act (Chapter 408) 
+ Tanzania
+(e)
+the appellate authority shall, within ﬁfteen days of its decision, cause a notice of such
+decision and of the date thereof to be issued and such notice shall be served on the parties to
+the appeal;
+(f)
+where the decision of the appellate authority results in any amendment to an assessment,
+the assessment shall be amended accordingly and the Commissioner General shall cause
+a notice setting out such amendment and the amount of tax payable to be served on the
+person assessed.
+19.
+Appeals affecting two or more persons
+Where any appeal is lodged under this Part against any decision or act of the Commissioner General which
+affects, or is likely to affect two or more persons, then—
+(a)
+a person lodging an appeal shall serve a copy of all the appeal documents on all other such persons
+who shall be entitled to appear on the hearing of the appeal as if they were parties thereto;
+(b)
+if the Board considers that any other person be joined, it may order that a copy of all the appeal
+documents shall be served on such other person who shall be entitled to appear on the hearing of
+the appeal as if he were a party thereto.
+[Act No. 10 of 2015 s. 111]
+20.
+Opinion of members
+For purposes of determining any matter, the Chairman or the Vice-Chairman as the case may be, shall
+not be bound by the opinion of any member but, if he disagrees with the opinion of any member, he shall
+record the opinion of such member or members differing with him and reasons for his disagreement.
+21.
+Disclosure of interest
+(1)
+Where a member present at a sitting of the Board or the Tribunal at which any matter in which a
+member or immediate family of a member is directly or indirectly interested in a private capacity,
+is the subject of consideration, that member shall as soon as is practicable after or before the
+commencement of the proceedings of the Board or the Tribunal, disclose that interest and shall not,
+unless the Board and the Tribunal otherwise direct, take part in the determination of the appeal or
+give an opinion on any question relating to that matter.
+(2)
+A disclosure of interest made by a member shall be recorded as part of the proceedings in relation
+to the matter under determination.
+(3)
+A member who sits and takes part in the proceedings of the Board or the Tribunal in contravention
+of subsection (1) commits an offence against this Act.
+22.
+Hearing
+(1)
+The Secretary or the Registrar, as the case may be, shall advise all parties in writing of the time and
+place of the hearing, and shall give the parties not less than fourteen days notice.
+(2)
+A hearing of appeal shall be in public unless a party to the proceedings otherwise applies and the
+Board or the Tribunal directs that the proceedings or part of it, be heard in camera.
+(3)
+Parties may appear in person at a hearing or be represented by any other person being an advocate
+or any other person registered as tax consultant, accountant or auditor and the Commissioner
+General may be represented by any person duly authorised on that behalf.
+(4)
+If a party to the proceedings or a person duly appointed by him fails to appear at the hearing, the
+Board or the Tribunal shall consider the appeal in the manner it thinks ﬁt.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Tax Revenue Appeals Act (Chapter 408) 
+ Tanzania
+(5)
+Evidence before the Board and the Tribunal may be given orally or through afﬁdavits or in such
+other manner as the Board or the Tribunal may deem ﬁt.
+(6)
+During the proceedings, the Board or the Tribunal shall not be bound by the rules or practice as to
+evidence and may seek to be informed in relation to any matter in such manner as it thinks ﬁt as
+may result in the expeditious determination of an appeal.
+23.
+Witnesses
+(1)
+The Board or the Tribunal may call any person to attend at a hearing and give evidence including
+the production of any document if the Board or the Tribunal believes such evidence will assist in its
+deliberations.
+(2)
+A person summoned to attend and give evidence to the Board or the Tribunal shall be paid
+allowances and expenses at the rates speciﬁed by the Board or the Tribunal.
+24.
+Enforcement of decisions of Board and Tribunal
+(1)
+The Board or Tribunal, as the case may be, may deliver its decisions at the end of a hearing, but in
+any case the decision shall be in writing and sent to all parties to the proceedings within fourteen
+days of the delivery of the decision.
+(2)
+The Secretary or the Registrar, as the case may be, shall serve to all parties copies of all decisions
+duly endorsed and the date of issue marked on.
+(3)
+Any decree or order of the Board or the Tribunal given in the exercise of its jurisdiction under this
+Act shall be enforceable and executed as if it were a decree or order issued by a court of law.
+(4)
+An appeal shall not operate as a bar for execution of any decree or order of the Board or Tribunal as
+the case may be.
+25.
+Appeal to Court of Appeal
+(1)
+Any person who is aggrieved by the decision and decree of the Tribunal may prefer an appeal to the
+Court of Appeal.
+(2)
+Appeal to the Court of Appeal shall lie on matters involving questions of law only and the
+provisions of the Appellate Jurisdiction Act and the rules made thereunder shall apply mutatis
+mutandis to appeals from the decision of the Tribunal.
+[Act No. 3 of 2016 s. 28; Cap. 141]
+26.
+Costs
+(1)
+The Tribunal or the Board may issue an order to award costs as it considers appropriate to any party
+to the proceedings to be paid by the other party within such period as the Tribunal or the Board may
+determine.
+(2)
+The Registrar or the Secretary shall, in addition to the functions conferred upon him under the Act,
+assess bill of costs in relation to any costs, which may be payable in respect of which proceedings
+have been conducted by the Tribunal or the Board.
+(3)
+An appeal against the decision of the Registrar or the Secretary regarding taxation of costs shall be
+heard by the Chairman or Vice-Chairman.
+[Act No. 16 of 2007 s. 33]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Tax Revenue Appeals Act (Chapter 408) 
+ Tanzania
+Part VI – Offences and penalties
+27.
+Offences and penalties
+(1)
+Any person who—
+(a)
+being required to attend the proceedings pursuant to the provisions of this Act, fails without
+reasonable excuse to attend or fails to take an oath or make afﬁrmation as required by the
+Board or the Tribunal;
+(b)
+being summoned to produce any document, book or paper which is in his possession or
+under his control, without reasonable excuse, fails or refuses to produce it;
+(c)
+makes any statement which he knows to be false or which he has no reason to believe to be
+true;
+(d)
+omits or suppresses any information required by the Board or the Tribunal in the exercise of
+its jurisdiction or relevant to the exercise of such jurisdiction;
+(e)
+in any manner misleads, obstructs, insults or disturbs the Board or the Tribunal; or
+(f)
+sits and takes part in the proceedings of the Board or Tribunal contrary to section 21(3),
+commits an offence and on conviction shall be liable to a ﬁne not exceeding two hundred thousand
+shillings or to imprisonment for a term not exceeding two years or to both.
+(2)
+A member of the Board or the Tribunal who is convicted under subsection (1)(f) shall, in addition to
+the sentence which may be imposed by the court, be disqualiﬁed from being a member of the Board
+or the Tribunal as the case may be.
+Part VII – Financial and miscellaneous provisions
+28.
+Sources of funds of Board and Tribunal
+(1)
+The funds of the Board and the Tribunal shall consist of-
+(a)
+the sums of money as may be appropriated by the National Assembly;
+(b)
+such donations, grants or bequeaths as the Board and the Tribunal may receive from any
+person or organisation; and
+(c)
+any other income which may be paid to the Board or the Tribunal in the cause of the
+discharge of its functions.
+(2)
+The funds of the Board and the Tribunal shall be applied for the purposes for which the Board and
+the Tribunal is established and in accordance with the directions of the Minister.
+29.
+Accounts and audit
+The Secretary and the Registrar shall each respectively keep proper books of accounts in accordance with
+Government ﬁnancial accounting system and shall be audited by the Controller and Auditor General.
+30.
+Remuneration
+The Chairman, Vice-Chairmen and members of the Board and the Tribunal shall be entitled to
+remuneration as the Minister may determine or as may be stipulated in the letters of appointment.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Tax Revenue Appeals Act (Chapter 408) 
+ Tanzania
+Part VIII – General provisions
+31.
+Indemnity of Chairman, members of Board and Tribunal
+No act done or omitted to be done by the Board or the Tribunal, the Secretary, the Registrar or any
+other person empowered to perform any function under this Act shall, if done or omitted to be done in
+good faith during or in the exercise or purported performance of any function provided under this Act,
+render any member of the Board or the Tribunal, the Secretary or the Registrar or such any other person
+personally liable.
+32.
+Seal of Board or Tribunal
+(1)
+The Board and the Tribunal shall each have a seal to be kept under the custody of the Secretary or
+Registrar
+(2)
+The afﬁxing of the seal of the Board or Tribunal on any document shall be authenticated by the
+signature of either the Chairman, the Vice Chairman or Secretary or Registrar, as the case may be.
+(3)
+A document purporting to be an instrument issued by the Board or the Tribunal and authenticated
+in the manner prescribed under subsection (2) shall be deemed to be a valid instrument and
+admissible in evidence.
+33.
+Minister may make rules
+The Minister may, in consultation with the Chief Justice, make rules generally laying down the procedure
+applicable for the conduct of proceedings by the Board or the Tribunal and the manner in which appeals
+from the Tribunal may be lodged to the Court of Appeal.
+34.
+Transitional provisions
+(1)
+Subject to subsection (2), the Tax Appeals Board and Tax Appeals Tribunal established under the
+Income Tax Act are hereby dissolved.
+(2)
+Every decision or order of the National Tax Appeals Board or Tax Appeals Tribunal which shall
+not have been fully executed or enforced before the date on which the Board or the Tribunal
+commences business, may be executed and enforced after that day as if it were a decision or order of
+the Board or the Tribunal established under this Act.
+(3)
+Proceedings of every appeal in the National Tax Appeals Board or Tax Appeals Tribunal which shall
+not have been fully heard before the date on which the Board or the Tribunal commences business
+shall be continued with and ﬁnally determined within six months from the date on which the Board
+or the Tribunal commences business and any appeal which shall not have been fully heard and
+ﬁnally determined after expiration of six months shall, without any further assurance be transferred
+and be heard by the Board or the Tribunal, as the case may be.
+[Act No. 33 of 1973]
+35.
+Savings
+Nothing in this Act shall be construed as derogating the powers of any court in which any matter which
+was ﬁled in before the commencement of business by the Board or the Tribunal and which remain pending
+before such court but which the Board or the Tribunal has jurisdiction to entertain from continuing,
+concluding and ﬁnally making decision and necessary order on it.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10

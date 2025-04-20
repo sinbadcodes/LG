@@ -1,0 +1,1329 @@
+Tanzania
+Microﬁnance Act, 2018
+Act 10 of 2018
+Legislation as at 23 November 2018
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 6 of 2024.
+There may have been updates since this ﬁle was created.
+PDF created on 25 February 2025 at 09:56.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2018/10/eng@2018-11-23
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Microﬁnance Act, 2018 (Act 10 of 2018)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title and commencement .......................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 1
+Part II – Microﬁnance service providers .....................................................................................................................................................  2
+4. Microﬁnance business ............................................................................................................................................................................  2
+5. Categorization of microﬁnance service providers ........................................................................................................................ 3
+6. Place of business .....................................................................................................................................................................................  3
+7. Governance of microﬁnance service providers .............................................................................................................................. 3
+8. Accountability of microﬁnance service providers ......................................................................................................................... 4
+9. Minimum capital requirements ........................................................................................................................................................... 4
+10. Minimum liquid assets ........................................................................................................................................................................  4
+11. Transformation of microﬁnance service providers ....................................................................................................................  4
+Part III – Administrative provisions .............................................................................................................................................................. 5
+12. Functions of Bank .................................................................................................................................................................................  5
+13. Powers of Bank ....................................................................................................................................................................................... 5
+14. Delegation of powers and functions of Bank .............................................................................................................................  6
+15. Role of Minister ...................................................................................................................................................................................... 6
+Part IV – Licensing of microﬁnance service providers under Tiers 2 and 3 ..................................................................................  7
+16. Prohibition of unlicensed microﬁnance business ...................................................................................................................... 7
+17. Application for licence under Tier 2 ............................................................................................................................................... 7
+18. Application for licence under Tier 3 .............................................................................................................................................. 7
+19. Licencing of foreign microﬁnance service provider .................................................................................................................. 8
+20. Consideration of application ............................................................................................................................................................. 8
+21. Issuance of licence ................................................................................................................................................................................ 8
+22. Validity of licence .................................................................................................................................................................................. 8
+23. Refusal to issue license ......................................................................................................................................................................  8
+24. Re-application and appeal ................................................................................................................................................................. 8
+25. Revocation of licence ........................................................................................................................................................................... 9
+26. Procedure for revocation of licence ................................................................................................................................................ 9
+27. Effect of revocation of licence .......................................................................................................................................................... 9
+Part V – Registration of microﬁnance service providers under Tier 4 ........................................................................................... 10
+28. Registration of microﬁnance service providers under Tier 4 .............................................................................................. 10
+29. Refusal of registration under Tier 4 ............................................................................................................................................  10
+ii
+30. Certiﬁcate of registration ................................................................................................................................................................. 10
+31. Effect of registration .......................................................................................................................................................................... 10
+32. Cancellation of certiﬁcate of registration .................................................................................................................................. 11
+33. Promotion and empowerment of microﬁnance service providers ..................................................................................... 11
+Part VI – Management and supervision of microﬁnance service providers ................................................................................. 12
+(a) – Management of microﬁnance service providers ..................................................................................................................  12
+34. Management of microﬁnance business ...............................................................................................................................  12
+35. Management and take-over ..................................................................................................................................................... 12
+36. Prohibited and permissible activities ................................................................................................................................... 12
+37. Payment of dividends or interests ......................................................................................................................................... 13
+38. Books of accounts and other records ................................................................................................................................... 13
+39. Preparation of accounts ............................................................................................................................................................. 13
+40. Audit of accounts ......................................................................................................................................................................... 13
+41. Appointment of internal auditor ............................................................................................................................................ 13
+42. Disclosure of ﬁnancial statements ........................................................................................................................................  14
+43. Sharing of credit information .................................................................................................................................................. 14
+(b) – Supervision of microﬁnance service providers ..................................................................................................................... 14
+44. Submission of periodic reports ............................................................................................................................................... 14
+45. Access to information ................................................................................................................................................................. 15
+46. Conﬁdentiality ...............................................................................................................................................................................  15
+47. Inspection of microﬁnance business ..................................................................................................................................... 15
+48. Monitoring of microﬁnance business under tier 4 ..........................................................................................................  16
+49. Compliance with Cap.423 .........................................................................................................................................................  16
+Part VII – Microﬁnance consumer protection ......................................................................................................................................... 16
+50. Consumer protection principles ..................................................................................................................................................... 16
+51. Debts collection and recovery ........................................................................................................................................................ 17
+Part VIII – Offences and penalties ............................................................................................................................................................. 17
+52. General penalty ...................................................................................................................................................................................  17
+53. Compounding of offences ................................................................................................................................................................ 17
+Part IX – General provisions ......................................................................................................................................................................... 18
+54. Register of microﬁnance service providers ................................................................................................................................ 18
+55. Publication of microﬁnance service providers .........................................................................................................................  18
+56. Protection for acts done in good faith .......................................................................................................................................  18
+57. Transitional provisions ....................................................................................................................................................................... 19
+58. Local content ........................................................................................................................................................................................ 19
+iii
+59. Liability for acts of bodies of persons ........................................................................................................................................ 19
+60. Regulations ............................................................................................................................................................................................ 19
+61. Disapplication of certain provisions to Tier 4 .........................................................................................................................  20
+Part X – Consequential amendments ........................................................................................................................................................ 20
+(a) – Sub Part I ...........................................................................................................................................................................................  20
+Amendment of the Banking and Financial Institution Act (CAP.342) ............................................................................... 20
+62. Construction ............................................................................................................................................................................  20
+63. Amendment of long title ...................................................................................................................................................  20
+64. Amendment of section 2 .................................................................................................................................................... 20
+(b) – Sub Part II .......................................................................................................................................................................................... 20
+Amendment of Bank of Tanzania Act (CAP.197) ....................................................................................................................... 20
+65. Construction ............................................................................................................................................................................  20
+66. Amendment of section 5 .................................................................................................................................................... 20
+(c) – Sub Part III ......................................................................................................................................................................................... 21
+Amendment of the Cooperative Societies Act (CAP.211) ......................................................................................................  21
+67. Construction ............................................................................................................................................................................. 21
+68. Amendment of section 141 ............................................................................................................................................... 21
+iv
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+Tanzania
+Microﬁnance Act, 2018
+Act 10 of 2018
+Published in Tanzania Government Gazette 47 on 23 November 2018
+Assented to on 21 November 2018
+Commenced on 1 November 2019 by  Microﬁnance Act (Date of Commencement) Notice, 2019
+[This is the version of this document as it was from 23 November 2018 to 30 June 2024.]
+An Act to provide for the licensing, regulation and supervision of microﬁnance business; and to make
+provisions for related matters.
+ENACTED by Parliament of The United Republic of Tanzania.
+Part I – Preliminary provisions
+1.
+Short title and commencement
+This Act may be cited as the Microﬁnance Act, 2018 and shall come into operation on such date as the
+Minister may, by notice published in the Gazette, appoint.
+2.
+Application
+This Act shall apply to Mainland Tanzania.
+3.
+Interpretation
+In this Act, unless the context otherwise requires—
+“Bank” means the Bank of Tanzania;
+“Community microﬁnance group” means group collectively formed and managed by members and
+registered under this Act to undertake microﬁnance business including mobilization of savings from its
+members and provision of loans to its members but does not include:—
+(a)
+community self help groups formed for safety-net purposes and socio-economic welfare of
+members and which do not receive savings and provide loans to its members for the purpose of
+undertaking microﬁnance business;
+(b)
+special interest groups, clubs and associations collecting ﬁnancial contributions from members or
+receiving charity donation formed and registered under the Societies Act for enhancement of their
+economic social welfare but does not undertake microﬁnance business; and
+[Cap.337]
+(c)
+groups occasionally formed for the purpose of receiving donations or fund raising for religion
+purposes or social events including marriages or other customary family related affairs by
+individuals or groups;
+“credit company” means a company duly incorporated under the Companies Act and licensed to
+undertake microﬁnance business under this Act;
+[Cap. 212]
+“credit reference bureau” means an entity specialized in collecting and sale of credit performance
+information for individuals and entities.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+“Commission” means the Tanzania Cooperative Development Commission established under the
+Cooperative Societies Act;
+[Cap. 211]
+“commodity microﬁnance” means the undertaking of microﬁnance business in the form of commodity;
+“consumer” means a client or member of a microﬁnance service provider who acquires or intends to
+acquire the services of the microﬁnance service provider;
+“Delegated Authority” means a public institution delegated by the Bank the mandate to execute the
+functions and powers of the Bank under this Act;
+“entity” means a corporation, partnership, trust, association, joint venture, pool, syndicate, sole
+proprietorship, unincorporated organisation or any other form of undertaking that is not speciﬁcally listed
+herein but that is commonly recognised as an entity; and, includes any Government or government agency
+or institution;
+“ﬁnancial organisation” means an organisation duly incorporated or registered under relevant laws and
+which is licensed to undertake microﬁnance business in accordance with this Act;
+“foreign owned microﬁnance service provider” means a microﬁnance service provider incorporated in
+Tanzania and whose majority owners or shareholders are foreigners;
+“individual money lender” means a person licensed to undertake microﬁnance business of lending
+money to individuals in accordance with the provisions of this Act;
+“microﬁnance business” means the deposit and non-deposit taking business and includes the activities
+stipulated under section 4;
+“micro leasing” means ﬁnance leasing operations where the average value of the asset in the portfolio is
+up to ten million Tanzanian shillings and the leasing term does not exceed twenty four months;
+“microloan” means a loan provided to small enterprises, household and individuals as determined in the
+regulations; “micro insurance” has the meaning ascribed to it under the Insurance Act;
+[Cap 394]
+“microﬁnance service provider” means an entity or a person registered or licenced to undertake
+microﬁnance business under this Act including deposit and non-deposit taking microﬁnance service
+providers as classiﬁed under section 5;
+“Minister” means the Minister responsible for ﬁnance;
+“money laundering” has the meaning ascribed to it under the Anti Money Laundering Act;
+[Cap. 423]
+“place of business” means a branch, ofﬁce, agency or mobile unit of a microﬁnance service provider open
+to the public;
+"Register" means a register of microﬁnance service providers referred to under section 54;and
+“SACCOS” has the meaning ascribed to it under the Cooperative Societies Act.
+[Cap 211]
+Part II – Microﬁnance service providers
+4.
+Microﬁnance business
+(1)
+The microﬁnance business shall be undertaken by microﬁnance service providers which are—
+(a)
+established in terms of their respective laws and recognized under this Act; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+(b)
+established and recognized under this Act.
+(2)
+The microﬁnance service providers under sub-section (1) shall undertake microﬁnance business in
+accordance with the provisions of this Act.
+(3)
+Without prejudice to the generality of subsection (2), the microﬁnance business undertaken under
+this Act shall include—
+(a)
+receiving money, by way of deposits or interest on deposits or borrowing and which is lent to
+members or clients;
+(b)
+accepting savings and providing loans or other credit facilities to micro or small enterprises
+and low income households or individuals;
+(c)
+providing micro credit, micro savings, micro-insurance, micro-leasing, micro-pension and
+micro-housing ﬁnance;
+(d)
+transfer and payment services, including digital microﬁnance services;
+(e)
+undertaking commodity microﬁnance business including provision of commodity loans;
+(f)
+providing ﬁnancial education; and
+(g)
+any other related service as may be prescribed in the regulations.
+5.
+Categorization of microﬁnance service providers
+(1)
+For the purpose of this Act, there shall be four tiers of microﬁnance service providers as follows:
+(a)
+Tier 1, shall comprise of deposit taking microﬁnance service institutions;
+(b)
+Tier 2, shall comprise of non-deposit taking microﬁnance service providers such as
+individual money lenders;
+(c)
+Tier 3, shall comprise of SACCOS; and
+(d)
+Tier 4, shall comprise of community microﬁnance groups.
+(2)
+Deposit taking microﬁnance institutions under sub-clause 1(a) shall be regulated in accordance
+with the Banking and Financial Institutions Act.
+[Cap.342]
+6.
+Place of business
+(1)
+Each microﬁnance service provider shall have a place or places of business with proper address for
+carrying out its microﬁnance business.
+(2)
+Subject to this section, a microﬁnance service provider shall not open or close a place of business
+without the prior approval of the Bank or Delegated Authority.
+(3)
+A microﬁnance service provider which fails to comply with the requirements of this section,
+commits an offence.
+7.
+Governance of microﬁnance service providers
+(1)
+The governance of the microﬁnance service providers shall be as provided for in their respective
+establishing laws or constitutions.
+(2)
+Notwithstanding subsection (1), the Bank or Delegated Authority may, if it is satisﬁed that the
+operations of a microﬁnance service provider is not in compatible with microﬁnance business, issue
+general or speciﬁc directives to the microﬁnance service provider regarding its operations and such
+directives shall be complied.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+8.
+Accountability of microﬁnance service providers
+A microﬁnance service provider shall, for the purposes of undertaking microﬁnance business, be
+accountable to the Bank, Delegated Authority or any other authority in accordance with the applicable
+laws.
+9.
+Minimum capital requirements
+A microﬁnance service provider who undertakes microﬁnance business under this Act shall comply with
+the minimum capital requirements prescribed in the regulations.
+10.
+Minimum liquid assets
+(1)
+A microﬁnance service provider shall maintain such minimum holding of liquid assets as may be
+prescribed in the regulations.
+(2)
+For the purposes of this section, “liquid assets” means—
+(a)
+notes and coins which are legal tender in the United Republic;
+(b)
+balances held at banks or microﬁnance service providers;
+(c)
+treasury bills and bonds which are freely marketable and re-discountable at the Bank; or
+(d)
+such other assets as the Bank or Delegated Authority may specify.
+11.
+Transformation of microﬁnance service providers
+(1)
+Any microﬁnance service provider may, upon application and attaining the required criteria
+prescribed in the regulations, transform from its respective Tier to another Tier.
+(2)
+Where a microﬁnance service provider transforms to another tier, such microﬁnance service
+provider shall be regulated in accordance with the laws governing the respective tier and this Act.
+(3)
+For the purposes of this section, the criteria for transformation of a microﬁnance service provider
+shall include—
+(a)
+Minimum capital requirement for transformation;
+(b)
+number of members and customers that qualiﬁes for transformation;
+(c)
+nature of microﬁnance service business that may transform; and
+(d)
+any other relevant criteria prescribed in the regulations.
+(4)
+Notwithstanding the provisions of this section, the Bank may, prior to directing transformation
+of microﬁnance service provider, conduct an assessment regarding sustainability of microﬁnance
+service provider after transformation.
+(5)
+Where upon assessment, the Bank is satisﬁed that a microﬁnance service provider meets the
+criteria for transformation, it may direct transformation of such microﬁnance service provider upon
+such terms and conditions as may be prescribed by the Bank.
+(6)
+Where a microﬁnance service provider without reasonable cause, fails to comply with the directive
+issued under sub section (5), the Bank shall take such measures as may be appropriate to ensure
+compliance.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+Part III – Administrative provisions
+12.
+Functions of Bank
+(1)
+The Bank shall be responsible to oversee and monitor microﬁnance service providers operating or
+undertaking microﬁnance business in terms of this Act.
+(2)
+Subject to subsection (1) the functions of the Bank shall be to regulate and supervise the operations
+of microﬁnance business in accordance with this Act and other relevant laws.
+(3)
+Without prejudice to the generality of sub sections (1) and (2), the Bank shall in particular—
+(a)
+issue licence to qualiﬁed microﬁnance service providers in accordance with this Act;
+(b)
+advise and report to the Minister on matters relating to microﬁnance business;
+(c)
+develop and manage database for microﬁnance service providers;
+(d)
+inspect, monitor and evaluate the performance of microﬁnance business;
+(e)
+issue circulars and guidelines for microﬁnance services providers;
+(f)
+assess and issue approvals for transformation of microﬁnance service providers;
+(g)
+ensure proper management of complaints relating to microﬁnance business;
+(h)
+ensure protection of consumers of microﬁnance service providers including sanctioning
+usurious lending practices;
+(i)
+ensure that credit information relating to microﬁnance business are collected, disseminated
+and shared; and
+(j)
+perform such other functions as may be required for proper regulation and supervision of
+microﬁnance business.
+13.
+Powers of Bank
+In the performance of its functions under this Act, the Bank shall have power to—
+(a)
+investigate or inquire into the operations of microﬁnance service providers;
+(b)
+inspect and examine books of accounts, records, returns and any other document of microﬁnance
+service providers;
+(c)
+demand for information related to the activities of microﬁnance service providers;
+(d)
+instruct on the proper management of microﬁnance service providers;
+(e)
+enter at any reasonable time, into any premises of a microﬁnance service provider or any premises
+in which it is believed, on reasonable grounds, that books of accounts, records or documents in any
+form relating to the microﬁnance service provider’s business are kept;
+(f)
+open or cause to be opened any strong room, safe or other container in which it is suspected, on
+reasonable grounds, that there are any securities, books of accounts, records or documents of a
+microﬁnance service provider;
+(g)
+require any ofﬁcer, employee or agent of a microﬁnance service provider to explain or furnish
+information or documents concerning the microﬁnance service provider’s management or
+activities; and
+(h)
+exercise such powers as may be necessary for the better performance of its functions under this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+14.
+Delegation of powers and functions of Bank
+(1)
+For the better carrying out of its regulatory and supervisory functions and powers under this Act
+and subject to such conditions and procedures as the Bank may speciﬁcally prescribe, the Bank may,
+by notice published in the Gazette, delegate any of its functions or powers:
+(a)
+in the case of functions and powers relating to microﬁnance service providers in Tier 3, to
+the Commission; and
+(b)
+in the case of functions and powers relating to microﬁnance service providers in Tier 4, to
+the local government authorities.
+(2)
+A Delegated Authority under sub section (1) shall exercise such functions and powers in accordance
+with the conditions, procedures and any other directives issued by the Bank from time to time.
+(3)
+Any power or function delegated under this section, when exercised or performed by a delegated
+authority, shall be deemed to have been exercised or performed by the Bank.
+(4)
+No delegation made under this section shall prevent the Bank from performing or exercising the
+powers and functions so delegated.
+(5)
+Notwithstanding subsection (1), unless otherwise approved by the Minister, the Bank shall not
+delegate its functions and powers relating to regulation and supervision of microﬁnance service
+providers in Tier 2.
+(6)
+For the purposes of this section, the term “local government authority” has the meaning ascribed
+to it under the Local Government (District Authorities) Act and the Local Government (Urban
+Authorities) Act.
+[Caps 287 and 288]
+15.
+Role of Minister
+(1)
+The Minister shall, for the purpose of ensuring conducive policy environment for the microﬁnance
+business, formulate policy matters and supervise implementation of microﬁnance policy.
+(2)
+For the purpose of sub-section (1), the Minister shall—
+(a)
+enhance enabling environment to support microﬁnance business;
+(b)
+ensure sustainability of microﬁnance business;
+(c)
+issue directives to the Bank on the implementation of the policy relating to microﬁnance
+business;
+(d)
+ensure promotion of microﬁnance business, transparency and accountability; and
+(e)
+perform any other role for better carrying out of the provisions of this Act.
+(3)
+In performing his role under this Act, the Minister may, after consultation with relevant Ministers,
+require or demand information or documents relating to microﬁnance business from Ministries,
+institutions or ofﬁce and such Ministry, institutions or ofﬁce shall be obliged to comply.
+(4)
+The Minister may, in consultation with the Minister responsible for cooperatives or, as the case
+may be, the Minister responsible for local government authorities, make regulations for the better
+carrying out of his roles under this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+Part IV – Licensing of microﬁnance service providers under Tiers 2 and 3
+16.
+Prohibition of unlicensed microﬁnance business
+(1)
+Without prejudice to the provisions of section 28 of this Act, a person shall not carry out any
+microﬁnance business, unless such person is licensed in accordance with the provisions of this Act.
+(2)
+Any person who contravenes provisions of this section commits an offence and shall, upon
+conviction—
+(a)
+in the case of the tier 2, be liable to a ﬁne of not less than twenty million shillings but not
+exceeding one hundred million shillings or to imprisonment for a term of not less than two
+years but not exceeding ﬁve years or to both;
+(b)
+in the case of the tier 3, be liable to a ﬁne of not less than ten million shillings but not
+exceeding ﬁfty million shillings or to imprisonment for a term of not less than two years but
+not exceeding ﬁve years or to both.
+(c)
+In the case of the tier 3, be liable to a ﬁne not less than ten million shillings or to
+imprisonment for a term of not less than two years but not exceeding ﬁve years or to both.
+17.
+Application for licence under Tier 2
+(1)
+A person who intends to undertake microﬁnance business under Tier 2 shall apply to the Bank for a
+license in a manner as prescribed in the regulations.
+(2)
+An application for a licence in respect of Tier 2 shall be submitted to the Bank in the prescribed
+form as set out in the regulations and shall contain the particulars of the applicant, the
+microﬁnance business involved, location or place of business and such other particulars as may be
+required for that purpose.
+(3)
+The application under subsection (1) shall be accompanied with—
+(a)
+a certiﬁed copy of a certiﬁcate of registration or incorporation issued in terms of a relevant
+law;
+(b)
+a prescribed nonrefundable application fee; and
+(c)
+such other information or documents as the Bank may require for the purpose of the
+application.
+(4)
+The Bank shall make regulations prescribing procedures for application for licence and other
+matters relating to individual money lenders.
+18.
+Application for licence under Tier 3
+(1)
+A person who intends to undertake microﬁnance business under Tier 3 shall apply to the Bank or
+Delegated Authority for a license in a manner as prescribed in the regulations.
+(2)
+An application for a licence under Tier 3 shall be submitted to the Bank or Delegated Authority in
+the prescribed form and shall be accompanied with—
+(a)
+a certiﬁed copy of certiﬁcate of registration issued in terms of Cooperative Societies Act;
+[Cap. 211]
+(b)
+a prescribed nonrefundable application fee; and
+(c)
+such other information or documents as the Bank or Delegated Authority may require for the
+purpose of the application for licensing.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+19.
+Licencing of foreign microﬁnance service provider
+(1)
+A foreign owned microﬁnance service provider which desires to undertake microﬁnance business
+shall submit an application for a licence to the Bank.
+(2)
+Procedures for application under subsection (1) shall be prescribed in the regulations.
+(3)
+Where a foreign owned microﬁnance service provider undertakes microﬁnance business in
+Tanzania, such microﬁnance service provider shall comply with applicable laws in local content
+including employment and training of Tanzanians.
+20.
+Consideration of application
+Upon receipt of an application under this Act, the Bank or Delegated Authority may, within the period
+prescribed in the regulations, consider the application to ascertain its compliance with the prescribed
+requirements.
+21.
+Issuance of licence
+Where the Bank or Delegated Authority is satisﬁed that an applicant has met all requirements for license
+under this Act, the Bank or Delegated Authority shall—
+(a)
+issue the license to the applicant upon such terms and conditions as the Bank or Delegated
+Authority may consider necessary; and
+(b)
+register the licensed microﬁnance service provider in the register.
+22.
+Validity of licence
+A license issued under this Act shall have effect from the date it is issued and shall be valid unless revoked
+by the Bank or Delegated Authority.
+23.
+Refusal to issue license
+(1)
+The Bank or Delegated Authority may refuse to issue a licence where—
+(a)
+the applicant has failed to meet prescribed terms and conditions for licensing; or
+(b)
+the applicant has provided false or misleading information;
+(2)
+Where the Bank or Delegated Authority has refused to issue a licence, it shall within seven days
+from the date of its decision, notify the applicant in writing stating the reasons for such refusal.
+24.
+Re-application and appeal
+(1)
+An applicant whose application has been refused may reapply, if the deﬁciencies that formed the
+basis for refusal of the initial application or subsequent review have been corrected or otherwise
+addressed.
+(2)
+The applicant who is aggrieved by the decision of the Bank or Delegated Authority under sub
+section (1) may, within twenty one days from the date of such decision—
+(a)
+in the case of the Delegated Authority, appeal to the Bank; or
+(b)
+in the case of the Bank, appeal to the Minister.
+(3)
+A person who is aggrieved by the decision of the Minister under this section, may seek further
+redress in a court of competent jurisdiction.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+25.
+Revocation of licence
+(1)
+The Bank or Delegated Authority may, by notice to the microﬁnance service provider, revoke a
+licence where the microﬁnance service provider:—
+(a)
+ceases to carry on microﬁnance business;
+(b)
+violates the terms and conditions prescribed in the licence;
+(c)
+is wound up, liquidated or otherwise dissolved;
+(d)
+is deregistered under a relevant law; or
+(e)
+has contravened the provisions of this Act.
+(2)
+The Bank or Delegated Authority shall, within fourteen days of the revocation, cause a name of a
+microﬁnance service provider whose licence has been revoked to be published in the Gazette and in
+the newspaper of wide public circulation.
+26.
+Procedure for revocation of licence
+(1)
+Where a microﬁnance service provider is in default of the terms and conditions in respect of which
+a licence was issued, the Bank or Delegated Authority may serve on the microﬁnance service
+provider a default notice in writing specifying the nature of the default and the time within which
+the default has to be rectiﬁed.
+(2)
+Upon receipt of the default notice the holder shall make representation in writing to the Bank or
+Delegated authority regarding remedy or rectiﬁcation of default.
+(3)
+Where the Microﬁnance service provider fails to remedy or rectify the default within the time
+speciﬁed in the default notice or has not made a representation satisfactory to the Bank or
+Delegated Authority, the Bank or Delegated Authority shall revoke the licence issued and notify in
+writing the microﬁnance service provider accordingly.
+(4)
+The microﬁnance service provider aggrieved by the decision of the Bank or Delegated Authority to
+revoke the licence, may—
+(a)
+in the case of a decision made by the Bank appeal to the Minister; and
+(b)
+in the case of a decision made by Delegated Authority appeal to the Bank.
+(5)
+A person who is aggrieved by the decision of the Minister under this section, may seek further
+redress in a court of competent jurisdiction.
+27.
+Effect of revocation of licence
+(1)
+Where a licence of the microﬁnance service provider is revoked in terms of this Act, the Bank or
+Delegated Authority shall cause to be removed the name of the microﬁnance service provider from
+the register and shall in writing, direct such microﬁnance service provider—
+(a)
+to stop its operations with effect from the date of revocation; and
+(b)
+to manage and resolve within the time as may be prescribed all issues relating to assets and
+liabilities regarding its consumers or members.
+(2)
+Where a microﬁnance service provider fails to comply with the directives issued under subsection
+(1), the Bank shall have powers to take such measures as may be appropriate to ensure protection of
+rights of consumers or members.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+Part V – Registration of microﬁnance service providers under Tier 4
+28.
+Registration of microﬁnance service providers under Tier 4
+(1)
+A person who intend to undertake microﬁnance business under Tier 4 shall apply for registration to
+the Bank or Delegated Authority in the manner as may be prescribed in the regulations.
+(2)
+An application for registration shall be made to the Bank or Delegated Authority in the prescribed
+form and shall be accompanied with:
+(a)
+two copies of the constitution duly signed by all members of the applicant;
+(b)
+members’ resolution to form and register a microﬁnance entity duly signed by all members;
+(c)
+proposed organizational structure and names of proposed leaders of the applicant;
+(d)
+a letter of reference from the ward or village authority introducing the applicant; and
+(e)
+any other documents or information as the Bank or Delegated Authority may require.
+29.
+Refusal of registration under Tier 4
+(1)
+Subject to section 28 of this Act, the Bank or Delegated Authority may refuse to register an
+applicant if the applicant has—
+(a)
+failed to meet prescribed requirements for registration; or
+(b)
+provided false or misleading information.
+(2)
+Where the Bank or Delegated Authority refuses to register the applicant under this section, it shall
+within seven days from the date of its decision, notify the applicant in writing stating the reasons
+for such refusal.
+(3)
+An applicant whose application has been refused pursuant to this section may submit fresh
+application based on the reasons of refusal and such application shall be treated as a new
+application and shall be subjected to the same process.
+(4)
+A person who is aggrieved by a decision under this section may—
+(a)
+in the case of a decision made by a Delegated Authority, appeal to the Bank; and
+(b)
+in the case of decision made by the Bank, appeal to the Minister.
+30.
+Certiﬁcate of registration
+(1)
+The Bank or Delegated Authority shall, upon registration of a microﬁnance service provider under
+Tier 4 issue to such provider a certiﬁcate of registration.
+(2)
+The certiﬁcate of registration issued under sub-section (1) shall contain—
+(a)
+the name and address of the microﬁnance service provider;
+(b)
+the date and validity of registration;
+(c)
+the area of operation or place of business of the microﬁnance service provider; and
+(d)
+such terms and conditions as may be required.
+31.
+Effect of registration
+(1)
+A certiﬁcate of registration shall be a conclusive evidence of the microﬁnance service provider to
+operate or undertake microﬁnance business in terms of its constitution and this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+(2)
+A registered microﬁnance service provider shall by virtue of its registration be a body corporate
+capable in its name of—
+(a)
+suing and being sued;
+(b)
+acquiring purchasing or otherwise disposing of any property, movable or immovable;
+(c)
+entering into contract; and
+(d)
+performing all acts which can be done by a body corporate and which are necessary for the
+proper performance of its duties and functions.
+(3)
+A person who undertakes the microﬁnance business under Tier 4 without being registered in
+accordance with this Act, commits an offence.
+32.
+Cancellation of certiﬁcate of registration
+(1)
+The Bank or Delegated Authority may cancel a certiﬁcate of registration if it is satisﬁed that:
+(a)
+the terms or conditions prescribed in the certiﬁcate have been violated;
+(b)
+the microﬁnance service provider has ceased to operate; and
+(c)
+the microﬁnance service provider operates contrary to this Act or other relevant laws.
+(2)
+Where a certiﬁcate of registration has been cancelled, the Bank or Delegated Authority shall—
+(a)
+notify the relevant microﬁnance service provider in writing stating the reasons for
+cancellation;
+(b)
+order such microﬁnance service provider to stop its operations; and
+(c)
+remove the name of such microﬁnance service provider from the register.
+(3)
+The provisions of section 26 relating to procedures for revocation of licence shall apply mutatis
+mutandis to cancellation of certiﬁcate of registration issued under this Act.
+33.
+Promotion and empowerment of microﬁnance service providers
+(1)
+For the purpose of promoting the growth and sustainability of Microﬁnance Service Provider under
+Tier 4, the Bank shall, in collaboration with the Council—
+(a)
+provide ﬁnancial education to members of microﬁnance service providers;
+(b)
+promote and intervene where necessary for the development of microﬁnance service
+providers;
+(c)
+protect interests and rights of members and beneﬁciaries of microﬁnance service providers;
+(d)
+provide support to microﬁnance service provider
+(e)
+through various government programmes;
+(f)
+perform such other functions for the purpose of promoting and empowering microﬁnance
+service providers under Tier 4.
+(2)
+In this section, “Council” means the National Economic Empowerment Council established under
+the National Economic Empowerment Act.
+[Cap.386]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+Part VI – Management and supervision of microﬁnance service providers
+(a) – Management of microﬁnance service providers
+34.
+Management of microﬁnance business
+Management of operations, ﬁnances and business of a microﬁnance service provider shall be vested in the
+microﬁnance service provider.
+35.
+Management and take-over
+(1)
+Without prejudice to section 34 and other relevant laws, the Bank or Delegated Authority may take
+over the management of the microﬁnance service provider where—
+(a)
+the Bank or Delegated Authority considers that a microﬁnance service provider is not—
+(i)
+in a sound ﬁnancial condition;
+(ii)
+operating in accordance with sound administrative and accounting practices and
+procedures; and
+(iii)
+adhering to proper risk-management policies;
+(b)
+a microﬁnance service provider fails to comply with the minimum capital requirements
+prescribed under this Act;
+(c)
+a microﬁnance service provider refuses to be inspected by the Bank or Delegated Authority as
+required by this Act;
+(d)
+a microﬁnance service provider’s licence has been revoked;
+(e)
+the continuation of microﬁnance business is detrimental to the interests of microﬁnance
+clients; or
+(f)
+a microﬁnance service provider is undertaking microﬁnance business in a manner contrary to
+this Act.
+(2)
+A party to a contract with a microﬁnance service provider shall not be relieved of his obligations
+on the ground that the microﬁnance service provider is under the management of the Bank or
+Delegated Authority.
+(3)
+Costs of management of a microﬁnance service provider during the period of take over shall not be
+borne by the Bank or Delegated Authority.
+(4)
+The procedures for management and take-over of a microﬁnance service provider under this section
+shall be as stipulated in the regulations.
+36.
+Prohibited and permissible activities
+(1)
+A microﬁnance service provider shall not engage in any prohibited activity under this Act or under
+any other written laws.
+(2)
+The Bank shall, through regulations prescribe permissible and prohibited activities of microﬁnance
+service providers.
+(3)
+Where a microﬁnance service provider without reasonable cause, fails to comply with the provisions
+of this section, the Bank or Delegated Authority shall take such measures as may be appropriate to
+ensure compliance.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+37.
+Payment of dividends or interests
+(1)
+A microﬁnance service provider shall pay dividends on its shares to its shareholders or make any
+other form of distribution or payment of interest to its consumers or members in accordance with
+the provisions of this Act and other relevant laws.
+(2)
+The payment of dividends, interest and other form of distribution under subsection (1) including
+the period for such payment shall be in the manner as prescribed in the constitution or other
+relevant documents of the microﬁnance service provider.
+38.
+Books of accounts and other records
+A microﬁnance service provider shall keep proper books of accounts and other records in relation to its
+operations which are sufﬁcient to show and explain its transactions and ﬁnancial position.
+39.
+Preparation of accounts
+(1)
+Every microﬁnance service provider shall, in each ﬁnancial year, prepare accounts in accordance
+with the prescribed standards.
+(2)
+The prescribed standards for preparation of accounts for microﬁnance service providers shall
+comply with national ﬁnancial reporting standards.
+(3)
+The accounts and other ﬁnancial records of a microﬁnance service provider shall be denominated in
+Tanzania shillings and shall comply with the requirements of the applicable laws.
+40.
+Audit of accounts
+(1)
+The accounts of microﬁnance service provider except for microﬁnance service providers under Tier
+4 shall be audited at least once in a year by an auditor in a manner provided for in the regulations.
+(2)
+Notwithstanding provisions of sub section (1), the accounts and ﬁnancial records of the
+microﬁnance service providers under Tier 4 shall be audited or monitored as prescribed in the
+regulations.
+(3)
+Where the Bank or Delegated Authority is satisﬁed that the audited accounts of a microﬁnance
+service provider do not comply with the requirements of this Act or relevant regulations or contain
+information that may be misleading or are not published in the speciﬁed form, the Bank or
+Delegated Authority may require the service provider to—
+(a)
+amend the audited accounts to comply with the Act;
+(b)
+correct the misleading information;
+(c)
+re-publish the amended audited accounts; and
+(d)
+submit to the Bank or Delegated Authority further documents or information relating to any
+document or information.
+(4)
+Where a microﬁnance service provider without reasonable cause, fails to comply with the provisions
+of this section, the Bank or Delegated Authority shall take such measures as may be appropriate to
+ensure compliance.
+41.
+Appointment of internal auditor
+(1)
+A microﬁnance service provider shall appoint an internal auditor who holds such qualiﬁcations and
+experience as prescribed in the relevant regulations.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+(2)
+Without prejudice to sub section (1), a microﬁnance service provider under Tier 4 shall appoint
+a person responsible for internal control of ﬁnancial affairs of the service provider in a manner
+provided for in the regulations.
+42.
+Disclosure of ﬁnancial statements
+(1)
+A microﬁnance service provider shall disclose its ﬁnancial statements to the Bank, Delegated
+Authority and other stakeholders in a manner as provided for in the regulations.
+(2)
+Without prejudice to sub section (1), a microﬁnance service provider shall display, throughout
+the year and in a conspicuous place in its place of business, a copy of its current audited ﬁnancial
+statements, a copy of the balance sheet and proﬁt and loss account in such form and manner as the
+Bank or Delegated Authority may prescribe.
+(3)
+Notwithstanding the provisions of sub section (1), the Bank or Delegated Authority may prescribe
+the manner in which the microﬁnance service providers in Tier 4 shall disclose their ﬁnancial
+information.
+(4)
+Where a microﬁnance service provider without reasonable cause, fails to comply with the provisions
+of this section, the Bank or Delegated Authority shall take such measures as may be appropriate to
+ensure compliance.
+43.
+Sharing of credit information
+(1)
+A microﬁnance service provider shall share credit information in a manner provided for in the
+regulations.
+(2)
+For the purpose of this section, credit information shall include any information including personal
+information and credit history of a borrower or person such as paying habit, outstanding debts and
+tax obligations and any other business details.
+(3)
+Notwithstanding subsections (1) and (2), for the purpose of enabling sharing of credit information,
+a microﬁnance service provider under Tiers 2, 3 and 4 shall submit credit information to a credit
+reference bureau.
+(4)
+A microﬁnance service provider may access and use credit information through the credit reference
+bureau in a manner provided for in the regulations.
+(5)
+Without prejudice to the provisions of this section, the regulation of credit reference information
+shall be conducted in accordance with the Bank of Tanzania Act.
+[Cap 197]
+(6)
+Where a microﬁnance service provider without reasonable cause, fails to comply with the provisions
+of this section, the Bank or Delegated Authority shall take such measures as may be appropriate to
+ensure compliance.
+(b) – Supervision of microﬁnance service providers
+44.
+Submission of periodic reports
+(1)
+A microﬁnance service provider shall submit to the Bank or Delegated Authority periodic reports of
+its microﬁnance business operations at such times and in such manner as may be prescribed in the
+regulations.
+(2)
+Where a microﬁnance service provider without reasonable cause, fails to comply with the provisions
+of this section, the Bank or Delegated Authority shall take such measures as may be appropriate to
+ensure compliance.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+45.
+Access to information
+(1)
+The Bank or Delegated Authority shall have access to information relating to activities of any
+microﬁnance service provider and may request, in writing that information be furnished within the
+time prescribed in the request.
+(2)
+Where a microﬁnance service provider without reasonable cause, fails to comply with the provisions
+of this section, the Bank or Delegated Authority shall take such measures as may be appropriate to
+ensure compliance.
+46.
+Conﬁdentiality
+(1)
+Where the Bank, Delegated Authority or a microﬁnance service provider has access to information
+obtained under this Act, such information shall be treated as conﬁdential and shall not be disclosed
+to any person.
+(2)
+Notwithstanding subsection (1), the Bank or Delegated Authority may disclose any information—
+(a)
+to an authorized agency or person where such information is needed and is to be used for
+supervisory or oversight purposes and that its conﬁdentiality will be maintained; or
+(b)
+in compliance with the law, an order of the court or with the express consent of the
+consumer concerned.
+47.
+Inspection of microﬁnance business
+(1)
+The Bank or Delegated Authority may, in such manner as may be provided for in the regulations,
+inspect any microﬁnance service provider.
+(2)
+It shall be the duty of microﬁnance service provider to produce before any ofﬁcer authorised to
+make an inspection, all such books of account, records and other documents in custody or power of
+such person to furnish any statement or information relating to affairs of the microﬁnance service
+provider, as the inspecting authority may require within such time, as may be speciﬁed.
+(3)
+Where the Bank or Delegated Authority, after considering the report of inspection under sub-
+section (1) is of the view that the affairs of any microﬁnance service provider are being conducted
+to the detriment of its consumers or contrary to this Act, it may after giving such opportunity to
+the microﬁnance service provider to make representation in connection with the report, take such
+action as it deems ﬁt including—
+(a)
+restrict, suspend or prohibit the payment of dividends by the microﬁnance service provider;
+(b)
+suspend the licence for such period as the Bank or Delegated Authority may deem ﬁt;
+(c)
+prohibit the conversion of any proﬁts of the microﬁnance service provider into capital;
+(d)
+direct the microﬁnance service provider to take disciplinary action against any ofﬁcer
+involved in such conduct;
+(e)
+direct the microﬁnance service provider to reconstitute its management;
+(f)
+order the microﬁnance service provider to submit to the Bank or Delegated Authority, within
+prescribed period—
+(i)
+a capital restoration plan; or
+(ii)
+a plan to resolve all deﬁciencies to the satisfaction of the Bank or Delegated
+Authority;
+(g)
+prohibit or suspend the microﬁnance service provider from awarding any bonuses, salary
+increments and other beneﬁts of senior management or ofﬁcers of the microﬁnance service
+provider;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+(h)
+impose restrictions on growth of assets or liabilities of a microﬁnance service provider as it
+deems ﬁt;
+(i)
+order a microﬁnance service provider to do or take such other actions as the Bank or
+Delegated Authority may deem necessary.
+(4)
+Any person who obstructs an ofﬁcer of the Bank or Delegated Authority or any other authorized
+person in the exercise of power conferred upon him by this section, or who neglects or refuses to
+produce book, record or anything which the ofﬁcer of the Bank or Delegated Authority or any other
+authorized person may request to be produced for his inspection commits an offence.
+48.
+Monitoring of microﬁnance business under tier 4
+(1)
+The Bank or Delegated Authority shall make or cause to be made a continuous monitoring of the
+business and affairs of the microﬁnance service providers under Tier 4 in accordance with the
+relevant regulations.
+(2)
+Where upon monitoring made under sub section (1), the Bank or Delegated Authority ﬁnds out
+anomalies in the management of the business and affairs of the microﬁnance service provider, the
+Bank or Delegated Authority may—
+(a)
+advise or order the microﬁnance service provider to rectify the anomalies within the
+prescribed time; or
+(b)
+direct the microﬁnance service provider to take any other action for the purposes of ensuring
+compliance with the requirements of this Act;
+(3)
+Where a microﬁnance service provider without reasonable cause, fails to comply with the order or
+directive issued under sub section (2), the Bank or Delegated Authority shall take such measures as
+may be appropriate to ensure compliance.
+49.
+Compliance with Cap.423
+(1)
+A microﬁnance service provider shall, in compliance with the Anti-money Laundering Act, establish
+procedures for internal control for the purpose of identifying and reporting suspicious transactions.
+(2)
+The Bank or Delegated Authority shall ensure each microﬁnance service provider operates in
+compliance with subsection (1).
+Part VII – Microﬁnance consumer protection
+50.
+Consumer protection principles
+(1)
+A microﬁnance service providers shall comply with the principles of consumer protection as
+provided for in the applicable laws and in the regulations made under this Act.
+(2)
+Subject to sub section (1), the principles of consumer protection prescribed in the regulations shall
+include—
+(a)
+terms and conditions of credit or related service that are transparent, fair, legible and protect
+the rights and interests of microﬁnance consumers or members;
+(b)
+complaints handling and dispute resolution mechanism;
+(c)
+full disclosure of relevant information on the products and services provided;
+(d)
+requirement for the vetting of the standard credit contracts or agreements; and
+(e)
+ﬁnancial education to the consumers;
+(f)
+transparency on interest rates, fees or penalties; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+(g)
+any other principle for the purpose of ensuring fair treatment of consumers.
+(3)
+For the purposes of this section.
+“consumer protection” includes principles intended to ensure transparency of the products and
+services of the microﬁnance service provider, fair treatment and safeguard of the interests and
+rights of consumers and fair complaints handling and dispute resolution mechanism.
+(4)
+Notwithstanding the provisions of sub sections (2) and (3), any term or condition stipulated in a
+contract or any relevant document purporting to grant to a microﬁnance service provider authority
+to unilaterally introduce or modify interest rate or any other loan condition shall be null and void.
+(5)
+Where a microﬁnance service provider without reasonable cause, fails to comply with the provisions
+of this section, the Bank or Delegated Authority shall take such measures as may be appropriate to
+ensure compliance.
+51.
+Debts collection and recovery
+(1)
+A debt arising out of microﬁnance business activities under this Act shall be collected or recovered
+in a manner as may be prescribed in the regulations.
+(2)
+Subject to subsection (1), the regulations issued under this section shall ensure that—
+(a)
+a debt collection measure is initiated by issuance of a sufﬁcient written notice to the debtor;
+(b)
+the attachment of a debtor’s property or collateral security for purposes of sale to discharge a
+debt is applied as a last resort; and
+(c)
+a reasonable period is prescribed as a notice to debtor prior to sale or disposal of a debtor’s
+attached property.
+(3)
+Where a microﬁnance service provider without reasonable cause, fails to comply with the provisions
+of this section, the Bank or Delegated Authority shall take such measures as may be appropriate to
+ensure compliance.
+Part VIII – Offences and penalties
+52.
+General penalty
+A person who contravenes any provision of this Act where no speciﬁc penalty is provided commits an
+offence and upon conviction shall—
+(a)
+in the case of Tier 2 and 3, be liable to a ﬁne of not less than ﬁve million shillings and not exceeding
+twenty million shillings or to imprisonment for a term of not less than three months and not
+exceeding ﬁve years or to both; and
+(b)
+in the case of Tier 4, be liable to a ﬁne of not less than one million shillings and not exceeding ten
+million shillings or to imprisonment for a term of not less than three months and not exceeding two
+years or to both.
+53.
+Compounding of offences
+(1)
+Notwithstanding the provision of this Act relating to penalties, where a person admits in writing
+that he has committed an offence under this Act, the Bank or Delegated Authority may, at any time
+prior to the commencement of the hearing by a court of competent jurisdiction, compound such
+offence and order such person to pay sum of money, not exceeding one half of the amount of the
+ﬁne to which such person would otherwise have been liable to pay if he had been convicted of such
+offence.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+(2)
+Where an offence is compounded in accordance with subsection (1) and proceedings are brought
+against the offender for the same offence, it shall be a good defense for the offender to prove to the
+satisfaction of the court that the offence with which the offender is charged has been compounded
+under sub section (1).
+(3)
+Where any person is aggrieved by any order under sub-section (1), he may within the prescribed
+period, appeal against such order to the High Court and the provisions of the Criminal Procedure
+Act shall apply to every such appeal as if it were an appeal against sentence passed by a district
+court in the exercise of its original jurisdiction.
+[Cap. 20]
+(4)
+Where a person fails to comply with the order issued under this section within the prescribed
+period, the Bank or Delegated Authority:
+(b)
+shall, in addition to the sum ordered, require the person to pay an interest at the rate
+prescribed in the regulations; and
+(c)
+may enforce the order in the same manner as a decree of a court for the payment of the
+amount stated in the order.
+Part IX – General provisions
+54.
+Register of microﬁnance service providers
+(1)
+The Bank or Delegated Authority shall cause to be kept and maintained a Register of all
+microﬁnance service providers licensed or registered in terms of this Act.
+(2)
+The Register shall contain—
+(a)
+names and addresses of the microﬁnance service provider;
+(b)
+particulars of licensing or registration including date of licensing or registration and number
+of certiﬁcate issued; and
+(c)
+such other particulars as may be determined by the Bank.
+(3)
+The Bank or Delegated Authority may make any alteration or correction in relation to any change in
+the contents of the Register regarding particulars of registered microﬁnance service provider.
+55.
+Publication of microﬁnance service providers
+The Bank shall, for the purpose of transparency and enhancement of public awareness, in every six
+months or in such intervals as the Bank may determine, publish in the Gazette and in any newspaper of
+wide circulation, the names and full addresses of microﬁnance service providers—
+(a)
+licenced or registered to undertake microﬁnance business under this Act;
+(b)
+whose licences or certiﬁcates of registration have been revoked; and
+(c)
+which by any reason have ceased to operate.
+56.
+Protection for acts done in good faith
+Without prejudice to the provisions of section 284A of the Penal Code and section 3 of the Public Ofﬁcers
+(Recovery of Debts) Act, no act or thing done or omitted to be done by any ofﬁcer or agent of the Bank or
+Delegated Authority shall, if done or omitted to be done in good faith in execution or purported execution
+of his duties under this Act shall subject that person to any action, liability or demand.
+[cap. 16; cap. 76]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+18
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+57.
+Transitional provisions
+A person who, before the commencement of this Act, was operating a microﬁnance business shall within
+twelve months of commencement of this Act apply for a license or registration in accordance with this Act.
+58.
+Local content
+Where a microﬁnance service provider undertakes microﬁnance business, such microﬁnance service
+provider shall comply with applicable laws on local content including employment and training of
+Tanzanians.
+59.
+Liability for acts of bodies of persons
+Where an offence is committed under this Act by an association of persons, whether corporate or
+unincorporated and such association is found to have committed an offence with the knowledge or
+connivance of, or is attributable to any act or default on the part of any person or persons in apparent
+control of the association of persons, such person or persons shall be deemed to have committed the
+offence.
+60.
+Regulations
+(1)
+The Bank may make regulations for the better carrying out of the provisions of this Act.
+(2)
+Without prejudice to the generality of sub section(1), the Bank may make regulations prescribing—
+(a)
+procedures of application and forms to be used for licensing of microﬁnance service
+providers under Tier 2 and Tier 3;
+(b)
+requirements and procedures for formation, registration, and operation of microﬁnance
+service providers under Tier 4;
+(c)
+matters in respect of which the activities of microﬁnance service providers under Tier 4 shall
+be monitored;
+(d)
+inspection matters including appointment of inspectors or authorized ofﬁcers to conduct
+inspection;
+(e)
+various fees payable under this Act;
+(f)
+principles for consumer protection including dispute handling procedures and provision of
+ﬁnancial education;
+(g)
+the manner in which ﬁnancial education shall be provided by microﬁnance service providers;
+(h)
+payments to be made and conditions to be complied with for members or clients applying for
+loans;
+(i)
+conditions and manner in which dividends or other forms of proﬁt shall be distributed to the
+members or clients;
+(j)
+appointment and qualiﬁcations of the internal auditor or authorized person of the
+microﬁnance service provider;
+(k)
+permissible and prohibited activities to be undertaken by microﬁnance service providers;
+(l)
+submission, collection and sharing of information including credit information;
+(m)
+criteria and procedures for transformation of microﬁnance service providers;
+(n)
+various administrative measures for contravention of provisions of this Act;
+(o)
+matters relating to commodity microﬁnance business undertaken under this Act;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+19
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+(p)
+procedures for application of licence and matters relating to individual money lenders;
+(q)
+conditions and manners for providing digital microﬁnance business; and
+(r)
+any other matter that may be, or is required to be prescribed by the Bank under this Act.
+(3)
+The regulations made under this section shall be published in the Gazette.
+61.
+Disapplication of certain provisions to Tier 4
+The provisions of sections 6(2), 9, 10, 35, 39, 44, and 47 shall not apply to Tier 4.
+Part X – Consequential amendments
+(a) – Sub Part I
+Amendment of the Banking and Financial Institution Act (CAP.342)
+62.
+Construction
+(1)
+This sub part shall read as one with the Banking and Financial Institutions Act herein after referred
+to as the "principal Act".
+[Cap 342]
+63.
+Amendment of long title
+The principal Act is amended in the long title by deleting the words “activities of credit co-operative
+societies and schemes.
+64.
+Amendment of section 2
+The principal Act is amended in section 2 by deleting sub sections (4), (5) and (6).
+(b) – Sub Part II
+Amendment of Bank of Tanzania Act (CAP.197)
+65.
+Construction
+This sub part shall be read as one with the Bank of Tanzania Act herein after referred to as the "principal
+Act".
+[Cap 197]
+66.
+Amendment of section 5
+The principal Act is amended in section 5, by adding at the end of subsection (1) the following words:
+“and to regulate and supervise microﬁnance business.”
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+20
+Microﬁnance Act, 2018 (Act 10 of 2018) 
+ Tanzania
+(c) – Sub Part III
+Amendment of the Cooperative Societies Act (CAP.211)
+67.
+Construction
+This sub part shall be read as one with the Cooperative Societies Act herein after referred to as the
+"principal Act".
+[Cap 211]
+68.
+Amendment of section 141
+The principal Act is amended in section 141 by deleting subsection (3).
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+21

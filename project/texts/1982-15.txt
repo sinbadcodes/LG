@@ -1,0 +1,685 @@
+Tanzania
+Co-operative Audit and Supervision Act
+Chapter 185
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 9 of 2005.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:40.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1982/15/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Co-operative Audit and Supervision Act (Chapter 185)
+Contents
+Part I – Preliminary provisions (ss 1-2) ......................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – The Co-operative Audit and Supervision Corporation (ss 3-5) .......................................................................................... 2
+3. Establishment of the Corporation ...................................................................................................................................................... 2
+4. Functions of the Corporation ..............................................................................................................................................................  2
+5. Management of the Corporation ........................................................................................................................................................ 3
+Part III – Audit, inspection and inquiries (ss 6-11) ................................................................................................................................  3
+6. Audit .............................................................................................................................................................................................................. 3
+7. Special inspection ....................................................................................................................................................................................  3
+8. Inspection by Registrar .......................................................................................................................................................................... 4
+9. Inspection on behalf of a creditor ....................................................................................................................................................  4
+10. Costs of inspection ................................................................................................................................................................................ 5
+11. Jurisdiction of courts ............................................................................................................................................................................ 5
+Part IV – Financial provisions (ss 12-18) ...................................................................................................................................................  5
+12. Funds and resources of the Corporation ......................................................................................................................................  5
+13. Investment ................................................................................................................................................................................................ 5
+14. Power to borrow .................................................................................................................................................................................... 5
+15. Annual and supplementary budget ................................................................................................................................................  6
+16. Accounts and audit ...............................................................................................................................................................................  6
+17. Annual statements on accounts and report to be submitted to the Minister .................................................................. 7
+18. Annual statement and report to be laid before the National Assembly ........................................................................... 7
+Part V – Miscellaneous provisions (ss 19-24) ........................................................................................................................................... 7
+19. Remuneration of members of the Board ...................................................................................................................................... 7
+20. Delegation of powers ........................................................................................................................................................................... 7
+21. Liabilities of members of the Board .............................................................................................................................................. 8
+22. Dissolution of Audit and Supervision Fund ................................................................................................................................. 8
+23. Saving of rules and regulations ....................................................................................................................................................... 8
+24. Rules and regulations .......................................................................................................................................................................... 8
+Second Schedule (Section 22) ......................................................................................................................................................................  11
+ii
+Co-operative Audit and Supervision Act (Chapter 185) 
+ Tanzania
+Tanzania
+Co-operative Audit and Supervision Act
+Chapter 185
+Published in Tanzania Government Gazette
+Commenced on 1 July 1985
+[This is the version of this document as it was at 31 July 2002 to 9 June 2005.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[G.N. No. 399 of 1985; Acts Nos. 15 of 1982; 2 of 1988]
+An Act to establish Co-operative Audit and Supervision Corporation, to provide for its functions and to
+provide for matters related to audit, supervision and inspection of books of accounts of co-operative
+societies.
+Part I – Preliminary provisions (ss 1-2)
+1.
+Short title
+This Act may be cited as the Co-operative Audit and Supervision Act.
+2.
+Interpretation
+In this Act, unless the context otherwise requires—
+"apex organisation" means a registered co-operative society the area of whose operation extends
+throughout Tanzania;
+"Board" means the Board of Directors established under section 5(1);
+"committee" means a body responsible for the management of the affairs of a registered society;
+"Corporation" means the Co-operative Audit and Supervision Corporation established under section 3;
+"Director-General" means the Director-General of the Co-operative Audit and Supervision Corporation
+appointed under section 5(3);
+"Minister" means the Minister responsible for matters pertaining to co-operative societies;
+"ofﬁcer" has the same meaning ascribed to it by the Co-operative Societies Act1;
+"primary society" has the meaning assigned to it by the Co-operative Societies Act2;
+"Registrar" has the meaning ascribed to it by the Co-operative Societies Act3;
+1
+Cap. 211
+2
+Cap. 211
+3
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Co-operative Audit and Supervision Act (Chapter 185) 
+ Tanzania
+"secondary society" has the meaning assigned to it by the Co-operative Societies Act4.
+Part II – The Co-operative Audit and Supervision Corporation (ss 3-5)
+3.
+Establishment of the Corporation
+(1)
+There is hereby established, a body corporate to be known as the Co-operative Audit and
+Supervision Corporation.
+(2)
+The Corporation shall—
+(a)
+have perpetual succession and an ofﬁcial seal;
+(b)
+in its corporate name, be capable of suing or being sued;
+(c)
+subject to the provisions of this Act, be capable of holding, purchasing and otherwise
+acquiring in any other way any movable or immovable property or of disposing of any of its
+property.
+4.
+Functions of the Corporation
+(1)
+Subject to this section, functions of the Corporation shall be—
+(a)
+to provide audit and supervision services to co-operative societies;
+(b)
+to give advice on audit and accounting procedures and to formulate audit and accounting
+policy for adoption by the societies;
+(c)
+to do any other thing which may facilitate the proper exercise of the functions of the
+Corporation.
+(2)
+The Corporation shall be responsible for and shall perform in accordance with the best professional
+standards and, except where it is otherwise provided in any other written law, within twelve months
+of the end of the ﬁnancial year concerned, audit accounts of any co-operative society, or such other
+body as may be prescribed by the Minister or Registrar as the case may be.
+(3)
+The Corporation may provide its services, upon such terms and conditions as may be agreed, to a
+co-operative society or any other person.
+(4)
+The Corporation shall, if required by any written direction of the Minister or Registrar, so to do,
+provide its services upon such terms and conditions as may be speciﬁed in such direction, to any
+person or body of persons whether corporate or unincorporate.
+(5)
+The Corporation may from time to time, appoint on such terms and conditions as it may think ﬁt
+such ofﬁcers as it may consider necessary for the performance of its functions and may enter into
+such arrangements with persons or ﬁrms for the supply of services or facilities to the Corporation as
+it may consider desirable.
+(6)
+The Corporation shall have power to do any other thing which is necessary or expedient for the
+proper carrying out of its functions under this Act.
+(7)
+Subject to special direction by the Minister in the exercise of its functions under this section, the
+Corporation shall not be subject to the direction or control of any other person or authority.
+Cap. 211
+4
+Cap. 211
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Co-operative Audit and Supervision Act (Chapter 185) 
+ Tanzania
+5.
+Management of the Corporation
+(1)
+There shall be a Board of Directors of the Corporation which shall, subject to this Act, be
+responsible for the performance by the Corporation of its functions and for the control and
+management of the Corporation.
+(2)
+The provisions of the First Schedule shall have effect in respect of the composition, constitution
+and proceedings of the Board.
+(3)
+The President shall appoint a public ofﬁcer to be the Director-General.
+(4)
+The Director-General shall be responsible for the day to day administration of the Corporation.
+Part III – Audit, inspection and inquiries (ss 6-11)
+6.
+Audit
+(1)
+The Director-General shall audit or cause to be audited, by some person authorised by him or by
+general or speciﬁed order in writing, the accounts of every registered primary society, secondary
+society and the apex society once a year.
+(2)
+The audit under subsection (1) shall include an examination of overdue debts if any, and valuation
+of the assets and liabilities of the society.
+(3)
+The Director-General or any other person appointed to audit account of a society shall have power
+when necessary—
+(a)
+to summon at the time of his audit any ofﬁcer, agent, servant or member of the society who
+he has reason to believe can give material information in regard to any transactions or the
+management of the society's affairs; or
+(b)
+to require the production of any book or document relating to the affairs of or any cash or
+securities, belonging to the society by the ofﬁcer, agent, servant or member in possession of
+book, document, cash or securities.
+(4)
+Any ofﬁcer, agent, servant or member of a registered society who—
+(a)
+wilfully neglects or refuses to do any act or furnish any information;
+(b)
+furnishes information which he knows to be false; or
+(c)
+without any reasonable excuses disobeys any summons or order under subsection (3),
+commits an offence, and on conviction shall be liable to a ﬁne not exceeding ﬁve thousand shillings
+or to a term of imprisonment not exceeding one year or to both such ﬁne and imprisonment.
+7.
+Special inspection
+(1)
+The Registrar may of his own motion, or on the application of majority of the members of the
+committee or not less than one-third of the members, direct the Director-General or any other
+employee of the Corporation by order in writing in this behalf, to hold a special inspection into the
+activities and ﬁnancial affairs of a registered society.
+(2)
+All ofﬁcers and members of the society shall produce books and documents of the society and
+furnish such information in regard to the affairs of the society as the Director-General and any
+other authorised person may require.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Co-operative Audit and Supervision Act (Chapter 185) 
+ Tanzania
+8.
+Inspection by Registrar
+(1)
+The Registrar may of his own motion direct the Director-General to carry out an inspection of any
+speciﬁed co-operative organisation in respect of any person employed by a speciﬁed co-operative
+organisation or any person who, in the opinion of the Registrar, is reasonably believed of having
+had any dealing with any speciﬁed co-operative society.
+(2)
+In carrying out an inspection under this section the Director-General shall have power to require
+any person—
+(a)
+whether such person is an employee of the speciﬁed co-operative society or is reasonably
+believed to have had dealings with the speciﬁed co-operative society to produce to an ofﬁcer
+of the Corporation any book of account or other document which, in the opinion of the
+ofﬁcer of the Corporation, is relevant to the inquiry;
+(b)
+whether such person is an employee of the speciﬁed co-operative society or is reasonably
+believed to have had dealings with such speciﬁed co-operative society, to answer all such
+questions put to him by an ofﬁcer of the Corporation, which in the opinion of such ofﬁcer are
+relevant to the inquiry.
+(3)
+Any person who, upon being required, pursuant to the provisions of subsection (2), by an ofﬁcer of
+the Corporation to produce any book of account or other document or to answer any question put
+to him by the ofﬁcer of the Corporation, fails or refuses to produce such book of account or other
+document or fails or refuses to answer any such question or gives an answer which he knows or has
+reason to believe to be untrue, commits an offence and shall be liable on conviction to a ﬁne not
+exceeding twenty thousand shillings or to a term of imprisonment not exceeding two years or to
+both such ﬁne and imprisonment.
+(4)
+For the purposes of this section "inspection" means an examination of, or in relation to, any
+transaction or series of transactions involving money, crops or any other valuable consideration;
+"employee of speciﬁed co-operative society" includes an ofﬁcer or member of a speciﬁed co-
+operative society whether or not he is an employee of such co-operative society.
+(5)
+A person shall, for the purposes of this section, be deemed to have had dealings with a speciﬁed
+co-operative society if he has had dealings with the organisation as a buyer, seller, contractor,
+subcontractor, broker or supplier, or if he has acted for or on behalf of the society in any
+transaction, whether or not he has received any remuneration for his services, and references in
+this section to any such person include references to any employee or agent of such person or,
+where such person is body of persons, whether corporate or unincorporate, include references to
+any ofﬁcer, member, employee or other person, whether or not an employee, who is or was, at the
+material time, concerned with the management of the affairs of such body of persons.
+(6)
+Where an inspection has been carried out under the provisions of this section, the Corporation
+shall, as soon as may be practicable after the completion of the inspection, submit its report on
+such inspection to the Registrar.
+9.
+Inspection on behalf of a creditor
+(1)
+Subject to subsection (2) the Director-General shall, in consultation with the Registrar, on the
+application of a creditor of a registered society inspect or direct some person authorised by him by
+order in writing in this behalf to carry such inspection.
+(2)
+No inspection under this subsection shall be carried out or directed unless—
+(a)
+the creditor satisﬁed both the Registrar and the Director-General that the debt is a sum then
+due and he has demanded payment thereof and he has not received satisfaction within a
+reasonable time; and
+(b)
+the creditor deposits with the Corporation such sum as security for costs of the proposed
+inspection as the Director-General may require.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Co-operative Audit and Supervision Act (Chapter 185) 
+ Tanzania
+10.
+Costs of inspection
+(1)
+Where an inspection is held under section 7 or 9 the Registrar may by a certiﬁcate under his hand
+and seal, make an award apportioning the costs, or such part of the costs as he may think right,
+between the society, the members or creditor demanding an inquiry or inspection, and the ofﬁcers
+or former ofﬁcers of the society.
+(2)
+The Registrar may lodge a certiﬁed copy of a certiﬁcate issued by him under subsection (1) in a
+court of resident magistrate or in a district court and upon being lodged such certiﬁcate shall be
+deemed to be a decree passed by such court for the payment by the person named in the certiﬁcate
+to the Registrar of the sum speciﬁed in the certiﬁcate and such sum may be recovered in any
+manner prescribed by the Civil Procedure Code5, for the enforcement of decrees shall apply mutatis
+mutandis, to proceedings for the recovery of costs awarded under this section.
+11.
+Jurisdiction of courts
+Where any person is charged with an offence under this Act and is convicted of such offence by a court
+presided over by a competent magistrate, such court shall, notwithstanding the provisions of section 170
+of the Criminal Procedure Act6, have power to pass sentence of ﬁne not exceeding thirty thousand shillings
+or of a term of imprisonment not exceeding three years or both such ﬁne and imprisonment.
+Part IV – Financial provisions (ss 12-18)
+12.
+Funds and resources of the Corporation
+The funds and resources of the Corporation shall consist of—
+(a)
+such sums which may derive from the Corporation;
+(b)
+such funds or assets as may rest in or accrue to the Corporation from other sources by way of grants,
+gifts, fees or in any other way;
+(c)
+any sum which the Corporation may, subject to the provisions of section 14 borrow for its purposes;
+(d)
+such sums as may be provided for the speciﬁed purpose by the Parliament, either by way of grant or
+loan.
+13.
+Investment
+With the prior approval of the Minister the Corporation may, from time to time, invest any part of the
+moneys available in any fund in investments authorised by the Trustee Investments Act7, for investment of
+any trust fund.
+14.
+Power to borrow
+With prior approval of the Minister, the Corporation may, from time to time, borrow moneys by way of
+loan or overdraft, and upon such security and terms and conditions relating to repayment of the principal
+and payment of interest, subject to any direction by the Minister, as the Corporation may consider ﬁt.
+5
+Cap. 33
+6
+Cap. 20
+7
+Cap. 53
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Co-operative Audit and Supervision Act (Chapter 185) 
+ Tanzania
+15.
+Annual and supplementary budget
+(1)
+Subject to subsection (2), "ﬁnancial year" in this Act means any period not exceeding twelve
+consecutive months designated by the Corporation as the accounting period.
+(2)
+The ﬁrst ﬁnancial year of the Corporation shall commence on the date when this Act comes into
+operation and may be of the period longer or shorter than twelve months.
+(3)
+Not less than two months before the beginning of any ﬁnancial year the Board shall at its ﬁrst
+meeting especially convened for that purpose, pass a detailed budget (in this Act called the "annual
+budget") of the amounts respectively—
+(a)
+expected to be received; and
+(b)
+expected to be disbursed,
+by the Corporation during the ﬁnancial year.
+(4)
+If in any ﬁnancial year the Corporation requires to make any disbursement not provided for in the
+annual budget for the year, the Board shall at a meeting, pass a supplementary budget detailing the
+disbursement.
+(5)
+Immediately upon the passing of the annual budget or any supplementary budget the Corporation
+shall submit the budget to the Minister for his approval.
+(6)
+The Minister shall, upon the receipt of the annual budget or supplementary budget approve or
+disprove it or approve it subject to such amendments as he may consider ﬁt.
+(7)
+Where the Minister has approved any annual budget or supplementary budget, that annual budget
+or supplementary budget as approved by him, whether with or without amendment, shall be
+binding on the Corporation which, subject to the provisions of subsection (8) shall conﬁne its
+disbursement within the items and amounts contained in the applicable estimates as approved by
+the Minister.
+(8)
+The Board may—
+(a)
+with the sanction in writing of the Minister make disbursement notwithstanding that the
+disbursement is not provided for;
+(b)
+from the amount of expenditure provided for in any budget in respect of any item, transfer
+a sum not exceeding two hundred thousand shillings to any other item contained in the
+budget;
+(c)
+adjust expenditure limits to take account of circumstances not reasonably foreseeable at the
+time the budget was prepared, subject to submitting a supplementary budget to the Minister
+within two months of the alteration of expenditure limits becoming necessary.
+16.
+Accounts and audit
+(1)
+The Corporation shall cause to be kept and maintained proper books of accounts and record with
+respect to—
+(a)
+the receipt and expenditure of money by, and other ﬁnancial transaction of the Corporation;
+(b)
+the assets and liabilities of the Corporation and shall cause to be made out for every ﬁnancial
+year a balance sheet and a statement showing details of the income and expenditure of the
+Corporation and all its assets and liabilities.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Co-operative Audit and Supervision Act (Chapter 185) 
+ Tanzania
+(2)
+Not later than six months after the close of ﬁnancial year the accounts including the balance
+sheet of the Corporation in respect of that ﬁnancial year shall be audited by the Tanzania Audit
+Corporation established by the Tanzania Audit Corporation Act8.
+(3)
+Every audited balance sheet shall be placed before a meeting of the Board and, if adopted by the
+Board, shall be endorsed with the certiﬁcate that it has been so adopted.
+(4)
+As soon as the accounts have been audited and adopted by the Board, and, in any case not later
+than six months after the audit, the Board shall submit to the Minister a copy of the audited
+statements made by the Tanzania Audit Corporation.
+17.
+Annual statements on accounts and report to be submitted to the Minister
+The Board shall within six months after the close of the ﬁnancial year, cause to be prepared and
+submitted to the Minister a report dealing generally with its activities and operations during that year and
+accompanied by—
+(a)
+a copy of the audited accounts of the Corporation;
+(b)
+a copy of the Tanzania Audit Corporation report on the accounts; and
+(c)
+such other information as the Minister may direct.
+18.
+Annual statement and report to be laid before the National Assembly
+The Minister shall as soon as practicable, and in any case not later than twelve months after the close of a
+ﬁnancial year, lay before the National Assembly the following documents in relation to that ﬁnancial year
+—
+(a)
+a copy of the audited statement of accounts of the Corporation;
+(b)
+a copy of the Auditor's report; and
+(c)
+a copy of the report by the Board.
+Part V – Miscellaneous provisions (ss 19-24)
+19.
+Remuneration of members of the Board
+The members of the Board shall be entitled to such remuneration, fees or allowances for expenses as the
+Minister may upon the recommendation of the Board, prescribe from time to time:
+Provided that no remuneration, fees or allowances, except such allowances for expenses as may be
+expressly authorised by the Minister, shall be paid to any member of the Board who is public ofﬁcer.
+20.
+Delegation of powers
+(1)
+Subject to the provisions of subsection (6), the Board may, from time to time, by writing under its
+ofﬁcial seal, appoint committees of the Board and delegate, subject to such items, conditions and
+restrictions as it may specify, to any committee of the Board, to the Director or to any employee of
+the Corporation, all or any of the functions, powers, or duties conferred or imposed by or under this
+Act on the Board, and where any delegation is so made, the delegated function, power or duty may
+be performed or exercised by the delegate subject to terms, conditions and restrictions speciﬁed by
+the Board.
+8
+Cap. 56
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Co-operative Audit and Supervision Act (Chapter 185) 
+ Tanzania
+(2)
+The delegation under subsection (1) may be made to the holder of the ofﬁce under the Corporation,
+specifying the ofﬁce but without naming the holder, and in every case where a delegation is so
+made each successive holder of the ofﬁce in question and any person who occupies or performs the
+duty of that ofﬁce may, without any further authority, perform or exercise the delegated function,
+power or duty in accordance with the delegation made by the Board.
+(3)
+The Board may revoke a delegation made by it under this section.
+(4)
+No delegation made under this section shall prevent the Board from itself performing or exercising
+the function, power or duty delegated.
+(5)
+A delegation made under this section may be published in the Gazette, and upon its being so
+published shall be judicially noticed and shall be presumed to be in force unless the contrary is
+proved.
+(6)
+The Board shall not have power under this section to delegate—
+(a)
+its power of delegation; or
+(b)
+the power to approve the annual budget or any supplementary budget, the annual balance
+sheet or any statement of account.
+21.
+Liabilities of members of the Board
+Without prejudice to the provisions of section 284A of the Penal Code9 or of the Public Ofﬁcers (Recovery
+of Debts) Act10, no act done or omitted to be done, by any person who is a member of the Corporation,
+employee or agent of the Board shall, if done or omitted bona ﬁde in the execution or purported execution
+of his duties as the member of the Board or employee of the Corporation or its agent, subject that person
+to any action, liability or demand of any kind.
+22.
+Dissolution of Audit and Supervision Fund
+Subject to the provisions of section 23 and conditions of the Second Schedule, the Audit and Supervision
+Fund established under the Co-operative Societies Act11, is hereby dissolved.
+23.
+Saving of rules and regulations
+Any rules or regulations made under the Co-operative Societies Act12, in respect of the Audit and
+Supervision Fund and in force immediately prior to the date upon which this Act comes into operation
+shall remain in force as if they have been made by the Board under this Act until such time as they are
+amended or revoked by rules or regulations made by the Board under this Act.
+24.
+Rules and regulations
+The Board may, with the consent of the Minister, make rules and regulations for the purposes of the better
+carrying out the objects and purposes of this Act.
+9
+Cap. 16
+10
+Cap. 76
+11
+Act No. 27 of 1968
+12
+Cap. 211
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Co-operative Audit and Supervision Act (Chapter 185) 
+ Tanzania
+First Schedule (Section 5)
+1.
+Composition
+The Board shall consist of—
+(a)
+the Chairman who shall be appointed by the President;
+(b)
+one member representing the Controller and Auditor-General; and
+(c)
+other members to be nominated by the Minister after consultation with the apex society, from
+secondary societies or any other co-operative society.
+2.
+Qualiﬁcation
+The appointments to be made under subparagraph (1) shall be amongst persons who have had experience
+of and have shown capacity in co-operative movements in the profession of accountancy, auditing or any
+of its branches.
+3.
+Vice-Chairman
+The members shall elect one of their number to be the Vice-Chairman and any member elected as a Vice-
+Chairman shall, subject to his continuing to be a member, hold ofﬁce for a term of one year from the date
+of his election, but shall be eligible for re-election.
+4.
+Tenure of ofﬁce
+(1)
+A member of the Board shall hold ofﬁce for such period as the appointing authority may specify in
+his appointment, or if no period is so speciﬁed, shall hold ofﬁce for a term of three years from the
+date of his appointment, and shall be eligible for reappointment.
+(2)
+In the case of a member who is a member by virtue of his holding some other ofﬁce, he shall cease
+to be a member upon his ceasing to hold that ofﬁce.
+(3)
+The appointing authority may at any time revoke an appointment made by him under paragraph
+(1) and any of the member or appointee may at any time resign his ofﬁce by notice in writing to the
+appointing authority.
+5.
+Absent member to be represented in meetings
+If a member of the Board who is a member by the virtue of his holding some other ofﬁce is unable for
+any reason to attend any meeting of the Board, he may nominate in writing another person from his
+institution to attend the meeting in his place.
+6.
+Casual vacancies
+If any vacancy occurs in the membership of the Board by reason of the death, resignation or permanent
+incapacity of any member thereof or otherwise, the appointing authority may appoint another person
+to ﬁll that vacancy, and a person so appointed shall hold ofﬁce for the unexpired residue of the period of
+ofﬁce of the member in whose place he is appointed.
+7.
+Variation of composition of Board
+The Minister may, on the advice of the Board by Order published in the Gazette, from time to time vary the
+composition of the Board.
+8.
+Meetings of Board
+(1)
+The Board shall ordinarily meet for the transaction of its business at the times and places
+determined by it, but shall meet at least once every four months.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Co-operative Audit and Supervision Act (Chapter 185) 
+ Tanzania
+(2)
+The Chairman or in his absence the Vice-Chairman, may at any time call a special meeting of the
+Board, and shall call a special meeting upon a written request by a majority of the members in the
+ofﬁce.
+(3)
+The Chairman, or in his absence the Vice-Chairman, may invite any person who is not a member to
+participate in the deliberations at any meeting of the Board, but any person so invited shall not be
+entitled to vote.
+(4)
+The Chairman, or in his absence the Vice-Chairman, shall preside at every meeting of the Board
+and in the absence of both the Chairman and Vice-Chairman members present shall appoint one of
+their members to preside over the meeting.
+9.
+Quorum
+(1)
+The quorum at any meeting of the Board shall be one half of the total number of members of the
+Board and where there is an uneven number of members, shall be the whole next number above
+half.
+(2)
+Subject to the provisions of subparagraph (1) the Board may act, notwithstanding any vacancy in its
+number.
+10.
+Decision of the Board
+(1)
+Questions proposed at the meeting of the Board shall be decided by a majority of the votes of the
+members present and voting and in event of an equality of votes, the person presiding shall have a
+second vote in addition to his casting or deliberative vote.
+(2)
+Notwithstanding subparagraph (1), a decision may be made by the Board without meeting, by
+circulation of the relevant papers among the members, and the expression in writing of the views of
+the majority of members.
+11.
+Minutes of meetings
+(1)
+The Board shall cause to be recorded and kept minutes of all business conducted or transacted at
+its meetings, and the minutes of each meeting of the Board shall be by the person presiding at the
+meeting.
+(2)
+Any minutes signed, or purporting to have been signed, by the person presiding at the meeting of
+the Board, shall, in the absence of proof of error, be deemed to be correct record of the meeting
+whose minutes they support.
+12.
+Vacancies, etc., not to invalidate proceedings
+No act or proceeding of the Board shall be invalid by reason only of any vacancy among its members or
+defect in the appointment of any of them.
+13.
+Orders, etc., to be signed by Chairman or Director-General
+All orders, directions, notices or other documents made or issued on behalf of the Board shall be signed by
+—
+(a)
+the Chairman of the Board; or
+(b)
+the Director-General or any other ofﬁcer or ofﬁcers of the Corporation appointed in writing in that
+behalf by the Director-General.
+14.
+Seal of the Board
+The seal of the Board shall not be ﬁxed to any instrument except in the presence or the Director-General of
+any of the following persons—
+(a)
+the Chairman;
+(b)
+the Vice-Chairman;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Co-operative Audit and Supervision Act (Chapter 185) 
+ Tanzania
+(c)
+any other ofﬁcer of the Corporation.
+15.
+Board may regulate its proceedings
+Subject to the provisions of the Schedule the Board may regulate its own proceedings.
+Second Schedule (Section 22)
+Transfer of property and transitional provisions
+1.
+The provisions of this Schedule shall have effect notwithstanding the dissolution of the Audit and
+Supervision Fund.
+2.
+Any land vested in the Audit and Supervision Fund under any provisions of any written law shall be
+transferred to, and without further assurance, vest the same interest in the Corporation.
+3.
+Subject to the provisions of paragraph 2, all assets and liabilities which immediately prior to the coming
+into operation of this Act were vested in or incurred by the Audit and Supervision Fund shall pass by
+succession to the Corporation, and the Corporation shall have all powers necessary to take possession of,
+recover and deal with such assets and discharge such liabilities.
+4.
+Upon the coming into operation of this Act the Audit and Supervision Fund shall deliver to the
+Corporation or as the Board may order, all movable property vested in the Audit and Supervision Fund
+immediately prior thereto, and all books, papers, documents, minutes, receipts and ledgers appertaining
+to the Fund and to its operations.
+5.
+Subject to the provisions of paragraph 6, every agreement, whether in writing or not, to which the Audit
+and Supervision Fund was a party immediately prior to the coming into operation of this Act, and whether
+or not the agreement was of such nature that the rights and liabilities thereunder could be assigned, shall
+have effect as from the coming into operation of this Act as if—
+(a)
+the Corporation had been a party to such agreement; and
+(b)
+for any reference (however worded and whether express or implied) to the Audit and Supervision
+Fund there were substituted in respect of anything to be done or effected after the coming into
+operation of this Act, a reference to the Corporation.
+6.
+The appointment of any ofﬁcer or servant of Audit and Supervision Fund, other than the appointment
+of the Co-operative Chief Accountant, subsisting immediately before the coming into operation of this
+Act shall, if such ofﬁcer or servant so agrees, be deemed to be made by the Board under the provisions of
+this Act, and for the purpose of determining the rights of pension or gratuity on retirement, the service of
+such ofﬁcer or servant shall be regarded as continuous from the time he was appointed by the Audit and
+Supervision Fund.
+7.
+Any proceeding pending on the coming into operation of this Act to which the Audit and Supervision
+Fund was a party, shall be continued as if the Corporation was a party thereto in lieu of the Audit and
+Supervision Fund.
+8.
+Where anything has been commenced by or under the authority of the Audit and Supervision Fund prior
+to the coming into operation of this Act and such thing is within the powers of the Board or was done in
+relation to any of the matters transferred by the Schedule to the Board, such a thing may be carried on and
+completed by, or under the authority of the Board.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11

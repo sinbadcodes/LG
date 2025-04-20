@@ -1,0 +1,945 @@
+Tanzania
+Sugar Industry Act
+Chapter 251
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 20 of 2009, Act 2 of 2017, Act 3 of 2020, Act 6 of 2024.
+There may have been updates since this ﬁle was created.
+PDF created on 25 February 2025 at 09:47.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2001/26/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Sugar Industry Act (Chapter 251)
+Contents
+Part I – Preliminary provisions (ss. 1-2) .....................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – The Sugar Board of Tanzania and the National Sugar Institute (ss. 3-6) ......................................................................  2
+3. Establishment of the Sugar Board of Tanzania ............................................................................................................................  2
+4. Functions of the Board .......................................................................................................................................................................... 2
+5. Minister may give directions and take disciplinary measures ................................................................................................. 4
+6. Establishment of the National Sugar Institute ............................................................................................................................. 4
+Part III – Cultivation of sugar cane (ss. 7-11) ..........................................................................................................................................  5
+7. Power to register cane outgrowers .................................................................................................................................................... 5
+8. Director to prescribe varieties of sugar cane to be grown ....................................................................................................... 5
+9. Restriction on importation, breeding, multiplication of sugar cane cuttings, seedlings etc. ........................................ 6
+10. Director to determine protocol for research etc. ....................................................................................................................... 6
+11. Board to make farming husbandry regulations .......................................................................................................................... 6
+Part IV – Registration, licensing and inspection (ss. 12-18) ...............................................................................................................  6
+12. Power to issue licence for sugar manufacturers and small plant operators .................................................................... 6
+13. Power to register exporters, importers and industrial users of sugar etc. .......................................................................  6
+14. Power to issue sugar import licences ............................................................................................................................................ 6
+15. Power to issue export licences ........................................................................................................................................................  7
+16. Penalty for importation or exportation of sugar without licence ........................................................................................ 7
+17. Conditions of licences ..........................................................................................................................................................................  7
+18. Power of entry and inspection ......................................................................................................................................................... 7
+Part V – Administration and ﬁnancial provisions (ss. 19-28) .............................................................................................................. 7
+19. Appointment of the Director-General and other staff ............................................................................................................. 7
+20. Termination of employment of some of the employees etc .................................................................................................. 7
+21. Seal of the Board ..................................................................................................................................................................................  8
+22. Appointment of agents and contractors ....................................................................................................................................... 8
+23. Assets and liabilities to vest in the Board ................................................................................................................................... 8
+24. Funds and resources of the Board .................................................................................................................................................. 8
+25. Liability of members, etc. ................................................................................................................................................................... 8
+26. Power to impose and payment of levy .........................................................................................................................................  9
+27. Establishment of Sugar Industry Development Fund ............................................................................................................... 9
+28. Books of accounts and audit ............................................................................................................................................................. 9
+ii
+Part VI – Miscellaneous provisions (ss. 29-37) ...................................................................................................................................... 10
+29. Rules and regulations .......................................................................................................................................................................  10
+30. Forfeiture ................................................................................................................................................................................................ 10
+31. Where offence committed by body corporate .......................................................................................................................... 11
+32. Liability of employee or principal ................................................................................................................................................  11
+33. Notiﬁcation of order and directions ............................................................................................................................................  11
+34. Burden of proof ...................................................................................................................................................................................  11
+35. General penalty ...................................................................................................................................................................................  11
+36. Revocation of G.N. No. 44 of 1974 ..............................................................................................................................................  11
+37. Savings ..................................................................................................................................................................................................... 11
+First Schedule (Section 3(2)) ......................................................................................................................................................................... 12
+Second Schedule (Section 6(2)) .................................................................................................................................................................... 14
+iii
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+Tanzania
+Sugar Industry Act
+Chapter 251
+Published in Tanzania Government Gazette
+Commenced on 1 July 2002 by  Sugar Industry Act (Commencement) Order, 2002
+[This is the version of this document as it was at 31 July 2002 to 24 December 2009.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Act No. 26 of 2001]
+An Act to make provisions for the establishment of the Sugar Board of Tanzania and the National Sugar
+Institute, to provide for the improvement, development, regulation of the Sugar Industry and matters
+related thereto.
+Part I – Preliminary provisions (ss. 1-2)
+1.
+Short title
+This Act may be cited as the Sugar Industry Act.
+2.
+Interpretation
+In this Act, unless the context requires otherwise—
+"the Board" means the Sugar Board of Tanzania established by section 3;
+"the Board of Directors" means the Board of Directors established under section 3;
+"the Corporation" means the Sugar Development Corporation (or known by its acronym as SUDECO)
+established by an order made under section 3 of the Public Corporations Act 1;
+"the Director" means an ofﬁcer-in-charge of the department in the Ministry responsible for crop
+development and technical services;
+"the Director for Research and Development" means an ofﬁcer-in-charge of the department of research
+and development in the ministry;
+"export" means export outside Tanzania;
+"grower" means any person who grows sugar cane for sale to a processing factory and is so registered by
+the Board;
+"import" means import into Tanzania;
+"industrial user of sugar" means a person who uses sugar as a raw material for an industrial
+manufacturing process in the production of a new product, different from the raw material used, but does
+not include blending process, and the sugar intended for. industrial use may be referred to as "industrial
+sugar";
+1
+Cap. 257
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+"input distributor" means a seller or stockist of agricultural inputs used in sugar cane production;
+"the Institute" means the National Sugar Institute established by section 6;
+"manufacturer" means a person who processes sugar cane to sugar;
+"Minister" means the Minister responsible for Agriculture;
+"Ministry" means the Ministry of Agriculture;
+"sugar" means and includes all types and forms of sucrose (saccharose), maltose, glucose (dextrose),
+fructose (levulose), aspartame, cyclamates and all such natural and artiﬁcial sweeteners that may be used
+as a substitute for, or a supplement to, or a complement to, crystalline sucrose, the product of sugar cane
+or sugar beet;
+"sugar exporter" means any person or group of persons issued with export licence in accordance with
+provisions of section 15 of the Act.
+Part II – The Sugar Board of Tanzania and the National Sugar Institute (ss. 3-6)
+3.
+Establishment of the Sugar Board of Tanzania
+(1)
+There is hereby established a body corporate to be known as the Sugar Board of Tanzania, which
+shall—
+(a)
+have perpetual succession and a common seal;
+(b)
+in its corporate name be capable of suing and being sued;
+(c)
+be capable of purchasing or acquiring in any manner and alienating any movable and
+immovable property.
+(2)
+The provisions of the First Schedule shall have effect as to the constitution, tenure of ofﬁce, and
+proceedings of and other matters relating to the Board of Directors of the Board.
+(3)
+The power to carry out the operations and management of the Board shall vest in the Board of
+Directors.
+4.
+Functions of the Board
+(1)
+The functions of the Board shall be the carrying of such activities and the doing of such things as
+are necessary, advantageous or proper for the beneﬁt of the sugar industry and in particular shall
+include—
+(a)
+to promote the development and expansion of sugar cane cultivation, production and
+marketing of sugar and the use of by-products;
+(b)
+to advise the government on the policies and strategies for promotion and development of
+the sugar industry;
+(c)
+to promote the development of small-holder sugar cane growers;
+(d)
+to create and promote a competitive environment conducive to fair play among stakeholders
+in the sugar industry;
+(e)
+to regulate and recommend measures for prescription and enforcement for the control of
+sugar cane pests and diseases;
+(f)
+to recommend and regulate measures and procedures for the importation of sugar cane
+planting materials;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+(g)
+to promote and assist in the research or investigation into any matter relating to the sugar
+industry;
+(h)
+to prescribe and or enforce the quality standards for sugar cane, sugar, sugar by-products and
+any materials from which sugar can be manufactured;
+(i)
+to advise and oversee the execution of sugar trade agreements or contracts between the
+government and other parties;
+(j)
+to promote the training and improvement of skills in technological advancement in the sugar
+industry;
+(k)
+to promote, develop and facilitate the formation of associations or other bodies of
+stakeholders within the sugar sector (which shall form a consultative forum with the
+Board) and monitor their activities provided that the objectives of such associations shall
+not involve arrangement for price ﬁxing or doing anything that is contrary to the Fair
+Competition Act 2;
+(l)
+to provide a forum for discussions and negotiations among various categories of stakeholders
+in the sugar sector;
+(m)
+to monitor the execution of contracts and marketing arrangements between sugar cane
+outgrowers and sugar manufacturers or other bodies related to the sugar sector and reconcile
+the parties, when disputes arise;
+(n)
+to collect, reﬁne, maintain and disseminate data and information relating to the sugar
+industry;
+(o)
+to collect any levy on behalf of any fund established under this Act;
+(p)
+to promote and co-ordinate the development of large, medium and small scale sugar plants;
+(q)
+to monitor the implementation of the provisions of the agreements governing sale of
+privatised sugar factories and submit the report to the Minister;
+(r)
+to represent the government in international fora relating to or dealing with the sugar
+industry;
+(s)
+to monitor trends for local sugar production, sugar export and import requirements.
+(2)
+Without prejudice to the generality of the provisions of subsection (1), the Board shall have power—
+(a)
+to issue licences for export or importation of sugar from or into Tanzania;
+(b)
+to register or licence sugar cane growers, manufacturers of sugar and by products, sugar
+importers and exporters, and industrial users of sugar and sugar plants;
+(c)
+to issue licences for the importation of sugar cane varieties upon the advice of the Director.
+(d)
+to impose and collect levies from various participants in the sugar sector as speciﬁed herein;
+(e)
+to appoint inspectors for the inspection of sugar cane ﬁelds, sugar processing facilities, sugar
+warehouses and any other facility that may be inspected for the better carrying out any of
+the provisions of this Act;
+(f)
+to monitor the basis or method of pricing, selling and purchase of sugar cane, sugar, sugar by
+products and matters related thereto;
+(g)
+to make rules and regulation relating to the sugar industry.
+2
+Cap. 285
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+(3)
+The Board may, subject to approval of the Minister, perform any commercial activities or hold
+interest in any undertaking, enterprise or project associated with the sugar industry.
+(4)
+It shall be the duty of the Board in the exercise of its powers and in the performance of its
+functions under this Act to act in such manner as appears to it proper to promote the efﬁciency and
+competitiveness of the sugar industry in Tanzania and internationally.
+(5)
+No corporate body registered as an association, shall be approved to represent stakeholders in any
+forum established by this Act, or where such body has been so approved as such it shall cease to be
+such a representative, if it is proved that it has, as one of its objectives or functions, an objective or
+function that enables that association, in its capacity as an association, to Act as—
+(a)
+a sugar grower;
+(b)
+a sugar buyer;
+(c)
+a sugar processor;
+(d)
+a sugar exporter;
+(e)
+an inputs distributor; or
+(f)
+an implementer of any other function or arrangement which may involve members of that
+association in price ﬁxing or doing anything that is contrary to the Fair Competition Act 3.
+5.
+Minister may give directions and take disciplinary measures
+(1)
+The Minister may give the Board directions of a general or speciﬁc character as to the exercise or
+performance by the Board of any of its functions under the Act, and the Board shall give effect to
+every such directions.
+(2)
+If the Board of Directors fails to perform any of its functions (without a reasonable cause) or to give
+effect to any of the Minister's directions, the Minister may exercise disciplinary powers as he may
+deem ﬁt against the Board.
+6.
+Establishment of the National Sugar Institute
+(1)
+There is hereby established a body corporate to be known as the National Sugar Institute, which
+shall—
+(a)
+have perpetual succession and a common seal;
+(b)
+in its corporate name be capable of suing and being sued; and
+(c)
+be capable of purchasing or acquiring any movable and immovable property.
+(2)
+The provisions of the Second Schedule shall have effect as to the constitution, tenure of ofﬁce,
+management and proceedings of and other matters relating to the Council of the Institute.
+(3)
+The power to carry out the operations and management of the Institute shall vest in the Council.
+(4)
+The Council shall have the main function of carrying out training in the development of the sugar
+industry, but without prejudice to the generality of the foregoing, the Institute shall have the
+following objects and functions to—
+(a)
+provide central training for the sugar industry;
+(b)
+train persons as may be approved by the Council in such skills as may be required by the
+sugar industry, including sugar cane production, harvesting, processing and quality control,
+3
+Cap. 285
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+factory engineering, farm machinery and equipment engineering, basic crafts, general
+management and ﬁnance;
+(c)
+continuously assess the training needs of the sugar industry with a view to developing
+appropriate training programmes and to upgrade human resources skills in order to improve
+productivity;
+(d)
+carry out studies or investigations relating to work performance including job speciﬁcations
+and work standards, with the aim of improving productivity;
+(e)
+carry out studies or research in sugar technology, chinery and equipment and information
+systems to be used by the sugar industry;
+(f)
+provide technical consultancy services;
+(g)
+provide such other training outside the sugar industry on commercial basis as may be so
+approved by the Council from time to time;
+(h)
+do all such things which in the opinion of the Council, are beneﬁcial and necessary for the
+development of human resources in the sugar industry.
+(5)
+The Minister may, by order published in the Gazette add or replace any of the functions of the
+Institute.
+(6)
+The funds and resources of the Institute shall consist of the following—
+(a)
+such sums of money as may be appropriated by the Parliament for the purpose;
+(b)
+the whole of the training levy contributed by the sugar manufacturers, cane growers and
+the Board, payable by the employers under the provisions of the Vocational Education and
+Training Act 4, and the Authority shall be entitled to receive returns on the use of such funds;
+(c)
+such sums of money as may be provided from the sugar Development Fund established under
+this Act;
+(d)
+any contributions by the sugar manufacturers, cane growers, sugar importers and exporters;
+(e)
+fees charged by the Institute for training and other services rendered; and
+(f)
+any monies raised by way of loans, donations and grants provided by the Government,
+persons and institutions within and outside the United Republic of Tanzania.
+Part III – Cultivation of sugar cane (ss. 7-11)
+7.
+Power to register cane outgrowers
+(1)
+The Board shall have power to register all sugar cane outgrowers in the country directly or through
+agents.
+(2)
+No person shall grow sugar cane for the purpose of sale to sugar manufacturers, for the
+manufacture of sugar unless he has been registered by the Board.
+(3)
+It shall be an offence for any sugar manufacturer to procure or buy sugar cane from a sugar cane
+grower, who is not registered by the Board.
+8.
+Director to prescribe varieties of sugar cane to be grown
+(1)
+The Director of the Ministry will approve varieties of sugar cane to be grown for commercial
+purposes in Tanzania.
+4
+Cap. 82
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+(2)
+It shall be an offence for any person to grow any sugar cane variety for commercial purposes which
+has not been approved by the Director.
+9.
+Restriction on importation, breeding, multiplication of sugar cane cuttings, seedlings
+etc.
+(1)
+No person shall import, breed or modify (by genetic engineering) sugar cane or seed (fuzz), cuttings
+and seedlings without the authority of the Director.
+(2)
+No person shall import for commercial purposes sugar cane varieties, seed (fuzz) cuttings or
+seedlings or other related planting materials without the written authority of the Board.
+(3)
+Any person who contravenes this section shall on conviction be liable to a ﬁne not exceeding
+ten million shillings or to an imprisonment for a term not exceeding two years or to both such a
+ﬁne and imprisonment and such plant material shall be destroyed by the Board at the cost of the
+defendant.
+10.
+Director to determine protocol for research etc.
+The Director shall in consultation with the Board determine the protocol, format and procedures for the
+conduct of sugar cane research in Tanzania.
+11.
+Board to make farming husbandry regulations
+The Board shall subject to the approval of the Minister make rules and regulations for better farming
+husbandry of sugar cane.
+Part IV – Registration, licensing and inspection (ss. 12-18)
+12.
+Power to issue licence for sugar manufacturers and small plant operators
+(1)
+The Board shall, on application, issue licence to sugar manufacturers and small scale sugar plant
+operators upon such terms and conditions as the Board thinks ﬁt.
+(2)
+Where the Board, refuses to issue such a licence on any grounds which may appear to the Board to
+be sufﬁcient the Board shall inform the applicant the reasons for refusal.
+(3)
+No person shall manufacture sugar for sale without a licence issued by the Board.
+(4)
+The Board may if the terms and conditions of licence have not been complied with, cancel, vary or
+suspend any licence issued under this section.
+(5)
+Any person aggrieved by the decision of the Board pursuant to this section may within sixty days
+after the date of decision appeal to the Minister.
+13.
+Power to register exporters, importers and industrial users of sugar etc.
+The Board shall have the power to register sugar exporters, importers and industrial users of sugar and
+users of sugar by-products.
+14.
+Power to issue sugar import licences
+(1)
+The Board shall have power to issue sugar import licences and prescribe procedures and regulations
+for sugar imports.
+(2)
+The sugar import licences issued by the Board shall be subject to payment of a fee and upon such
+terms and conditions as the Board may impose.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+(3)
+Before issuing relevant licences under subsection (1) of this section, the Board shall take into
+account the levels of local sugar production and sugar import or export requirements at the
+particular time.
+15.
+Power to issue export licences
+The Board shall have power to issue export licences subject to payment of a fee and upon such terms and
+conditions as the Board may by regulation impose.
+16.
+Penalty for importation or exportation of sugar without licence
+Any person who import or exports sugar without a licence issued by the Board or in contravention of
+any of provisions of this Act, shall be guilty of an offence and on conviction shall be liable to a ﬁne not
+exceeding thirty million shillings or to imprisonment for a term not exceeding three years or to both such
+ﬁne and imprisonment.
+17.
+Conditions of licences
+(1)
+All licences granted under the provisions of this Act shall be—
+(a)
+in the prescribed form set out in the Regulations to the Act;
+(b)
+valid for a speciﬁed period; and
+(c)
+issued subject to payment of a prescribed fee.
+(2)
+All registrations under the provisions of this Act shall be made upon such terms and conditions as
+prescribed by the Regulations.
+18.
+Power of entry and inspection
+(1)
+A sugar inspector or any person duly authorised in writing in that behalf by the Board may, at all
+reasonable times and upon production of relevant authority, enter upon any buildings, premises,
+warehouses or land occupied by any person whose activity or activities relate to sugar industry
+under the provisions of this Act, and make such inspection and inquiries as he thinks ﬁt and proper
+in the implementation of this Act.
+(2)
+Any person who obstructs a sugar inspector or any other person authorised on that behalf in the
+exercise of the power conferred upon him by this section or who neglects or refuses to produce to
+the inspector any goods, book or record which the inspector may request to be produced for his
+inspection shall be guilty of an offence punishable under section 35 of this Act.
+Part V – Administration and ﬁnancial provisions (ss. 19-28)
+19.
+Appointment of the Director-General and other staff
+(1)
+The Minister shall, upon recommendations of the Board of Directors, appoint the Director-General
+who shall be the Chief Executive of the Board.
+(2)
+The Board may appoint at such salaries and upon such terms and conditions as it may think ﬁt,
+such ofﬁcers and employees as it may deem necessary for the proper and efﬁcient conduct of the
+business and activities of the Board.
+20.
+Termination of employment of some of the employees etc
+(1)
+Subject to subsection (2) immediately after the effective date, all employees or ofﬁcers of the
+Corporation whose services are not required by the Board are by virtue of this Act terminated and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+every such employee or ofﬁcer so terminated shall be entitled to terminal beneﬁts in accordance
+with the terms and conditions of the contract of employment with the Corporation.
+(2)
+The Board may absorb in its service some employees or ofﬁcers of the Corporation whose services
+are required by the Board upon such terms and conditions as may be determined by the Board.
+21.
+Seal of the Board
+(1)
+There shall be a Common Seal of the Board which shall be of such shape, size and form as the Board
+may determine.
+(2)
+All deeds, contracts or agreements, to which the seal is afﬁxed shall be authenticated either by
+the Director-General (or his delegate) and one Board member or by any two Board members as the
+Board may determine.
+22.
+Appointment of agents and contractors
+The Board may, appoint and employ upon such terms and conditions such agents and contractors as it
+may deem necessary for the better carrying out the functions of this Act.
+23.
+Assets and liabilities to vest in the Board
+(1)
+Subject to any directions of the Minister, in consultation with the Minister for Finance, the assets
+and liabilities of the Corporation shall by virtue of this Act and without further assurance vest in the
+Board.
+(2)
+Subject to the provisions of section 59 of the Public Corporation Act 5 on transfer of liabilities under
+subsection (1) of this section, all liabilities of the Corporation incurred in respect to subsidiary
+companies shall by virtue of this Act be transferred to the respective subsidiary companies.
+(3)
+For avoidance of doubt, all the Corporation's contracts, guarantees, agreements, bonds, authorities,
+mortgages charges, bills of exchange, promissory notes, bank draft, bank cheques, letters of
+credit or any other security instruments shall be transferred to the Board and any reference to the
+Corporation shall be deemed to be reference to the Board.
+24.
+Funds and resources of the Board
+The funds and resources of the Board shall consist of—
+(a)
+such sums of money as may be provided by the Parliament;
+(b)
+any monies raised by way of loans, donations or grants made within and outside the United
+Republic of Tanzania;
+(c)
+any monies raised by way of cess or levy imposed by the Board under the provisions of this Act;
+(d)
+any loan or subsidy granted to the Board by the Government or any other person; and
+(e)
+such sums of money or property which may become payable to or vested in the Board under this Act
+or any other written law or in respect of any matter incidental to the carrying out of its functions.
+25.
+Liability of members, etc.
+8
+No matter or thing done or omitted to be done by any member, ofﬁcer, servant or agent of the Board
+shall, if the matter or thing is done or omitted to be done in good faith for the purpose of carrying out the
+5
+Cap. 257
+8
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+provisions of this Act or of any order or regulations made thereunder, subject any person as aforesaid to
+any action, liability, claim or demand whatsoever.
+26.
+Power to impose and payment of levy
+(1)
+There shall be raised, collected and paid in respect of all sugar manufactured in and imported into
+Tanzania, sugar levies at such rates as the Minister on consultation with the Minister responsible
+for ﬁnance, may on the recommendation of the Board impose by notice in the Gazette.
+(2)
+The levies raised shall be computed, collected and paid in such manner as may be prescribed by
+regulations made under this Act.
+(3)
+Any levies imposed under the provisions of this section shall be paid by all sugar manufacturers and
+sugar importers and such levies shall be expended as prescribed by the rules and regulations made
+by the Board under the provisions of this Act.
+(4)
+The regulations made in relation to levy shall provide for it to be an offence for any person who fails
+to pay any levy or part thereof.
+27.
+Establishment of Sugar Industry Development Fund
+(1)
+The Board shall establish a Fund for development of the sugar industry to be known as "the Sugar
+Industry Development Fund" (hereinafter referred to as the "Fund") into which all of the moneys
+from levies on sugar industry shall be paid.
+(2)
+The purpose of the Fund shall include ﬁnancing the following activities—
+(a)
+sugar marketing promotion;
+(b)
+administration of the Board;
+(c)
+the provision of ﬁnancial assistance for the promotion of outgrower cane development and
+sugar plants;
+(d)
+training and technological advancement;
+(e)
+administering the Fund; and
+(f)
+such other activity of general interest for the promotion and development of the sugar
+industry.
+(3)
+The Board shall recommend to the Minister, the composition, form, proceedings and the
+management of the Fund.
+28.
+Books of accounts and audit
+(1)
+The Board shall cause to be kept and maintained proper books of accounts with respect to—
+(a)
+all sums of money received and expended by the Board and the Fund and matters in respect
+of which the receipt and expenditure take place;
+(b)
+all the assets and liabilities of the Board and the Fund;
+(c)
+the income and expenditure statement of the Board and the Fund.
+(2)
+The ﬁnancial year of the Board and the Fund shall end on 30th June of each year.
+(3)
+The books of accounts of the Board and the Fund shall be audited at the end of each ﬁnancial year
+by any authorised auditors appointed by the Board of Directors who must be duly registered under
+the Accountants and Auditors (Registration) Act 7.
+G.N. No. 44 of 1974
+7
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+(4)
+The report of the auditor appointed under the provisions of subsection (3) shall state—
+(a)
+whether he has obtained all the information and explanations which to the best of his
+knowledge and belief were necessary for the purpose of his audit;
+(b)
+whether, in his opinion, proper books of accounts have been kept by the Board and the Fund
+as it appears from examination of those books;
+(c)
+whether in his opinion and to the best of his information and according to the explanations
+given to him, the income and expenditure account gives a true and fair view of the income
+and expenditure for the year and the balance sheet gives a true and fair view of the state of
+affairs of the Board and the Fund at the end of the ﬁnancial year.
+(5)
+The Board shall, not later than six months after the end of ﬁnancial year, submit to the Minister a
+copy of the audited accounts and annual report on the activities of the Board in respect of that year.
+(6)
+The Minister shall within a period of six months or such longer period as the National Assembly
+may by resolution appoint after the accounts have been audited lay the audited accounts and audit
+report before the National Assembly.
+Part VI – Miscellaneous provisions (ss. 29-37)
+29.
+Rules and regulations
+(1)
+The Minister may upon recommendations of the Board, make rules and regulations—
+(a)
+governing the manufacture, importation and exportation of sugar;
+(b)
+prescribing the forms and particulars to be included in any return, information or statistics
+to be submitted by the cane growers, small scale sugar plants, sugar manufacturers,
+exporters and importers under the provisions of this Act;
+(c)
+providing for the grading and deﬁnitions of grades, ﬁxed in respect of sugar cane and sugar
+whether locally manufactured or imported;
+(d)
+providing for the inspection of sugar whether locally manufactured or imported and for the
+appointment of sugar inspectors and prescribing their duties;
+(e)
+providing for the procedures for sampling, inspection, weighing and determination of quality
+of sugar cane and sugar;
+(f)
+providing for information, data and records to be maintained and supplied by the sugar
+cane growers, small scale sugar plants, manufacturers, exporters, importers of sugar and
+industrial users of sugar; and
+(g)
+prescribing anything which is to be or may be prescribed and generally for better carrying
+out of the provisions or purpose of this Act.
+(2)
+Where the Minister discharges any function under subsection (1) which relates to or has a
+bearing on marketing research or promotion, he shall consult with the Minister for the time being
+responsible for Marketing.
+(3)
+The rules and regulations made under the provisions of this section shall be published in the
+Gazette.
+30.
+Forfeiture
+(1)
+Where any court convicts any person of an offence under this Act or under any subsidiary
+legislation made under it, the court may order in addition to any penalty it may impose, that the
+property seized in respect of which the offence has been committed be forfeited to the Government.
+Cap. 286
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+(2)
+Any property so forfeited under this section shall be delivered to the Government in which it shall
+vest free of any mortgage, charge, lien or other encumbrance of any kind.
+(3)
+Notwithstanding the provisions of subsections (1) and (2) above, if the court is of opinion that the
+property so forfeited is likely to be damaged or become unﬁt for human consumption, the court may
+direct that the property be sold and the proceeds be kept by the Government.
+31.
+Where offence committed by body corporate
+Where any offence under this Act or subsidiary legislation made under it is committed by a body corporate
+then, as well as the body corporate, any person who, at the time of the commission of the offence was
+concerned, as a director or an ofﬁcer, together with the management of the affairs of the body corporate,
+shall be guilty of the offence and shall be liable to be proceeded against and punished accordingly.
+32.
+Liability of employee or principal
+Where an offence under this Act or any subsidiary legislation made under it is committed by a person as an
+agent or employee then, as well as the agent or employee, the principal or employer shall be guilty of the
+offence and shall be liable to be proceeded against and punished accordingly.
+33.
+Notiﬁcation of order and directions
+Where any order or direction made or given by the Minister or the Board under this Act is not required
+to be published in the Gazette, the order or direction shall be brought to the notice of person affected or
+likely to be affected thereby in a manner determined by the Minister or the Board, as the case may be.
+34.
+Burden of proof
+In any proceeding for an offence under this Act, the burden to prove that the order, direction or
+requirement, the contravention of which constitutes the offence with which the accused is charged, shall
+not apply to the accused or, in the case of an order, direction or requirement not published in the Gazette,
+that he had no notice of the contents of the order, direction, or, as the case may be, requirement, shall lie
+on the accused.
+35.
+General penalty
+Any person, who commits any offence against the provision of this Act shall be liable on conviction for
+every such offence, except where in any other section a special penalty is provided, to imprisonment for a
+term not exceeding twenty four months or to a ﬁne not exceeding two million shillings or to both.
+36.
+Revocation of G.N. No. 44 of 1974
+[Revokes the Sugar Development Corporation (Establishment) Order.]
+37.
+Savings
+(1)
+Notwithstanding the revocation of the Sugar Development Corporation (Establishment) Order 8,
+all the directions given or regulations, orders, notices or rules made under the Sugar Development
+Corporation (Establishment) Order 9 shall be deemed to be directions given and regulations made
+by or on behalf of the Board under the provisions of this Act and shall remain in force until revoked
+by directions given or regulations made under this Act.
+8
+G.N. No. 44 of 1974
+9
+G.N. No. 44 of 1974
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+(2)
+Any levy or cess imposed under the provisions of the Sugar Development Corporation
+(Establishment) Order 10 and any rules governing the collection thereof shall, notwithstanding the
+revocation of the aforementioned Order remain in force as if such levy or cess and rules had been
+imposed and made under this Act until the same are revoked or replaced under and in accordance
+with the provisions of the Act.
+First Schedule (Section 3(2))
+Constitution, functions and proceedings of the Board of Directors
+1.
+Constitution of the Board of Directors
+(1)
+The Board of Directors shall consist of eight members as follows—
+(a)
+a Chairman who shall be appointed by the President upon advice of the Minister;
+(b)
+one member representing consumers;
+(c)
+two members from not less than three and not more than ﬁve recommended names by
+Tanzania Sugar Producers' Association;
+(d)
+two members from three recommended names by Tanzania Sugar Cane Growers Association;
+(e)
+one member representing the Ministry;
+(f)
+one member from amongst persons who in the opinion of the Minister possesses the
+knowledge and experience beneﬁcial to the sugar industry.
+(2)
+Members of the Board of Directors speciﬁed under paragraphs (b), (c), (d), (e) and (f) shall be
+appointed by the Minister.
+2.
+Disqualiﬁcation of a Board member
+A person who has been adjudged or otherwise declared insolvent or bankrupt and has not been
+discharged within the period of ﬁve years proceeding his appointment, or has been sentenced to a term of
+imprisonment of or exceeding six months imposed without the option of a ﬁne and has not received a free
+pardon, is disqualiﬁed from being appointed a Board member.
+3.
+Tenure of ofﬁce
+(1)
+The members of the Board of Directors shall hold ofﬁce for a period of three years from the date of
+appointment and shall be eligible for re-appointment.
+(2)
+In the case of a Board member, who is a member by virtue of his holding some ofﬁce he shall cease
+to be a member upon his ceasing to hold that ofﬁce.
+(3)
+Any member of the Board may at any time resign from the Board by giving notice in writing to the
+Minister and from the date speciﬁed in the notice or, if no date is so speciﬁed, from the date of
+receipt of the notice by the Minister, he shall cease to be a member.
+4.
+Meetings of the Board
+(1)
+The Board of Directors shall meet at least four times a year and at such other times as may be
+necessary or expedient for the transactions of business.
+(2)
+All meetings shall be chaired by the Chairman and in his absence the members of the Board of
+Directors shall appoint an interim Chairman for that meeting.
+(3)
+All meetings of the Board shall be convened by the Chairman and in his absence the management
+shall convene the meeting in consultation with the Board members.
+10
+G.N. No. 44 of 1974
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+(4)
+The Chairman shall convene a special meeting of the Board upon a request in writing signed by not
+less than four members of the Board for such a meeting and shall cause such a meeting to be held
+within twenty one days of receiving such request.
+(5)
+The Board may co-opt any person to attend any deliberations of the meeting as an expert but that
+co-opted person shall not be allowed to vote.
+5.
+Director to declare interest
+A director who is in any way directly or indirectly interested in a contract or proposed contract or any
+matter being deliberated by the Board shall declare the nature of his interest to the fellow directors.
+6.
+Circular resolutions
+A circular resolution in writing signed by all the directors for the time being in Tanzania shall be as
+effectual as a decision made at a meeting provided that a member may require that notwithstanding the
+directors' signature the matter be brought at the following Board meeting.
+7.
+Board members to be paid allowances
+The members of the Board shall be entitled to receive such remuneration, allowances and other beneﬁts as
+the Minister may direct.
+8.
+Alternate members
+If a Board member is unable for any reason to attend the meeting of the Board or the Committee as the
+case may be, he may in writing nominate another person in his place for the purpose of that meeting.
+9.
+Power to regulate its procedures
+Subject to the provisions of this Act the Board shall have power to regulate its own procedures in respect
+of meetings and the proper conduct of its business.
+10.
+Quorum
+(1)
+Four of the members of the Board shall constitute a quorum at any meeting and all acts, matters
+and things to be done by the Board shall be decided by a simple majority of the members present.
+(2)
+Each member of the Board shall have one vote and in the event of equality of votes the Chairman of
+the meeting shall have a second or casting vote in addition to his normal vote.
+11.
+Minister may appoint a member
+Where a person ceases to be a Board member for any reason before the expiration of his term of ofﬁce, the
+Minister shall appoint another person in his place and the person so appointed shall hold ofﬁce for the
+remainder term of ofﬁce of his predecessor.
+12.
+Minutes
+Minutes in proper form of each meeting of the Board shall be kept and shall be conﬁrmed by the Board at
+its next meeting and signed by the Chairman of the meeting.
+13.
+Defects in appointment not to invalidate proceedings
+Subject to the provisions of paragraph 10 relating to quorum, the Board of Directors may act
+notwithstanding any vacancy in the members thereof and no act or proceedings of the Board shall be
+invalid by reason only of some defect in the appointment of a person who purports to be a member
+thereof.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+Second Schedule (Section 6(2))
+Constitution, functions and management of the Institute
+1.
+Management of the Institute
+The power to carry out the functions and management of the business affairs of the Institute shall be
+vested in the Governing Council (hereinafter referred to as the "Council").
+2.
+Constitution of the Council
+The Council of the Institute shall consist of seven members—
+(1)
+a Chairman who shall be appointed by the Minister on recommendation of the Board.
+(2)
+Upon the recommendation of the Board the Minister shall appoint members from the following
+institutions—
+(i)
+three members representing the Tanzania Sugar Producers Association;
+(ii)
+one member from the Tanzania Sugar Cane Growers Association;
+(iii)
+one member from a technical training institute;
+(iv)
+one member representing the Board.
+3.
+The term of the Council members
+Members of the Council shall hold ofﬁce for a period of three years and shall be eligible for re-
+appointment.
+4.
+Quorum
+(1)
+Four members of the Council shall constitute a quorum at any meeting and all acts, matters and
+things to be done by the Council shall be decided by a simple majority of the members present.
+(2)
+Each member of the Council shall have one vote and in the event of equality of votes the Chairman
+of the meeting shall have a second or casting vote in addition to his deliberative vote.
+5.
+Minutes of Council
+Minutes in proper form of each meeting of the Council shall be properly kept and shall be conﬁrmed by the
+Council at its next sitting and signed by the Chairman of the meeting.
+6.
+Council to regulate its procedures
+The Council shall have power to regulate its procedures in respect of meetings and proper conduct of its
+business.
+7.
+Minister may vary functions of the Institute
+The Minister may, upon the advise of the Board, by Order published in the Gazette, add or replace any of
+the functions of the Institute.
+8.
+Appointment of the Institute's Principal
+The Council shall in consultation with the Board, appoint the Principal of the Institute who shall be the
+Chief Executive of the Institute.
+9.
+Council may appoint employees of the Institute
+The Council may, appoint at such salaries and upon such terms and conditions such ofﬁcers and
+employees for the proper and efﬁcient performance of the Institute's functions and it may grant pensions,
+gratuities and allowances to any ofﬁcer or employee and appoint or employ agents and contractors as it
+may deem necessary.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Sugar Industry Act (Chapter 251) 
+ Tanzania
+10.
+Seal of the Institute
+(1)
+There shall be a Common Seal of the Institute which shall be of such shape, size and form as the
+Council may determine.
+(2)
+The Seal of the Institute shall not be afﬁxed to any instrument except in the presence of the
+Principal and one Council member.
+11.
+Accounts and audit
+The Institute shall keep and maintain proper books of accounts and records relating to its transactions in
+accordance with acceptable accounting standards.
+(1)
+The ﬁnancial year of the Institute shall end on 30th June of each year.
+(2)
+The books of accounts shall be audited at the end of each ﬁnancial year by an authorised auditor
+duly registered under the Accountants and Auditors (Registration) Act 11. The auditors shall be
+appointed by the Council.
+(3)
+The accounts and report of the auditors shall be submitted to the Council not later than four
+months after the end of each ﬁnancial year, and the Council shall submit a copy of the audit report
+to the Board within two months after they have been audited.
+(4)
+The Board shall submit a copy of the Institute's audit report to the Minister together with the
+Board's audited accounts as speciﬁed in this Act.
+12.
+Council to make rules of code of conduct
+The Council with the approval of the Board shall make rules and regulations regarding code of conduct and
+discipline in respect of academic staff, students and other employees.
+11
+Cap. 286
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15

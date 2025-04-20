@@ -1,0 +1,967 @@
+Tanzania
+Commission for Human Rights and Good Governance Act
+Chapter 391
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 8 of 2006, Act 11 of 2023.
+There may have been updates since this ﬁle was created.
+PDF created on 25 February 2025 at 09:56.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2001/7/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Commission for Human Rights and Good Governance Act (Chapter 391)
+Contents
+Part I – Preliminary provisions (ss. 1-4) .....................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Construction ...............................................................................................................................................................................................  1
+3. Application .................................................................................................................................................................................................. 1
+4. Interpretation ............................................................................................................................................................................................. 1
+Part II – The Commission (ss. 5-12) ............................................................................................................................................................. 2
+5. Act to regulate the Commission ......................................................................................................................................................... 2
+6. Functions of the Commission .............................................................................................................................................................. 2
+7. Composition ................................................................................................................................................................................................ 3
+8. Tenure and conditions of service ....................................................................................................................................................... 4
+9. Members to relinquish certain ofﬁces .............................................................................................................................................  4
+10. Removal of Commissioners ................................................................................................................................................................ 5
+11. Executive Secretary and other staff of Commission ................................................................................................................. 5
+12. Oaths ..........................................................................................................................................................................................................  6
+Part III – Status, powers and competence of Commission (ss. 13-21) ............................................................................................. 6
+13. Commission a public department ...................................................................................................................................................  6
+14. Independence of the Commission ................................................................................................................................................... 7
+15. Powers of the Commission ................................................................................................................................................................  7
+16. Limitations and restrictions on investigations ........................................................................................................................... 7
+17. Status of proceedings, decisions and witnesses ........................................................................................................................  8
+18. Proceedings in public ........................................................................................................................................................................... 8
+19. Secrecy and conﬁdentiality ................................................................................................................................................................ 8
+20. Procedure for hearings ........................................................................................................................................................................ 9
+21. Meetings and decisions of the Commission ................................................................................................................................ 9
+Part IV – Complaints and investigations (ss. 22-28) .............................................................................................................................. 9
+22. Manner of bringing complaints ........................................................................................................................................................ 9
+23. Representation .....................................................................................................................................................................................  10
+24. Notice of complaint and opportunity to be heard .................................................................................................................  10
+25. Special powers of investigation ....................................................................................................................................................  10
+26. Procedure in respect of investigation .........................................................................................................................................  11
+27. Evidence at investigations ...............................................................................................................................................................  11
+28. Procedure after investigations .......................................................................................................................................................  11
+Part V – Finances, audit and reports (ss. 29-35) ..................................................................................................................................  12
+29. Resources of the Commission ........................................................................................................................................................  12
+ii
+30. Accountability ....................................................................................................................................................................................... 12
+31. Estimates of revenue and expenditure ....................................................................................................................................... 13
+32. Audit ......................................................................................................................................................................................................... 13
+33. Annual reports .....................................................................................................................................................................................  13
+34. Special reports ..................................................................................................................................................................................... 13
+35. Other reports ........................................................................................................................................................................................ 13
+Part VI – Miscellaneous provisions (ss. 36-40) ...................................................................................................................................... 14
+36. Procedure, etc., of the Commission .............................................................................................................................................  14
+37. Offences and penalties ...................................................................................................................................................................... 14
+38. Regulations ............................................................................................................................................................................................ 14
+39. Repeal of Act No. 25 of 1966 ........................................................................................................................................................ 14
+40. Transitional ............................................................................................................................................................................................ 14
+Jedwali (Fungu la 12(1) na (2)) ....................................................................................................................................................................  15
+iii
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+Tanzania
+Commission for Human Rights and Good Governance Act
+Chapter 391
+Published in Tanzania Government Gazette
+Commenced on 9 May 2001
+[This is the version of this document as it was at 31 July 2002 to 11 January 2007.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Amended by Written Laws (Miscellaneous Amendments) Act (No. 3), 2004 (Act 19 of 2004) on 9 May 2001]
+[G.N. No. 67 of 2001; Acts Nos. 7 of 2001; 16 of 2001]
+An Act to make provisions in pursuance of article 131 of the Constitution in relation to the functions,
+powers, privileges and other matters of the Commission for Human Rights and Good Governance and
+related matters.
+Part I – Preliminary provisions (ss. 1-4)
+1.
+Short title
+This Act may be cited as the Commission for Human Rights and Good Governance Act.
+2.
+Construction
+This Act shall be read together with the Constitution.
+3.
+Application
+This Act shall apply to Mainland Tanzania as well as to Tanzania Zanzibar.
+4.
+Interpretation
+In this Act, unless the context requires otherwise—
+"Appointments Committee" means the committee established by Article 129(4) of the Constitution;
+"appropriate Authority" includes any person or authority, whether corporate or otherwise, to whom or to
+which a recommendation is made by the Commission under the provisions of section 28;
+"Chairman" means the Chairman of the Commission or, where appropriate, a Commissioner performing
+the functions of the Chairman;
+"Commission" means Commission established by Article 129 of the Constitution;
+"Commissioner" and "Assistant Commissioner" means a Chairman or other members of the Commission
+appointed in pursuance of Article 129 of the Constitution;
+"Constitution" means the Constitution of the United Republic of Tanzania 1;
+1
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+"enquiry" means an enquiry carried out by the Commission in pursuance of the provisions of this Act;
+"Government" includes the Government of the United Republic, the Revolutionary Government of
+Zanzibar, or a local government discharging the power or authority of or on behalf of a local government
+authority;
+"High Court" means the High Court of the United Republic or the High Court of Zanzibar;
+"member" means a Commissioner or Assistant Commissioner;
+"Minister" means the Minister for the time being responsible for human rights;
+"public ofﬁcer" or "public ofﬁce" means every ofﬁcer or department vested with or performing duties of a
+public nature, and includes an ofﬁcer or department under the control of a local government authority, the
+Community or a public corporation or other authority by whatever name called.
+Part II – The Commission (ss. 5-12)
+5.
+Act to regulate the Commission
+The composition, functions, powers, privileges and other matters in relation to the Commission for
+Human Rights and Good Governance established by Article 129 of the Constitution 2 shall be regulated by
+the provisions of this Act.
+6.
+Functions of the Commission
+(1)
+The Commission shall carry out the following functions—
+(a)
+to promote within the country the protection and the preservation of human rights and of
+duties to the society in accordance with the Constitution and the laws of the land;
+(b)
+to receive allegations and complaints in the violation of human rights generally;
+(c)
+to conduct enquiries into matters involving the violation of human rights and the
+contravention of the principles of administrative justice;
+(d)
+to conduct research into human rights, administrative justice and good governance issues
+and to educate the public about such issues;
+(e)
+when necessary, to institute proceedings in court designed to terminate activities involving
+the violation of human rights or redress the right or rights so violated, or the contravention
+of the principles of administrative justice;
+(f)
+to investigate the conduct of any person to whom or any institution to which the provisions
+of this section apply in the ordinary course of the exercise of the functions of his ofﬁce or
+discharge of functions in excess of authority;
+(g)
+to investigate or inquire into complaints concerning practices or actions by persons holding
+ofﬁce in the service of the government, public authorities or other public bodies, including
+private institutions and private individuals where those complaints allege abuse of power,
+injustice, unfair treatment of any person, whether complainant or not, in the exercise of
+their ofﬁcial duties;
+(h)
+to visit prisons and places of detention or related facilities with a view to assessing and
+inspecting conditions of the persons held in such places and making recommendations to
+redress the existing problems in accordance with the provisions of this Act;
+Cap. 2
+2
+Cap. 2
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+(i)
+to take steps to secure the remedying, correction, reversal or cessation of instances referred
+to paragraphs (e), (f), (g) or (h) through fair, proper and effective means, including the
+institution of legal proceedings;
+(j)
+to provide advice to the government and to other public organs and private sector
+institutions on speciﬁc issues relating to human rights and administrative justice;
+(k)
+to make recommendations relating to any existing or proposed legislation, regulations, or
+administrative provisions to ensure compliance with human rights norms and standards and
+with the principles of good governance;
+(l)
+to promote ratiﬁcation of or accession to treaties or conventions on human rights,
+harmonization of national legislation and monitor and assess compliance, within the United
+Republic, by the government and other persons, with human rights standards provided for in
+treaties or conventions or under customary international law to which the United Republic
+has obligations;
+(m)
+under the auspices of the government, to cooperate with agencies of the United Nations,
+the OAU, the Commonwealth and other bilateral, multilateral or regional and national
+institutions of other countries which are competent in the areas of protection and promotion
+of human rights and administrative justice;
+(n)
+to take such measures as may be appropriate for the promotion and development of
+mediation and reconciliation amongst the various persons and institutions who come or are
+brought before the Commission;
+(o)
+to perform such other functions as may be provided for by any other written law.
+(2)
+Without prejudice to provisions of subsection (1), the Commission shall, generally in relation to
+members of the public, use Commission's good ofﬁce to promote, protect and where necessary
+to provide assistance to persons whose human rights have or are in imminent danger of being
+violated.
+7.
+Composition
+(1)
+The Commission shall consist of—
+(a)
+a Chairman, who shall be a person qualiﬁed for appointment as Judge of the High Court or a
+Judge of the Court of Appeal;
+(b)
+a Vice-Chairman who shall be appointed on the basis of the principle that where the
+Chairman hails from one part of the United Republic then the Vice-Chairman shall be a
+person who hails from the other part of the Union;
+(c)
+not more than ﬁve other Commissioners appointed from amongst persons who have
+knowledge, experience and a considerable degree of involvement in matters relating to
+human rights, law, government, politics or social affairs;
+(d)
+Assistant Commissioners.
+(2)
+The President shall, acting upon recommendations of the Appointments Committee, appoint the
+Commissioners and Assistant Commissioners.
+(3)
+A person shall be qualiﬁed for appointment as a Commissioner or Assistant Commissioner who is of
+the highest reputation and is known for his high morality, integrity, impartiality and competence in
+matters of human rights and good governance.
+(4)
+The Minister shall make regulations providing for the procedure to be followed by the Appointment
+Committee and involvement of the civil society in scouting the candidates for appointment to be
+the Commissioners and Assistant Commissioners.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+8.
+Tenure and conditions of service
+(1)
+A Commissioner shall hold ofﬁce for a period of three years, and shall be eligible for reappointment
+for no more than a second term not exceeding three years.
+(2)
+There shall be paid to the Commissioners such salaries or remuneration as shall be determined by
+the President, and those salaries shall be charged on the consolidated fund.
+(3)
+A Commissioner may resign his ofﬁce upon giving one month's notice in writing to the President.
+(4)
+The ofﬁce of a Commissioner shall become vacant—
+(a)
+upon the Commissioner's resignation or removal from ofﬁce;
+(b)
+if the Commissioner is declared bankrupt;
+(c)
+upon the Commissioner's retirement or death.
+9.
+Members to relinquish certain ofﬁces
+(1)
+In addition to any ofﬁce held in any political party which in accordance with Article 129(6) of
+the Constitution a person appointed a Commissioner is required to vacate, on appointment as a
+Commissioner a person holding any of the following ofﬁces shall forthwith vacate that ofﬁce, that is
+to say—
+(a)
+the ofﬁce of member of Parliament;
+(b)
+the ofﬁce of member of the Zanzibar House of Representatives;
+(c)
+the ofﬁce of Speaker of the National Assembly;
+(d)
+the ofﬁce of Speaker of the Zanzibar House of Representative;
+(e)
+the ofﬁce of Judge or other judicial ofﬁce;
+(f)
+any ofﬁce in the Public Service;
+(g)
+the ofﬁce of member of an Electoral Commission;
+(h)
+the ofﬁce of member of a local government authority and any ofﬁce in the service of any
+local government authority;
+(i)
+any other public ofﬁce.
+(2)
+Where a person has been appointed a Commissioner and has in accordance with subsection (1)
+vacated any of the ofﬁces speciﬁed in it, other than an ofﬁce the holder of which is required by
+any written law to be elected by any body of persons, that person may, upon his ceasing to be a
+Commissioner, be reappointed to that ofﬁce by the appropriate appointing authority and, where
+that person is so reappointed, his service in that ofﬁce subsequent to the reappointment shall, and
+notwithstanding the provisions of any written law or of any contract of service affecting that person
+to the contrary, be deemed to be continuous with his service in that ofﬁce prior to his appointment
+as a Commissioner.
+(3)
+Where a person is reappointed to any ofﬁce in accordance with subsection (2) and his service in that
+ofﬁce subsequent to that reappointment is deemed to be continuous with his service in it prior to
+his having vacated it under subsection (1)—
+(a)
+the period between his having vacated the ofﬁce and his reappointment to it shall not be
+taken into account for the purposes of computing the amount of any pension gratuity or
+other retirement beneﬁt payable to him upon his retirement from that ofﬁce;
+(b)
+the period during which he actually served as a Commissioner shall be taken into account for
+the purposes of computing the length of service in that ofﬁce for determining whether that
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+person is eligible for any pension, gratuity or other retirement beneﬁt as if that person had
+not vacated the ofﬁce during that period.
+(4)
+In this section—
+"appropriate appointing authority" in relation to any ofﬁce means that person or authority having
+the power to make appointments to that ofﬁce;
+"civil service ofﬁce" and "judicial ofﬁcer" have the meaning ascribed to those terms in the Public
+Service Act 3 and the Judicial Service Act 4, respectively.
+10.
+Removal of Commissioners
+(1)
+Subject to this Act, a Commissioner may be removed from ofﬁce only for inability to perform the
+functions of his ofﬁce, due to illness or to any other reason, or for misbehaviour inconsistent with
+the ethics of ofﬁce or any law concerning ethics of public leaders.
+(2)
+Where the question of the removal of a Commissioner arises and the President is satisﬁed that the
+matter be investigated—
+(a)
+he shall appoint a special tribunal consisting of a chairman and not less than two other
+members, the Chairman and at least half of the other members of the tribunal being persons
+who are Judges of the High Court or of the Court of Appeal of Tanzania;
+(b)
+the special tribunal shall investigate the matter and within 90 days from the date on which
+the special tribunal was formed, make a report to the President on the whole matter and
+advise on whether or not the Commissioner concerned should be removed from ofﬁce in
+accordance with the provisions of this section;
+(c)
+if the special tribunal advises the President that the Commissioner concerned be removed
+from ofﬁce on any of the grounds stipulated in subsection (1), then the President shall
+remove that Commissioner from ofﬁce.
+(3)
+Where the question of removing a Commissioner from ofﬁce has been referred to the special
+tribunal pursuant to this section, the President may suspend the Commissioner concerned from
+duty, and he may at any time rescind the suspension and in any case such suspension shall lapse if
+the special tribunal advises the President not to remove the Commissioner concerned.
+11.
+Executive Secretary and other staff of Commission
+(1)
+There shall be the Executive Secretary of the Commission who shall be appointed by the President
+after consultation with the Commission from among persons holding or who have held senior
+position in the service of the Government.
+(2)
+A person may not be appointed Executive Secretary of the Commission unless he holds a degree
+in law from a university whose awards in law are recognised by the Government and has had
+experience in public administration or management since graduation, practised law or been
+engaged in teaching or research in law, for a period of not less than ﬁve years.
+(3)
+The Executive Secretary shall be the chief executive of the Commission and, subject to the general
+direction and control of the Commission, shall—
+(a)
+be responsible for the carrying out of the policy decisions of the Commission and the day to
+day administration and management of the affairs of the Commission;
+3
+Cap. 298
+4
+Cap. 237
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+(b)
+be responsible for arranging the business for and the recording and keeping of the minutes of
+all decisions and proceedings of the Commission at its meetings; and
+(c)
+perform any other function assigned to him by the Commission or by or under any written
+law.
+(4)
+The Secretary shall, unless in any particular case the Commission otherwise directs in writing,
+attend all meetings of the Commission but shall have no vote on any matter falling to be decided by
+the Commission at any such meeting.
+(5)
+There shall be such other ofﬁcers and staff of the Commission as may be appointed by the
+Commission under this section.
+(6)
+The Commission shall, acting in consultation with the Civil Service Department, be responsible for
+the appointment, control and discipline of its ofﬁcers and employees and may, in accordance with
+the provisions of the Public Service Act 5 terminate appointments.
+(7)
+Public ofﬁcers may, at the request of the Commission, be seconded to the service of the
+Commission.
+12.
+Oaths
+(1)
+Every Commissioner and the Secretary of the Commission shall, before entering upon the duties
+of his ofﬁce, take and subscribe the oath of allegiance and the oath for the due discharge of the
+functions of his ofﬁce set out in the Schedule to this Act, which oaths shall be administered by the
+President.
+(2)
+Every person appointed to an ofﬁce under the Commission shall, before entering upon the duties
+of his ofﬁce, take and subscribe the oath of secrecy set out in the Schedule to this Act, which oath
+shall be administered by a Commissioner.
+Part III – Status, powers and competence of Commission (ss. 13-21)
+13.
+Commission a public department
+(1)
+Subject to the provisions of the Constitution and of this Act, the provisions of any law relating to
+public departments shall apply to the Commission, and the ofﬁce of the Commission and any ofﬁce
+established under the Commission shall be public ofﬁces in the service of the United Republic.
+(2)
+For the purposes of the better performance of its functions, the Commission may, where it
+considers it necessary or appropriate, establish branch ofﬁces away from its headquarters in such
+geographical areas as it may deem necessary and may establish divisions or departments and assign
+to them particular responsibilities in respect of the functions of the Commission.
+(3)
+There shall be an Assistant Commissioner or a person appointed by the Commission at every branch
+ofﬁce to be its representative.
+(4)
+An assistant Commissioner or a representative of the Commission shall—
+(a)
+receive complaints from the public;
+(b)
+make such on-the-spot investigation as may be necessary; and
+(c)
+discharge any other duties relating to the functions of the Commission as may be assigned to
+him by the Commission.
+5
+Cap. 298
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+14.
+Independence of the Commission
+(1)
+Except as provided by the Constitution, the Commission shall be an independent department and
+the Commissioners shall not, in the performance of their functions, be subject to the direction or
+control of any person or authority.
+(2)
+The Government, public authorities and other bodies shall provide such assistance and co-
+operation as may be required to ensure the effectiveness of the provisions of subsection (1).
+15.
+Powers of the Commission
+(1)
+The Commission shall have power to investigate any human rights abuses or maladministration—
+(a)
+on its own initiative; or
+(b)
+on receipt of a complaint or allegation under this Act by—
+(i)
+an aggrieved person acting in such person's own interest;
+(ii)
+an association acting in the interests of its members; or
+(iii)
+a person acting in the interest of a group or class of persons.
+(2)
+After conducting an investigation under this Act, the Commission shall have power to—
+(a)
+where appropriate, promote negotiation and compromise between the parties concerned; or
+(b)
+causing the complaint and the ﬁndings of the Commission to be reported to the appropriate
+authority or person having control over the person in respect of whose act or conduct an
+investigation has been carried out by the Commissioner; or
+(c)
+recommending to the relevant person or authority such measures, or requiring that authority
+to take such measures, as will provide an effective settlement, remedy or redress.
+(3)
+Notwithstanding the provisions of subsection 2 of this section, for the purposes of performing its
+functions under the Constitution and this Act, the Commission may bring an action before any
+court and may seek any remedy which may be available from that court.
+16.
+Limitations and restrictions on investigations
+(1)
+The provisions of article 46 of the Constitution of the United Republic of Tanzania and article 36 of
+the Constitution of Zanzibar shall bind the Commission, and the Commission shall have no power
+to investigate or institute any proceedings against the President or the President of Zanzibar.
+(2)
+The Commission shall not investigate—
+(a)
+a matter which is pending before a court or other judicial tribunal;
+(b)
+a matter involving the relations or dealings between the Government and the Government of
+any foreign State or an international organisation;
+(c)
+a matter relating to the prerogative of mercy;
+(d)
+a matter on which the President directs otherwise in accordance with the provisions of the
+Constitution.
+(3)
+Where the President is minded to direct that the Commission shall not carry out an investigation
+in accordance with the provisions of the Constitution or this Act, he shall so direct in writing and
+furnish the Commission with the seasons for such direction and the Commission shall within 30
+days of the decision inform the complainant, if any, of the decision and the reasons for it.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+(4)
+Any such direction shall be made in accordance with the provisions of article 130 of the
+Constitution if the President considers that there is a real and substantial risk that an investigation
+would prejudice matters of national defence or security.
+(5)
+Nothing in this section shall be construed as precluding any person from otherwise seeking redress
+in the High Court under the provisions of article 30 (3) of the Constitution.
+17.
+Status of proceedings, decisions and witnesses
+(1)
+The decisions of the Commission shall have the status of a recommendation to the appropriate
+authority or person having control over the person in respect of whose act or conduct an
+investigation has been carried out.
+(2)
+The proceedings of the Commission and its decisions and any information, document or thing
+produced by any person in relation to an inquiry under this Act shall be privileged in the same
+manner as the proceedings and other matters before a court.
+(3)
+No inquiry, proceeding or process of the Commission shall be invalid on the grounds only of
+any error or irregularity of form and, except on the ground of lack of jurisdiction, no inquiry,
+proceeding, process or report of the Commission shall be liable to be challenged, reviewed, quashed
+or called in question in any court.
+(4)
+No proceeding shall lie against the Commissioners, ofﬁcers and employees of the Commission
+and other persons authorised by the Commission for anything done or omitted to be done in the
+exercise of their functions under this Act unless it is shown that the act or omission was done or
+omitted in bad faith.
+(5)
+No Commissioner or any other person referred to in subsection (4) shall be called to give evidence
+in any court or in any other proceedings of a judicial nature in respect of the proceedings in any
+inquiry or anything coming to his knowledge in the exercise of his functions under this Act.
+(6)
+Nothing in subsection (4) or (5) shall apply in the case of any proceedings for an offence under the
+National Security Act 6, for an offence contrary to sections 102, 103, 106, 108 or 109 of the Penal
+Code in relation to an inquiry, or for an offence contrary to section 37 of this Act.
+(7)
+A witness before the Commission shall be entitled to the same privileges as a witness before the
+High Court.
+18.
+Proceedings in public
+Subject to section 19, proceedings during an inquiry before the Commission shall be conducted in public.
+19.
+Secrecy and conﬁdentiality
+(1)
+The Commission may, on its own initiative or on an application, take appropriate measures and
+make any order it considers necessary to ensure the conﬁdentiality of an inquiry or any part of it if,
+having considered all available alternative measures, the Commission is satisﬁed that—
+(a)
+there is a real and substantial risk that—
+(i)
+the disclosure would prejudice the national security or sovereignty of the State, its
+defence or international relations;
+(ii)
+a conﬁdential source of information in relation to the inquiry or to the enforcement of
+the criminal law would be identiﬁed or compromised; or
+6
+Cap. 47
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+(iii)
+the fairness of the inquiry is such that the need to prevent disclosure outweighs the
+interests of having the inquiry or that part of the inquiry conducted in public;
+(b)
+there is a likelihood that the life, liberty or physical safety of a person or the interests of
+vulnerable persons, including children will be endangered.
+(2)
+The Commission may prohibit or restrict the publication of any evidence given before it or the
+identity of any person if it considers that the reasons for ordering such a prohibition or restriction
+outweigh the public interest in the publication of that evidence or identity.
+(3)
+Every member of the Commission and every person employed by the Commission shall take
+reasonable precautions to avoid disclosing any matter the disclosure of which is prohibited or
+restricted by the Commission under subsection (1) or subsection (2).
+20.
+Procedure for hearings
+(1)
+The Commission shall have power to determine its own procedure for the conduct of hearings of
+matters brought before it but may otherwise be guided by such procedures as may be prescribed by
+regulations made under this Act.
+(2)
+In conducting an inquiry, the Commission shall observe the rules of natural justice but shall not be
+bound by any legal or technical rules of evidence applicable to proceedings before the courts; and
+all proceedings shall be conducted informally and expeditiously.
+(3)
+In proceedings under this Act, a decision of the majority of the members present at a meeting, if the
+members present constitute a quorum, shall be the decision of the Commission; and in the event of
+any equality of votes on any matter, the member presiding shall have a casting vote in addition to
+his deliberative vote.
+21.
+Meetings and decisions of the Commission
+(1)
+The meetings of the Commission shall be presided over by the Chairman or in his absence by the
+Vice-Chairman, and in the absence of both, the Commissioners present shall appoint one of their
+number to preside over the meeting.
+(2)
+The quorum for a meeting of the Commission shall be formed by the presence of more than half of
+the members of the Commission other than Assistant Commissioners, and where the meeting is
+not constituted for lack of required number of Commissioners, an Assistant Commissioner may be
+invited to attend for purpose of a quorum.
+(3)
+A meeting of the Commission for the purpose of conducting an inquiry shall comprise a
+Commissioner and not less than two senior ofﬁcers of the Commission as may be appointed by
+the Commission on the basis of their knowledge, experience and competence to deal with a given
+subject matter of an enquiry.
+(4)
+A meeting of the Commission for the purpose of conducting an enquiry shall be duly constituted if
+it comprises an Assistant Commissioner and two senior ofﬁcers.
+Part IV – Complaints and investigations (ss. 22-28)
+22.
+Manner of bringing complaints
+(1)
+All complaints to the Commission may be made orally or in writing and shall be recorded in such
+form as may be prescribed by the Commission.
+(2)
+Subject to any relevant law where a letter written by—
+(a)
+a person in custody; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+(b)
+a patient in a hospital,
+is addressed to the Commission, it shall be immediately forwarded unaltered to the Commission by
+the person to whom it is entrusted.
+(3)
+A complaint under this Act may be made by any individual or a body of persons whether corporate
+or unincorporated
+(4)
+The Commission shall deal with every complaint brought before it unless the Commission is
+satisﬁed that—
+(a)
+the complaint relates to a decision, recommendation, act or omission of which the
+complainant has had knowledge for more than 24 months before the complaint is received by
+the Commission; or
+(b)
+the alleged victim of the act or acts complained of ought to exhaust grievance or other
+procedures prescribed by law otherwise reasonably available;
+(c)
+the complaint is frivolous, vexatious or made in bad faith; or
+(d)
+the complaint is not within the jurisdiction of the Commission.
+(5)
+The Commission may deal with any complaint which it would otherwise reject for the reason that
+the complainant has had knowledge for more than 24 months before the complaint is received by
+the Commission if—
+(a)
+for the purposes of ensuring that ends of justice are met, it is otherwise worth to deal with
+the complaint than rejecting it; or
+(b)
+a complaint is of a constitutional importance; or
+(c)
+considering the nature of the complaint and circumstances surrounding the complainant,
+the Commission is satisﬁed that it should deal with such complaint.
+23.
+Representation
+(1)
+A complainant, an interested party and any other person whose conduct or act is likely to be the
+subject of adverse comment by the Commission may be represented by an advocate or by any other
+person suitable to represent him.
+(2)
+Where a person by whom a complaint might have been made under this Act has died or is, for
+any sufﬁcient reason, unable to act for himself, the complaint may be made by his personal
+representative or by a member of his family or other person suitable to represent him.
+24.
+Notice of complaint and opportunity to be heard
+After a complaint has been received by the Commission, the Commission shall notify the person against
+whom the complaint is made and, at the discretion of the Commission, any other interested party and
+shall give sufﬁcient opportunity to all parties to whom notice has been given to appear, in person or
+through a representative, at the inquiry and to present evidence and make representations.
+25.
+Special powers of investigation
+The Commission shall for the purposes of performing its functions under the Act, have power—
+(a)
+to issue summons or other orders requiring the attendance of any person before it and the
+production of any document, record or anything relevant to an investigation or inquiry which may
+be in the possession or control of that person;
+(b)
+to examine, on oath or afﬁrmation, any person in respect of any matter under investigation;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+(c)
+to require any person to provide any information within his knowledge relevant to an investigation
+or enquiry;
+(d)
+to make interim orders to preserve, pending determination of the matters at issue the existing state
+of affairs between the parties to the proceedings or the rights of the parties;
+(e)
+subject to any other law, to enter upon, and inspect, any premises relevant to an investigation and
+to seize any relevant document, record or anything; and
+(f)
+to cause, any person contemptuous of its proceedings or orders to be prosecuted before a
+competent court.
+26.
+Procedure in respect of investigation
+(1)
+Where the Commission decides to conduct an investigation under this Act, it shall give the
+authority or person concerned and to any other person who is alleged in the complaint to have
+taken or authorised the act or omission complained of, an opportunity to comment on any
+allegations contained in the complaint and the representative of the authority or person concerned
+shall submit his comments within such time as the Commission may specify.
+(2)
+Without prejudice to the generality of the provisions of this section, the Commission may obtain
+information from such persons and in such manner, and make such inquiries as it considers
+necessary.
+27.
+Evidence at investigations
+(1)
+Subject to this section, the Commission may require any person who, in its opinion, is able to give
+any information relating to a matter being investigated by the Commission—
+(a)
+to furnish the information to it;
+(b)
+to produce any document, paper or thing that in its opinion relates to the matter being
+investigated and which may be in the possession or control of that person.
+(2)
+The Commission may summon before it and examine on oath or afﬁrmation—
+(a)
+a person required to give information or produce anything under subsection (1) of this
+section;
+(b)
+a complainant;
+(c)
+any other person who the Commission considers will be able to give information required
+under subsection (1) of this section.
+(3)
+Any person summoned by and appearing before the Commission as a witness is entitled to be
+paid by way of reimbursement of his or her expenses, such allowances as are payable to a witness
+appearing before the High Court in criminal proceedings.
+(4)
+Any person invited by the Commission to attend any meeting of the Commission may be paid such
+allowances as the Commission may consider reasonable.
+28.
+Procedure after investigations
+(1)
+Where after making an investigation under this Act, the Commission is of the view that the
+decision, recommendation, act or omission that was the subject matter of the investigation—
+(a)
+amounts to a breach of any of the fundamental rights and freedoms provided in the
+Constitution or in any international instrument to which the United Republic is a party;
+(b)
+appears to have been contrary to law; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+(c)
+was unreasonable, unjust, oppressive, discriminatory or was in accordance with a rule
+of law or a provision of any Act or a practice that is unreasonable, unjust, oppressive, or
+discriminatory; or
+(d)
+was based wholly or partly on a mistake of law or fact; or
+(e)
+was based on irrelevant grounds or made for an improper purpose; or
+(f)
+was made in the exercise of discretionary power and reasons should have been given for the
+decision the Commission shall report its decision, recommendation and the reasons for it to
+the appropriate authority concerned.
+(2)
+The appropriate authority shall, within such time not exceeding three months from the date of
+recommendation as the Commission prescribes, make a report to the Commission with details
+of any action taken by such authority to redress the impugned fundamental rights or acts of
+maladministration.
+(3)
+If within the prescribed time after the report is made no action is taken which seems to the
+Commission to be adequate and appropriate, the Commission, may after considering the
+comments, if any, made by or on behalf of the department, authority or person against whom the
+complaint was made either, bring an action before any court or recommend to any competent
+authority to bring an action and seek such remedy as may be appropriate for the enforcement of the
+recommendations of the Commission.
+(4)
+The provisions of this section shall not be construed as precluding the Commission from resolving
+any complaint or rectifying any act or omission emanating from a violation of any fundamental
+right or acts of maladministration in any other manner including mediation, conciliation or
+negotiation.
+Part V – Finances, audit and reports (ss. 29-35)
+29.
+Resources of the Commission
+The funds of the Commission shall consist of moneys—
+(a)
+appropriated by Parliament for the purposes of the Commission;
+(b)
+accruing to the Commission from any other source; or
+(c)
+which are donations or grants from sources within or outside the United Republic.
+30.
+Accountability
+(1)
+The Commission shall be responsible to the National Assembly in accounting for all its revenue and
+expenditure.
+(2)
+The Commission shall—
+(a)
+keep full and proper records of all its revenue and expenditure and of all the assets, liabilities
+and ﬁnancial transactions;
+(b)
+satisfy itself that all reasonable management measures have been taken to ensure that
+resources which are necessary for achieving its objectives are as far as possible, obtained,
+safeguarded and utilised in the most economic, efﬁcient and effective manner;
+(c)
+prepare appropriation accounts in accordance with the Public Finance Act 7; and
+7
+Cap. 348
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+(d)
+prepare annual accounts in accordance with generally accepted accounting practice, covering
+all its transactions.
+31.
+Estimates of revenue and expenditure
+(1)
+The Commission shall, in respect of its ﬁrst ﬁnancial year under this Act and for each subsequent
+ﬁnancial year, prepare and submit to the Minister estimates of its revenue and expenditure and the
+Minister shall examine those estimates and table them before the National Assembly.
+(2)
+In preparing its estimates under subsection (1), the Commission shall have regard to the advice of
+the Minister and the Minister responsible for Finance.
+32.
+Audit
+(1)
+The accounts of the Commission shall be audited, once in every ﬁnancial year, by the Controller and
+Auditor-General.
+(2)
+Upon the completion of his examination of the accounts, the Controller and Auditor-General shall
+certify those accounts and submit his report to the Commission.
+33.
+Annual reports
+(1)
+The Commission shall, within six months after the end of each ﬁnancial year, prepare and submit
+to the National Assembly through the responsible Minister an annual report in respect of that year
+containing—
+(a)
+a copy of the audited accounts of the Commission together with the auditor's report on those
+accounts;
+(b)
+a report on the operations of the Commission during that ﬁnancial year; and
+(c)
+such other information as the Minister may require,
+and the Minister shall cause the report to be laid, for debate, before the National Assembly within
+three months, or at the next meeting of the Assembly, after he has received it.
+(2)
+The Commission shall also submit a copy of the annual report to the President and to the President
+of Zanzibar.
+34.
+Special reports
+The Commission may at any time, if it appears to the Commission to be desirable, submit to the Minister a
+special report, on any matter incidental to the performance of its functions.
+35.
+Other reports
+The Commission may, in the public interest or in the interest of any person or authority make and submit
+reports relating—
+(a)
+generally to the exercise of its functions;
+(b)
+to any matter to which the attention of the President, the President of Zanzibar, the Minister, the
+National Assembly or any other person or authority should be drawn; or
+(c)
+to any particular case investigated by the Commission, whether or not the matters in the report
+have been the subject of a report to the National Assembly.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+Part VI – Miscellaneous provisions (ss. 36-40)
+36.
+Procedure, etc., of the Commission
+Subject to this Act and any subsidiary legislation made thereunder, the Commission may regulate its own
+practice, procedure and the matters relating to its meetings, inquiries and investigations.
+37.
+Offences and penalties
+(1)
+A person commits an offence and is liable to a ﬁne not exceeding ﬁve hundred thousand shillings
+or to imprisonment for a term not exceeding one year or both if that person, in connection with the
+exercise of any function by the Commission under this Act—
+(a)
+hinders, obstructs, molests, interferes with or exerts undue inﬂuence on, a member of the
+Commission, an employee of the Commission or a person performing any functions of the
+Commission;
+(b)
+without lawful excuse or justiﬁcation, refuses or fails to attend before the Commission
+upon being summoned or to take an oath or to make an afﬁrmation at the request of the
+Commission, or refuses to answer any questions after he has been ordered to appear before
+the Commission;
+(c)
+gives false or misleading information or evidence to the Commission on any matter, knowing
+such information or evidence to be false or not knowing or believing it to be true; or
+(d)
+intimidate or victimises a person who gives information, evidence or assistance to the
+Commission;
+(e)
+without lawful excuse or authority refuses or neglects to comply with any recommendation
+made under subsection (3) of section 28 of this Act.
+(2)
+For the purposes of subsection (1) (e) where an offence is committed by—
+(a)
+a body corporate, every director, chief executive or other ofﬁcer of the body who is
+responsible for implementation of the recommendation shall be guilty of the offence;
+(b)
+a partnership, every partner responsible for implementation of the recommendation shall be
+guilty of the offence; and
+(c)
+a public authority, the ofﬁcer or ofﬁcers charged with the responsibility of acting on a
+recommendation and making a report on such recommendation shall be guilty of the
+offence.
+38.
+Regulations
+The Minister may make regulations for the better carrying into effect of the provisions of this Act.
+39.
+Repeal of Act No. 25 of 1966
+[Repeals the Permanent Commission of Enquiry Act.]
+40.
+Transitional
+Notwithstanding the repeal of the Permanent Commission of Enquiry Act 8, 1966, any complaint,
+investigation or inquiry pending before that Commission immediately before the commencement of this
+Act shall be proceeded with under the provisions of this Act.
+8
+Act No. 25 of 1966
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+Schedule (Section 12(1) and (2))
+Oath of Member
+I, ________________________________, having been appointed a Commissioner/Assistant Commissioner/Executive
+Secretary in the Commission for Human Rights and Good Governance, do swear/afﬁrm that I will freely and
+without fear or favour, affection or ill-will, discharge the functions of a Commissioner/Assistant Commissioner/
+Executive Secretary and that I will not directly or indirectly reveal any matters relating to such functions to any
+unauthorised person or otherwise than in the course of duty.
+SO HELP ME GOD
+Sworn/Declared before me this ________ day of ________ 20________
+________________________________
+President
+Oath of ofﬁcer of the Commission
+I, ________________________________, being called upon to exercise the functions of an ofﬁcer of the Commission
+for Human Rights and Good Governance, do swear/afﬁrm that I will not, directly or indirectly, reveal to any
+unauthorised person or otherwise than in the course of duty the contents of any documents, communication
+or information whatsoever which may come to my knowledge in the course of my duties as an ofﬁcer of the
+Commission or under the provisions of the Commission for Human Rights and Good Governance Act.
+SO HELP ME GOD
+Sworn/Declared before me this ________ day of ________ 20________
+________________________________
+Commissioner
+Jedwali (Fungu la 12(1) na (2))
+Kiapo cha Mjumbe
+Mimi _______________________ naapa/nathibitisha kwamba nitatekeleza majukumu ya Mjumbe wa Tume ya Haki
+za Binadamu na Utawala Bora kwa uhuru bila woga, upendeleo, huba au hila, na kwamba sitatoa siri zozote
+nitakazozifahamu wakati nikitekeleza majukumu yangu bila kibali cha Tume isipokuwa katika kutekeleza
+majukumu ya Tume.
+MUNGU NISAIDIE
+Kiapo/tamko limetolewa mbele yangu leo tarehe ________ mwezi ________ 20 ______
+_______________________
+Rais
+Kiapo cha watumishi wa Tume
+Mimi _______________________ naapa/nathibitisha kwamba sitatoa siri zozote moja kwa moja au kwa namna nyingine
+kwa mtu yeyote ambaye haruhusiwi isipokuwa katika utekelezaji wa majukumu yangu nyaraka, mawasiliano au
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Commission for Human Rights and Good Governance Act (Chapter 391) 
+ Tanzania
+taarifa zozote nitakazozifahamu wakati nikitekeleza majukumu yangu kama mtumishi wa Tume au kwa mujibu
+wa masharti ya Sheria ya Haki za Binadamu na Utawala Bora.
+MUNGU NISAIDIE
+Kiapo/tamko limetolewa mbele yangu leo tarehe ________ mwezi ________ 20 ______
+_______________________
+Kamishna
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16

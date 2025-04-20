@@ -1,0 +1,1127 @@
+Tanzania
+Accountants and Auditors (Registration) Act
+Chapter 286
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 7 of 2021.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:52.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1972/33/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Accountants and Auditors (Registration) Act (Chapter 286)
+Contents
+Part I – Preliminary provisions (ss. 1-2) .....................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – The Board (ss. 3-6) ...........................................................................................................................................................................  2
+3. Establishment of a Board .....................................................................................................................................................................  2
+4. Functions of the Board .......................................................................................................................................................................... 2
+5. Limitation of liability of members ....................................................................................................................................................  3
+6. Appointment of Executive Director ................................................................................................................................................... 3
+Part III – Registration (ss. 7-16) ..................................................................................................................................................................... 3
+7. Registers of accountants and auditors .............................................................................................................................................  3
+8. Publication of register and list ........................................................................................................................................................... 4
+9. Publication of list prima facie evidence of registration ............................................................................................................  4
+10. Qualiﬁcations for registration of Certiﬁed Public Accountants and Auditors ..................................................................  4
+11. Qualiﬁcations for registration of Certiﬁed Public Accountants in Public Practice .......................................................... 5
+12. Qualiﬁcations for registration of Certiﬁed Public Accountants ............................................................................................. 5
+13. Qualiﬁcations for registration of Graduate Accountants ......................................................................................................... 5
+14. Qualiﬁcations for registration of Accounting Technicians ...................................................................................................... 6
+15. Temporary registration as Certiﬁed Public Accountant or Auditor ......................................................................................  6
+16. *** ................................................................................................................................................................................................................. 6
+Part IV – Control over conduct of registered auditors and accountants (ss. 17-23) .................................................................... 7
+17. Power to cancel registration .............................................................................................................................................................. 7
+18. Issuance of, and procedure of, obtaining certiﬁcate of practice .......................................................................................... 7
+19. Issuance of, and procedure of, obtaining, certiﬁcate of clearance ...................................................................................... 7
+20. Restoration to the register ................................................................................................................................................................. 8
+21. Powers to suspend registration, etc. .............................................................................................................................................. 8
+22. Proceedings at inquiry ......................................................................................................................................................................... 8
+23. Disobedience of summons and refusal to give evidence .......................................................................................................  9
+Part V – Appeals (ss. 24-25) ...........................................................................................................................................................................  9
+24. Establishment of Accountants and Auditors Appeals Board .................................................................................................. 9
+25. Appeals against decisions of the Board ..................................................................................................................................... 10
+Part VI – Effect of registration and consequences of non-registration (ss. 26-34) ................................................................... 10
+26. Use of certain styles and titles .....................................................................................................................................................  10
+27. Offences relating to use of styles and titles ............................................................................................................................. 11
+28. Restriction on practice as Certiﬁed Public Accountant in Public Practice ...................................................................... 11
+ii
+29. Restriction on employment of accountants ..............................................................................................................................  12
+30. Compulsory employment of Certiﬁed Public Accountant in Public Practice .................................................................. 12
+31. Provisions relating to income tax returns ................................................................................................................................. 13
+32. *** ..............................................................................................................................................................................................................  13
+33. *** ..............................................................................................................................................................................................................  14
+34. No prosecution for offences under Part VI ...............................................................................................................................  14
+Part VII – Activities of the Board and ﬁnancial provisions (ss. 35-41) .......................................................................................... 14
+35. Board may delegate its functions ................................................................................................................................................. 14
+36. Accounts and audit ............................................................................................................................................................................. 14
+37. Chairman's report ................................................................................................................................................................................  14
+38. Funds of the Board ............................................................................................................................................................................  14
+39. Power to invest .................................................................................................................................................................................... 14
+40. Annual statement of accounts .......................................................................................................................................................  15
+41. Minister may give directions ..........................................................................................................................................................  15
+Part VIII – General provisions (ss. 42-47) ................................................................................................................................................ 15
+42. Offences .................................................................................................................................................................................................. 15
+43. Consent of Director of Public Prosecutions ............................................................................................................................... 15
+44. Regulations ............................................................................................................................................................................................ 15
+45. By-laws .................................................................................................................................................................................................... 16
+46. Proceedings of the Board not to be invalid by reason of irregularity .............................................................................  16
+47. Repeal of R.L. Cap. 314 ..................................................................................................................................................................... 16
+Schedule (Section 3(3)) .................................................................................................................................................................................... 17
+iii
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+Tanzania
+Accountants and Auditors (Registration) Act
+Chapter 286
+Published in Tanzania Government Gazette
+Commenced on 15 January 1973
+[This is the version of this document as it was at 31 July 2002 to 10 October 2021.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[G.N. No. 7 of 1973; Acts Nos. 33 of 1972; 2 of 1995]
+An act to provide for the establishment of a National Board of Accountants and Auditors, the conduct of
+professional examinations in Accountancy and Auditing, the registration of accountants and auditors
+and for related matters.
+Part I – Preliminary provisions (ss. 1-2)
+1.
+Short title
+This Act may be cited as the Accountants and Auditors (Registration) Act.
+2.
+Interpretation
+(1)
+In this Act, unless the context otherwise requires—
+"accountant" means any person trained or qualiﬁed, or holding himself out as trained or qualiﬁed,
+to keep books of accounts or similar ﬁnancial records in respect of any business or a person whose
+signiﬁcant portion of time is utilised for the purpose of keeping books of accounts or similar
+ﬁnancial records in respect of any business or ﬁnancial activities, whether carried on by himself or
+any other person or body of persons, whether corporate or unincorporated and includes a person
+who keeps, prepares, advises on, revises or submits ﬁnancial records, returns or accounts for or on
+behalf of any other person, whether for reward or not;
+"Accounting Technician" means a person registered by the Board as such and having met the
+conditions stipulated for that registration;
+"annual gross turnover or gross revenue" means the volume of business transacted by a business
+entity or organisation in a year measured in sales or revenue;
+"Appeals Board" means the Appeals Board referred to in section 18;
+"assets" includes property or right owned by a business entity that has money values whether it be
+tangible or intangible movable or immovable property;
+"auditor" means any person trained, qualiﬁed or holding himself out as trained, qualiﬁed or
+experienced in the auditing of the accounts of the business of any person or body of persons,
+including any body of persons of which he is a member, partner, shareholder, director or employee;
+"Board" means the National Board of Accountants and Auditors established by section 3;
+"Certiﬁed Public Accountant" means a person registered as a Certiﬁed Public Accountant;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+"Certiﬁed Public Accountant in Public Practice" means a person registered as a Certiﬁed Public
+Accountant in Public Practice;
+"Executive Director" means the Chief Executive of the Board appointed under section 6;
+"ﬁrm" means a body of registered Certiﬁed Public Accountant carrying on business for fee, reward
+or other monetary consideration in the United Republic whether incorporated or unincorporated;
+"Graduate Accountant" means a person who has successfully completed the professional
+examination as recognised by the Board but lacks the working experience to qualify for registration
+as Certiﬁed Public Accountant;
+"member" in relation to the Board or the Appeals Board, includes the Chairman or, where the
+Chairman is absent and the Vice-Chairman is presiding, the Vice-Chairman;
+"Minister" means the Minister responsible for the accountancy profession;
+"register" means the Register of Certiﬁed Public Accountants in Public Practice", the "Register of
+Certiﬁed Public Accountants", the "Register of Graduate Accountants", the Register of Practising
+Firms" or any other register as the case may be, maintained by the Board in accordance with the
+provisions of this Act;
+"registered accountant" means an accountant whose name is for the time being entered on the
+Register of Certiﬁed Public Accountants;
+"registered auditor" means an auditor whose name is for the time being entered on the Register of
+Certiﬁed Public Accountants in Public Practice.
+Part II – The Board (ss. 3-6)
+3.
+Establishment of a Board
+(1)
+There is hereby established a Board to be known as the National Board of Accountants and
+Auditors.
+(2)
+The Board shall—
+(a)
+be a body corporate with perpetual succession and a common seal;
+(b)
+in its corporate name, be capable of suing and being sued;
+(c)
+for and in connection with the purposes of this Act, be capable of acquiring, holding and
+disposing of movable and immovable property in its corporate name.
+(3)
+The provisions of the Schedule to this Act shall have effect as to the constitution and proceedings of
+the Board and otherwise in relation to the Board.
+(4)
+The Minister may, by order published in the Gazette, amend, add to, vary or revoke and replace the
+provisions of the Schedule to this Act.
+4.
+Functions of the Board
+Subject to the provisions of this Act and any regulations made the functions of the Board shall be—
+(a)
+to promote and provide opportunities and facilities for the study of, and for the training in,
+accountancy, auditing and allied subjects;
+(b)
+to conduct examinations and to grant diplomas, certiﬁcates and other awards of the Board in
+accountancy, auditing and allied subjects;
+(c)
+to sponsor, arrange and provide facilities for conferences, seminars, discussions and consultations
+on matters relating to accountancy and allied subjects;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+(d)
+to arrange for the publication and general dissemination of materials produced in connection with
+the work and activities of the Board;
+(e)
+to stipulate accountancy or auditing standards and guidelines as appropriate and to ensure the
+compliance of the standards and guidelines by the subjects;
+(f)
+to maintain a register of Certiﬁed Public Accountants in Public Practice, Certiﬁed Public
+Accountants, Graduate Accountants, Accounting Technicians and practising ﬁrms;
+(g)
+to consider and decide upon applications for registration and to effect registration of practising
+accountants, Accountants, Accounting Technicians and practising ﬁrms;
+(h)
+to regulate the activities and conduct of Certiﬁed Public Accountants in Public Practice, Certiﬁed
+Public Accountants, Graduate Accountants Accounting Technicians and practising ﬁrms;
+(i)
+to evaluate foreign accountancy qualiﬁcations for exemption from parts of the Board's examination;
+(j)
+to formulate the appropriate National Accountancy Scheme and syllabi and oversee that
+Accountancy syllabi in training institutions throughout the country are in accordance with the
+National Accountancy Scheme and syllabi;
+(k)
+to evaluate internal institutional accountancy qualiﬁcations for exemption from parts of the Board's
+examination; and
+(l)
+to carry out such other functions after consultation with the Minister.
+5.
+Limitation of liability of members
+A member of the Board shall not be personally liable for any act or default of the Board done or omitted
+in good faith in the course of carrying out the responsibilities and functions of, or exercising the powers
+conferred upon, the Board.
+6.
+Appointment of Executive Director
+The Minister shall appoint an Executive Director of the Board who may be a person holding an ofﬁce of
+emolument in the public service and who shall hold and vacate ofﬁce in accordance with the terms of his
+appointment.
+Part III – Registration (ss. 7-16)
+7.
+Registers of accountants and auditors
+(1)
+The Executive Director shall keep and maintain a Register of Certiﬁed Public Accountants in Public
+Practice, Certiﬁed Public Accountants, Graduate Accountants and Accounting Technicians in which
+the name of every person entitled to have his name entered in that Register as a Certiﬁed Public
+Accountant in Public Practice, Certiﬁed Public Accountant, Graduate Accountant, Accounting
+Technician, as the case may be, shall be entered as soon as is practicable after being accepted by the
+Board for registration, showing against his name the following particulars—
+(a)
+the date of such entry;
+(b)
+his address;
+(c)
+his qualiﬁcations;
+(d)
+the classiﬁcation, if any, under which he is registered;
+(e)
+such other particulars as the Board may direct.
+(2)
+All changes in the particulars registered under subsection (1) shall be entered in the appropriate
+register by the Executive Director.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+(3)
+Any person who does not qualify for registration under subsection (1) of this section but who is an
+accounting or auditing personnel who has not completed relevant studies to qualify for registration,
+shall have a title in accordance with the prescription of titles as shall be issued by the Executive
+Director.
+(4)
+The Executive Director shall keep and maintain a register of ﬁrms in which every practising ﬁrm of
+Certiﬁed Public Accountants in Public Practice or Certiﬁed Public Accountants shall register their
+ﬁrms and the register shall contain—
+(a)
+names of partners, members or associates of the ﬁrm;
+(b)
+qualiﬁcations of such partners, members or associates;
+(c)
+the address of the registered ofﬁce where they carry on business;
+(d)
+registration number under the Companies Act 1 or Business Names (Registration) Act 2, if
+applicable; and
+(e)
+the classiﬁcation in which each of the partners, members or associates of the ﬁrm are
+registered under this Act.
+8.
+Publication of register and list
+(1)
+The Executive Director shall cause to be published in the Gazette, as soon as may be practicable
+after registration, the name, address and qualiﬁcations of each Certiﬁed Public Accountant in
+Practice, Certiﬁed Public Accountant, Graduate Accountant, Accounting Technician and practising
+ﬁrm and subject to the directions of the Board, may cause to be so published any amendment to or
+deletion from the register.
+(2)
+The Executive Director shall cause to be published in the Gazette, as soon as may conveniently be
+after the ﬁrst day of January in each year a list containing the names, addresses and qualiﬁcations
+of all registered Certiﬁed Public Accountants in Public Practice, Certiﬁed Public Accountants,
+Graduate Accountants, Accounting Technicians, remaining on the register at the close of the
+previous year together with the list of practising ﬁrms.
+9.
+Publication of list prima facie evidence of registration
+(1)
+A publication under the provisions of section 8 shall be prima facie evidence that the persons named
+therein are registered under this Act, and the deletion from the register of the name of any person
+notiﬁed by such publication shall be prima facie evidence that that person is not so registered.
+(2)
+The registers, lists and all copies or extracts which purport to have been certiﬁed under the hand
+of the Registrar shall be receivable in all courts and tribunals or other bodies authorised to receive
+evidence as prima facie evidence of the facts stated therein.
+10.
+Qualiﬁcations for registration of Certiﬁed Public Accountants and Auditors
+(1)
+Subject to the provisions of this section, a person shall be entitled, on making an application to the
+Board in the prescribed manner and on payment to the Board of the prescribed fee, to be registered
+1
+Cap. 212
+2
+Cap. 213
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+under this Act and to have his name entered in the Register of Certiﬁed Public Accountants or, as
+the case may be, the Register of Certiﬁed Public Accountants in Public Practice if he is—
+(a)
+a member of an institute of accountants or an institute of auditors, the membership of which
+is recognised for the time being by the Board as furnishing a sufﬁcient guarantee of academic
+knowledge and practical experience in accountancy or as the case may be, auditing; or
+(b)
+a person who is the holder of a degree, diploma or certiﬁcate or other award of the Board, or
+of a university or school of accountancy or auditing which may be recognised for the time
+being by the Board as furnishing a sufﬁcient guarantee of an adequate academic training in
+accountancy or auditing; or
+(c)
+a person who has sat for and passed an examination conducted by or under the authority
+of the Board, being an examination prescribed by the Board as qualifying examination for
+authorised accountant or, as the case may be, authorised auditor.
+(2)
+Notwithstanding the provisions of paragraph (a) and (b) of subsection (1), the Board may—
+(a)
+require any person to whom either of the said paragraphs applies to pass such examination
+as the Board may prescribe; or
+(b)
+specify a time required for practical experience to be gained by a person to whom either of
+the paragraphs applies before such person is entitled to be registered.
+(3)
+The Board shall require an applicant for registration under this section to satisfy it that his
+professional and general conduct has been such as in the opinion of the Board, to make him a
+ﬁt and proper person to be registered as either a Certiﬁed Public Accountant, in Public Practice,
+Certiﬁed Public Accountant, Graduate Accountant or Accounting Technician.
+(4)
+The Board shall require an applicant for registration under this section to satisfy that his
+professional and general conduct has been such as, in the opinion of the Board, to make him a
+ﬁt and proper person to be registered as either a Certiﬁed Public Accountant in Public Practice, a
+Certiﬁed Public Accountant, a Graduate Accountant, an Accounting Technician or a practising ﬁrm.
+11.
+Qualiﬁcations for registration of Certiﬁed Public Accountants in Public Practice
+Subject to the other provisions of this Act, a person shall be entitled on making an application to the
+Board and in the prescribed manner and on payment to the Board of the prescribed fee, to be registered
+under this Act and to have his name entered in the register of Certiﬁed Public Accountants in Public
+Practice upon being issued with a Certiﬁcate of Practice by the Board.
+12.
+Qualiﬁcations for registration of Certiﬁed Public Accountants
+Subject to the other provisions of this Act, a person shall be entitled on making an application to the
+Board, in the prescribed manner and on payment to the Board of the prescribed fee, to be registered under
+this Act and to have his name entered in the Register of Certiﬁed Public Accountants.
+13.
+Qualiﬁcations for registration of Graduate Accountants
+Subject to the provisions of this Act, a person shall be entitled on making an application to the Board, in
+the prescribed manner and on payment to the Board of the prescribed fee, to be registered under this Act
+and to have his name entered in the Register of Graduate Accountants upon successfully completing the
+Certiﬁed Public Accounting Examination or its equivalent but lacks the relevant practical experience for
+registration as a Certiﬁed Public Accountant, as may be prescribed by the Board.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+14.
+Qualiﬁcations for registration of Accounting Technicians
+Subject to the provisions of this section, a person shall be entitled on making an application to the Board,
+in the prescribed manner and on payment to the Board of the prescribed fee, to be registered under this
+Act and to have his name entered in the Register of Accounting Technicians—
+(a)
+a member of an Institute of Accounting Technicians, the membership of which is recognised for the
+time being by the Board as furnishing a sufﬁcient guarantee of academic knowledge and relevant
+practical experience in Accounting;
+(b)
+a person who is a holder of the Board's Accounting Technician Certiﬁcate (ATEC) or its equivalent
+as recognised for the time being by the Board as qualifying for registration as an Accounting
+Technician.
+15.
+Temporary registration as Certiﬁed Public Accountant or Auditor
+(1)
+Where a person satisﬁes the Board—
+(a)
+that he is not ordinary resident public in Mainland Tanzania;
+(b)
+that he is or intends to be present in Mainland Tanzania in the capacity of a professionally
+qualiﬁed accountant or auditor for the express purpose of carrying out a speciﬁc assignment
+for which he has been engaged; and
+(c)
+that he is, or, immediately prior to entering Mainland Tanzania, was practising or employed
+as an accountant or auditor in such a capacity as to satisfy the Board of his ﬁtness to serve
+the public as a certiﬁed public accountant or auditor,
+the Board may, if it thinks ﬁt, direct that such person shall be registered under this section as a
+certiﬁed public accountant or, as the case may be a certiﬁed public accountant in public practice
+either for a period not exceeding one year or for the duration of any speciﬁc assignment.
+(2)
+An application for registration under this section shall be in the prescribed form, accompanied by
+the prescribed fee, and the Board may require an applicant to appear before it for the purposes of
+considering his application and shall require every applicant to produce documentary evidence of
+his work or employment immediately prior to his entering Mainland Tanzania.
+(3)
+Registration of a person under this section shall continue only for the period or for the duration of
+the assignment as is directed by the Board under subsection (1) and on its termination such person
+shall cease to be so registered; and in case of doubt the decision of the Board as to the termination
+of the assignment shall be conclusive.
+(4)
+A person registered under this section shall, in relation to the period or the duration of the
+assignment as is directed by the Board under subsection (1) and to things done and omitted in
+the course of such assignment, be treated as being duly registered under this Act as an authorised
+accountant or, as the case may be, an authorised auditor but in relation to other matters shall be
+treated as not so registered.
+16.
+***
+[Repealed by Act No. 2 of 1995 s. 8]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+Part IV – Control over conduct of registered auditors and accountants (ss. 17-23)
+17.
+Power to cancel registration
+(1)
+The Board may at any time direct that the name of a Certiﬁed Public Accountant in Public Practice,
+a Certiﬁed Public Accountant, Graduate Accountant, an Accounting Technician or Practising Firm
+be deleted from the classiﬁcation where such person or ﬁrm has—
+(a)
+failed within a period of six months from the date of an enquiry sent by the Executive
+Director by registered letter to the address appearing in the register against his name, to
+notify the Executive Director of his current address; or
+(b)
+requested that his name be deleted from the register, in which case such person may be
+required to satisfy the Board by afﬁdavit lodged with the Executive Director that no criminal
+proceedings or proceedings under section 21 or section 22 are being or are likely to be taken
+against him; or
+(c)
+been found by the Board to be guilty of such misconduct as is speciﬁed in section 21.
+(2)
+The Executive Director shall delete from the register the name of every deceased person.
+(3)
+The Executive Director shall rectify or delete any entry in any register which has been incorrectly or
+fraudulently made or procured.
+(4)
+Except in the circumstances speciﬁed in paragraph (a) of subsection (1) and in subsection (2),
+every deletion from a register, transfer to another register or reclassiﬁcation of registration
+shall be notiﬁed by the Executive Director to the person concerned by a registered letter to the
+address appearing in the register against his name immediately prior to such deletion, transfer or
+reclassiﬁcation, as the case may be.
+(5)
+Subject to the provisions of section 20, a person whose name has been deleted from a register under
+this section shall cease from the date of such deletion to be registered for the purposes of this Act.
+18.
+Issuance of, and procedure of, obtaining certiﬁcate of practice
+Notwithstanding the other provisions of this Act, no person shall, whether incorporated or
+unincorporated, practise as an accountant or auditor unless he applies and obtains a certiﬁcate of practice
+from the Board.
+19.
+Issuance of, and procedure of, obtaining, certiﬁcate of clearance
+(1)
+No ﬁrm other than a ﬁrm issued with a certiﬁcate of clearance shall carry on business as Auditors or
+Accountants whether corporate or incorporate.
+(2)
+The Executive Director shall issue a certiﬁcate of clearance to a ﬁrm that applies for that certiﬁcate
+after ascertaining—
+(a)
+the registration status of the members or partners of that ﬁrm;
+(b)
+the manpower capabilities of the ﬁrm;
+(c)
+the classiﬁcation in which the members or partners of the ﬁrm are registered.
+(3)
+The certiﬁcate of clearance issued under subsection (2) of this section shall state the classiﬁcation
+of the registration of members and partners of the ﬁrm.
+(4)
+Where a person under subsection (1) of this section applies in a prescribed manner for a certiﬁcate
+of practice and after paying a prescribed fee, the Board may issue a certiﬁcate of practice to that
+person.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+20.
+Restoration to the register
+(1)
+Where the name of any person or ﬁrm has been deleted from a register under section 17, the name
+of that person or ﬁrm shall not be again entered in the register except by direction of the Board.
+(2)
+Where the name of any person or ﬁrm has been deleted from a register, transferred from one
+register to another or the registration relating to him has been re-classiﬁed, or where the effect of
+the registration of any person or ﬁrm has been suspended in the terms of paragraph (d) of section
+21, the Board may, either of its own motion or on the application in the prescribed manner of the
+person or ﬁrm concerned, and in either case after holding such inquiry as the Board may deem ﬁt,
+direct that—
+(a)
+the deletion, transfer or re-classiﬁcation be conﬁrmed; or
+(b)
+the name of that person or ﬁrm be restored to the register; or
+(c)
+the re-classiﬁcation be cancelled; or
+(d)
+the suspension of the effect of the registration of that person or ﬁrm be terminated.
+(3)
+A direction given by the Board under subsection (2) may include provisions for the date upon which
+restoration to the register, cancellation of the re-classiﬁcation or the termination of suspension
+of the effect of registration shall take effect and for the payment by the person or ﬁrm concerned
+of such fee, not exceeding the fee payable on an application for registration, as the Board may
+determine.
+21.
+Powers to suspend registration, etc.
+If any Certiﬁed Public Accountant in Public Practice, Certiﬁed Public Accountant, Graduate Accountant,
+Accounting Technician or ﬁrm is convicted of any offence against this Act or is, after due inquiry held by
+the Board, found to have been guilty of any act or omission amounting to improper disgraceful or grossly,
+negligent professional conduct, the Board may—
+(a)
+caution or censure such registered accountant or auditor; or
+(b)
+direct that his name be transferred to another register; or
+(c)
+direct that his name be transferred to a lower classiﬁcation in a register; or
+(d)
+direct that, during such period as the Board may specify, the registration of his name shall not have
+effect; or
+(e)
+direct that his name be deleted from the register,
+and any Certiﬁcate of Practice or any other certiﬁcate issued to him by the Board under section 18 or 19 be
+returned to the Board for cancellation.
+22.
+Proceedings at inquiry
+(1)
+Upon any inquiry held by the Board under section 21, the person or ﬁrm whose conduct is being
+inquired into shall be entitled to appear and to be heard in person or by a legal representative of the
+ﬁrm but shall not be entitled to be represented by an advocate.
+(2)
+For the purposes of proceedings at any inquiry held by it, the Board shall have power—
+(a)
+to administer oaths;
+(b)
+to summon persons to attend and give evidence; and
+(c)
+to order the production of documents.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+(3)
+All summonses and orders issued under the hand of the Chairman or the Vice-Chairman of the
+Board shall be deemed to be issued by the Board.
+(4)
+The Chairman, or in his absence the Vice-Chairman, shall record or cause to be recorded a summary
+of any oral evidence given at an inquiry held by the Board.
+(5)
+Subject to the provisions of this section and of any regulations made under section 44, the Board
+shall have power to regulate its own procedure at an inquiry held by it.
+(6)
+For the purpose of Chapter XI of the Penal Code 3, an inquiry held by the Board shall be deemed to
+be judicial proceedings.
+23.
+Disobedience of summons and refusal to give evidence
+Any person who, having been served with a summons or an order issued under the provisions of section
+22, refuses or omits without sufﬁcient cause to attend at the time and place mentioned in the summons,
+or refuses without sufﬁcient cause to answer fully and satisfactorily to the best of his knowledge and belief
+all questions put to him by or with the concurrence of the Board, or refuses or omits without sufﬁcient
+cause to produce any document in his possession or under his control which is speciﬁed in the order,
+commits an offence and on conviction is liable to a ﬁne not exceeding ﬁve thousand shillings:
+Provided that every person giving evidence before the Board shall, in respect of any evidence given by him
+or any document produced by him, be entitled to all privileges to which he would be entitled as a witness
+before the High Court.
+Part V – Appeals (ss. 24-25)
+24.
+Establishment of Accountants and Auditors Appeals Board
+(1)
+There is hereby established a Board to be known as the Accountants and Auditors Appeals Board
+which shall consist of—
+(a)
+the Attorney-General or a senior law ofﬁcer nominated in that behalf by the Attorney-
+General, who shall be the Chairman;
+(b)
+the Permanent Secretary to the Treasury or the Treasury Registrar, who shall be the Vice-
+Chairman;
+(c)
+the Controller and Auditor-General or an authorised auditor employed in the Audit
+Department and nominated by the Controller and Auditor-General;
+(d)
+the Permanent Secretary to the Ministry for the time being responsible for commerce;
+(e)
+an authorised auditor in the employment of the Tanzania Audit Corporation and nominated
+by the General Manager of the Corporation;
+(f)
+a Certiﬁed Public Accountant in Public Practice in the employment of the Tanzania Audit
+Corporation and nominated by the Director-General of the Corporation.
+(2)
+The Chairman or, in his absence, the Vice-Chairman and two other members shall constitute a
+quorum for any meeting of the Appeals Board.
+(3)
+The decision of the majority of the members present shall be the decision of the Appeals Board:
+Provided that in the event of an equality of votes the Chairman or, if the Vice-Chairman is
+presiding, the Vice-Chairman, shall have a casting vote in addition to his deliberative vote.
+3
+Cap. 16
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+25.
+Appeals against decisions of the Board
+(1)
+Any person aggrieved by a decision of the Board—
+(a)
+to refuse to register his name; or
+(b)
+to delete his name from a register; or
+(c)
+to transfer his name from one register to another; or
+(d)
+to reclassify his registration; or
+(e)
+to refuse to enter his name in the register or under the classiﬁcation applied for; or
+(f)
+to refuse to restore his name to the register; or
+(g)
+to suspend the effect of registration of his name; or
+(h)
+to refuse to enter the ﬁrm's name in the register of practising ﬁrms; or
+(i)
+to suspend the effect of registration of the ﬁrm in the register,
+may appeal to the Appeals Board against the decision of the Board and in any such appeal the
+Appeals Board may give such directions in the matter as it thinks proper, and every order of the
+Appeals Board under this section shall be ﬁnal, conclusive and binding upon all parties concerned,
+and shall not be subject to review by any court.
+(2)
+The Board may appear as respondent and be heard on any appeal against its decision and, for the
+purposes of enabling directions to be given as to the costs of any such appeal, the Board shall be
+deemed to be a party thereto, whether or not it shall appear at the hearing of the appeal.
+(3)
+The Attorney-General may make rules regulating appeals to the Appeals Board under this section
+and providing for the taking of further evidence, the fees to be paid, the procedure to be followed
+and the manner of notifying the Board of an appeal, and until any such rules are made, and subject
+to any such rules when made, the provisions of the Civil Procedure Code 4, shall apply as if the
+decision or direction of the Board were a decree of a court exercising original jurisdiction and as if
+the Appeals Board were the High Court.
+(4)
+The Appeals Board shall, for the purposes of an appeal under this section, have all the powers which
+the High Court has in the exercise of its appellate jurisdiction in civil matters.
+Part VI – Effect of registration and consequences of non-registration (ss. 26-34)
+26.
+Use of certain styles and titles
+Every person whose name has been entered on a register shall, so long as his name remains on the
+register, be entitled to adopt and use the style and title—
+(a)
+in the case of a person whose name has been entered on the Register of Certiﬁed Public Accountant
+in Public Practice or "Registered Auditor";
+(b)
+in the case of a person whose name has been entered on Register of Authorised Accountants, or
+"Registered Accountant";
+(c)
+in the case of a person whose name has been entered on the Register of Graduate Accountants;
+(d)
+in the case of a person whose name has been entered on the Register of Accounting Technicians.
+4
+Cap. 33
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+27.
+Offences relating to use of styles and titles
+Any person who—
+(a)
+not being a Certiﬁed Public Accountant in Public Practice, or a Certiﬁed Public Accountant,
+Graduate Accountant or an Accounting Technician falsely pretends to be such;
+(b)
+not being a person entitled to use any style or title referred to in section 20, uses such style
+or title or uses any other name, style, title or description, implying, whether in itself or in the
+circumstances in which it is used, that such person is entitled to use such style or title;
+(c)
+not being a Certiﬁed Public Accountant in Public Practice, holds himself out, whether directly or by
+implication, to be a Certiﬁed Public Accountant in Public Practice;
+(d)
+not being a Certiﬁed Public Accountant in Public Practice or a Certiﬁed Public Accountant, holds
+himself out, whether directly or by implication, to be a Certiﬁed Public Accountant in Public
+Practice;
+(e)
+not being a Certiﬁed Public Accountant in Public Practice, Certiﬁed Public Accountant or Graduate
+Accountant holds himself out, whether directly or by implication, to be a Graduate Accountant;
+(f)
+being a Graduate Accountant or an Accountant Technician holds himself out whether directly or by
+implication to be a Certiﬁed Public Accountant in Public Practice or a Certiﬁed Public Accountant;
+(g)
+not being a ﬁrm issued with a Certiﬁcate of Clearance holds himself out, whether directly or by
+implication as having a certiﬁcate of clearance;
+(h)
+not having at least one member or partner as a registered Certiﬁed Public Accountant in Public
+Practice or Certiﬁed Public Accountant,
+commits an offence and on conviction is liable to a ﬁne not exceeding six hundred thousand shillings or to
+imprisonment for a term not exceeding two years or to both.
+28.
+Restriction on practice as Certiﬁed Public Accountant in Public Practice
+(1)
+No person other than a Certiﬁed Public Accountant or a Certiﬁed Public Accountant in Public
+Practice shall carry on business as an accountant or, as the case may be, an auditor.
+(2)
+For the purposes of this section a person shall be deemed to be carrying on the business of
+an accountant or, as the case may be, an auditor if he, for a fee, reward or any other material
+consideration whatsoever, renders to another person in Tanzania services as an accountant or, as
+the case may be, an auditor:
+Provided that a person shall be deemed not to be carrying on business of an accountant or an
+auditor if he renders such services to his employer by whom he is employed under a contract of
+service on a full-time basis.
+(3)
+It shall be unlawful for a body of persons, whether corporate or unincorporated, to carry on
+business as accountants or certiﬁed Public Accountant in Public Practice as the case may be:
+Provided that where the majority of the partners, shareholders or members, as the case may be,
+of such body of persons are certiﬁed Public Accountants in Public Practice, the remaining being
+certiﬁed Public Accountants, then the body of persons may lawfully carry on business as auditors.
+(4)
+Where a shareholder, partner or member of a body of persons, whether corporate or
+unincorporated, carrying on business as auditors or accountants dies, such body of persons may,
+notwithstanding the provisions of subsection (3), continue to carry on the business until such time
+as the administration of the estate of the deceased is completed, as if such legal representatives
+were certiﬁed Public Accountants or, as the case may be, authorised auditors.
+(5)
+Nothing in this Act shall be construed as entitling any body of persons, whether corporate or
+unincorporated, to be registered as, or as empowering the Registrar to register any body of persons
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+as, certiﬁed Public Accountant in Public Practice, Certiﬁed Public Accountants, or approved
+accountants.
+(6)
+Any person who in contravention of the provisions of this section carries on business as an auditor
+or as an accountant commits an offence and on conviction is liable to a ﬁne not exceeding seven
+hundred and ﬁfty thousand shillings or to imprisonment for a term not exceeding ﬁve years or to
+both.
+29.
+Restriction on employment of accountants
+(1)
+No person shall employ or continue to employ as an auditor any person who is not an certiﬁed
+Public Accountant in Public Practice.
+(2)
+No person shall employ or continue to employ as an accountant any person who is not—
+(a)
+a Certiﬁed Public Accountant; or
+(b)
+a Graduate Accountant.
+(3)
+No person shall take up or continue in any employment as an auditor unless he is a Certiﬁed Public
+Accountant in Public Practice.
+(4)
+No person shall take up or continue in any employment as an accountant unless he is a Certiﬁed
+Public Accountant, or Graduate Accountant.
+(5)
+No person shall take or continue in any employment as an Accounting Technician unless he is an
+Accounting Technician.
+(6)
+Any person who contravenes any of the provisions of this Act commits an offence and on conviction
+is liable to a ﬁne not less than two hundred thousand shillings but not exceeding six hundred
+thousand shillings or to imprisonment for a term not exceeding two years or to both.
+(7)
+In this section "employ" means employ under a contract of service or under a contract for services
+and "employment" shall be construed accordingly.
+(8)
+Where an employer employs any person as a trainee accountant for the purpose of affording such
+employee an opportunity of being trained as an accountant, this section shall not apply to such
+employer or such employee in relation to the employee's employment for the period of twelve
+months immediately following the employment or appointment of such employee in or to the ofﬁce
+of a trainee accountant:
+Provided that no person who, having been employed by one employer as a trainee accountant,
+shall be employed by or take up employment with another or subsequent employer as a trainee
+accountant save for a period representing the difference between twelve months and the period
+or the aggregate of periods during which he was employed as such by his previous employer or
+employers, and any contravention of the provisions of this proviso shall be an offence against this
+section and be punishable in accordance with the provisions of subsection (5).
+(9)
+The provisions of this section shall extend to every employment as an accountant or auditor in
+the service of the United Republic, but shall not extend to the employment by the Government or
+any other person or body of persons, or the Controller and Auditor-General or the Tanzania Audit
+Corporation.
+30.
+Compulsory employment of Certiﬁed Public Accountant in Public Practice
+(1)
+Every body of persons, whether corporate or unincorporated, engaged in Tanzania in any trade,
+business or profession, which has—
+(a)
+assets in Tanzania the value of which exceeds one hundred million shillings; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+(b)
+an annual gross turnover in Tanzania exceeding ﬁfty million shillings,
+shall employ at least one Certiﬁed Public Accountant or one Certiﬁed Public Accountant in Public
+Practice.
+(2)
+Without prejudice to the provisions of subsection (1) of this section, every body of persons, whether
+corporate or unincorporated, engaged in Tanzania in any trade, business or profession, which has—
+(a)
+assets in Tanzania the value of which is less than one hundred million shillings; or
+(b)
+an annual gross turnover in Tanzania which is less thans ﬁfty thousand million shillings,
+shall keep proper books of accounts.
+(3)
+Any body of persons which contravenes the provisions of this section commits an offence and on
+conviction is liable to a ﬁne not exceeding six hundred thousand shillings.
+31.
+Provisions relating to income tax returns
+(1)
+No person shall submit his income tax return to the appropriate authority unless such return has
+been prepared or certiﬁed by a Certiﬁed Public Accountant or a Certiﬁed Public Accountant in
+Public Practice.
+(2)
+The provisions of subsection (1) shall not apply to an individual—
+(a)
+the whole of whose income is derived from employment; or
+(b)
+the whole of whose gross annual income is less than ﬁve million shillings.
+(3)
+For the purposes of subsection (1)—
+"appropriate authority" means the public ofﬁcer to whom income tax return is required to be
+submitted under the Income Tax Act 5;
+"income tax" means the tax payable under the Income Tax Act 6;
+"income" and "gross income" shall mean income or, as the case may be, gross income as deﬁned in
+the Income Tax Act 7, but accrued in or derived from the United Republic.
+(4)
+Every audited balance sheet or proﬁt and loss account of a body corporate required to be submitted
+to any public ofﬁcer or public authority under the Companies Act 8, or any other written law shall be
+either prepared or certiﬁed by a Certiﬁed Public Accountant in Public Practice.
+(5)
+Any person who contravenes any of the provisions of this section commits an offence and on
+conviction is liable to a ﬁne not less than three hundred shillings but not exceeding nine hundred
+thousand shillings or to imprisonment for a term not exceeding two years or to both.
+32.
+***
+[Repealed by Act No. 2 of 1995 s. 23]
+5
+Cap. 332
+6
+Cap. 332
+7
+Cap. 332
+8
+Cap. 212
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+33.
+***
+[Repealed by Act No. 2 of 1995 s. 24]
+34.
+No prosecution for offences under Part VI
+(1)
+No person shall be prosecuted for any offence under this Part where such offence is committed
+within the period of twelve months immediately succeeding the date of commencement of this Act.
+(2)
+The Minister may, by order in the Gazette, extend the period of twelve months provided for in
+subsection (1) by such further period as he may specify in such order.
+Part VII – Activities of the Board and ﬁnancial provisions (ss. 35-41)
+35.
+Board may delegate its functions
+The Board may delegate its functions under this Act to any ofﬁcer or committee of the Board.
+36.
+Accounts and audit
+(1)
+the Board shall cause to be kept proper accounts and shall, as soon as practicable after the end of
+each ﬁnancial year cause such accounts relating to such ﬁnancial year together with—
+(a)
+a statement of income and expenditure during such ﬁnancial year; and
+(b)
+a statement of the assets and liabilities of the Board on the last day of such ﬁnancial year,
+to be submitted to and audited by the Tanzania Audit Corporation or any other external auditor
+selected from among names of external auditors proposed by the Board.
+(2)
+Copies of the statements referred to in subsection (1) and a copy of the Auditors' report shall be
+forwarded to the Minister.
+37.
+Chairman's report
+The Chairman shall, at the end of each ﬁnancial year, prepare a report of the activities of the Board during
+that ﬁnancial year and submit such report to the Minister.
+38.
+Funds of the Board
+The funds and resources of the Board shall consist of—
+(a)
+such sums as may be provided for the purposes of the Board by Parliament, either by way of grant or
+Loan;
+(b)
+such sums as the Board may receive by way of grant or loan from any person or organisation;
+(c)
+such sums as the Board may, with the consent of the Minister, borrow for the purposes of the Board;
+(d)
+such sums as may, in any manner, become payable to or vested in the Board either under the
+provisions of this Act or any other written law, or incidental to the carrying out of its functions.
+39.
+Power to invest
+The Board shall have power to invest its funds in such investments as are authorised by, and subject to
+such conditions as are prescribed by, the Trustee Investments Act 9, in relation to investments of funds by
+a trustee.
+9
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+40.
+Annual statement of accounts
+The Minister shall cause to be laid before the National Assembly, as soon as may be practicable after he
+has received them—
+(a)
+copies of the statements referred to in subsection (1) of section 36 together with a copy of the
+Auditors' report;
+(b)
+a copy of the Chairman's report.
+41.
+Minister may give directions
+The Minister may, by writing under his hand, give the Board directions of a general or speciﬁc nature, and
+the Board shall comply with every such direction.
+Part VIII – General provisions (ss. 42-47)
+42.
+Offences
+Any person who—
+(a)
+fraudulently makes, or causes or permits to be made, any false or incorrect entry in the register or
+any copy thereof; or
+(b)
+fraudulently procures or attempts to procure, whether for himself or any other person, registration
+as a Certiﬁed Public Accountant, in Public Practice, Certiﬁed Public Accountant, Graduate
+Accountant or Accounting Technician; or
+(c)
+knowingly and wilfully makes any statement which is false in a material particular, or which is
+misleading, with a view to gaining any advantage, concession or privilege under this Act, whether
+for himself or for any other person,
+commits an offence and is liable on conviction to a ﬁne not exceeding six hundred thousand shillings or to
+imprisonment for a term not exceeding two years or both.
+43.
+Consent of Director of Public Prosecutions
+No person shall be prosecuted for an offence under this Act save with the consent of the Director of Public
+Prosecutions.
+44.
+Regulations
+Subject to the provisions of section 39, the Minister may after consultation with the Board and by notice
+published in the Gazette make regulations generally for the better carrying out of the provisions of this Act
+and any such regulations may provide for—
+(a)
+the conduct of the business of the Board and the procedure to be followed by the Board in any
+inquiry under this Act;
+(b)
+the appointment by the Board amongst its members of subcommittees and the co-option of
+persons;
+(c)
+the duties of the Registrar;
+(d)
+anything which is permitted or required by this Act to be prescribed, other than any matter or thing
+to be prescribed by the Board.
+Cap. 53
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+45.
+By-laws
+(1)
+With the consent of the Minister the Board may make by-laws for the better carrying out of its
+objects and functions may make by-laws—
+(a)
+prescribing degrees, diplomas, certiﬁcates, awards and other qualiﬁcations which shall be
+recognised as entitling the holder to registration under this Act;
+(b)
+prescribing diplomas, certiﬁcates and other awards which may be conferred or granted by the
+Board;
+(c)
+prescribing the conditions which must be satisﬁed before any diploma, certiﬁcate or other
+award may be granted;
+(d)
+prescribing the manner in which diplomas, certiﬁcates or other awards may be granted;
+(e)
+regulating the conduct of examinations;
+(f)
+prescribing fees for admission to any course offered by the Board;
+(g)
+prescribing fees payable by the candidates for any examination held or conducted by the
+Board;
+(h)
+providing for and regulating disciplinary proceedings against the ofﬁcers of the Board, the
+students and candidates;
+(i)
+prescribing rules for professional conduct and ethics for accountants and auditors;
+(j)
+prescribing rules, terms and conditions for registration;
+(k)
+prescribing the fees to be paid on application for registration, the issue of certiﬁcate of
+practice and for extracts copies and lists of, or in relation to, entries in the register;
+(l)
+prescribing classiﬁcation within the registers for different levels or types of qualiﬁcations
+and competence;
+(m)
+prescribing the scale of fees which may be charged by accountants and auditors for services
+rendered by them;
+(n)
+authorising the Executive Director to arbitrate on any dispute as to fees charged by any
+accountant;
+(o)
+prescribing rules and procedures for exemption of part of the Board's examination scheme;
+(p)
+prescribing anything which may, or is required to be prescribed by the Board.
+(2)
+It shall not be necessary for the by-laws made under this section to be published in the Gazette.
+46.
+Proceedings of the Board not to be invalid by reason of irregularity
+No act or proceeding of the Board shall be invalid by reason only of the number of the members not being
+complete at the time of such act or proceeding or of any defect in the appointment of any member or of
+the fact that any member was at the time in question disqualiﬁed or disentitled to act as such.
+47.
+Repeal of R.L. Cap. 314
+[Repeals the Accountants (Designation) Ordinance.]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+Schedule (Section 3(3))
+1.
+Composition of the Board, Chairman and members' tenure of ofﬁce
+(1)
+The Board shall consist of a chairman who shall be appointed by the President.
+(2)
+The Minister shall, after consultation with the Board, appoint—
+(a)
+the Executive Director;
+(b)
+six other members;
+and no person shall be appointed unless he has knowledge and practical experience of
+accountancy profession; and
+(c)
+ﬁve other members to be recommended by the association representative of all accountancy
+professionals.
+(3)
+The Executive Director appointed under subparagraph (2) of this paragraph shall be an ex ofﬁcio
+member of the Board.
+(4)
+The chairman of the Board may, unless he resigns or his membership is otherwise terminated, hold
+ofﬁce for a maximum of two consecutive terms of three years each term.
+(5)
+A member of the Board shall hold ofﬁce for three years unless—
+(a)
+he resigns;
+(b)
+he otherwise vacates his ofﬁce;
+(c)
+his appointment is revoked by the appointing authority; or
+(d)
+he fails to attend to three consecutive meetings without reasons to the satisfaction of the
+Board.
+(6)
+The appointing authority may ﬁll in any vacancy occurring in the membership, and may revoke the
+appointment of any member, and appoint a replacement in accordance with subparagraph (2) of
+this paragraph.
+(7)
+A member may resign by giving notice in writing to the appointing authority of his intention to do
+so.
+(8)
+In this paragraph "appointing authority" means the Minister.
+2.
+Election of Vice-Chairman
+(1)
+The members shall elect a Vice-Chairman of the Board from amongst their number for period of
+three years from the date of this election and shall be eligible for re-election.
+(2)
+The Vice-Chairman shall hold ofﬁce for a period of three years from the date of his election and
+shall be eligible for re-election.
+3.
+Meetings of the Board
+(1)
+Subject to the provisions of subparagraph (2) of this paragraph, the Board shall meet not less than
+four times in every year and all meetings of the Board shall be convened by the Chairman, or in
+his absence from the United Republic or incapacity through illness, the Vice-Chairman, who shall
+appoint a suitable time, place and date for the holding of each meeting.
+(2)
+The Chairman, or in his absence from the United Republic or incapacity through illness, the Vice-
+Chairman, shall convene special meeting of the Board on a request in writing signed by not less
+than four members of the Board for such a meeting and shall cause the meeting to be held within
+twenty-one days of the receipt by him of such request.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17
+Accountants and Auditors (Registration) Act (Chapter 286) 
+ Tanzania
+(3)
+The Chairman, or in his absence, the Vice-Chairman shall preside at the meeting of the Board; and
+in the absence of both the Chairman and the Vice-Chairman the members present at the meeting
+shall elect one of their number to be Chairman for that meeting.
+4.
+Quorum and voting at meetings
+(1)
+Five members shall constitute a quorum at any meeting of the Board.
+(2)
+All acts, matters and things authorised to be done by the Board shall be decided by resolution at a
+meeting of the Board at which a quorum is present.
+(3)
+A decision of the majority of members present and voting at a meeting of the Board shall be deemed
+to be a decision of the Board.
+(4)
+Every member of the Board shall have one vote and in the event of an equality of votes the
+Chairman of the meeting shall have a second or casting vote in addition to his deliberative vote.
+(5)
+Notwithstanding the provisions of subparagraph (2), where the Chairman so directs, a decision
+may be made by the Board without a meeting by circulation of the relevant papers among all the
+members and the expression in writing of their views, but any member shall be entitled to require
+that any such decision shall be deferred until the subject matter shall be considered at a meeting of
+the Board.
+(6)
+The Board shall appoint Committees as are necessary to conduct the affairs of the Board.
+5.
+Minutes of meetings
+Minutes in proper form of each meeting of the Board shall be kept and shall be conﬁrmed by the Board at
+the next meeting and signed by the Chairman of the meeting.
+6.
+Procedure
+Subject to the provisions of this Schedule and to any regulations which may be made under this Act, the
+Board shall have power to regulate its own procedure.
+7.
+The seal of the Board
+The seal of the Board shall not be afﬁxed to any instrument except in the presence of the Chairman, the
+Vice-Chairman or the secretary and one other member of the Board.
+8.
+Executive Director to be secretary
+The Executive Director shall act as the secretary of the Board and shall be entitled to be present and speak,
+but not to vote, at the meetings of the Board.
+9.
+Staff
+The Board may, with the consent of the Minister, appoint such other ofﬁcers as it may consider necessary
+on such terms and conditions as may be prescribed by regulations made under section 44 of this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+18

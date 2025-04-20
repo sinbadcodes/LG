@@ -1,0 +1,985 @@
+Tanzania
+Land Disputes Courts Act, 2002
+Chapter 216
+Legislation as at 30 November 2019
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 1 of 2021, Act 5 of 2021, Act 11 of 2023.
+There may have been updates since this ﬁle was created.
+PDF created on 25 February 2025 at 09:48.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2002/2/eng@2019-11-30
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Land Disputes Courts Act, 2002 (Chapter 216)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – Establishment and jurisdiction of land courts ........................................................................................................................ 3
+3. Institution of land disputes .................................................................................................................................................................. 3
+4. Jurisdiction of Magistrates’ Courts ..................................................................................................................................................... 3
+Part III – The Village Land Council .............................................................................................................................................................. 3
+5. Composition of Village Land Council ............................................................................................................................................... 3
+6. Registrar ....................................................................................................................................................................................................... 3
+7. Functions of Village Land Council ..................................................................................................................................................... 4
+8. Procedure for mediation ........................................................................................................................................................................ 4
+9. Reference of dispute to Ward Tribunal ............................................................................................................................................ 4
+Part IV – The Ward Tribunals .........................................................................................................................................................................  4
+10. Ward Tribunal .......................................................................................................................................................................................... 4
+11. Composition of Ward Tribunal .......................................................................................................................................................... 4
+12. Qualiﬁcation of members ................................................................................................................................................................... 4
+13. General jurisdiction ............................................................................................................................................................................... 5
+14. Procedure for mediation ..................................................................................................................................................................... 5
+15. Pecuniary jurisdiction ........................................................................................................................................................................... 5
+16. Powers of the Tribunal ........................................................................................................................................................................ 5
+17. Reference of disputes to Tribunal .................................................................................................................................................... 6
+18. Appearance by advocate prohibited ............................................................................................................................................... 6
+19. Appeals from Ward Tribunal .............................................................................................................................................................. 6
+20. Time for appeal ...................................................................................................................................................................................... 6
+21. Appeal rules ............................................................................................................................................................................................. 7
+Part V – The District Land and Housing Tribunal ................................................................................................................................... 7
+A – Establishment of the District Land and Housing Tribunal .................................................................................................... 7
+22. Establishment of District Land Housing Tribunal ............................................................................................................... 7
+23. Composition ...................................................................................................................................................................................... 7
+24. Opinion of assessors .....................................................................................................................................................................  7
+25. Appointment of Chairman ........................................................................................................................................................... 7
+26. Appointment of assessors ...........................................................................................................................................................  8
+27. Qualiﬁcation of assessors ............................................................................................................................................................  8
+28. Appointment of Registrar ............................................................................................................................................................  8
+ii
+29. Places and times of meetings ...................................................................................................................................................  9
+30. Proceedings and representation of parties ........................................................................................................................... 9
+31. Registers and returns .................................................................................................................................................................... 9
+32. Language of Tribunal .................................................................................................................................................................... 9
+B – Jurisdiction and powers of the Tribunal ......................................................................................................................................  9
+33. General Jurisdiction ........................................................................................................................................................................ 9
+34. Hearing of appeals ...................................................................................................................................................................... 10
+35. Powers of District Land and Housing Tribunal .................................................................................................................  10
+36. Revision ............................................................................................................................................................................................ 10
+Part VI – The High Court ............................................................................................................................................................................... 11
+37. Original jurisdiction of High Court ............................................................................................................................................... 11
+38. Appeals of matters originating from Ward Tribunal ..............................................................................................................  11
+39. Procedure for appeal .........................................................................................................................................................................  11
+40. Powers of Registrar on appeal ....................................................................................................................................................... 12
+41. Appeals and revision .........................................................................................................................................................................  12
+41A. Extended jurisdiction ...................................................................................................................................................................... 12
+42. Powers of High Court on appeals ................................................................................................................................................. 12
+43. Supervisory and revisional powers ............................................................................................................................................... 12
+44. Powers of the Registrar on revision ............................................................................................................................................. 13
+45. Substantial justice ..............................................................................................................................................................................  13
+46. Representation of parties ................................................................................................................................................................  13
+47. Appeal from High Court .................................................................................................................................................................... 13
+Part VII – Appeals to the Court of Appeal of Tanzania ...................................................................................................................... 14
+48. Appeals .................................................................................................................................................................................................... 14
+Part VIII – Miscellaneous provisions .........................................................................................................................................................  14
+49. Laws to be applied ............................................................................................................................................................................. 14
+50. Application of Customary Law ....................................................................................................................................................... 14
+51. Admissibility of evidence ................................................................................................................................................................. 15
+52. Limitation ............................................................................................................................................................................................... 15
+53. Disestablishment of Tribunals ........................................................................................................................................................ 15
+54. Savings .................................................................................................................................................................................................... 15
+55. Protection of members and others ............................................................................................................................................... 16
+56. Power to make regulations .............................................................................................................................................................  16
+57. Omitted .................................................................................................................................................................................................... 16
+Schedule ................................................................................................................................................................................................................ 16
+iii
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+Tanzania
+Land Disputes Courts Act, 2002
+Chapter 216
+Published in Tanzania Government Gazette 17 on 26 April 2002
+Assented to on 28 March 2002
+Commenced on 1 October 2003 by  Land Disputes Courts Act (Date of Commencement) Notice, 2003
+[This is the version of this document as it was at 30 November 2019 to 8 July 2021.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Amended by Written Laws (Miscellaneous Amendments) Act, 2004 (Act 12 of 2004) on 31 December 2004]
+[Amended by Written Laws (Miscellaneous Amendment) (No. 2) Act, 2005 (Act 11 of 2005) on 24 June 2005]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 3) Act, 2010 (Act 2 of 2010) on 26 March 2010]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 2) Act, 2016 (Act 4 of 2016) on 8 July 2016]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 4) Act, 2017 (Act 13 of 2017) on 1 December 2017]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 3) Act, 2018 (Act 8 of 2018) on 25 September 2018]
+[G.N. No.223 of 2003; Acts Nos. 2 of 2002; 12 of 2004; 11 of 2005; 2 of 2010; 4 of 2016; 13 of 2017; 8 of 2018]
+An Act to provide for establishment of Land dispute settlement machinery and for matters incidental
+thereto.
+Part I – Preliminary provisions
+1.
+Short title
+This Act may be cited as the Land Disputes Courts Act.
+2.
+Interpretation
+In this Act unless the context otherwise requires—
+"assessor" means a person appointed to serve as an assessor under section 26(2);
+"Chairman" means the chairman of a Village Land Council, a Ward Tribunal, District Land and Housing
+Tribunal or person who presides at proceedings of the Village Land Council, the Ward Tribunal or District
+Land and Housing Tribunal;
+"Council" has the meaning ascribed to it under the Local Government (District Authorities) Act and the
+Local Government (Urban Authorities) Act;
+[Cap. 287; Cap. 288]
+"Court" has the meaning ascribed to it by the Land Act;
+[Cap. 113]
+"Court of Resident Magistrate" has the meaning ascribed to it by the Magistrates’ Courts Act;
+[Cap. 11]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+"Customary Law" has the meaning ascribed to it by the Interpretation of Laws Act;
+[Cap. 1]
+"decision" includes a judgment, ﬁnding or ruling;
+"dispute" includes any case where a person complains of and is aggrieved by the actions of another
+person, or any case in which a complaint is made in an ofﬁcial capacity or is a complaint against an ofﬁcial
+act;
+"District Court" has the meaning ascribed to it by the Magistrates' Courts Act;
+[Cap. 11]
+"District Land and Housing Tribunal" has the meaning ascribed to it by the Land Act;
+[Cap. 113]
+"High Court" means the High Court of Tanzania established by Article 108 of the Constitution of the
+United Republic;
+[Cap. 2]
+"land" includes the surface of the earth and the earth below the surface and all substances other than
+minerals and petroleum forming part of or below the surface, things naturally growing on the land,
+buildings and other structures permanently afﬁxed to land;
+"magistrates' court" has the meaning ascribed to it by the Magistrates’ Courts Act;
+[Cap. 11]
+"member" means a member of a Village Land Council or Ward Tribunal;
+"Minister" means the Minister responsible for land;
+"Order" includes warrant, summons or other process, and a decree, revisional or conﬁrmatory order and
+any other formal expression of the division of a Court or tribunal;
+"Primary Court" and "Primary Court Magistrate" have the meaning ascribed to them by the Magistrates'
+Courts Act;
+[Cap. 11]
+"Principal Judge" has the meaning ascribed to it by the Constitution of the United Republic of Tanzania;
+[Cap. 2]
+"proceedings" includes any application, reference, cause, matter, suit, trial, appeal or revision, whether
+ﬁnal or interlocutory, and whether or not between parties;
+"registrar" means the Registrar or Deputy Registrar of the High Court and includes the Registrar or
+Assistant Registrar appointed under section 28 and the Registrar of Villages appointed under the Local
+Government (District Authorities) Act;
+[Cap. 287]
+"Ward Committee" means a ward committee established under the Local Government (Urban Authorities)
+Act;
+[Cap. 288]
+"village", "Village Council", "Village Land Council", "villager" have the meaning ascribed to them by the
+Village Land Act.
+[Cap. 114]
+[Acts Nos. 2 of 2010 s. 19; 13 of 2017 s. 4]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+Part II – Establishment and jurisdiction of land courts
+3.
+Institution of land disputes
+(1)
+Subject to section 167 of the Land Act and section 62 of the Village Land Act, every dispute or
+complaint concerning land shall be instituted in the Court having jurisdiction to determine land
+disputes in a given area.
+(2)
+The Courts of jurisdiction under subsection (1) include—
+(a)
+the Village Land Council;
+(b)
+the Ward Tribunal;
+(c)
+the District Land and Housing Tribunal;
+(d)
+the High Court; or
+(e)
+the Court of Appeal of Tanzania.
+[Cap. 113; Cap. 114; Act No. 2 of 2010 s. 19]
+4.
+Jurisdiction of Magistrates’ Courts
+(1)
+Unless otherwise provided by the Land Act, no magistrates’ court established by the Magistrates’
+Courts Act shall have civil jurisdiction in any matter under the Land Act and the Village Land Act.
+(2)
+Magistrates’ courts established under the Magistrates’ Courts Act shall have and exercise
+jurisdiction in all proceedings of a criminal nature under the Land Act and the Village Land Act.
+[Cap. 11; Cap. 113; Cap. 114]
+Part III – The Village Land Council
+Functions and powers of the Village Land Council
+5.
+Composition of Village Land Council
+(1)
+The Village Land Council shall consist of seven members of whom three shall be women, and each
+member shall be nominated by the Village Council and approved by the Village Assembly.
+(2)
+Qualiﬁcation for nomination and appointment of members to the Village Land Council shall be as
+stipulated under section 60 of the Village Land Act.
+[Cap. 114]
+6.
+Registrar
+The Registrar of village appointed under section 23 of the Local Government (District Authorities) Act
+shall be responsible for the total administrative functions of all Village Land Councils and Ward Tribunals
+and shall:
+(a)
+be the Chief Executive of all Village Land Councils and Ward Tribunals;
+(b)
+be responsible for estimates and expenditure; and
+(c)
+advise Local Authorities on any matter regarding the functions of Village Land Councils and Ward
+Tribunals in their respective areas of jurisdiction.
+[Cap. 287]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+7.
+Functions of Village Land Council
+Subject to section 61 of the Village Land Act, the functions of the Village Land Council shall include—
+(a)
+receiving complaints from parties in respect of land;
+(b)
+convening meetings for hearing of disputes from parties; and
+(c)
+mediating between and assisting parties to arrive at a mutually acceptable settlement of the
+disputes on any matter concerning land within its area of jurisdiction.
+[Cap. 114]
+8.
+Procedure for mediation
+Procedures for mediation by the Village Land Council shall be as stipulated under section 61 of the Village
+Land Act.
+[Cap. 114]
+9.
+Reference of dispute to Ward Tribunal
+Where the parties to the dispute before the Village Land Council are not satisﬁed with the decision of the
+Council, the dispute in question shall be referred to the Ward Tribunal in accordance with section 62 of the
+Village Land Act.
+[Cap. 114]
+Part IV – The Ward Tribunals
+10.
+Ward Tribunal
+(1)
+Each Ward Tribunal established under the Ward Tribunals Act shall be a Court for the purpose of
+this Act, the Land Act and the Village Land Act and shall have jurisdiction and powers in relation to
+the area in which it is established.
+[Cap. 113; Cap. 114; Act No. 13 of 2017 s. 5]
+(2)
+The provisions of the Ward Tribunals Act shall apply as appropriately modiﬁed by this Act, and in
+the event of conﬂict between this Act and the Ward Tribunals Act in relation to Ward Tribunals, the
+provisions of this Act shall apply.
+[Cap. 206]
+11.
+Composition of Ward Tribunal
+Each Tribunal shall consist of not less than four nor more than eight members of whom three shall be
+women who shall be elected by a Ward Committee as provided for under section 4 of the Ward Tribunals
+Act.
+[Cap. 206]
+12.
+Qualiﬁcation of members
+Qualiﬁcation of members to the Tribunal, tenure of membership, and appointment of secretary shall be as
+provided for under the provisions of sections 5 and 6 of the Ward Tribunals Act.
+[Cap. 206]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+13.
+General jurisdiction
+(1)
+Subject to the provisions of subsection (1) of section 8 of the Ward Tribunals Act, the primary
+function of each Tribunal shall be to secure peace and harmony in the area for which it is
+established, by mediating between and assisting parties to arrive at a mutually acceptable solution
+on any matter concerning land within its jurisdiction.
+(2)
+Without prejudice to the generality of subsection (1), the Tribunal shall have jurisdiction to enquire
+into and determine disputes arising under the Land Act and the Village Land Act.
+[Cap. 113; Cap. 114]
+(3)
+The Tribunal shall, in performing its function of mediation, have regard to—
+(a)
+any customary principles of mediation;
+(b)
+natural justice in so far as any customary principles of mediation do not apply;
+(c)
+any principles and practices of mediation in which members have received any training.
+(4)
+The Tribunal shall, in all matters attempt to reach a settlement by mediation and may adjourn any
+proceedings relating to dispute in which it is exercising jurisdiction if it thinks that by so doing a
+just and amicable settlement of the dispute may be reached.
+[Cap. 206]
+14.
+Procedure for mediation
+(1)
+The Tribunal shall in all matters of mediation consist of three members at least one of whom shall
+be a woman.
+(2)
+The Chairman to the Tribunal shall select all three members including a convenor who shall preside
+at the meeting of the Tribunal.
+(3)
+In the event of the equality of votes, the member presiding shall have a casting vote in addition to
+his deliberative vote.
+(4)
+The Ward Tribunal shall, immediately after settlement of a dispute record the order of mediation.
+15.
+Pecuniary jurisdiction
+Notwithstanding the provisions of section 10 of the Ward Tribunals Act, the jurisdiction of the Tribunal
+shall in all proceedings of a civil nature relating to land be limited to the disputed land or property valued
+at three million shillings.
+[Cap. 206]
+16.
+Powers of the Tribunal
+(1)
+Notwithstanding the provisions of section 23 of the Ward Tribunals Act, the Tribunal in proceedings
+of civil nature relating to land may—
+(a)
+order the recovery of possession of land;
+(b)
+order the speciﬁc performance of any contract;
+(c)
+make orders in the nature of an injunction both mandatory and prohibitive;
+(d)
+award any amount claimed;
+(e)
+award compensation;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+(f)
+order the payment of any costs and expenses incurred by a successful party or his witnesses;
+or
+(g)
+make any other order, which the justice of the case may require.
+(2)
+Any amount including compensation or costs awarded by the Tribunal under this section may
+be ordered to be paid at such time or times or in such installments or in kind or otherwise as the
+Tribunal may determine.
+(3)
+Where a party to the dispute fails to comply with the order of the Ward Tribunal under subsection
+(1), the Ward Tribunal shall refer the matter to the District Land and Housing Tribunal for
+enforcement.
+[Cap. 206]
+17.
+Reference of disputes to Tribunal
+(1)
+Any person may, subject to section 61 of the Village Land Act, and sections 11, 12 and 13 of the
+Ward Tribunals Act, make a complaint to the Secretary of the Tribunal.
+(2)
+When a complaint is made to the Secretary under subsection (1), that Secretary shall cause it to
+be submitted to the Chairman of the Tribunal who shall immediately select three members of the
+Tribunal to mediate.
+(3)
+Where the complaint is received orally from the complainant, the Secretary shall immediately put it
+in writing and produce a copy for a complainant.
+[Cap. 114; Cap. 206]
+18.
+Appearance by advocate prohibited
+(1)
+No advocate as such may appear and act for any party in a Ward Tribunal.
+(2)
+Subject to the provisions of subsections (1) and (3) of this section, a Ward Tribunal may permit any
+relative or any member of the household of any part to any proceeding, upon request of such party
+to appear and act for such party.
+(3)
+In any proceeding in a Ward Tribunal to which a body corporate is a party, its director, secretary,
+member or a person in the employment of the body corporate and duly authorized in that behalf,
+other than an advocate, may appear and act on behalf of that party.
+19.
+Appeals from Ward Tribunal
+A person aggrieved by an order or decision of the Ward Tribunal may appeal to the District Land and
+Housing Tribunal.
+20.
+Time for appeal
+(1)
+Every appeal to a District Land and Housing Tribunal shall be ﬁled in the District Land and Housing
+Tribunal within forty ﬁve days after the date of the decision or order against which the appeal is
+brought.
+(2)
+Notwithstanding the provisions of subsection (1), the District Land and Housing Tribunal may for
+good and sufﬁcient cause extend the time for ﬁling an appeal either before or after the expiration of
+forty ﬁve days.
+(3)
+Where an appeal is made to the District Land and Housing Tribunal within the said period of forty
+ﬁve days, or any extension of time granted, the District Land and Housing Tribunal shall hear and
+determine the appeal.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+21.
+Appeal rules
+The Minister may make rules prescribing procedure for appeals from Ward Tribunals to the District Land
+and Housing Tribunal.
+Part V – The District Land and Housing Tribunal
+A – Establishment of the District Land and Housing Tribunal
+22.
+Establishment of District Land Housing Tribunal
+(1)
+The Minister shall, subject to section 167 of the Land Act and section 62 of the Village Land Act,
+establish in each district, region or zone, as the case may be, a court to be known as the District
+Land and Housing Tribunal.
+(2)
+The court established under subsection (1) shall exercise jurisdiction within the district, region or
+zone in which it is established.
+[Cap. 113; Cap. 114]
+23.
+Composition
+(1)
+The District Land and Housing Tribunal established under section 22 shall be composed of at least a
+Chairman and not less than two assessors.
+(2)
+The District Land and Housing Tribunal shall be duly constituted when held by a Chairman and
+two assessors who shall be required to give out their opinion before the Chairman reaches the
+judgment.
+(3)
+Notwithstanding the provisions of subsection (2), if in the course of any proceedings before the
+Tribunal, either or both members of the Tribunal who were present at the commencement of
+proceedings is or are absent, the Chairman and the remaining member, if any, may continue and
+conclude the proceedings notwithstanding such absence.
+[Act No. 13 of 2017 s. 6]
+24.
+Opinion of assessors
+In reaching decisions, the Chairman shall take into account the opinion of the assessors but shall not be
+bound by it, except that the Chairman shall in the judgment give reasons for differing with such opinion.
+25.
+Appointment of Chairman
+(1)
+Every Chairman to a District Land and Housing Tribunal shall be appointed by the Minister from
+amongst legally qualiﬁed persons and shall hold ofﬁce for a term of three years and may be eligible
+for re-appointment.
+(2)
+The Chairman of the Tribunal shall before holding ofﬁce take an oath before a Judge of the High
+Court.
+(3)
+The provisions of subsection (2) shall not apply where a Resident Magistrate is appointed to be
+Chairman to the Tribunal.
+[Act No. 12 of 2004 Sch.]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+26.
+Appointment of assessors
+(1)
+The Minister shall, after consultation with the Regional Commissioner, appoint not more than
+seven assessors three of whom shall be women for each established District Land and Housing
+Tribunal.
+(2)
+Subject to exemptions of section 27, any persons above the age of twenty one years shall be eligible
+to serve as assessors.
+(3)
+An assessor appointed under subsection (1) shall hold ofﬁce for a term of three years and may be
+eligible for re-appointment.
+(4)
+The Minister shall from time to time make rules—
+(a)
+regulating the area within which a person may be summoned to serve as assessors;
+(b)
+prescribing the constitution and composition of panels of assessors;
+(c)
+prescribing forms for the purposes of summoning assessors;
+(d)
+prescribing the conditions and other matters in respect of the service of assessors.
+27.
+Qualiﬁcation of assessors
+No person shall be eligible to be nominated as an assessor or continue as an assessor if he is—
+(a)
+not ordinarily resident in the district;
+(b)
+a member of the National Assembly, district council, village council, village land council or ward
+tribunal;
+(c)
+a mentally unﬁt person;
+(d)
+a person who has been convicted of a criminal offence involving violence, dishonesty or moral
+turpitude; or
+(e)
+not a citizen of the United Republic of Tanzania.
+28.
+Appointment of Registrar
+(1)
+There shall be a Registrar who shall be appointed by the President.
+(2)
+A person shall not be appointed to be the Registrar unless he holds a degree in law from a
+recognized university and has experience in the ﬁeld of law for the period of not less than ten years.
+(3)
+The Registrar appointed under subsection (1) shall—
+(a)
+be responsible for the total administrative functions of both the District Land and Housing
+Tribunal;
+(b)
+be the Chief Executive of the District Land and Housing Tribunal;
+(c)
+be responsible for estimates and expenditure;
+(d)
+advise the Minister on the fees payable for the services of the District Land and Housing
+Tribunal; and
+(e)
+perform any other duties as may from time to time be determined by the Minister.
+[Cap. 4 s. 8]
+(4)
+There shall be an Assistant Registrar appointed by the Minister who shall perform all such duties as
+may be determined by the Registrar.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+(5)
+The Minister shall have the power to appoint such other staff of the Tribunal to perform functions
+as may be required.
+[Act No. 13 of 2017 s. 7]
+29.
+Places and times of meetings
+A District Land and Housing Tribunal—
+(a)
+may be held at any place within its local limits of jurisdiction; and
+(b)
+shall sit at such times as may be necessary for the convenient and speedy discharge of the business
+of the Tribunal.
+30.
+Proceedings and representation of parties
+Proceeding of the District Land and Housing Tribunal shall be held in public and a party to the
+proceedings may appear in person or by an advocate or any relative or any member of the household or
+authorized ofﬁcer of a body corporate.
+31.
+Registers and returns
+Every District Land and Housing Tribunal shall—
+(a)
+keep such register or registers of all the proceedings ﬁled, heard and determined in the Tribunal as
+the Minister may, by regulations published in the Gazette, prescribe;
+(b)
+submit to the Minister annual returns of all proceedings; and
+(c)
+use seals or stamp of such nature and pattern as the Minister may direct.
+32.
+Language of Tribunal
+The language of the District Land and Housing Tribunal shall be either English or Kiswahili as the
+Chairman holding such tribunal may direct except that the record and judgment of the Tribunal shall be in
+English.
+B – Jurisdiction and powers of the Tribunal
+33.
+General Jurisdiction
+(1)
+The District Land and Housing Tribunal shall have and exercise original jurisdiction—
+(a)
+in all proceedings under the Land Act, the Village Land Act, the Customary Leaseholds
+(Enfranchisement) Act, the Rent Restriction Act and the Regulation of Land Tenure
+(Established Village) Act; and
+(b)
+in all such other proceedings relating to land under any written law in respect of which
+jurisdiction is conferred on a District Land and Housing Tribunal by any such law.
+(2)
+The jurisdiction conferred under subsection (1) shall be limited—
+(a)
+in proceedings for the recovery of possession of immovable property, to proceedings in which
+the value of the property does not exceed three hundred million shillings; and
+(b)
+in other proceedings where the subject matter is capable of being estimated at a money
+value, to proceedings in which the value of the subject matter does not exceed two hundred
+million shillings.
+(3)
+The District Land and Housing Tribunal shall have powers to execute its own orders and decrees:
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+Provided that, the pecuniary jurisdiction of the Tribunal shall be unlimited in proceedings under
+the Customary Leaseholds (Enfranchisement) Act and the Regulation of Land Tenure (Established
+Village) Act.
+[Cap. 377; Cap. 267]
+[Act No. 13 of 2017 s. 8; Cap. 113; Cap. 114; Cap. 377; Cap. 339; Cap. 267]
+34.
+Hearing of appeals
+(1)
+The District Land and Housing Tribunal shall, in hearing an appeal against any decision of the Ward
+Tribunal sit with not less than two assessors, and shall—
+(a)
+consider the records relevant to the decision;
+(b)
+receive such additional evidence if any; and
+(c)
+make such inquiries, as it may deem necessary.
+(2)
+A party to any proceeding appealed against may appear—
+(a)
+personally; or
+(b)
+by an advocate or any relative or any member of the household or authorized ofﬁcer of a
+body corporate.
+35.
+Powers of District Land and Housing Tribunal
+(1)
+A District Land and Housing Tribunal hearing an appeal may—
+(a)
+conﬁrm the decision;
+(b)
+reverse, or vary in any manner the decision;
+(c)
+quash any proceedings; or
+(d)
+order the matter to be dealt with again by the Ward Tribunal, and may, if it deems
+appropriate, give an order or direction as to how any defect in the earlier decision may be
+rectiﬁed.
+(2)
+The District Land and Housing Tribunal shall immediately after making the decision on appeal,
+record the decision and the reasons thereof.
+36.
+Revision
+(1)
+A District Land and Housing Tribunal may call for and examine the record of any proceedings of the
+Ward Tribunal for the purpose of satisfying itself as to whether in such proceedings the Tribunal's
+decision has—
+(a)
+not contravened any Act of Parliament, or subsidiary legislation; or
+(b)
+not conﬂicted with the rules of natural justice; and whether the Tribunal has been properly
+constituted or has exceeded its jurisdiction, and may revise any such proceedings.
+(2)
+In the exercise of its revisional jurisdiction, a District Land and Housing Tribunal shall have all the
+powers conferred upon it in the exercise of its appellate jurisdiction.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+Part VI – The High Court
+37.
+Original jurisdiction of High Court
+(1)
+Subject to the provisions of this Act, the High Court shall have and exercise original jurisdiction—
+(a)
+in proceedings for the recovery of possession of immovable property in which the value of
+the property exceeds three hundred million shillings;
+(b)
+in other proceedings where the subject matter capable of being estimated at a money value
+in which the value of the subject matter exceeds two hundred million shillings;
+(c)
+in all proceedings under the Tanzania Investment Act, the Land Act and the Land Acquisition
+Act in respect of proceedings involving the Government;
+[Cap. 38; Cap. 113; Cap. 118]
+(d)
+in all proceedings involving Public Corporations speciﬁed in the Rent Restriction
+(Exemption) (Speciﬁed Parastatals) Order; and in such other disputes of national interests
+which the Minister may by notice published in the Gazette, specify; or
+[G.N. No. 41 of 1992]
+(e)
+in all such other proceedings relating to land under any written law in respect of which
+jurisdiction is not limited to any particular court or tribunal.
+(2)
+Where the High Court is not operational within any given district, the Land and Housing Tribunal
+shall have the jurisdiction to determine disputes involving public corporations speciﬁed under
+subsection (1)(d).
+[Acts Nos. 11 of 2005 s. 29; 13 of 2017 s. 9]
+38.
+Appeals of matters originating from Ward Tribunal
+(1)
+Any party who is aggrieved by a decision or order of the District Land and Housing Tribunal in
+the exercise of its appellate or revisional jurisdiction, may within sixty days after the date of the
+decision or order, appeal to the High Court:
+Provided that, the High Court may for good and sufﬁcient cause extend the time for ﬁling an appeal
+either before or after such period of sixty days has expired.
+(2)
+Every appeal to the High Court shall be by way of petition and shall be ﬁled in the District Land and
+Housing Tribunal from the decision, or order of which the appeal is brought.
+(3)
+Upon receipt of a petition under this section, the District Land and Housing Tribunal shall within
+fourteen days dispatch the petition together with the record of the proceedings in the Ward
+Tribunal and the District Land and Housing Tribunal to the High Court.
+[Act No. 2 of 2010 s. 21]
+39.
+Procedure for appeal
+(1)
+Appeal to the High Court under section 38 shall be heard by one Judge sitting with two assessors.
+(2)
+In any appeal, to the High Court under this section in which any rule of Customary Law is an issue
+or relevant, the High Court may refer any question of Customary Law to an expert or panel of
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+experts constituted in accordance with rules under the Magistrates’ Courts Act, but the High Court
+shall not be bound by the opinion of such expert or experts in determining the appeal.
+[Cap. 11]
+[Act No. 2 of 2010 s. 21]
+40.
+Powers of Registrar on appeal
+Where an appeal is received in the High Court, a Registrar of the Court may exercise the powers as
+conferred upon him under the Civil Procedure Code.
+[Cap. 33; Act No. 2 of 2010 s. 21]
+41.
+Appeals and revision
+(1)
+Subject to the provisions of any law for the time being in force, all appeals, revisions and similar
+proceeding from or in respect of any proceeding in a District Land and Housing Tribunal in the
+exercise of its original jurisdiction shall be heard by the High Court.
+(2)
+An appeal under subsection (1) may be lodged within forty ﬁve days after the date of the decision or
+order:
+Provided that, the High Court may, for the good cause, extend the time for ﬁling an appeal either
+before or after the expiration of such period of forty ﬁve days.
+[Acts Nos. 2 of 2010 s. 21; 4 of 2016 s. 41]
+41A.
+Extended jurisdiction
+(1)
+Notwithstanding section 41, the Chief Justice may, after consultation with the Minister responsible
+for legal affairs and the Attorney General, by order published in the Gazette, vest any resident
+magistrate with the appellate or revisional jurisdiction ordinarily exercisable by the High Court
+under this Act.
+(2)
+For the purpose of any appeal from or revision in the exercise of jurisdiction referred to under
+subsection (1), the resident magistrate with extended jurisdiction shall be deemed to be the judge
+of the High Court, and court presided over by him while exercising such jurisdiction shall be
+deemed to be the High Court.
+(3)
+The High Court may direct that an appeal or revision instituted in the High Court be transferred to
+and be heard by a resident magistrate upon whom extended jurisdiction has been conferred by this
+section.
+[Act No. 8 of 2018 s. 8]
+42.
+Powers of High Court on appeals
+The High Court shall in the exercise of its appellate jurisdiction have power to take or to order the District
+Land and Housing Tribunal to take and certify additional evidence and whether additional evidence is
+taken or not, to conﬁrm, reverse, amend or vary any manner the decision or order appealed against.
+[Act No. 2 of 2010 s. 21]
+43.
+Supervisory and revisional powers
+(1)
+In addition to any other powers in that behalf conferred upon the High Court, the High Court—
+(a)
+shall exercise general powers of supervision over all District Land and Housing Tribunals and
+may, at any time, call for and inspect the records of such tribunal and give directions as it
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+considers necessary in the interests of justice, and all such tribunals shall comply with such
+direction without undue delay;
+(b)
+may in any proceedings determined in the District Land and Housing Tribunal in the exercise
+of its original, appellate or revisional jurisdiction, on application being made in that behalf
+by any party or of its own motion, if it appears that there has been an error material to the
+merits of the case involving injustice, revise the proceedings and make such decision or order
+therein as it may think ﬁt.
+(2)
+In the exercise of its revisional jurisdiction, the High Court shall have all the powers in the exercise
+of its appellate jurisdiction.
+[Act No. 2 of 2010 s. 21]
+44.
+Powers of the Registrar on revision
+(1)
+A Registrar of the High Court may, for the purpose of satisfying himself as to the correctness,
+legality or propriety of any decision or order and as to the regularity of the proceeding, call for and
+inspect the record of any proceedings in a District Land and Housing Tribunal and examine the
+records or registers thereof.
+(2)
+Where the Registrar in any case after making the inspection and examination of the records under
+subsection (1), is of the opinion that, any decision or order is illegal or improper or any proceedings
+are irregular, may forward the record together with the report to the High Court so that it may
+consider whether or not to exercise its powers of revision.
+(3)
+Where the High Court has made any ﬁndings as to the correctness, legality or propriety of any
+decision, order or regularity of any proceedings on the matter forwarded to it under subsection (2),
+the High Court shall remit the ﬁle to the District Land and Housing Tribunal within fourteen days
+from the date of the order.
+[Acts Nos. 2 of 2010 s. 21; 13 of 2017 s. 10]
+45.
+Substantial justice
+No decision or order of a Ward Tribunal or District Land and Housing Tribunal shall be reversed or altered
+on appeal or revision on account of any error, omission or irregularity in the proceedings before or during
+the hearing or in such decision or order or on account of the improper admission or rejection of any
+evidence unless such error, omission or irregularity or improper admission or rejection of evidence has in
+fact occasioned a failure of justice.
+46.
+Representation of parties
+In any proceeding in the High Court, parties may appear in person or by an advocate or other
+representatives in accordance with the Civil Procedure Code.
+[Cap. 33; Act No. 2 of 2010 s. 21]
+47.
+Appeal from High Court
+(1)
+A person who is aggrieved by the decision of the High Court in the exercise of its original
+jurisdiction may appeal to the Court of Appeal in accordance with the provisions of the Appellate
+Jurisdiction Act.
+(2)
+A person who is aggrieved by the decision of the High Court in the exercise of its revisional or
+appellate jurisdiction may, with leave of the High Court or Court of Appeal, appeal to the Court of
+Appeal.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+(3)
+Where an appeal to the Court of Appeal originates from the Ward Tribunal, the appellant shall be
+required to seek for the Certiﬁcate from the High Court certifying that there is point of law involved
+in the appeal.
+(4)
+The procedure for appeal to the Court of Appeal under this section shall be governed by the Court of
+Appeal Rules.
+[GN. No. 102 of 1979]
+[Acts Nos. 2 of 2010 s. 21; 8 of 2018 s. 9]
+Part VII – Appeals to the Court of Appeal of Tanzania
+48.
+Appeals
+(1)
+Subject to the provisions of the Land Act and Village land Act, the Court of Appeal shall have
+jurisdiction to hear and determine appeals from the High Court.
+(2)
+The Appellate Jurisdiction Act shall apply to proceedings in the Court of Appeal under this section.
+[Cap. 113; Cap. 114; Cap. 141; Act No. 2 of 2010 s. 21]
+Part VIII – Miscellaneous provisions
+49.
+Laws to be applied
+In the exercise of their respective jurisdictions, the Village Land Council, Ward Tribunal, District Land and
+Housing Tribunal, High Court and the Court of Appeal shall apply the laws set out in section 180 of the
+Land Act.
+[Cap. 113; Act No. 2 of 2010 s. 21]
+50.
+Application of Customary Law
+(1)
+In the exercise of its customary law jurisdiction, a Ward Tribunal shall apply the customary law
+prevailing within its local jurisdiction, or if there is more than one such law, the law applicable in
+the area in which the act, transaction or matter occurred or arose, unless it is satisﬁed that some
+other customary law is applicable but it shall apply the customary law prevailing within the area
+of its local jurisdiction in matter of practice and procedure to the exclusion of any other customary
+law.
+(2)
+In the exercise of their respective jurisdictions, the High Court and the District Land and Housing
+Tribunals shall not refuse to recognize any rule of customary law on the grounds that it has not
+been established by evidence but may accept any statement thereof which appears to it to be worth
+of belief which is contained in the record of proceedings or from any other source which appears to
+be credible or may take judicial notice thereof.
+(3)
+Where there is any dispute or uncertainty as to any customary law whether by reason of anything
+contained in the record of the proceedings, the grounds of appeal or otherwise, the High Court or
+the District Land and Housing Tribunal shall not be required to accept as conclusive or binding any
+evidence contained in the record but shall-
+(a)
+in any case of dispute, determine the customary law applicable, and give judgment thereon,
+in accordance with what it conceives to be the best and most credible opinion or statement
+which is consistent with the provisions of such customary law as are undisputed; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+(b)
+in any case of uncertainty, determine the appeal and give judgment thereon, in such manner
+as accords as near as may be to the provisions of such customary law as are established and
+certain.
+[Act No. 2 of 2010 s. 21]
+51.
+Admissibility of evidence
+(1)
+In the exercise of its jurisdictions, the High Court shall apply the Civil Procedure Code and the
+Evidence Act and may, regardless of any other laws governing production and admissibility of
+evidence, accept such evidence and proof which appears to be worthy of belief.
+(2)
+The District Land and Housing Tribunals shall apply the Regulations made under section 56 and
+where there is inadequacy in those Regulations it shall apply the Civil Procedure Code.
+[Cap. 33]
+[Cap. 33; Cap. 6; Act No. 2 of 2010 s. 20]
+52.
+Limitation
+(1)
+The Customary Law (Limitation of Proceedings) Rules shall apply to proceedings in the Ward
+Tribunal in the exercise of its compulsive jurisdiction.
+(2)
+The Law of Limitation Act shall apply to proceedings in the District Land and Housing Tribunal and
+the High Court in the exercise of their respective original jurisdiction.
+[G.N. No. 311 of 1964; Cap. 89; Act No. 2 of 2010 s. 21]
+53.
+Disestablishment of Tribunals
+The following Tribunals are hereby disestablished—
+(a)
+the Customary Land Tribunal established under section 8 of the Customary Leaseholds
+(Enfranchisement) Act;
+[Act No. 47 of 1968]
+(b)
+the Regional Housing Tribunal and the Housing Appeal Tribunal established under Section 6 and 9
+respectively of the Rent Restriction Act;
+[Act No. 17 of 1984]
+(c)
+the Customary Land Appeals Tribunal established under section 13 of the Customary Leasehold
+(Enfranchisement) Act.
+[Act No. 47 of 1968]
+54.
+Savings
+(1)
+Notwithstanding the provisions of section 55, proceedings or appeals commenced in the High
+Court, the Magistrates' Courts, Regional Housing Tribunal, Housing Appeals Tribunal, Customary
+Land Tribunal and the Customary Land Appeals Tribunal which are pending on the date of
+commencement of this Act shall be continued, concluded and decisions and orders made thereon
+shall be executed accordingly as if this Act had not been passed.
+(2)
+Every decision or order of the High Court, the Magistrates' Court, Regional Housing Tribunal,
+Housing Appeals Tribunal, or Customary Land Tribunal or Customary Land Appeal Tribunal, which
+shall not have been fully executed or enforced before the date of commencement of this Act, may be
+executed and enforced after that day as if this Act had not been passed.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Land Disputes Courts Act, 2002 (Chapter 216) 
+ Tanzania
+(3)
+All proceedings or appeals under this section shall be concluded within the period of two years from
+the date of commencement of this Act.
+(4)
+Where the High Court or the Magistrates' Court fails to hear and conclude the proceedings or
+appeals within the period speciﬁed in subsection (3), the Chief Justice may, upon application by the
+Registrar extend the time to such other time as he may determine.
+(5)
+Where the Tribunal fails to hear and conclude the proceedings or appeals within the period
+speciﬁed in subsection (3), the Minister may upon application by the relevant Registrar, extend the
+time to such other time as he may determine.
+55.
+Protection of members and others
+No matter or thing done by a Chairman, member, ofﬁcer, servant or agent of a Village Land Council or
+Ward Tribunal and District Land and Housing Tribunal shall if done in good faith in the execution or
+purported execution of the provisions of this Act or of regulations made thereunder, subject any such
+person to any action, liability or demand whatsoever.
+[Act No. 13 of 2017 s. 11]
+56.
+Power to make regulations
+(1)
+The Minister may make regulations for the better carrying out of the provisions of this Act.
+(2)
+Without prejudice to the generality of subsection (1), the Minister may make in respect of the
+District Land and Housing Tribunal regulations prescribing-
+(a)
+the practice and procedure of the District Land and Housing Tribunals and the execution of
+decisions and orders thereof;
+(b)
+the practice and procedure for hearing and determining appeals;
+(c)
+the manner in which appeals may be presented or ﬁled;
+(d)
+the manner in which revisional jurisdiction may be exercised;
+(e)
+costs and fees;
+(f)
+forms to be used in the proceedings;
+(g)
+allowances for Chairman presiding at the District Land and Housing Tribunal, assessors and
+witnesses to the disputes;
+(h)
+procedures for appointment and removal of the Chairman and assessors from the ofﬁce;
+(i)
+the conduct of Chairman and assessors;
+(j)
+the general guidance and control of Court Brokers; and
+(k)
+any other matter or thing, which requires to be prescribed under this Act.
+(3)
+Regulations made under this section shall be published in the Gazette.
+[Act No. 13 of 2017 s. 12]
+57.
+Omitted
+Amendment of other written laws.
+Schedule
+[Omitted]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16

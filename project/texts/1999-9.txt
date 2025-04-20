@@ -1,0 +1,686 @@
+Tanzania
+National Employment Promotion Service Act
+Chapter 243
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 1 of 2015.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:47.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1999/9/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+National Employment Promotion Service Act (Chapter 243)
+Contents
+Part I – Preliminary provisions (ss. 1-2) .....................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – Establishment of the Service (ss. 3-6) ....................................................................................................................................... 3
+3. Establishment and composition of the Service ............................................................................................................................ 3
+4. Functions of the Service .......................................................................................................................................................................  3
+5. Organisation of the Service .................................................................................................................................................................  3
+6. Functions of the Commissioner .......................................................................................................................................................... 4
+Part III – Advisory Committees (ss. 7-10) ................................................................................................................................................... 4
+7. Establishment of National Employment Advisory Committee ................................................................................................. 4
+8. Functions of the National Employment Advisory Committee .................................................................................................. 4
+9. Area committees ....................................................................................................................................................................................... 4
+10. Functions of the area committees .................................................................................................................................................. 5
+Part IV – Duties and powers of the Service (ss. 11-17) ........................................................................................................................ 5
+11. Registers and records ........................................................................................................................................................................... 5
+12. Contents of register .............................................................................................................................................................................. 5
+13. Ethics of the Service ............................................................................................................................................................................  5
+14. Vocational guidance and employment counselling .................................................................................................................. 6
+15. Service to promote employment ..................................................................................................................................................... 6
+16. Application for registration ................................................................................................................................................................ 6
+17. Service to charge fees .......................................................................................................................................................................... 6
+Part V – Private Employment Promotion Agency (ss.18-23) ...............................................................................................................  6
+18. Establishment and duties of agencies or agents ......................................................................................................................  6
+19. Agencies to charge fees ...................................................................................................................................................................... 6
+20. Application for registration as agency or agent ........................................................................................................................ 6
+21. Date of establishment of agencies or agents ............................................................................................................................. 7
+22. Cancellation of registration ............................................................................................................................................................... 7
+23. Appeal ........................................................................................................................................................................................................ 7
+Part VI – Employment of foreigners (ss. 24-27) ...................................................................................................................................... 7
+24. Application ...............................................................................................................................................................................................  7
+25. Foreigners not to be employed in certain occupations ..........................................................................................................  7
+26. Work permit ............................................................................................................................................................................................. 8
+27. Application for work permit ............................................................................................................................................................... 8
+ii
+Part VII – Miscellaneous provisions (ss. 28-34) ....................................................................................................................................... 8
+28. Employer to reimburse travelling expenses ................................................................................................................................ 8
+29. Power to enter and inspect places of employment .................................................................................................................. 9
+30. Appeal ........................................................................................................................................................................................................ 9
+31. Protection of members of committee ............................................................................................................................................ 9
+32. Directions .................................................................................................................................................................................................. 9
+33. Regulations ............................................................................................................................................................................................... 9
+34. Repeal of Act No. 6 of 1983 ............................................................................................................................................................. 9
+Schedule (Section 7) ......................................................................................................................................................................................... 10
+iii
+National Employment Promotion Service Act (Chapter 243) 
+ Tanzania
+Tanzania
+National Employment Promotion Service Act
+Chapter 243
+Published in Tanzania Government Gazette
+Commenced on 1 July 2000
+[This is the version of this document as it was at 31 July 2002 to 30 December 2015.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[G.N. No. 256 of 2000; Act No. 9 of 1999]
+An Act to provide for establishment of the National Employment Promotion Service and for other related
+matters.
+Part I – Preliminary provisions (ss. 1-2)
+1.
+Short title
+(1)
+This Act may be cited as the National Employment Promotion Service Act.
+(2)
+[Omitted.]
+(3)
+This Act shall apply in Tanzania Mainland.
+2.
+Interpretation
+In this Act, unless the context otherwise requires—
+"Act" means the National Employment Promotion Service Act 1;
+"appropriate authority" in relation to any act, appointment, dismissal, licence, permit, matter or other
+thing, means a person, committee or body of persons, permitted, required or in any other way, made
+responsible by this Act, for doing the act, making appointment or issuing or dismissal, licence or permit
+the doing of that matter or thing;
+"appropriate ofﬁcer" means—
+(a)
+in relation to a person other than an employer, the employment promotion ofﬁce established for an
+area in which he ordinarily resides; and
+(b)
+in relation to an employer, an employment promotion ofﬁce established for the area in which the
+employer carries on business at two or more places; or
+(c)
+in relation to any such place, the employment promotion ofﬁce for the region or area within which
+such place is situated;
+1
+Cap. 243
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+National Employment Promotion Service Act (Chapter 243) 
+ Tanzania
+"area" when used in relation to any local government authority, means the area in which a local
+government authority is established or empowered by or under the Local Government (District
+Authorities) Act 2 or the Local Government (Urban) Authorities Act 3, to exercise jurisdiction;
+"Area Committee" when used in relation to a local authority means the committee established pursuant
+to the Local Government (District Authorities) Act 4 or the Local Government (Urban Authorities) Act 5 and
+when used in relation to this Act, means any of the areas, of a local authority;
+"citizen" means a citizen of the United Republic of Tanzania;
+"Commissioner" means the Commissioner for Labour and includes a person to whom the Commissioner
+has delegated his power to perform any of his functions under this Act;
+"employ" in relation to the person employing means to use as employer the service of any person under a
+contract of service;
+"employee" means any person who has entered into or works under a contract of service with an employer
+whether by way of manual labour, clerical work or otherwise and whether the contract is expressed or
+implied or is oral or written;
+"employer" means any person who employs any other person on contract of service, and includes any
+person acting as an agent of an employer in the selection and appointment of employees, in dealing with
+matters relating to terms and conditions of service or in payment of remuneration;
+"employment promotion ofﬁce" means the employment promotion centre or any other ofﬁce or place
+designated by the Minister under section 5 as an employment promotion ofﬁce;
+"employment promotion ofﬁcer" means a person with the rights and obligations as more speciﬁcally
+prescribed by this Act and includes the Commissioner of Employment Promotion Services and the
+Assistant Commissioner for Employment Promotion Services;
+"foreigner" means any person who is not a citizen of the United Republic of Tanzania;
+"informal sector" means non-farm small-scale and self-employed income-generating activities based on
+low level of organization, low capital and low technology;
+"job-seeker" means any person who is looking for a job including unemployed persons and employed
+persons who want to change employment;
+"member" in relation to a committee means a member of the committee and includes the chairperson and
+the secretary of the committee;
+"micro-enterprise" means business employing not more than ﬁve workers which is capable of growth by
+creating income in excess of the survival needs of its members and whose productive period extends to
+more than four months in a year;
+"Minister" means the Minister responsible for labour;
+"National Employment Advisory Committee" means the National Employment Advisory Committee
+established by section 7;
+2
+Cap. 287
+3
+Cap. 288
+4
+Cap. 287
+5
+Cap. 288
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+National Employment Promotion Service Act (Chapter 243) 
+ Tanzania
+"Private Employment Promotion Agency - PEPA" means the employment promotion agency as
+approved by the Commissioner under section 21;
+"self-employed person" means a person who is involved in any lawful self-employment income-
+generating activity;
+"self-employment" means a lawful income-generating undertaking;
+"service" means the National Employment Promotion Service established under section 3;
+"young person" means a person below or over the apparent age of fourteen years but under the apparent
+age of eighteen years.
+Part II – Establishment of the Service (ss. 3-6)
+3.
+Establishment and composition of the Service
+(1)
+There is hereby established a government service to be known as the National Employment
+Promotion Service.
+(2)
+The Service established under subsection (1) shall be composed of the Commissioner who shall be
+appointed by the President and such other members as may be appointed for the Service.
+4.
+Functions of the Service
+(1)
+The Service shall provide placement, vocational guidance and employment counselling, active
+labour market intervention, labour market and occupational information and advisory services for
+lawful income-generating undertakings and promotion of self-employment, and co-ordination of
+training needs.
+(2)
+Without prejudice to the generality of subsection (1) other functions of the service shall include—
+(a)
+to make nominations for employment;
+(b)
+to provide advice to persons registered for nomination as employees or employers;
+(c)
+to distribute suitable and reliable information relating to careers and training opportunities;
+(d)
+to promote employment within the context of national economic and social development
+plans;
+(e)
+to provide for and carry out occupational aptitude and proﬁciency test of applicants, for
+employment;
+(f)
+to keep registers and records;
+(g)
+to co-operate with all educational and training authorities and institutions relating to
+vocational guidance and employment counselling;
+(h)
+to participate in the formulation and execution of measures having a bearing on employment
+promotion within the context of national economic and social development plans;
+(i)
+to provide or make arrangement for the registration, employment, counselling, vocational
+rehabilitation and placement of persons with disability; and
+(j)
+to do such acts and things as may be necessary to give vocational guidance.
+5.
+Organisation of the Service
+The Service shall operate as National Employment Promotion Ofﬁce and Area employment promotion
+ofﬁces as may be established by this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+National Employment Promotion Service Act (Chapter 243) 
+ Tanzania
+6.
+Functions of the Commissioner
+(1)
+The Commissioner of the Service appointed under section 3 shall be responsible for the total
+administration of the provisions of this Act.
+(2)
+The Commissioner shall, subject to the provisions of this Act and to any directions and instructions
+given to him by or on behalf of the Minister, be responsible for the monitoring and co-ordination of
+all the activities carried out by the committees in connection with the provisions of this Act.
+Part III – Advisory Committees (ss. 7-10)
+7.
+Establishment of National Employment Advisory Committee
+(1)
+There is hereby established a Committee to be known as the National Employment Advisory
+Committee.
+(2)
+The provisions of the Schedule to this Act, shall have effect as to the composition and procedure of
+the Committee.
+(3)
+The Minister may by order published in the Gazette, amend, vary or replace the Schedule to this Act.
+8.
+Functions of the National Employment Advisory Committee
+(1)
+The National Committee shall be responsible for consulting with and advising the Minister upon
+matters relating to the execution of the provisions of this Act on—
+(a)
+economically viable employment-generating schemes suitable for urban and rural areas;
+(b)
+consulting and making recommendation to the appropriate authorities regarding matters for
+employment;
+(c)
+the conducting of research in better ways of using the available human resources more
+productively in government, commercial, industrial agricultural land and informal sectors;
+(d)
+any proposed legislation relating to or affecting the deployment of human resources;
+(e)
+placement functions vocational guidance on employment counselling;
+(f)
+issues concerning the employment of persons with disabilities;
+(g)
+monitoring the activities of the informal sector and micro enterprises;
+(h)
+establishment of centres for informal sector promotion and special funds for the purpose of
+ﬁnancing informal sector activities;
+(i)
+such other matters as may, in its opinion, facilitate the implementation of this Act; and
+(j)
+any other matter which may be referred to it by the Minister.
+9.
+Area committees
+Every Local Government Authority shall be the ﬁnal authority in respect of matters relating to the
+implementation of the National Employment Promotion Service within its area of jurisdiction and shall
+each for that purpose and subject to the provisions of the Act under which it is established, establish a
+committee to be known as the Local Authority Employment Promotion Committee which shall perform
+the functions prescribed under this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+National Employment Promotion Service Act (Chapter 243) 
+ Tanzania
+10.
+Functions of the area committees
+(1)
+The area committees established under section 9 shall perform such duties and functions as may be
+delegated or assigned to them by the National Employment Advisory Committee.
+(2)
+Without prejudice to subsection (1), the functions of the area committee may include—
+(a)
+to receive, evaluate and carry out the policy and plans laid out by the Minister for the
+purposes of this Act;
+(b)
+to prepare plans for the promotion and development of employment-generating projects and
+carry out plans approved by the National Employment Advisory Committee;
+(c)
+to initiate the making of by-laws and regulations for the purpose of facilitating the
+establishment, enforcement and management of employment generating projects within the
+area of its jurisdiction;
+(d)
+to give guidance on undertaking and execution of self-help schemes;
+(e)
+to advise the National Employment Advisory Committee on matters relating to employment
+within the area; and
+(f)
+to do such acts and things as may be necessary for the efﬁcient discharge of its functions.
+Part IV – Duties and powers of the Service (ss. 11-17)
+11.
+Registers and records
+There shall be maintained at every employment promotion ofﬁce a register of—
+(a)
+applicants for employment or job seekers;
+(b)
+employers who apply for nomination of employees;
+(c)
+Private Employment Promotion Agencies; and
+(d)
+persons with disabilities
+12.
+Contents of register
+Every register maintained under section 11 shall be in such form and shall contain such particulars as may
+be prescribed.
+13.
+Ethics of the Service
+(1)
+In the performance of its function under this Act the Service shall—
+(a)
+perform such functions without political, gender, religious, ethnic, or any discrimination;
+(b)
+strive to serve the interests of employees and employers in Tanzania Mainland;
+(c)
+maintain neutrality in trade disputes; and
+(d)
+not accept any notiﬁcation of vacancy for employment where there is a strike or lock-out if
+such vacancy occurs as a result of such strike or lock-out.
+(2)
+The Service shall, in making nominations for employment, accord preference in order of
+registration of persons applying for employment.
+(3)
+It shall be lawful for the Service to accord preference to citizens and in making such nominations
+the Service shall have regard to the educational qualiﬁcations, the background, the character and
+antecedents of the nominee and to the national economy, and accord preference accordingly.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+National Employment Promotion Service Act (Chapter 243) 
+ Tanzania
+14.
+Vocational guidance and employment counselling
+The Service shall do all such acts and things as may be necessary to give vocational guidance and
+offer advice to persons registered for nomination as employees and employers and shall, in the case of
+school-leavers, college graduates and other persons who seek assistance have regard to their aptitude,
+qualiﬁcations and antecedents and shall endeavour to advise them as to the type of gainful employment
+activities they can engage in which are most advantageous in the furtherance of national development.
+15.
+Service to promote employment
+The Service shall, in promoting employment, participate in the formulation and execution of measures
+having a bearing on employment promotion within the context of national economic and social
+development plans.
+16.
+Application for registration
+(1)
+Any person who wishes to be an employee or employer under this Act shall submit an application
+for registration in the manner and form as may be prescribed.
+(2)
+Every application for registration either as an applicant for employment or as an employer shall be
+made to the appropriate ofﬁce or Private Employment Promotion Agency or agent for requested
+nominations.
+17.
+Service to charge fees
+(1)
+Nominal fees shall be charged by the appropriate ofﬁce in respect of any service rendered by it.
+(2)
+Where the Service is required to obtain any information or to publish any advertisement or to
+require the person making such request, out of occupational aptitude tests, it shall be lawful for the
+Service to request in addition to nominal fees under subsection (1) to reimburse the Service for the
+expenses incurred by it.
+Part V – Private Employment Promotion Agency (ss.18-23)
+18.
+Establishment and duties of agencies or agents
+(1)
+There shall be recognized and registered agencies to be known as the Private Employment
+Promotion Agencies or agents.
+(2)
+The Agencies or agents recognized under subsection (1) shall carry out their duties in accordance
+with the provision of this Act and shall operate on the basis of complementing each other to ensure
+efﬁciency, effectiveness and trustfulness in delivering the services.
+19.
+Agencies to charge fees
+The Agency or agent shall in performing its duties charge such fees as may be prescribed by the Minister
+for the service rendered.
+20.
+Application for registration as agency or agent
+(1)
+Every application for registration as Private Employment Promotion Agency or agent shall be made
+to the Commissioner in the prescribed form.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+National Employment Promotion Service Act (Chapter 243) 
+ Tanzania
+(2)
+The application made under subsection (1) shall be accompanied by such fees as may be prescribed
+and printed copies of the Memorandum and Articles of Association of such agencies or agents and
+the statement containing the following particulars—
+(a)
+name address and location of the ofﬁce of the agency or agent;
+(b)
+other information regarding activities as the commissioner may require to be furnished.
+21.
+Date of establishment of agencies or agents
+(1)
+For the purpose of this Act, the Private Employment Promotion Agency shall ofﬁcially start
+operation upon receiving approval from the Commissioner of the Service.
+(2)
+The Commissioner shall upon approval under subsection (1) issue a certiﬁcate of registration to the
+approved agency or agent.
+22.
+Cancellation of registration
+A Certiﬁcate of Registration of a Private Employment Promotion Agency or Agent may be cancelled or
+withdrawn by the Commissioner if he is satisﬁed that—
+(a)
+the certiﬁcate was obtained or issued by fraud or mistake;
+(b)
+the Memorandum of Articles of Association of the Agency or agent or its executive is unlawful;
+(c)
+the Agency or agent has been or is likely to be used for any unlawful purpose contrary to its objects
+or rules;
+(d)
+the Agency or agent has contravened any provision of this Act;
+(e)
+the Agency or agent has ceased to exist.
+23.
+Appeal
+(1)
+Any person aggrieved by the refusal or cancellation of the certiﬁcate by the Commissioner may
+appeal against such refusal or orders of the Commissioner to the Minister who shall determine the
+matter.
+(2)
+The applicant may where he is not satisﬁed with the decision of the Minister under subsection (1)
+appeal to the High Court and the decision of the High Court shall be ﬁnal.
+Part VI – Employment of foreigners (ss. 24-27)
+24.
+Application
+This Part shall not apply to foreigners who are—
+(a)
+self-employed;
+(b)
+employed by non-proﬁt making organisations of a religious or charitable nature;
+(c)
+exempted from the application of the provisions of this Part by the Minister by order in writing.
+25.
+Foreigners not to be employed in certain occupations
+(1)
+No employer shall employ a foreigner as an employee in any employment or class of employment
+which the Minister may from time to time by notice in the Gazette declare to be employment or
+class of employment in which citizens only may be employed.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+National Employment Promotion Service Act (Chapter 243) 
+ Tanzania
+(2)
+Any employer who employs any foreigner in contravention of subsection (1) commits an offence
+and is liable on conviction, to a ﬁne not less than one million shillings or to imprisonment for a
+term not less than six months, or to both such ﬁne and imprisonment.
+26.
+Work permit
+(1)
+No person shall employ any foreigner, and no foreigner shall take up any employment with any
+employer, except under and in accordance with a work permit issued to such foreigner.
+(2)
+Any person who contravenes the provisions of this section commits an offence and is liable on
+conviction, to a ﬁne not less than one million shillings or to imprisonment for a term not less than
+six months or to both such ﬁne and imprisonment.
+27.
+Application for work permit
+(1)
+Every application for a work permit shall be made either by the foreigner intending to be employed
+or by the person intending to employ the foreigner, to the Commissioner and shall be in such form
+as may be prescribed.
+(2)
+On receipt of an application for a work permit the Commissioner before recommending such
+application shall satisfy himself that all possible efforts have been explored to obtain a local expert
+but to no avail and forward such an application to the Director of Immigration Services.
+(3)
+The Commissioner may where there is sufﬁcient cause to do so, refuse to recommend a work permit
+in respect of any foreigner.
+(4)
+The person aggrieved by the refusal of the Commissioner to recommend for a grant of a work permit
+under subsection (3) may appeal to the Minister and the Minister may, where he is satisﬁed that
+such refusal was without sufﬁcient cause, reverse the decision of the Commissioner.
+(5)
+A work permit recommended under this section shall be in such form as may be prescribed and shall
+be for such duration and subject to such conditions as may be stated in the work permit.
+(6)
+Any person who employs a foreigner shall be required to establish effective training programmes to
+produce local experts to undertake the duties of the foreign expert.
+(7)
+Any person who employs a foreigner who does not hold a valid work permit, or who employs any
+foreigner in contravention of any conditions speciﬁed in the work permit, and every foreigner
+so employed, commits an offence and is liable on conviction, to a ﬁne not less than one million
+shillings or to imprisonment for a term not less than six months, or to both such ﬁne and
+imprisonment.
+Part VII – Miscellaneous provisions (ss. 28-34)
+28.
+Employer to reimburse travelling expenses
+(1)
+Where a person is nominated for employment by an employer at the request of such employer,
+and the employer refuses or fails to employ such person, the employer shall be liable to reimburse
+such person all expenses incurred by him; or where such expenses have been paid by the Service, to
+reimburse the Service for the same expenses.
+(2)
+Where at the request of an employer for nomination of an employee for employment the Service
+nominates any person for such employment the employer shall be liable for all expenses incurred
+by him in travelling from his residence to the place of employment and from there back to his
+residence where the employer refuses or fails to employ such person.
+(3)
+Any sum payable by a person under subsections (1) and (2) may be recovered by a civil suit
+commenced by the Commissioner on behalf of the person nominated for employment or on behalf
+of the Service, as the case may be.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+National Employment Promotion Service Act (Chapter 243) 
+ Tanzania
+29.
+Power to enter and inspect places of employment
+(1)
+It shall be lawful for the Commissioner, or an ofﬁcer in charge of the Employment Promotion Ofﬁce,
+or any other ofﬁcer of the Service on production of a certiﬁcate under the hand of a Commissioner,
+to enter on and inspect any place of employment and to call for and examine and record all
+documents relating to employment for the purposes of ensuring compliance with the provisions of
+this Act.
+(2)
+Any person who, with intent to deceive, makes any false statement or representation to any ofﬁcer,
+in the Service, commits an offence and is liable, on conviction, to a ﬁne not less than ﬁve hundred
+thousand shillings or to imprisonment for a term not less than three months, or to both such ﬁne
+and imprisonment.
+30.
+Appeal
+Any person aggrieved by an order or decision of the Commissioner or any ofﬁcer of the Service may appeal
+to the Minister.
+31.
+Protection of members of committee
+No matter or thing done by any member, ofﬁcer, servant or agent of any committee established by or
+under this Act shall, if done bona ﬁde in the execution or purported execution of the functions of such
+committee, subject to any such person to an action, liability, claim or demand whatsoever.
+32.
+Directions
+The Minister may give to the Commissioner, any ofﬁcer of the Service or any committee established
+by or under this Act, directions of a general character or in relation to any particular matter as to the
+performance of functions by the Commissioner, or any ofﬁcer of the Service or the committee under this
+Act and every such direction shall be given effect to accordingly:
+Provided that the Minister shall not give any directions inconsistent with the provisions of this Act.
+33.
+Regulations
+The Minister may make regulations for the better carrying out the purposes of this Act and, without
+prejudice to the generality of the foregoing, may make regulations—
+(a)
+prescribing the procedure at meetings of any committee established by or under this Act, and ﬁxing
+the quorum of such meetings;
+(b)
+requiring employers to furnish such particulars as the Minister may consider ﬁt;
+(c)
+prescribing forms of applications, permits and orders made under this Act and providing for
+payment of fees on any such application;
+(d)
+providing for the making of returns to the Service, the forms of such returns, the persons by whom
+and the times within which they are to be made;
+(e)
+establishing a fund or funds into which payments received under the provisions of this Act may be
+deposited, and providing for and regulating payments out of any such fund or funds;
+(f)
+prescribing any thing which may under the provisions of this Act be prescribed.
+34.
+Repeal of Act No. 6 of 1983
+[Repeals the Human Resources Deployment Act.]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+National Employment Promotion Service Act (Chapter 243) 
+ Tanzania
+Schedule (Section 7)
+The National Employment Advisory Committee
+1.
+Composition of the Committee
+(1)
+The Committee established under subsection (1) of section 7 shall be composed of a Chairman and
+other members who shall be appointed by the Minister in accordance with subsection (2).
+(2)
+Members of the Committee appointed under subsection (2) shall include—
+(a)
+a Chairman appointed by the Minister;
+(b)
+a Secretary who shall be the Commissioner; and
+(c)
+eleven other members to be appointed as follows—
+(i)
+two members who shall be appointed by the Minister after consultation with such
+body of persons which in the opinion of the Minister, represents the interests of the
+employers in Tanzania Mainland;
+(ii)
+two members who shall be appointed after consultation with such body of persons
+which in the opinion of the Minister, represents the interests of the employees in
+Tanzania Mainland;
+(iii)
+a representative of informal sector associations;
+(iv)
+a representative of non-governmental organizations; and
+(v)
+a representative of Private Employment Promotion Agencies;
+(vi)
+Director of Immigration or his representative;
+(vii)
+Commissioner of Trade or his representative;
+(viii)
+Representative from ALAT; and
+(ix)
+Director of TIC or his representative.
+2.
+Tenure of ofﬁce
+A Member of the Committee shall unless his appointment is sooner revoked by the Minister or for
+any other cause he ceases to be a member hold ofﬁce for a period of three years from the date of his
+appointment and shall be eligible for re-appointment.
+3.
+Cessation of membership
+Any member of the Committee may resign by giving notice in writing addressed to the Chairman and as
+from the date speciﬁed in the notice or if no date is speciﬁed from the date of receipt of the notice by the
+Chairman the member shall cease to be a member of the Committee.
+4.
+Casual vacancy
+(1)
+The Minister may ﬁll any casual vacancy occurring in the membership of the Committee.
+(2)
+A member appointed to ﬁll such casual vacancy shall hold ofﬁce for the remainder of the term of his
+predecessor.
+5.
+Temporary member
+Where any member of the Committee is for any cause unable to perform his duties as a member of the
+Committee, the Minister may appoint a temporary member for the period during which that member is
+disabled.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+National Employment Promotion Service Act (Chapter 243) 
+ Tanzania
+6.
+Secretary to convene meetings
+The Secretary shall, in consultation with the Chairman or in his absence the Vice-Chairman, convene
+meetings of the Committee and shall also keep minutes of meetings and perform such other secretarial
+duties as the Committee may require.
+7.
+Procedure
+The Committee shall ordinarily meet not less than twice in every year and at such additional times as may
+be ﬁxed by the Chairman.
+8.
+Notice of meeting
+The Secretary shall give to each member one month's notice of the time and place of every ordinary
+meeting of the Committee.
+9.
+Vice-Chairman
+The Members shall elect one of their members to be the Vice-Chairman of the Committee and any member
+elected as Vice-Chairman shall subject to his continuing to be a member, hold ofﬁce for a term of one year
+from the date of his election but shall be eligible for re-election.
+10.
+Quorum
+(1)
+At any meeting of the Committee not less than one half of all the members of the Committee shall
+constitute a quorum.
+(2)
+At every meeting of the Committee the Chairman or in his absence the Vice-Chairman shall preside
+at the meeting.
+11.
+Invitation of non-member
+The Chairman may at his discretion invite any person who is not a member of the Committee to attend
+and take part, but such member shall not vote in the proceedings of any meeting of the Committee.
+12.
+Decisions of the Committee
+All questions at the meeting of the Committee shall be decided by a majority of votes of the members
+present and voting at the meeting and in the event of an equality of votes the Chairman shall be entitled
+to a casting vote in addition to his deliberative vote.
+13.
+Powers of the Committee
+Subject to directions by the Minister the Committee may prepare and act upon matters which are within
+the scope of the functions exercisable by the Committee under this Act.
+14.
+Committee to regulate its procedure
+The Committee shall have the power to regulate its own procedure.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11

@@ -1,0 +1,1256 @@
+Tanzania
+Transport Licensing Act
+Chapter 317
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 13 of 2005, Act 3 of 2009, Act 13 of 2016, Chapter 413.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:54.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1973/1/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Transport Licensing Act (Chapter 317)
+Contents
+Part I – Preliminary provisions (ss. 1-3) .....................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Minister may suspend operation of provision of this Act ......................................................................................................... 1
+3. Interpretation ............................................................................................................................................................................................. 1
+Part II – Licensing authority (ss. 4-10) .......................................................................................................................................................  3
+4. Establishment of licensing authorities ............................................................................................................................................  3
+5. Secretary ...................................................................................................................................................................................................... 4
+6. Powers of licensing authority may be exercised by delegate .................................................................................................  4
+6A. Transfer of powers ................................................................................................................................................................................ 4
+7. Licensing authority may sit with assessors in certain cases .................................................................................................... 4
+8. Licensing to be under hand of licensing authority ..................................................................................................................... 4
+9. Licensing authority to submit report ...............................................................................................................................................  5
+10. Liability for proceedings of licensing authority ......................................................................................................................... 5
+Part III – Licences (ss. 11-17) ......................................................................................................................................................................... 5
+11. Licensing of vehicles ............................................................................................................................................................................ 5
+12. Identiﬁcation marks on vehicles used for business .................................................................................................................. 6
+13. Classes of licences ................................................................................................................................................................................ 6
+14. Duration of licences .............................................................................................................................................................................  7
+15. Licence not transferable without consent in writing of licensing authority .................................................................... 8
+16. Protection of public interest .............................................................................................................................................................  8
+17. Consideration of licences .................................................................................................................................................................... 8
+Part IV – Procedure on application for licences (ss. 18-30) ................................................................................................................ 8
+A – Jurisdiction of licensing authorities (ss. 18-21) ........................................................................................................................  8
+18. Regional Licensing Authority ..................................................................................................................................................... 8
+19. Central Licensing Authority ........................................................................................................................................................  9
+20. Application to be accompanied by evidence of payment, or exemption from payment, of income tax, etc.
+......................................................................................................................................................................................................................... 9
+21. Delegation ......................................................................................................................................................................................... 9
+B – Goods vehicles licences (ss. 22-23) ............................................................................................................................................... 9
+22. Procedure on application for goods vehicle licences ........................................................................................................ 9
+23. Discretion of licensing authority to grant or refuse an application for a goods vehicle licence .....................  10
+C – Road service licences (ss. 24-26) ................................................................................................................................................. 10
+24. Procedure on application for road service licence ..........................................................................................................  10
+25. Discretion of licensing authority to grant or refuse an application for a road service licence ......................... 10
+ii
+26. Exclusive licences ........................................................................................................................................................................  11
+D – General (ss. 27-30) ............................................................................................................................................................................ 11
+27. Licensing authority to give reasons for refusal of licence ............................................................................................ 11
+28. Licensing authority may require further particulars and may make inquiries and summon witnesses ......... 11
+29. Minister may give directions ...................................................................................................................................................  12
+30. Licensing authority shall have regard to certain matters in exercising its discretion ......................................... 12
+Part V – Conditions, variation, revocation and suspension of licences and penalty for non-compliance with
+conditions of licences (ss. 31-35) ................................................................................................................................................................ 13
+31. Conditions of licences ....................................................................................................................................................................... 13
+32. Variation of licences ........................................................................................................................................................................... 14
+33. Revocation or suspension of licences by licensing authority .............................................................................................  15
+34. The Minister may revoke or suspend licence ........................................................................................................................... 15
+35. Penalty for non-compliance with and exceptions to the conditions of licences .......................................................... 15
+Part VI – Objections and appeals (ss. 36-39) ......................................................................................................................................... 15
+36. Reasons may be advanced opposing certain applications or variations of licences ................................................... 15
+37. Appeals .................................................................................................................................................................................................... 16
+38. Procedure on appeal .......................................................................................................................................................................... 17
+39. Decision on appeal to be ﬁnal ......................................................................................................................................................  17
+Part VII – Licences to Co-operative Societies (s. 40) ........................................................................................................................... 17
+40. Licences to be issued to Co-operative Societies ..................................................................................................................... 17
+Part VIII – Offences and prosecutions (ss. 41-42) ................................................................................................................................ 18
+41. Forgery of licences, etc. .................................................................................................................................................................... 18
+42. Charging more than prescribed fare prohibited ...................................................................................................................... 18
+Part IX – General provisions (ss. 43-51) .................................................................................................................................................. 19
+43. Financial provisions ...........................................................................................................................................................................  19
+44. Fees ..........................................................................................................................................................................................................  19
+45. General power of making regulations ......................................................................................................................................... 19
+46. Power to stop and inspect vehicles ............................................................................................................................................. 19
+47. Powers to detain vehicles ................................................................................................................................................................ 20
+48. Appearance by advocates ................................................................................................................................................................. 20
+49. Subsequent application after refusal of licensing authority to grant licence ............................................................... 20
+50. Certain provisions of Road Trafﬁc Act not to apply ............................................................................................................... 21
+51. Repeal of R.L. Cap. 373 .................................................................................................................................................................... 21
+iii
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+Tanzania
+Transport Licensing Act
+Chapter 317
+Published in Tanzania Government Gazette
+Commenced on 1 July 1973
+[This is the version of this document as it was at 31 July 2002 to 30 June 2005.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[G.N. No. 187 of 1973; Acts Nos. 1 of 1973; 20 of 1978; 19 of 1979; 10 of 1994; 17 of 1996; 35 of 1997; 12 of 1999; 9 of
+2001]
+An Act to provide for the Transport Licensing Act.
+Part I – Preliminary provisions (ss. 1-3)
+1.
+Short title
+This Act may be cited as the Transport Licensing Act.
+2.
+Minister may suspend operation of provision of this Act
+The Minister may, if he considers it expedient or desirable so to do, from time to time, by order in the
+Gazette suspend the operation of any or all of the provisions of this Act either as to Mainland Tanzania as a
+whole or as to any area or areas of Mainland Tanzania.
+3.
+Interpretation
+(1)
+In this Act, unless the context otherwise requires—
+"appointing authority" means, in the case of the Central Licensing Authority, the Minister and in
+the case of a Regional Licensing Authority, the Regional Commissioner of the region for which the
+Authority is established;
+"authorised vehicle" means a vehicle authorised to be used under a licence issued under the
+provisions of this Act;
+"carriage of goods" includes the haulage of goods;
+"carrier's licence" means a licence granted under this Act in respect of a goods vehicle;
+"Central Licensing Authority" means the Central Transport Licensing Authority established by
+section 4;
+"driver" in relation to a trailer means the driver of the vehicle by which the trailer is drawn, and
+where a separate person acts as steersman of a motor vehicle includes that person as well as any
+other person engaged in the driving of the vehicle, and the expression "drive" shall be construed
+accordingly;
+"fares" includes sums payable in respect of a contract ticket or a season ticket;
+"goods" includes goods or burden of any description;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+"goods vehicle" means a motor vehicle constructed or adapted for use for the carriage of goods or a
+trailer so constructed or adapted, whether used or constructed or adapted solely for that purpose or
+not;
+"licence" means a licence granted under this Act;
+"licensing authority" means a licensing authority established under section 4 and, unless the
+context otherwise requires, any person to whom powers have been delegated under section 6;
+and in relation to an application for, or an objection to, or a grant of, or refusal to grant, a licence
+references in this Act to a licensing authority shall be construed as a reference to the licensing
+authority having jurisdiction under section 18 or section 19 to entertain such application or
+objection and to any person or authority to whom such jurisdiction has been delegated;
+"member" when used in relation to a licensing authority, includes the Chairman and Deputy
+Chairman;
+"Minister" means the Minister responsible for communications;
+"motor vehicle" means a mechanically propelled vehicle intended or adapted for use on roads;
+"ofﬁcer in charge of police" has the meaning assigned to it in section 2 of the Police Force and
+Auxiliary Services Act1;21
+"owner" in relation to a vehicle which is the subject of hiring agreement or hire purchase
+agreement means the person in lawful possession of the vehicle under that agreement;
+"Postmaster-General" means the Postmaster-General appointed under section 6 of the Tanzania
+Posts Corporation Act3;
+"public interest" means the interest and convenience of the people of the United Republic resident
+in the United Republic;
+"public service vehicle" means a motor vehicle which carries or is intended to carry passengers for
+hire or reward, whether used or constructed solely for that purpose or not;
+"Regional Licensing Authority" means a Regional Transport Licensing Authority established by
+section 4;
+"road" means the carriageway or portion of any road to which the public has right of access for
+vehicular trafﬁc being that portion commonly in use for vehicular trafﬁc, and includes the portion
+of any bridge used for that purpose;
+"road authority" means the ofﬁcer or body of persons or the duly authorised representative of such
+ofﬁcer or body of persons in whom the responsibility for the maintenance of any particular road or
+roads is vested;
+"road service licence" means a licence granted under this Act in respect of a public service vehicle;
+"trailer" means a vehicle drawn by a motor vehicle;
+1
+Cap. 322
+2
+Note. The deﬁnition of "ofﬁcer in charge of police" in the Police Force and Auxiliary Services Act is as follows:
+'"ofﬁcer in charge of police" means the police ofﬁcer appointed by the Commissioner under section 8 to be in command of the police in any place
+or any police ofﬁcer his senior in rank for the time being in such place, and where no police ofﬁcer has been so appointed as aforesaid, includes the
+administrative ofﬁcer for the time being in charge of such place.'
+3
+Cap. 303.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+"urban area" means any area declared to be an urban area for the purpose of this Act by the
+Minister.
+(2)
+Nothing in this Act shall be construed as conferring upon an appointing authority the right to
+exercise his functions under this Act in relation to any licensing authority other than the licensing
+authority in respect of which he is the appointing authority.
+Part II – Licensing authority (ss. 4-10)
+4.
+Establishment of licensing authorities
+(1)
+There shall be established a Central Transport Licensing Authority and also, for every region in
+Tanzania a Regional Transport Licensing Authority.
+(2)
+Every licensing authority shall consist of a Chairman, a Deputy Chairman and one other member.
+(3)
+The members of the Central Licensing Authority shall be appointed by the Minister and the
+Members of a Regional Licensing Authority shall be appointed by the Regional Commissioner of the
+region for which the Authority is established.
+(4)
+Notwithstanding the provisions of subsection (3) and any other written laws, where an urban local
+government authority is established within the region that urban local government authority shall
+be the licensing authority in respect of all commuter buses plying within the jurisdiction of that
+urban local government authority.
+(5)
+Each member of a licensing authority who is appointed under subsection (3) shall, unless the
+appointing authority otherwise directs, be required to devote the whole of his time to the duties of
+his ofﬁce and shall hold ofﬁce for such term as the appointing authority may determine at the time
+of his appointment and shall be eligible for re-appointment from time to time on the expiration of
+his term of ofﬁce.
+(6)
+Where a member of a licensing authority is absent from Tanzania or is unable to perform his duties
+for any reason, the appointing authority may appoint another person to be a temporary member of
+the licensing authority to perform and discharge the functions of such person for the period during
+which such person is so absent or disabled from acting.
+(7)
+Subject to such exceptions as the Minister may allow, no person holding a carrier's licence or road
+service licence or having an interest in any company, ﬁrm, partnership, association or any other
+body or concern holding such a licence shall be eligible for appointment under this section as a
+member of a licensing authority.
+(8)
+Every licensing authority shall sit on such occasions and at such places as it may in its discretion
+determine.
+(9)
+The business of a licensing authority shall be conducted in such manner as may be prescribed:
+Provided that until such procedure has been prescribed a licensing authority shall conduct its
+business in such manner as it shall determine.
+(10)
+The appointing authority may authorise the appointment from time to time of such staff as shall
+appear to him to be necessary for the discharge of the functions of the licensing authority in respect
+of which he is the appointing authority.
+(11)
+Two members of a licensing authority appointed in accordance with this section shall form a
+quorum, and where in any provision of this Act any duty is imposed, or any power given, to a
+licensing authority, such duty shall be deemed to be discharged and the owner shall be deemed
+to be exercised in accordance with such provision when discharged or exercised by any two such
+members and any act or omission of any two such members shall be deemed to be the act or
+omission of the licensing authority.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+5.
+Secretary
+The Minister shall appoint a public ofﬁcer to be the Secretary of the Authority.
+[s. 4A]
+6.
+Powers of licensing authority may be exercised by delegate
+(1)
+Where in the opinion of the appointing authority it is desirable so to do, the appointing authority
+may direct that the power of the licensing authority under section 14 to grant a short term licence
+for the purpose of the execution of a particular piece of work may be exercised in any area by the
+District Commissioner having jurisdiction over such area, or by such other licensing authority or
+public ofﬁcer or other authority as the appointing authority may appoint in that behalf.
+(2)
+Where a direction under subsection (1) is given the District Commissioner, the authority or the
+public ofﬁcer appointed by the appointing authority, as the case may be, shall be deemed to be
+the licensing authority, for the purposes of granting a short term licence for the execution of a
+particular piece of work.
+(3)
+Notwithstanding the provisions of section 13, where a short term licence is granted by any person
+authorised to do so by this section, the licence shall expire on the completion of the work speciﬁed
+therein and no person or authority authorised by this section to grant the licence shall, without the
+approval of the appointing authority, grant the licence in respect of the same vehicle more than
+once in any month.
+6A.
+Transfer of powers
+(1)
+Notwithstanding anything contained in this Act, all the regulatory powers and functions vested in
+the Minister and in the licensing authorities are hereby transferred to the regulatory authority.
+(2)
+For the purposes of this section the regulatory authority means the Surface and Marine Transport
+Regulatory Authority established by section 3 of the Surface and Marine Transport Regulatory
+Authority.
+[s. 5]
+7.
+Licensing authority may sit with assessors in certain cases
+(1)
+A licensing authority may, in its discretion, when considering an application for a licence sit with
+such number of assessors as it may deem expedient and such assessors shall be chosen from a panel
+of assessors to be kept by the licensing authority.
+(2)
+Where the licensing authority sits with assessors, it shall not be bound by the opinion of the
+assessors but if the licensing authority disagrees with the opinion of an assessor it shall record the
+opinion of that assessor.
+(3)
+Subject to such exceptions as the Minister may allow no person holding a carrier's licence or a road
+service licence or having an interest in any company, ﬁrm, partnership, association or any other
+body or concern holding such a licence shall be eligible to sit as an assessor.
+[s. 6]
+8.
+Licensing to be under hand of licensing authority
+All licences granted under this Act shall be under the hand of one of the members of the licensing
+authority granting the same.
+[s. 7]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+9.
+Licensing authority to submit report
+Every licensing authority shall submit to the Minister an annual report of the proceedings transacted by it.
+[s. 8]
+10.
+Liability for proceedings of licensing authority
+Without prejudice to the provisions of section 284A of the Penal Code4 or the Public Ofﬁcers (Recovery of
+Debts) Act5, neither a licensing authority nor any member, ofﬁcer or servant of a licensing authority shall
+be personally liable for any act or default which is done or omitted to be done in good faith in the course of
+the proceedings of the licensing authority under the provisions of this Act.
+[s. 9]
+Part III – Licences (ss. 11-17)
+11.
+Licensing of vehicles
+(1)
+Subject to the provision of subsection (6), and section 12 no person shall, except under and in
+accordance with the terms of a licence—
+(a)
+use a goods vehicle or a public service vehicle for the carriage of goods for hire or reward or
+in connection with any trade or business carried on by him;
+(b)
+use any motor vehicle designed or intended for carrying more than seven persons and the
+driver of such vehicle for the conveyance of any person for hire or reward.
+(2)
+When a goods vehicle is being used on a road for the carriage of goods or a motor vehicle is
+being used for the carriage of persons, the driver of the vehicle, if it belongs to him or is in his
+possession under an agreement for hire purchase or loan, and, in any other case, the person in
+whose ownership or possession the vehicle is, shall for the purposes of this Act be deemed to be the
+person by whom the vehicle is being used.
+(3)
+Where at any time goods are carried in a goods vehicle or passengers are carried in a motor
+vehicle, being a vehicle which has been let on hire by the person who, at the time of the carriage
+of the goods or passengers, is within the meaning of this Act the user of the vehicle, the goods or
+passengers, as the case may be, shall be deemed to be carried by that person for hire or reward.
+(4)
+For the purposes of this Act, where a carrier's licence prohibits the carriage of any goods for hire or
+reward—
+(a)
+the delivery or collection by a person of goods sold, used or let on hire purchase in the course
+of a trade or business carried on by him;
+(b)
+the delivery or collection by a person of goods which have been or are to be, subjected to a
+process or treatment in the course of a trade or business carried by him;
+(c)
+the carriage by a person engaged in agriculture in any locality of goods for or in connection
+with the business of agriculture carried on by another person in that locality, so long as the
+goods are carried on a vehicle which the person carrying them is authorised by a licence to
+use for the carriage of goods for or in connection with his agricultural business;
+4
+Cap. 16
+5
+Cap. 76
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+(d)
+the carriage of goods in a vehicle by manufacturer, agent or dealer, whilst the vehicle is being
+used by him for demonstration purposes,
+shall be deemed not to constitute a carrying of goods for hire or reward.
+(5)
+It is hereby declared that, for the purposes of this Act, the performance by a local authority of its
+functions shall be deemed to be the carrying on of a business.
+(6)
+This section shall not apply—
+(a)
+to the use of a vehicle for the purpose of funerals;
+(b)
+to the use of a vehicle for ambulance purposes;
+(c)
+to the use by a local authority or a person acting in pursuance of a contract with a local
+authority, of a vehicle for road cleansing, road watering or the collection or disposal of
+refuse, night soil or the contents of cesspits;
+(d)
+to the use of a vehicle for towing a disabled motor vehicle or for removing goods from a
+broken-down vehicle to a place of safety;
+(e)
+to the use of any vehicle owned by or in the possession of the Government;
+(f)
+to the use of a vehicle with a tare weight not exceeding one ton by the owner of such vehicle
+for the carriage of goods owned by him;
+(g)
+to the use of any vehicle or class of vehicle exempted by the Minister by notice in the Gazette
+or to the use of a vehicle for any purpose so exempted.
+(7)
+If any person uses a motor vehicle in contravention of this section he shall commit an offence and
+shall be liable on conviction, in the case of a ﬁrst offence, to a ﬁne not exceeding ﬁfty thousand
+shillings, and in the case of a second or subsequent offence to a ﬁne not exceeding one hundred
+thousand shillings, and in addition thereto, the court may, in the case of a third or subsequent
+offence, order the forfeiture of the vehicle in relation to which the offence is committed, whether or
+not the previous offences where committed in relation to the same vehicle.
+[s. 10]
+12.
+Identiﬁcation marks on vehicles used for business
+A vehicle authorised either for carriage of passengers or for the carriage of goods for or in connection with
+any trade or business shall be identiﬁed by registered black identiﬁcation marks on a white plate.
+[s. 10A]
+13.
+Classes of licences
+(1)
+The following classes of licences may be granted under the provisions of this Act—
+(a)
+in respect of a goods vehicle, a carrier's licence;
+(b)
+in respect of a public service vehicle, a road service licence.
+(2)
+A carrier's licence shall, subject to any conditions attached to the licence, entitle the holder to use
+the authorised vehicle either for the carriage of goods for hire or reward or for the carriage of goods
+for or in connection with any trade or business carried on by him.
+(3)
+A road service licence shall entitle the holder thereof to use the authorised vehicle for the carriage
+for hire or reward of passengers and their baggage:
+Provided that a licensing authority may, in its discretion and subject to such conditions as it may
+impose in a road service licence, permit the holder of that licence to carry goods.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+(4)
+The vehicles authorised to be used under a licence shall be—
+(a)
+such motor vehicles, being vehicles belonging to the holder of the licence or in his
+possession under a hire purchase agreement, as are speciﬁed in the licence;
+(b)
+motor vehicles from time to time in the possession of the holder of the licence under an
+agreement for hire or loan not exceeding at any time such maximum number as is speciﬁed
+in the licence;
+(c)
+trailers from time to time belonging to the holder of the licence or in his possession under an
+agreement for hire purchase, hire or loan, not exceeding at any time such maximum number
+as is speciﬁed in the licence for vehicles or trailers of such type.
+(5)
+For the purpose of paragraph (b) or paragraph (c) or subsection (4), different types of motor vehicles
+or different types of trailers, as the case may be, may be distinguished in a licence and a maximum
+number may be speciﬁed in the licence for vehicles or trailers of such type.
+(6)
+A motor vehicle speciﬁed in the licence shall not, while it remains so speciﬁed, be eligible of being
+effectively speciﬁed in any other licence under this Act.
+(7)
+A person may be the holder of two or more licences whether of the same class or of different
+classes.
+[s. 11]
+14.
+Duration of licences
+(1)
+Subject to the provisions of subsection (2), licences shall, unless previously revoked, remain in force
+for—
+(a)
+in the case of a carrier's licence, a period of one year from the date of issue;
+(b)
+in the case of a road service licence, a period of one year from the date of issue.
+(2)
+With view to enabling goods vehicles or public service vehicles to be used temporarily—
+(a)
+for the purpose of a seasonal business;
+(b)
+for the purpose of the execution of a particular pieces of work; or
+(c)
+for any other purpose of limited duration,
+a licence of any class may be granted for a period not exceeding three months.
+(3)
+If, on the date of the expiration of a licence, other than a short term licence, or a licence granted
+under the provisions of subsection (4), proceedings are pending before a licensing authority on an
+application by the holder of that licence for the grant to him of a new licence, the existing licence
+shall continue in force until the application is disposed of, without prejudice, however, to the
+exercise in the meantime of the powers of suspension and revocation conferred by this Act.
+(4)
+If on an application for a carrier's licence the applicant satisﬁed the licensing authority that any
+of the authorised vehicles will be used exclusively for the purpose of a contract entered into by
+the applicant with a person carrying on a trade or business (not being the business of carrying or
+arranging for the carrying of goods) for the carriage of goods for or in connection with that trade
+or business during any continuous period of less than one year but more than three months, the
+licensing authority may in its discretion grant the application so far as regards those vehicles,
+subject to conditions for securing that such vehicles shall be used exclusively for the purposes of
+the contract and shall, on the termination of the contract, cease to be authorised vehicles unless
+the licensing authority, on an application made to it with respect thereto, otherwise directs.
+(5)
+In this Act "a short term licence" means a licence granted under subsection (2) or (4).
+[s. 12]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+15.
+Licence not transferable without consent in writing of licensing authority
+No licence shall be transferable except with the written consent of the licensing authority issuing the same
+or, in the case of an exclusive licence issued under the provisions of section 26, with the written consent of
+the Minister endorsed on such licence and such consent shall only be given where the licensing authority
+or the Minister, as the case may be, is satisﬁed that the licence which he is desired to transfer has been
+fully utilised during the period of three months immediately preceding the date of the proposed transfer.
+[s. 13]
+16.
+Protection of public interest
+(1)
+It is hereby declared that nothing in this Act shall be construed as conferring on the holder of a
+licence any right to the continuance of any beneﬁts arising from the provisions of this Act, or from a
+licence, or from any condition attached to a licence.
+(2)
+The grant of a licence under this Act shall not relieve the holder from complying with the provisions
+of any written law in force in respect to motor vehicles, road trafﬁc or use of highways.
+[s. 14]
+17.
+Consideration of licences
+When considering an application for a licence, the licensing authority—
+(a)
+shall obtain a tax clearance certiﬁcate from the Tanzania Revenue Authority; and
+(b)
+may obtain and take into account the opinion of the appropriate road authority as to the suitability
+of the vehicle or vehicles for the road or roads on which the applicant proposes to operate.
+[s. 15]
+Part IV – Procedure on application for licences (ss. 18-30)
+A – Jurisdiction of licensing authorities (ss. 18-21)
+18.
+Regional Licensing Authority
+(1)
+Every Regional Licensing Authority shall have exclusive jurisdiction to entertain, consider and
+determine applications for, and grant or refuse to grant—
+(a)
+a carrier's licence or a road service licence for the carriage of goods or passengers within the
+region in respect of a vehicle operating only within the region;
+(b)
+subject to the provisions of subsections (2) and (3) of this section a carrier's licence or a
+road service licence for the carriage of goods or passengers from a place or places within the
+region to a place or places within a contiguous region.
+(2)
+A Regional Licensing Authority shall have no jurisdiction to entertain, consider or determine
+applications for, or grant, a licence for the carriage of goods or passengers between the region for
+which such Authority is established and any contiguous region—
+(a)
+where the greater portion of the proposed route runs along the main highway or the trunk
+road connecting the two regions;
+(b)
+where the distance which the vehicle will cover in such contiguous region exceeds the
+distance which it will cover in the region for which the Authority is established; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+(c)
+where neither the vehicle is based nor the applicant ordinarily resides within the region for
+which the Regional Licensing Authority is established.
+(3)
+A Regional Licensing Authority shall have no jurisdiction to licence the same vehicle to operate
+between the region for which it is established and two or more contiguous regions.
+(4)
+A grant of licence in contravention of the provisions of subsection (2) or (3) of this section shall be
+valid and effective if such grant is subsequently conﬁrmed by the Central Licensing Authority.
+(5)
+Nothing in this section shall be construed as precluding a Regional Licensing Authority from
+exercising any of the functions of the Central Licensing Authority where such function has been
+lawfully delegated to the Regional Licensing Authority.
+[s. 16]
+19.
+Central Licensing Authority
+The jurisdiction to entertain, consider and determine, and grant or refuse to grant any licence under this
+Act other than a licence to which subsection (1) of section 18 applies shall vest in the Central Licensing
+Authority.
+[s. 17]
+20.
+Application to be accompanied by evidence of payment, or exemption from payment,
+of income tax, etc.
+Every application for a licence under this Act shall be accompanied by documentary evidence or a
+written explanation satisfactory to the licensing authority regarding the payment or, as the case may be,
+exemption from payment, by the applicant of income tax or such other tax as the Minister may, by notice
+in the Gazette, specify for the purposes of this section.
+[s. 17A]
+21.
+Delegation
+The Minister may, after consultation with the President, and by order in the Gazette, delegate to a
+Regional Licensing Authority the jurisdiction for the Central Licensing Authority or any other Regional
+Licensing Authority to entertain, consider and determine, and grant or refuse to grant any particular
+application for a licence or applications for any category of licences speciﬁed in such order.
+[s. 18]
+B – Goods vehicles licences (ss. 22-23)
+22.
+Procedure on application for goods vehicle licences
+(1)
+In the case of goods vehicles, a person applying for a licence shall submit to the appropriate
+licensing authority a statement in the prescribed form—
+(a)
+containing such particulars as may be prescribed in respect of motor vehicles proposed to
+be used under the licence and which belong to the applicant or are in his possession under
+a hire purchase agreement or which, if the application is granted, he intends to acquire or
+obtain possession of under such an agreement;
+(b)
+specifying the number and type of hired motor vehicles and of trailers proposed to be so
+used; and
+(c)
+giving details of the facilities for the transport of goods intended to be provided by him
+under the licence for other persons, including particulars of the area within which, or the
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+places between which, it is intended that the authorised vehicles will normally be used for
+the purpose of carrying goods and in the case where such goods are intended to be carried for
+hire or reward, the rates proposed to be charged therefor.
+(2)
+A separate application shall be made in respect of each permanent base or centre from which it is
+intended that the authorised vehicles will normally be used:
+Provided that, where applications are made by a person for a carrier's licence in respect of two or
+more bases or centres, the licensing authority may, if it thinks ﬁt, grant a single licence in respect of
+those applications or any of them.
+[s. 19]
+23.
+Discretion of licensing authority to grant or refuse an application for a goods vehicle
+licence
+A licensing authority shall subject to the provisions of this Act have full power in its discretion either to
+grant or to refuse an application for a goods vehicle licence, to grant a licence subject to such conditions as
+it may impose under this Act, or to grant a licence in respect of motor vehicles other than those of which
+particulars were contained in the application, or in respect of motor vehicles or trailers less in number
+than, or differing in types from, those for the use of which the application is made.
+[s. 20]
+C – Road service licences (ss. 24-26)
+24.
+Procedure on application for road service licence
+Every person applying for a road service licence shall submit to the licensing authority—
+(a)
+particulars of the type or types of vehicle to be used;
+(b)
+in the case of regular services, the time tables and fare tables of the services which it is proposed to
+provide under the licence;
+(c)
+in any other case, such particulars as to the fares to be charged, the frequency of the services and
+the times expected to be taken on the journeys included in these services as the licensing authority
+may require; and
+(d)
+where he wishes the licensing authority to exercise the discretion conferred on it by the proviso
+to subsection (3) of section 13, the particulars required under paragraph (c) of subsection (1) of
+section 22.
+[s. 21]
+25.
+Discretion of licensing authority to grant or refuse an application for a road service
+licence
+(1)
+A licensing authority shall, subject to the provisions of this Act, have full power in its discretion
+either to grant or to application for a road service licence in respect of all or any routes within
+Mainland Tanzania and subject to such conditions as it may in its discretion impose but it shall not
+grant the licence if it appears from the particulars furnished in pursuance of section 24 of this Act
+that any of the provisions of the Road Trafﬁc Act6 are likely to be contravened.
+(2)
+It is hereby expressly declared without prejudice to the generality of subsection (1) that a licensing
+authority, when granting an application for a road service licence, may attach as a condition of
+6
+Cap. 168
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+such licence that any vehicle authorised for use under the licence shall, when so used, carry an
+emergency supply of food and drink to an extent to be speciﬁed in the licence.
+[s. 22]
+26.
+Exclusive licences
+(1)
+Notwithstanding any other provisions of this Act a licensing authority may, with the approval of the
+Minister and subject to the conditions as it may impose, grant to any person an exclusive licence
+authorising the person to operate vehicles for the carriage of passengers in any urban area or part
+thereof over the routes or between such places therein and for such period as the Minister may
+decide, and the provisions of this Act regarding applications for and reasons opposing the grant of a
+licence shall apply to an application for and grant of any exclusive licence under this section.
+(2)
+Where a licensing authority intends, subject to the approval of the Minister, to grant an exclusive
+licence under the provisions of subsection (1) it shall, by notice in the Gazette, give notice of its
+intention to grant such licence, and no such licence shall be granted until a period of three months
+after the date of the publication of the notice has elapsed.
+(3)
+Where a licensing authority has granted an exclusive licence under this section it shall publish
+notice of the grant in the Gazette and thereafter if any person other than the grantee operates, uses
+or causes or permits to be used, without the prior written permission of the grantee, any vehicle,
+other than a vehicle which is designed or intended for carrying less than four persons excluding the
+driver of that vehicle, or a vehicle which is licensed only for use on a whole-hire basis and which is
+designed or intended for carrying less than seven persons excluding the driver of the vehicle, for
+the purpose of carrying passengers and their goods for hire or reward on any route or between any
+places within any area for which the said exclusive licence has been granted commits an offence
+and is liable upon conviction to a ﬁne not exceeding ten thousand shillings for a ﬁrst offence and
+to a ﬁne not exceeding twenty thousand shillings or imprisonment for a period not exceeding six
+months or to both such ﬁne and such imprisonment for a second or subsequent offence.
+[s. 23]
+D – General (ss. 27-30)
+27.
+Licensing authority to give reasons for refusal of licence
+In any case in which a licensing authority refuses to grant a licence, or grants a licence which differs
+from the licence applied for, or attaches conditions to which the applicant does not agree, the licensing
+authority shall, if requested by the applicant, state in writing the reasons for its decision.
+[s. 24]
+28.
+Licensing authority may require further particulars and may make inquiries and
+summon witnesses
+(1)
+A person applying for a licence shall, in addition to the particulars which he is required under
+the provisions of this Part to furnish with his application, give to the licensing authority any
+information which the authority may reasonably require for the discharging of its duties in relation
+to the application and in particular, shall, if required by the licensing authority, submit to it such
+particulars as it may require with respect to any business as a carrier of passengers or goods for hire
+or reward carried on by the applicant at any time before the making of the application and of the
+rates charged or proposed to be charged by the applicant.
+(2)
+A licensing authority may hold such inquiries as it thinks necessary for the proper exercise of its
+functions under this Act including inquiries into an applicant's reliability, ﬁnancial stability and the
+facilities at his disposal for carrying out mechanical repairs.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+(3)
+The licensing authority holding an inquiry under this Act may by order require any person to attend
+as a witness and give evidence or to produce any documents in his possession or power which relate
+to any matter at the inquiry and are such as would be subject to production in a court of law, and
+any person who fails without reasonable excuse to comply with the provisions of any such order
+shall be guilty of an offence and shall on conviction be liable to a ﬁne not exceeding two thousand
+shillings.
+[s. 25]
+29.
+Minister may give directions
+The Minister may give to a licensing authority directions of a general or speciﬁc character as to the
+exercise and performance by the authority of its functions under this Act and the authority shall give effect
+to such directions.
+[s. 26]
+30.
+Licensing authority shall have regard to certain matters in exercising its discretion
+In exercising its discretion a licensing authority shall have regard to the following matters—
+(a)
+the extent to which the proposed service is necessary or desirable in the public interest, including
+the interests of persons requiring, as well as those persons providing, facilities for transport;
+(b)
+the extent to which it is necessary in the public interest to prevent uneconomic competition with
+other systems of transport including transport by railway, steamer and air services or road transport
+operated by any public corporation;
+(c)
+the extent to which the needs of the areas or routes proposed to be served are already met by land,
+water or air transport services;
+(d)
+the applicant's reliability, ﬁnancial stability and the facilities at his disposal for carrying out the
+proposed services;
+(e)
+the suitability of the routes on which a service may be provided under the licence, including the
+general condition of the roads and the size of the vehicles proposed for use;
+(f)
+where the applicant is already the holder of an existing licence of the same class, the extent to
+which he is authorised to use goods vehicles thereunder for the carriage of goods for hire or reward;
+(g)
+the previous conduct and the antecedents of the applicant including, where the applicant is a body
+of persons, the previous conduct and antecedents of the members and ofﬁcers of such body;
+(h)
+the number and type of vehicles to be used under the proposed licence, including the need for
+providing for occasions when vehicles are withdrawn from service for overhaul or repair;
+(i)
+in the case of an application for a carrier's licence, the extent to which the applicant intends that
+the vehicle proposed to be used under the licence shall be used for the carriage of goods for hire or
+reward;
+(j)
+the provision of adequate, suitable and efﬁcient services, the elimination of unnecessary services
+and unremunerative services and the co-ordination of all forms of passenger transport;
+(k)
+any representations or objections which may be made in the prescribed manner by persons already
+providing transport facilities along or near to the route or routes or any part thereof along which
+the proposed service will run, or by any local authority in whose area any such route or routes or
+part thereof is situated;
+(l)
+the desirability of encouraging increased participation by public corporations and citizens of the
+United Republic in the transport industry of Mainland Tanzania;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+(m)
+any matter it may think necessary to have regard to in respect of conditions peculiar to the area or
+route in or on which a service is proposed;
+(n)
+any directions given by the Minister under section 29.
+[s. 27]
+Part V – Conditions, variation, revocation and suspension of licences
+and penalty for non-compliance with conditions of licences (ss. 31-35)
+31.
+Conditions of licences
+(1)
+It shall be a condition of every licence—
+(a)
+that all authorised vehicles are maintained in a ﬁt and serviceable condition;
+(b)
+that the provisions of any law in force relating to limits of speed and weight, laden and
+unladen, the loading of goods vehicle, and the number of passengers to be carried, are
+complied with in relation to the authorised vehicles;
+(c)
+that in relation to the authorised vehicles the provisions of any law in force with respect to
+the time for which the drivers of certain vehicles may remain continuously on duty and the
+hours which they are to have for rest are observed;
+(d)
+that the provisions of this Act and of the regulations relating to the keeping of records are
+complied with.
+(2)
+A licensing authority may attach to any carrier's licence all or any of the following conditions—
+(a)
+a condition that the authorised vehicles shall or shall not be used in a speciﬁed area or over
+speciﬁed routes;
+(b)
+a condition that certain classes or descriptions of goods shall or shall not be carried;
+(c)
+a condition specifying the charges or the maximum or minimum charges to be made for the
+carriage of goods;
+(d)
+a condition that the holder of the licence shall if so required by the licensing authority on the
+request of the Postmaster General carry mail in his authorised vehicles at a rate to be agreed
+between the holder of the licence and the Postmaster General and, in the event of failure so
+to agree, at a rate to be ﬁxed by the licensing authority;
+(e)
+such other conditions as may be prescribed in the public interest or with a view to preventing
+uneconomic competition.
+(3)
+A licensing authority may attach to a road service licence such conditions as it may think ﬁt with
+regard to the matters to which it is required to have regard under this Act hand, in particular, for
+securing that—
+(a)
+the fares shall not be unreasonable;
+(b)
+where desirable in the public interest, the fares shall be so ﬁxed as to prevent wasteful
+competition with alternative forms of transport, if any, along the routes or any part thereof,
+or in proximity thereto;
+(c)
+the vehicles shall be operated in accordance with time tables approved by the licensing
+authority and that copies of the time tables and fares tables shall be carried and be available
+for inspection in every vehicle used on the service;
+(d)
+the holder of the licence reports to the licensing authority in the event of any vehicle
+speciﬁed in the licence not being used on the service for any period exceeding one month;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+(e)
+passengers shall not be taken up or shall not be set down except at speciﬁed points,
+and generally for securing the safety and convenience of the public.
+(4)
+The licensing authority may, from time to time, on the application of the holder of the licence and
+subject to the provisions of section 32 and section 33 cancel or vary any of the conditions attached
+to a licence under the provisions of this Act.
+(5)
+The Minister may, by order, attach to a road service licence such conditions as he may consider
+necessary in the public interest and, in particular, may direct—
+(a)
+that the holder of the licence shall make such refund as the Minister may prescribe of the
+fare in the event of the holder being unable to carry a passenger for the whole or any part of
+the journey contracted for;
+(b)
+that every passenger shall be entitled to carry free of charge such quantity of personal
+baggage as may be prescribed;
+(c)
+for payment by a passenger of charges in respect of carriage of personal baggage in excess of
+the quantity prescribed under paragraph (b) at such rates as the Minister may prescribe;
+(d)
+that the holder of the licence shall ensure that where a person has paid for his carriage to
+any destination in a vehicle which he has paid for his carriage to any destination in a vehicle
+which he has been given to understand will leave the embarkation point at certain time,
+there will be accommodation for such person in such vehicle.
+(6)
+Any term in any contract entered into between the holder of a licence granted under this Act and
+his customer which is less favourable to the customer than the condition attached to such licence
+under this section, or any other provision of this Act, shall be null and void.
+[s. 28]
+32.
+Variation of licences
+(1)
+On the application of the holder of a licence other than a short term licence, the licensing authority
+may at any time during its validity vary the licence by directing that additional vehicles shall
+be speciﬁed therein, or that vehicles speciﬁed therein shall be removed therefrom, or that the
+maximum number of motor vehicles or of trailers speciﬁed in the licence shall be increased or
+reduced.
+(2)
+In the case of an exclusive licence no variation shall be made without the prior approval of the
+Minister.
+(3)
+The foregoing provisions of this Act as to applications for licences, the grant or refusal of licences,
+and the attaching of conditions to licences, shall apply in relation to the variation of any such
+licence.
+(4)
+The licensing authority shall be bound to grant an application for a variation consisting only of the
+removal of a speciﬁed vehicle from the licence, or of reduction in the maximum number speciﬁed
+as or of the inclusion in the same carrier's licence of a goods vehicle in substitution for a speciﬁed
+vehicle or a vehicle of the same or of a less weight unladen or of the inclusion in the case of a
+road service licence in substitution for a speciﬁed vehicle, of a vehicle of the same or of a lesser
+passenger carrying capacity.
+(5)
+Where it comes to the knowledge of the licensing authority that a vehicle speciﬁed in a licence has
+ceased to be used under the licence for any reason other than ﬂuctuation in business it may vary the
+licence by directing that the vehicle shall be removed therefrom.
+[s. 29]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+33.
+Revocation or suspension of licences by licensing authority
+(1)
+A licence may be revoked or suspended by the licensing authority on the ground that any of the
+conditions of the licence has not been complied with:
+Provided that in the case of an exclusive licence no such revocation or suspension shall be effected
+without the prior consent of the Minister.
+(2)
+In any case where a licence is revoked or suspended the licensing authority shall, if requested by the
+licensee, state in writing the grounds for the revocation or suspension.
+(3)
+A licensing authority may, in lieu of revoking or suspending a licence, direct that any one or more
+of the vehicles speciﬁed therein shall be removed therefrom, or that the maximum number of
+motor vehicles or of trailers speciﬁed in the licence shall be reduced, or that the licence shall cease
+to apply in respect of certain routes and references in this or any other section of this Act to the
+revocation or suspension of a licence shall be construed as including a reference to the giving of a
+direction under this subsection.
+[s. 30]
+34.
+The Minister may revoke or suspend licence
+(1)
+The Minister may, by order, revoke or suspend any licence granted under this Act where, in his
+opinion, it is necessary in the public interest so to do.
+(2)
+Where the Minister has revoked or suspended a licence under subsection (1), no licensing authority
+shall, for so long as such revocation or suspension remains in force, proceed to consider any
+application by the holder of the licence which has been revoked or suspended for the renewal or
+grant of a licence under this Act except with the prior approval of the Minister.
+[s. 31]
+35.
+Penalty for non-compliance with and exceptions to the conditions of licences
+(1)
+Subject to the provisions of this section any person who fails to comply with any condition of a
+licence held by him commits an offence and is liable on conviction in the case of ﬁrst offence to a
+ﬁne not exceeding ten thousand shillings and in the case of a second or any subsequent conviction
+for such or similar offence, to a ﬁne not exceeding twenty thousand shillings and in addition
+thereto the court may, in the case of a third or subsequent conviction for such or similar offence,
+order the forfeiture of the vehicle in relation to which the offence is committed, whether or not the
+previous offences were committed in relation to the same vehicle.
+(2)
+In the case of a goods vehicle licence, and notwithstanding that a vehicle is an authorised vehicle,
+the conditions of the licence shall not apply while the vehicle is being used for any purpose for
+which it might lawfully be used without the authority of a licence.
+[s. 32]
+Part VI – Objections and appeals (ss. 36-39)
+36.
+Reasons may be advanced opposing certain applications or variations of licences
+(1)
+A licensing authority shall, subject to the provisions of this section, publish in the prescribed
+manner notice of an application to which this section applies specifying the time within which and
+the manner in which reasons may be advanced opposing the grant of the application.
+(2)
+It shall be the duty of the licensing authority, on an application to which this section applies,
+and on payment of the prescribed fee if any, to take into consideration any reasons opposing the
+application which may be advanced by any local authority in whose area the routes intended to be
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+served are situated, or by persons who are already providing facilities, whether by means of road
+transport or any other kind of transport for the carriage of goods or passengers for hire or reward
+in the area or between the places which the applicant intends to serve, on the ground that suitable
+transport facilities in that area or between those places already exist, or that if the application were
+granted such facilities would be, either generally or in respect of any particular type of vehicles, in
+excess of the requirements, or would be contrary to the public interest, or on the ground that any of
+the conditions of a licence held by the applicant has not been complied with.
+(3)
+Except as provided in subsection (4), this section shall apply to every application for the grant of
+a carrier's licence or a road service licence, or for the variation of such a licence by a direction that
+additional vehicles shall be speciﬁed therein or that the maximum number of motor vehicles or of
+trailers speciﬁed in the licence shall be increased, or that the area speciﬁed in the licence within
+which, or the places so speciﬁed between which, the vehicles can be used for the carriage of goods
+or passengers for hire or reward shall be varied or extended, not being—
+(a)
+an application which the licensing authority is bound to grant; or
+(b)
+an application for a licence to expire not later than an existing licence under which the
+vehicles to which the application relates are authorised to be used for the purposes of a
+business which the applicant has acquired or intends to acquire; or
+(c)
+an application in respect of which the licensing authority is of the opinion that, having
+regard to its trivial character, it is not necessary that any opportunity should be given for
+reasons to be advanced opposing the application.
+(4)
+Reasons advanced opposing the grant of a short term licence shall not be considered—
+(a)
+where such licence is granted by a person authorised to do so under section 6; or
+(b)
+where such licence is granted by the licensing authority in respect of a vehicle already
+licensed under this Act.
+(5)
+Where, an application for the grant of a carrier's licence, the licensing authority proposes to grant
+the application in respect of vehicles other than those of which particulars were contained in the
+application, it shall publish notice of its proposal as if that proposal were an application to which
+this section applies, and thereupon the provisions of this section with respect to the advancement
+and consideration of reasons opposing an application shall apply accordingly:
+Provided that it shall not be necessary for the licensing authority to publish such a notice if it is
+satisﬁed that the variation, subject to which it proposes to grant the application, will not materially
+increase the total carrying capacity of the authorised vehicles.
+[s. 33]
+37.
+Appeals
+(1)
+Any person who—
+(a)
+being an applicant for the grant or variation of a licence, is aggrieved by the decision of the
+licensing authority on the application; or
+(b)
+having duly advanced reasons opposing any such application being reasons which the
+licensing authority is bound to take into consideration, is aggrieved by the decision of the
+licensing authority thereon; or
+(c)
+being a holder of a licence, is aggrieved by the revocation or suspension thereof,
+may, within the time and in the manner prescribed, appeal—
+(i)
+in the case of an appeal against a decision of a Central Licensing Authority, to the Minister;
+(ii)
+in the case of an appeal against a decision of a Regional Licensing Authority, to the Regional
+Commissioner of the region for which the Authority is established.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+(2)
+On any appeal made under this section the Minster or, as the case may be, the Regional
+Commissioner may afﬁrm, reverse or vary the decision of the licensing authority or may make such
+other order including an order for costs as may appear to him necessary and just.
+[s. 34]
+38.
+Procedure on appeal
+(1)
+The Minister or, as the case may be, a Regional Commissioner, sitting as appellate authority to
+decide any appeal under section 37 shall sit with two assessors selected from a panel of assessors
+maintained for that purpose.
+(2)
+The decision of any assessor on any appeal shall not be binding upon the Minister or as the case
+may be, the Regional Commissioner.
+(3)
+The proceedings on any appeal shall not, if the decision on the appeal is the decision of the
+Minister or, as the case may be the Regional Commissioner, be invalid by reason only of no assessor
+having been nominated or of the absence of any one or both of the assessors during the whole or
+any part of the proceeding or any other irregularity or defect in the proceedings.
+[s. 35]
+39.
+Decision on appeal to be ﬁnal
+The decision of the Minister or, as the case may be, of a Regional Commissioner, on an appeal under
+section 37 shall be ﬁnal and conclusive and shall not be subject to review by any court.
+[s. 36]
+Part VII – Licences to Co-operative Societies (s. 40)
+40.
+Licences to be issued to Co-operative Societies
+(1)
+Notwithstanding anything in this Act contained, the Registrar of Co-operative Societies appointed
+under the Co-operative Societies Act7, may, subject to the provisions of subsection (2), in writing
+and after consultation with the licensing authority, designate in accordance with the provisions
+of this section a co-operative society registered under that Act as being a society suitable to be
+granted a public carrier's licence or a road service licence under this Act.
+(2)
+The Registrar shall not designate a co-operative society under subsection (1) unless he is satisﬁed
+that the society will, on the grant of a licence to it under subsection (4), be capable of complying
+with the provisions of this Act and with any conditions attached to the licence.
+(3)
+When designating a co-operative society under subsection (1) the Registrar shall specify—
+(a)
+the vehicles authorised to be used under the licence;
+(b)
+the routes in respect of which the licence shall be effective; and
+(c)
+the conditions which shall be attached to the licence.
+(4)
+Where a co-operative society is designated under subsection (1) the licensing authority shall, unless
+it is satisﬁed that the service proposed to be operated by the co-operative society is not necessary or
+desirable in the public interest, including the interest or interests of persons requiring facilities for
+transport, grant to the co-operative society a carrier's licence or a road service licence, as the case
+may be.
+7
+Cap. 211
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+(5)
+Where a licensing authority grants to a co-operative society a licence pursuant to the provisions
+of subsection (4) the grant shall be in accordance with the matters and conditions speciﬁed by the
+Registrar of Co-operatives under subsection (3).
+(6)
+A licensing authority may, where it considers desirable and after consultation with the Registrar,
+modify any of such matters or conditions.
+[s. 37]
+Part VIII – Offences and prosecutions (ss. 41-42)
+41.
+Forgery of licences, etc.
+(1)
+If, with intent to deceive or mislead, any person—
+(a)
+forges, within the meaning of Chapter XXXIV of the Penal Code8, or alters or uses or lends to
+or allows to be used by any other person a licence or any document, plate or mark by which
+the subject of the licence is to be identiﬁed as being licensed under this Act; or
+(b)
+makes or has in his possession any document, plate or mark so closely resembling a licence,
+or any such document, plate or mark as aforesaid, as to be calculated to deceive; or
+(c)
+alters an entry in a record made under any provision of this Act,
+commits an offence and is liable on conviction to a ﬁne not exceeding ﬁfty thousand shillings or to
+imprisonment for a period not exceeding ﬁve years or to both such ﬁne and imprisonment.
+(2)
+If any person, for the purpose of obtaining the grant of a licence to himself or any other person, or
+the variation of a licence, or for the purpose of preventing the grant or variation of any licence or
+of procuring the imposition of any condition or limitation in relation to a licence, knowingly makes
+any false statement, commits an offence and is liable on conviction to a ﬁne not exceeding twenty
+thousand shillings or to imprisonment for a period not exceeding two years or to both such ﬁne and
+imprisonment.
+[s. 38]
+42.
+Charging more than prescribed fare prohibited
+(1)
+Where a licensing authority has, in a road service licence, ﬁxed the fare for any journey, no person
+shall be required to pay more than such fare for such journey nor shall he be required to pay any fee
+or commission to any person for arranging such journey.
+(2)
+Where a licensing authority has in a road service licence ﬁxed the fare for any journey any person
+who obtains from any person other than the licensee under the licence any fee or commission for
+arranging for any person to perform such journey, commits an offence and is liable to a ﬁne not
+exceeding twenty thousand shillings or to imprisonment for a period not exceeding two years or to
+both that ﬁne and imprisonment.
+[s. 39]
+8
+Cap. 16
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+18
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+Part IX – General provisions (ss. 43-51)
+43.
+Financial provisions
+All fees payable under this Act or any regulations made here under shall be paid into the general revenue
+of the United Republic.
+[s. 40]
+44.
+Fees
+The Minister may prescribe fees payable in respect of the lodging of any objection under section 36, the
+grant or variation of licences, and in respect of appeals under section 37.
+[s. 41]
+45.
+General power of making regulations
+The Minister may make regulations for any purpose for which regulations may be made under this Act and
+generally for the purpose of carrying this Act into effect and, in particular but without prejudice to the
+generality of the foregoing provisions, may make regulations with respect to any of the following matters
+—
+(a)
+the forms to be used and the particulars to be furnished for any of the purposes of this Act;
+(b)
+the procedure on application for and the determination of questions in connection with the grant,
+variation, suspension and revocation of licences;
+(c)
+the preferential treatment to be accorded to applications for licences by public corporations and
+their subsidiary companies established for the provision of transport facilities;
+(d)
+the grant of licences, and the grant of copies of licences in the case of licences lost or destroyed;
+(e)
+the means by which vehicles are to be identiﬁed, whether by plates, marks or otherwise, as being
+authorised for use under this Act;
+(f)
+the custody of licences, the production, return and cancellation of licences on expiration,
+suspension or revocation, and the custody, production and return of documents and plates;
+(g)
+the notiﬁcation to the licensing authority of vehicles which have ceased to be used under a licence;
+(h)
+the persons to serve as assessors on the licensing authority and on appeals and reimbursement of
+their expenses;
+(i)
+the keeping of records and the making of returns by the licensing authority or by licensees as he
+may deem necessary;
+(j)
+the temporary use of any vehicle in substitution for an authorised vehicle which is not ﬁt for normal
+use;
+(k)
+prescribing anything which, under this Act, may be prescribed;
+(l)
+providing for any matter which, in the opinion of the Minister, it is necessary or desirable to provide
+in the interest of the transport industry in Mainland Tanzania.
+[s. 42]
+46.
+Power to stop and inspect vehicles
+(1)
+A police ofﬁcer, a member of a licensing authority or any administrative ofﬁcer may search
+any vehicle, and for this purpose may stop the vehicle, if in motion, with a view to ascertain
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+19
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+whether or not the provisions of this Act or of any regulations made hereunder are being complied
+with, and may demand for inspection the production of any licence, certiﬁcate, document or
+record of any description which may, under the provisions of this Act or of any regulations made
+hereunder, be required to be carried on the vehicle, and may require the driver or any other person
+travelling on vehicle to give the information as the police ofﬁcer, member or administrative ofﬁcer
+may reasonably request in order to ascertain whether or not the provisions of this Act or such
+regulations are being complied with.
+(2)
+Any person who obstructs any police ofﬁcer, member or administrative ofﬁcer in the exercise of
+the powers conferred by this section, or fails to comply with any lawful order given by such police
+ofﬁcer, member or administrative ofﬁcer, or refuses to give any information when requested so to
+do by the police ofﬁcer, member or administrative ofﬁcer commits an offence and is liable to a ﬁne
+of ten thousand shillings or to imprisonment for one year or to both that ﬁne and imprisonment.
+(3)
+Any police ofﬁcer of or above the rank of Assistant Superintendent or any ofﬁcer in charge of police
+having reasonable grounds for believing that any person has committed an offence under this Act
+and that such person will not attend the court in answer to any process which may be issued against
+him, may arrest that person without a warrant.
+[s. 43]
+47.
+Powers to detain vehicles
+(1)
+Where any police ofﬁcer of or above the rank of Assistant Superintendent or any ofﬁcer in charge of
+police has reasonable grounds for believing that any vehicle which is registered outside Mainland
+Tanzania is being used in contravention of the provisions of this Act he may take that vehicle into
+his custody and for this purpose may, if it is in motion, stop that vehicle.
+(2)
+Where a vehicle is taken into custody under subsection (1) it may be detained at a police station
+or other place of safety until inquiries to ascertain whether the vehicle was being used in
+contravention of this Act have been completed and until the identity of the person who is the user
+of the vehicle within the meaning of this Act has been established, and, in the event of proceedings
+being instituted against such person for a contravention of any provision of this Act, the vehicle
+may be further detained until the conviction, acquittal or discharge in such proceedings.
+[s. 44]
+48.
+Appearance by advocates
+No advocate or legal practitioner shall be entitled to appear or act for any party in any proceedings under
+this Act before a licensing authority, and, except with the permission of the Minister or, as the case may
+be, the Regional Commissioner, no advocate or legal practitioner may appear or act for any party in any
+proceedings on an appeal under section 37.
+[s. 45]
+49.
+Subsequent application after refusal of licensing authority to grant licence
+Notwithstanding anything in this Act contained, where an application has been or is made by any person
+for a licence under the provisions of this Act and has been refused, and if an appeal is made such appeal
+has been dismissed, no subsequent application made by the same person for a similar licence shall, except
+with the consent of the licensing authority which shall not be unreasonably withheld, be entertained
+or adjudicated upon by the licensing authority until a period of twelve months from the date of that
+application has expired.
+[s. 46]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+20
+Transport Licensing Act (Chapter 317) 
+ Tanzania
+50.
+Certain provisions of Road Trafﬁc Act not to apply
+The provisions of section 32 of the Road Trafﬁc Act9 shall not apply to any vehicle to which the Act
+applies.
+[s. 47]
+51.
+Repeal of R.L. Cap. 373
+[Repeal of the Transport Licensing Ordinance with savings.]
+[s. 48]
+9
+Cap. 168
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+21

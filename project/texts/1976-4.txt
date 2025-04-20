@@ -1,0 +1,759 @@
+Tanzania
+Films and Stage Plays Act
+Chapter 230
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 10 of 2013, Act 9 of 2019, Government Notice 615 of 2019.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:46.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1976/4/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Films and Stage Plays Act (Chapter 230)
+Contents
+Part I – Preliminary provisions (ss. 1-2) .....................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – Making of ﬁlms (ss. 3-8) ................................................................................................................................................................. 2
+3. No ﬁlm to be made without permit ................................................................................................................................................. 2
+4. Application for ﬁlm permit ................................................................................................................................................................... 2
+5. Film permit ................................................................................................................................................................................................. 2
+6. Alterations and additions to ﬁlms ..................................................................................................................................................... 3
+7. Offences under Part II ............................................................................................................................................................................  3
+8. Power to exempt ﬁlms ........................................................................................................................................................................... 3
+Part III – Licensing of theatres (ss. 9-12) ..................................................................................................................................................  4
+9. Appointment of licensing authorities ............................................................................................................................................... 4
+10. Theatre licences ..................................................................................................................................................................................... 4
+11. Supervision to ensure safety ............................................................................................................................................................. 4
+12. Power to exempt premises ................................................................................................................................................................ 4
+Part IV – Exhibition of ﬁlms (ss. 13-21) ..................................................................................................................................................... 4
+13. Appointment of Censorship Boards ................................................................................................................................................ 4
+14. Functions of Censorship Board ........................................................................................................................................................  5
+15. Restriction on exhibitions ..................................................................................................................................................................  5
+16. Restriction on display of posters ..................................................................................................................................................... 6
+17. Application for certiﬁcate of approval ........................................................................................................................................... 6
+18. Certiﬁcate of approval ......................................................................................................................................................................... 6
+19. Validity of certiﬁcate of approval .................................................................................................................................................... 7
+20. Effect of adding matter to a ﬁlm after its approval ................................................................................................................. 7
+21. Review of decision of Censorship Board ......................................................................................................................................  7
+Part V – Regulation of stage play performances (ss. 22-27) ............................................................................................................... 8
+22. Appointment of stage play authorities .........................................................................................................................................  8
+23. Restriction on performances of stage plays ................................................................................................................................ 8
+24. Application for certiﬁcate of approval ........................................................................................................................................... 8
+25. Certiﬁcate of approval ......................................................................................................................................................................... 8
+26. Effect of failing to alter play, or of adding matter ...................................................................................................................  8
+27. Power to exempt stage plays ............................................................................................................................................................ 9
+Part VI – Miscellaneous provisions (ss. 28-38) ........................................................................................................................................  9
+28. Appointment of Secretary of Central Censorship Board .........................................................................................................  9
+ii
+29. Power of Minister to give directions to Censorship Boards and stage plays authorities ............................................. 9
+30. Revocation of licences, etc., by Minister ......................................................................................................................................  9
+31. Power of Censorship Board to establish committees and to delegate ..............................................................................  9
+32. Minister may delegate his functions ...........................................................................................................................................  10
+33. Power of entry, etc. ............................................................................................................................................................................  10
+34. Penalty ..................................................................................................................................................................................................... 10
+35. Offences by corporations, societies, etc ..................................................................................................................................... 10
+36. Appeals .................................................................................................................................................................................................... 11
+37. Repeal and savings ............................................................................................................................................................................. 11
+38. Regulations ............................................................................................................................................................................................ 11
+iii
+Films and Stage Plays Act (Chapter 230) 
+ Tanzania
+Tanzania
+Films and Stage Plays Act
+Chapter 230
+Published in Tanzania Government Gazette
+Commenced on 1 July 1984
+[This is the version of this document as it was at 31 July 2002 to 2 January 2014.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Acts Nos. 4 of 1976; 7 of 1982]
+An Act to regulate the Cinematograph Ordinance; to provide for regulating the making of
+cinematograph ﬁlms, exhibiting of cinematograph pictures and performance of stage plays and for the
+licensing of theatres and to provide for related matters.
+Part I – Preliminary provisions (ss. 1-2)
+1.
+Short title
+This Act may be cited as the Films and Stage Plays Act.
+2.
+Interpretation
+In this Act, unless the context otherwise requires—
+"admitted" means admitted, whether on payment, gratuitously or by invitation;
+"amateur" means a person who makes ﬁlms for his own entertainment and without expectation or hope of
+reward for the making of the ﬁlms;
+"Central Censorship Board" means the Central Censorship Board appointed under section 13;
+"certiﬁcate of approval" means a certiﬁcate granted under this Act for the public exhibition of a ﬁlm or
+for the public display of posters or for the public performance of a stage play;
+"cinematograph picture" means any picture whether with sound effects or not, made by means of a
+cinematograph or other similar apparatus;
+"exhibit" means give or make, or cause or permit to be given or made, or take part or assist in the giving or
+making of, any exhibition;
+"exhibition" means the projection of a cinematograph picture and includes the production of any music
+or other sound effect whatsoever which accompanies the projection;
+"ﬁlm" means a cinematograph ﬁlm, and includes any commentary (wherever spoken and whether the
+person speaking appears in the ﬁlm or not), and any music or other sound effect whatsoever, associated
+with the ﬁlm, and any part of a ﬁlm;
+"ﬁlm permit" means a permit to make the ﬁlm of a cinematograph picture;
+"making of a ﬁlm" means the act of photographing, performing or otherwise taking part in or arranging
+any scenes or episodes for the purpose of the production of a ﬁlm;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Films and Stage Plays Act (Chapter 230) 
+ Tanzania
+"Minister" means the Minister responsible for matters relating to censorship of ﬁlms and stage plays;
+"poster" means any poster or other advertisement advertising a ﬁlm or exhibition;
+"public exhibition" and "public performance" means respectively an exhibition and a performance to
+which the public are admitted;
+"Regional Censorship Board" means a Regional Censorship Board appointed under section 13;
+"stage play" includes tragedy, comedy, farce, opera, barletta, interlude, melodrama, revue, pantomime,
+dialogue, prologue, epilogue and every other dramatic entertainment and any part thereof;
+"theatre" means any building, premises or place at which a ﬁlm is publicly exhibited or a stage play is
+publicly performed;
+"theatre licence" means a licence to use a place as a theatre.
+Part II – Making of ﬁlms (ss. 3-8)
+3.
+No ﬁlm to be made without permit
+(1)
+Subject to the provisions of subsection (2) of this section and of section 8 of this Act, no person
+shall direct, or take part or assist in the making of a ﬁlm, whether intended for exhibition or sale
+either within or outside Tanzania except under and in accordance with the terms and conditions of
+a ﬁlm permit granted by the Minister under this Part.
+(2)
+A ﬁlm permit shall not be necessary for the making of a ﬁlm by an amateur for private exhibition to
+his family and his friends.
+4.
+Application for ﬁlm permit
+(1)
+Every application for a ﬁlm permit shall be made to the Minister in writing and shall be
+accompanied by a full description of the scenes and a synopsis of the spoken parts (if any) of the
+entire ﬁlm to be made, notwithstanding that part of the ﬁlm is made or is to be made outside the
+United Republic:
+Provided that the Minister may in his discretion in any particular case accept an application
+notwithstanding that it is not accompanied by such description and synopsis if he has been given
+such other information as he requires for the determination of the application.
+(2)
+If any title, subtitle, text, description, synopsis or other part of the ﬁlm is in a language other than
+Swahili or English the Minister may require a translation thereof into Swahili or English, certiﬁed to
+his satisfaction, or may submit the same for the examination and report of such person or persons
+as he may appoint for the purpose.
+(3)
+Where the ﬁlm is to include any scenes likely to endanger the safety of any person or property or in
+which animals are to be photographed, the applicant shall state in his application the precautions
+proposed to be taken to preserve the safety of any such person or property, or to prevent cruelty or
+suffering to such animals.
+5.
+Film permit
+(1)
+The Minister may, in his discretion, grant or refuse to grant a ﬁlm permit for which application
+has been made under this Act, or may issue it subject to the observance of any regulations made
+under this Act, or to such special conditions and restrictions to be speciﬁed in such permit as he
+may deem ﬁt.
+(2)
+Before granting a ﬁlm permit the Minister may require the applicant to enter into a bond with or
+without sureties in such sum as the Minister may require to secure that the ﬁlm, so far as it is made,
+subject to any regulations, or special conditions made by the Minister under subsection (1) and in
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Films and Stage Plays Act (Chapter 230) 
+ Tanzania
+accordance with the description, synopsis and other information supplied to the Minister, together
+with any alterations and additions for which permission has been granted under section 6 of this
+Act.
+(3)
+The Minister may also require as a condition of the grant of a ﬁlm permit that a public ofﬁcer
+duly authorised in that behalf shall be present at the making of the ﬁlm or any part thereof, and
+further that any such ofﬁcer may, in the exercise of his discretion having regard to any special or
+general directions issued to him, intervene to stop the making of any scene which in his opinion is
+objectionable or endangers the safety of any person or of any property not being in the possession
+or disposition of the maker of the ﬁlm or which is cruel or causes suffering to any animal and, in the
+event of any such intervention, every such ofﬁcer is hereby authorised to use such reasonable force
+as in the circumstances may be necessary to stop the making of the scene.
+(4)
+Where a public ofﬁcer intervenes to stop the making of a ﬁlm, he shall forthwith notify the Minister
+of such intervention and the reasons therefor, and the Minister may either permit the making of
+the ﬁlm to be resumed or, having ﬁrst given the holder of the ﬁlm permit an opportunity of being
+heard, permit the making of the ﬁlm to be resumed on such conditions as he may deem ﬁt or refuse
+to permit the making of the ﬁlm to be resumed.
+6.
+Alterations and additions to ﬁlms
+(1)
+Where it is desired to make any material alteration or addition to the text, synopsis or scenes of
+a ﬁlm which is to be made and in respect of which a ﬁlm permit has been granted, the holder of
+the permit shall apply in writing to the Minister for permission to make the alteration or addition,
+and the application shall be accompanied by the ﬁlm permit and by particulars of the proposed
+alterations and additions and, if the alterations or additions are in a language other than Swahili or
+English, and the Minister so requires, a translation thereof into Swahili or English certiﬁed to the
+satisfaction of the Minister.
+(2)
+The decision of the Minister on the application shall be endorsed on the ﬁlm permit and if
+permission is granted there shall also be endorsed any condition which is attached to the
+permission.
+7.
+Offences under Part II
+(1)
+Where any ﬁlm is made in contravention of the provisions of subsection (1) of section 3 the
+producer, proprietor, promoter and photographer thereof, the every other person engaged in the
+making of the ﬁlm, shall each commits an offence.
+(2)
+Where any ﬁlm in respect of which a ﬁlm permit has been granted is made otherwise than in
+accordance with the particulars furnished to the Minister of the alteration or addition in respect of
+which permission has been granted by the Minister under section 6, the producer, the proprietor,
+the promoter and the photographer thereof, and every other person engaged in the making of the
+ﬁlm, and, where the holder of the ﬁlm permit is not one of the aforesaid persons, such holder also,
+shall each commit an offence.
+(3)
+Any person who obstructs or hinders any public ofﬁcer in the exercise of his duties under
+subsection (3) of section 5 commits an offence.
+8.
+Power to exempt ﬁlms
+The Minister may by notice in the Gazette, exempt from the provisions of this Part any ﬁlm, or any class of
+ﬁlms, generally or by reference to the person or category of persons making such ﬁlm or ﬁlms.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Films and Stage Plays Act (Chapter 230) 
+ Tanzania
+Part III – Licensing of theatres (ss. 9-12)
+9.
+Appointment of licensing authorities
+(1)
+The Minister shall, by notice in the Gazette, appoint any public ofﬁcer or designate any department
+of the Government or other public institution as a licensing authority for purposes of this Part, for
+such areas as he shall specify.
+(2)
+Notwithstanding subsection (1) every township authority shall be the licensing authority for the
+purposes of this Part in relation to its area of jurisdiction.
+10.
+Theatre licences
+(1)
+No person shall use any place as a theatre except under and in accordance with the terms and
+conditions of a theatre licence granted by a licensing authority under this Part.
+(2)
+An application for a theatre licence shall be made to the licensing authority appointed for the area
+where the premises are situated.
+(3)
+The licensing authority may refuse to grant a theatre licence or may grant it subject to such terms
+and conditions as it may think desirable for the protection of public health and for the purpose of
+ensuring the safety of persons attending the theatre.
+(4)
+If the licensing authority considers that public health and the safety of persons attending
+exhibitions or performances at such theatre are adequately provided for, it may grant a theatre
+licence either generally or in respect of any single exhibition or performance or for such period not
+exceeding twelve months as it may think ﬁt.
+(5)
+A theatre licence may at any time be revoked by the licensing authority which granted the licence
+upon the breach of any of its terms or conditions or if it shall be made to appear to the licensing
+authority that public health is not adequately protected or that the safety of persons attending the
+exhibition or performance is or may be endangered.
+11.
+Supervision to ensure safety
+A licensing authority may grant a theatre licence upon condition that the exhibition or performance be
+conducted under the superintendence of some ofﬁcer or person designated in the licence, and, in such
+case, it shall be lawful, at any time, for the ofﬁcer or person so designated to order such exhibition or
+performance to cease or to give any other direction which he may think necessary for ensuring the safety
+of the premises at which the exhibition or performance takes place and of the persons attending thereat.
+12.
+Power to exempt premises
+Notwithstanding the provisions of this Part, a licensing authority may in writing or by notice in the
+Gazette, exempt any premises or class of premises within the area for which it is the licensing authority
+from the provisions of the Part.
+Part IV – Exhibition of ﬁlms (ss. 13-21)
+13.
+Appointment of Censorship Boards
+(1)
+The Minister shall, by notice in the Gazette, appoint a Central Censorship Board.
+(2)
+The Minister may also appoint, by notice in the Gazette, one or more Regional Censorship Boards
+for such area or areas as he shall specify.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Films and Stage Plays Act (Chapter 230) 
+ Tanzania
+(3)
+The Central Censorship Board shall have concurrent jurisdiction with every Regional Censorship
+Board appointed under subsection (2).
+(4)
+Every Censorship Board appointed under this section shall consist of not less than ﬁve and not
+more than thirty members.
+(5)
+Each member of a Censorship Board shall hold ofﬁce for such term as the Minister may determine
+at the time of his appointment and shall be eligible for reappointment from time to time on the
+expiration of his term of ofﬁce.
+(6)
+Where a member of a Censorship Board is absent from the United Republic or is unable to perform
+his functions for any reason, the Minister may appoint another person for the period during which
+such person to be a temporary member of the Board and to perform the functions of such person is
+absent or disabled from performing his functions.
+(7)
+Every Censorship Board shall sit on such occasions and at such places as it may in its discretion
+determine.
+(8)
+The business of a Censorship Board shall be conducted in such manner as may be prescribed:
+Provided that until such procedure has been prescribed a Censorship Board shall conduct its business in
+such manner as it shall determine.
+14.
+Functions of Censorship Board
+(1)
+The Central Censorship Board and every Regional Censorship Board shall perform such duties and
+exercise such functions as are imposed or conferred upon it by or under this Act.
+(2)
+Without prejudice to the generality of the provisions of subsection (1), it shall be the duty of every
+Censorship Board to examine every ﬁlm, and every poster or description thereof, submitted to it
+under this Act, with a view to deciding whether, and if so in what manner, it should be approved for
+exhibition:
+Provided that, and notwithstanding the provisions of section 18, if the Board so decides, the Board may
+approve a ﬁlm or poster for exhibition to the public without having examined it.
+15.
+Restriction on exhibitions
+(1)
+No person shall direct, or assist or take part in, or permit in any premises under his control or
+management, an exhibition of a ﬁlm unless a certiﬁcate of approval in respect thereof approving
+the ﬁlm for such exhibition has been granted by a censorship Board:
+Provided that a certiﬁcate of approval shall not be necessary for the exhibition of any ﬁlm—
+(a)
+owned by or issued or shown on behalf of the Government;
+(b)
+made by an amateur and exhibited privately to his family and his friends;
+(c)
+solely for the purpose of censorship;
+(d)
+during and for the purpose of manufacture:
+Provided further that a Censorship Board may in its discretion require any ﬁlm of the description
+contained in paragraph (b) or (d) to be produced before it for censoring and such ﬁlm shall not
+be exhibited after being so required unless and until a certiﬁcate of approval has been granted in
+respect of such ﬁlm.
+(2)
+Notwithstanding the provisions of subsection (1), where the Minister is of opinion that any ﬁlm, or
+any class of ﬁlm, should not be exhibited at all (that is to say, either publicly nor privately); without
+a certiﬁcate of approval having been issued in respect thereof, he may, by notice in writing served
+personally or by registered post on any person who appears to him to be likely to exhibit the ﬁlm, or
+a ﬁlm of that class, as the case may be, or by notice in the Gazette, require that such ﬁlm, or class of
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Films and Stage Plays Act (Chapter 230) 
+ Tanzania
+ﬁlm, shall not be exhibited at all, either publicly or privately, unless a Censorship Board has issued
+a certiﬁcate of approval in respect thereof, and thereafter the person who has been given notice
+as aforesaid shall not, or, where notice has been given in the Gazette, no person shall, exhibit the
+ﬁlm, or, as the case may be, any ﬁlm of that class, at any exhibition whatsoever unless a Censorship
+Board has issued a certiﬁcate of approval in respect thereof, nor otherwise than in accordance with
+its terms and conditions.
+(3)
+Any person who exhibits any ﬁlm in condition of the provisions of subsection (1) or subsection (2)
+of this section commits an offence.
+16.
+Restriction on display of posters
+(1)
+No person shall display, or cause or permit to be displayed in a public place, or so as to be visible
+from a public place, any poster unless a Censorship Board has ﬁrst approved the poster for public
+display.
+(2)
+Where, under paragraph (b) of subsection (1) of section 17 of this Act, a Censorship Board has
+directed that a description only of a poster is needed to be furnished, and a poster advertising
+the ﬁlm or exhibition is displayed in a public place or so as to be visible from a public place, an
+authorised person may, if he considers that the poster is objectionable or does not conform to the
+description furnished under the said paragraph (and on production of his authority if so requested),
+require any person displaying the poster, or causing or permitting it to be displayed, to remove it or
+delete, alter or obliterate a speciﬁed part thereof.
+(3)
+Any person who contravenes the provisions of subsection (1) of this section, or who fails to comply
+with any requirement of an authorised person under subsection (2) of this section, of an offence.
+(4)
+In this section, "authorised person" means a person who is authorised in writing by a Censorship
+Board for the purposes of this Part.
+17.
+Application for certiﬁcate of approval
+(1)
+Every application for a certiﬁcate of approval shall be made to a Censorship Board and shall be
+accompanied by—
+(a)
+the entire ﬁlm to which the application relates; and
+(b)
+a copy of every poster intended to be publicly displayed in connection with the ﬁlm or its
+exhibition, or else, where the Board in any particular case so directs, a full description
+thereof and of the visual and verbal contents thereof.
+(2)
+If application is made for a certiﬁcate of approval in respect of a ﬁlm, or for the approval of a poster,
+containing writing or speech in a language other than Swahili or English, the Board may require a
+translation thereof into Swahili or English, certiﬁed to the satisfaction of the Board, or may submit
+the same for the examination and report of such person or persons as the Board may appoint for the
+purpose.
+18.
+Certiﬁcate of approval
+(1)
+Subject to any regulations made in that behalf by the Minister under this Act, on completion of the
+examination of a ﬁlm, a Censorship Board may—
+(a)
+approve it for exhibition to the public;
+(b)
+approve for such exhibition subject to such excisions as it thinks proper; or
+(c)
+refuse to approve it for such exhibition; or
+(d)
+where the ﬁlm is the subject of a notice under subsection (2) of section 15 of this Act—
+(i)
+approve it for exhibition by such persons to such persons or in such places as the
+Board thinks proper; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Films and Stage Plays Act (Chapter 230) 
+ Tanzania
+(ii)
+refuse to approve its exhibition.
+(2)
+On completion of the examination of a poster the Board may—
+(a)
+approve it for public display;
+(b)
+approve it for public display subject to such deletions or alterations as it thinks proper; or
+(c)
+refuse to approve it for public display.
+(3)
+If a Censorship Board approves a ﬁlm subject to excisions therefrom, the Board may itself make, or
+cause to be made, the excisions and retain in its possession the excised parts.
+(4)
+No Censorship Board shall—
+(a)
+approve any ﬁlm or poster which in its opinion tends to prejudice the maintenance of public
+order or offend decency, or the public exhibition or display of which would in its opinion for
+any other reason be undesirable in the public interest;
+(b)
+grant any certiﬁcate of approval in respect of a ﬁlm which has been refused a certiﬁcate of
+approval by another Censorship Board, or in respect of which an application has been made
+to another Censorship Board and remains undetermined;
+(c)
+grant a certiﬁcate of approval in respect of any ﬁlm in respect of an approval that has been
+cancelled or revoked by the Minister under this Act; or
+(d)
+vary any conditions or restrictions speciﬁed in a certiﬁcate of approval granted by another
+Censorship Board in respect of a ﬁlm,
+and any purported grant of approval or certiﬁcate of approval, or variation of conditions or
+restrictions, in contravention of the provisions of this subsection shall be of no effect.
+19.
+Validity of certiﬁcate of approval
+(1)
+Where a Censorship Board approves a ﬁlm or poster it shall grant to the applicant a certiﬁcate
+of approval thereof in the prescribed form and such certiﬁcate shall authorise the exhibition or
+display of the ﬁlm or poster to which it relates in any part of Tanzania subject to such conditions
+and restrictions as may therein be speciﬁed.
+(2)
+Where a Censorship Board approves a ﬁlm or poster as aforesaid subject to excisions, deletions or
+alterations, any person who—
+(a)
+exhibits such ﬁlm, from the parts which the Board directed to be excised, deleted or altered
+have not been excised, deleted or altered in accordance with the Board's direction; or
+(b)
+displays or causes or permits to be displayed in a public place or so as to be visible from a
+public place, such poster, from the parts which the Board directed to be excised, deleted or
+altered in accordance with the Board's direction,
+commits an offence.
+20.
+Effect of adding matter to a ﬁlm after its approval
+If any matter other than the certiﬁcate of approval (and the decision of the Board) is added to a it has ﬁlm
+after been approved by a Censorship Board, the ﬁlm shall be deemed, for the purposes of this Act, to be a
+ﬁlm in respect of which a certiﬁcate of approval has not been granted.
+21.
+Review of decision of Censorship Board
+(1)
+Where a Censorship Board has granted a certiﬁcate of approval in respect of a ﬁlm, whether with or
+without special conditions or restrictions, and the Board or the Minister is of the opinion that such
+Board should review its decision in the light of prevailing public opinion or other circumstances the
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Films and Stage Plays Act (Chapter 230) 
+ Tanzania
+Board may, and shall, if so directed by the Minister, review its decision and on any such review the
+provisions of this Act relating to an application for a certiﬁcate of approval shall, mutatis mutandis,
+apply to such review.
+(2)
+After reviewing the grant of a certiﬁcate of approval pursuant to the provisions of subsection (1),
+the Board may revoke such certiﬁcate of approval or any special conditions or restrictions attached
+thereto or attach such special conditions and restrictions thereto as it deems ﬁt and such certiﬁcate
+of approval, if revoked, shall cease to have effect or, varied as aforesaid, shall have effect as so
+varied.
+Part V – Regulation of stage play performances (ss. 22-27)
+22.
+Appointment of stage play authorities
+The Minister, by writing under his hand or by notice in the Gazette, appoint any person or body of persons
+or designate any department of the Government or other public institution to be a stage plays authority
+for the purposes of this Part, for such area or areas as he shall specify.
+23.
+Restriction on performances of stage plays
+(1)
+No person shall present, or cause or permit to be presented, or direct or produce, or take part or
+assist in the direction or production of, any public performance of a stage play, unless a stage plays
+authority has granted a certiﬁcate of approval authorising such performance.
+(2)
+Any person who contravenes any of the provisions of subsection (1) of this section commits an
+offence.
+24.
+Application for certiﬁcate of approval
+(1)
+Every application for a certiﬁcate of approval in respect of a stage play shall be made in writing
+to the stage plays authority in the area in which it is to be staged, and shall be accompanied by
+a copy of the play, which copy may in the discretion of the stage plays authority be returned
+forthwith or retained during the currency of any certiﬁcate of approval granted in pursuance of the
+application, or for such other period as the stage plays authority may consider necessary for the
+proper performance of its functions.
+(2)
+Where the stage play contains writing in a language other than Swahili or English, the stage plays
+authority may require a translation thereof into Swahili or English, certiﬁed to its satisfaction:
+Provided that the stage plays authority may, if it thinks ﬁt, dispense with such translation, and instead
+submit the play, or a part thereof for the examination and report of such person or persons as it may
+appoint for the purpose.
+25.
+Certiﬁcate of approval
+A stage plays authority may grant a certiﬁcate of approval in respect of a stage play, or may grant it on
+condition that speciﬁed deletions or alterations be made from or to the play, or may refuse to grant a
+certiﬁcate of approval if it considers that the play tends, or would tend, to offend decency or prejudice
+the maintenance of public order, or that the public performance of the play would for any other reason be
+undesirable in the public interest.
+26.
+Effect of failing to alter play, or of adding matter
+Where—
+(a)
+a certiﬁcate of approval in respect of a stage play has been granted subject to speciﬁed deletions or
+alterations being made from or to the play and the play is performed without all speciﬁed deletions
+or alterations having been made; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Films and Stage Plays Act (Chapter 230) 
+ Tanzania
+(b)
+at any performance of a stage play any other matter beyond that comprised in the copy of the play
+submitted to the stage plays authority under subsection (1) of section 24 of this Act is included or
+performed at the performance,
+the performance shall be deemed, for the purposes of section 23 of this Act, to be a performance in respect
+of which a certiﬁcate of approval has not been granted.
+27.
+Power to exempt stage plays
+Notwithstanding the provisions of this Part—
+(a)
+the Minister may, by notice in the Gazette, exempt from the provisions of this Part, any stage play,
+or class of stage plays generally, or by reference to the persons or category of persons performing in
+or producing such stage plays:
+(b)
+a stage plays authority may in writing similarly exempt any stage play or stage plays performing in
+or producing such stage plays.
+Part VI – Miscellaneous provisions (ss. 28-38)
+28.
+Appointment of Secretary of Central Censorship Board
+(1)
+The Minister may appoint a public ofﬁcer to be the Secretary of the Central Censorship Board.
+(2)
+The Secretary shall perform such functions as may be conferred upon him by or under this Act, or as
+may be assigned to him from time to time by the Minister or the Central Censorship Board.
+29.
+Power of Minister to give directions to Censorship Boards and stage plays authorities
+The Minister may give the Central Censorship Board, a Regional Censorship Board or a stage plays
+authority directions of a general or speciﬁc character as to the performance of any functions or duties
+conferred or imposed by or under this Act upon the Central Censorship Board, a Regional Censorship
+Board or a stage plays authority, and directions so given shall be given effect accordingly.
+30.
+Revocation of licences, etc., by Minister
+(1)
+Whenever it is made to appear to the Minister that the public interest so requires, he may revoke
+any permit, licence, certiﬁcate of approval, permission or other authorisation issued or granted
+under this Act.
+(2)
+Every revocation made pursuant to the provisions of subsection (1) shall be by notice in the Gazette
+or by notice in writing served personally or by registered post on the person to whom the permit,
+licence, certiﬁcate of approval, approval or other authorisation, as the case may be, was issued or
+granted.
+31.
+Power of Censorship Board to establish committees and to delegate
+(1)
+The Central Censorship Board and every Regional Censorship Board may, from time to time,
+establish committees of members of the Board for the better carrying out of its functions under this
+Act and, subject to the provisions of this section, may delegate, subject to such terms, conditions
+and restrictions as it may specify, to any such committee all or any of its functions, powers or duties
+conferred or imposed upon the Board by or under this Act and where any delegation is so made
+the delegated function, power or duty may be exercised or as the case may be, performed by the
+committee subject to the terms, conditions and restrictions speciﬁed by the Board.
+(2)
+A Censorship Board may revoke any delegation made by it under this section, and no delegation
+made under this section shall prevent the Board from its exercising or performing the function,
+power or duty delegated.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Films and Stage Plays Act (Chapter 230) 
+ Tanzania
+(3)
+A Censorship Board shall not have power under this section to delegate its power of delegation.
+32.
+Minister may delegate his functions
+The Minister may, by writing under his hand or by notice in the Gazette, delegate to any public ofﬁcer any
+of his functions under this Act.
+33.
+Power of entry, etc.
+(1)
+A police ofﬁcer, a member of a Censorship Board or any person authorised by the Minister in
+writing in that behalf, may, if he has reasonable cause to believe that an exhibition of a ﬁlm or
+performance of a stage play is being or is about to be made or given on any premises, demand that
+the person in charge of those premises allow him free entry to the premises and afford him all
+reasonable facilities to ascertain whether such exhibition or performance is being or is about to
+be made or given and whether the provisions of this Act and of the regulations thereunder, and
+the terms and conditions of any certiﬁcate of approval, approval or permission issued or granted
+thereunder, are being, or as the case may be, will be, observed.
+(2)
+If any such police ofﬁcer, member of the Board or person authorised by the Minister, after
+production of his authority to any person reasonably requiring the same, is unable to obtain entry
+to the premises without unreasonable delay, he may without warrant enter the premises and
+inspect the same to ascertain the matters speciﬁed under subsection (1).
+(3)
+Where any such ofﬁcer, member or person as aforesaid is satisﬁed that an exhibition or
+performance is being made or given in contravention of any of the provisions of this Act or of
+any regulations thereunder, or the terms and conditions of any certiﬁcate of approval, approval
+or permission issued or granted thereunder, he may order that the exhibition or performance be
+stopped and shall not be further made or given until all the said provisions, terms and conditions
+are complied with to his satisfaction.
+(4)
+Any person who prevents or obstructs any police ofﬁcer, member of a Censorship Board or person
+authorised by the Minister acting under this section in the performance of his duties, or who fails to
+comply with an order given to him under subsection (3) of this section, commits an offence.
+34.
+Penalty
+(1)
+Any person who commits an offence under this Act shall be liable to a ﬁne not exceeding ﬁve
+thousand shillings or to imprisonment for a term not exceeding twelve months or to both such ﬁne
+and imprisonment.
+(2)
+Where any person is convicted of an offence under this Act or any regulations made thereunder,
+then, in addition to or in lieu of any other penalty, the court by which such person is convicted may
+—
+(a)
+where the offence relates to the making of a ﬁlm, order the conﬁscation and destruction
+of the ﬁlm and negative (if any) or any part thereof in respect of which the offence was
+committed, and may revoke the ﬁlm permit (if any) relating to the making of the ﬁlm,
+whether the person convicted is the holder thereof or not;
+(b)
+where the offence relates to exhibition, order the conﬁscation and destruction of the ﬁlm
+or any part thereof in respect of which the offence was committed, and may, in addition, or
+instead, revoke any certiﬁcate of approval, approval or permission granted under this Act.
+35.
+Offences by corporations, societies, etc
+Where any offence under this Act or any regulations made thereunder is committed by a company or other
+body corporate, or by a society, association or body of persons, every person charged with, or concerned or
+acting in, the control or management of the affairs or activities of such company, body corporate, society,
+association or body of persons commits an offence and is liable to be punished accordingly, unless it is
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Films and Stage Plays Act (Chapter 230) 
+ Tanzania
+proved by such person that, through not act or omission on his part, he was not aware that the offence
+was being or was intended or about to be committed, or that he took all reasonable steps to prevent its
+commission.
+36.
+Appeals
+Any person who is aggrieved by a decision of the Central Censorship Board, a Regional Censorship Board,
+a licensing authority or stage plays authority under this Act may appeal within the prescribed period
+and in the prescribed manner to the Minister, who may, subject to the provisions of this Act, conﬁrm,
+vary or reverse the decision, and may give such directions in the matter as he deems ﬁt and the Central
+Censorship Board, Regional Censorship Board, licensing authority or stage plays authority, as the case may
+be, shall comply with the directions so issued.
+37.
+Repeal and savings
+(1)
+[Repeals the Cinematograph Ordinance1].
+(2)
+Notwithstanding the repeal of the Cinematograph Ordinance by this Act—
+(a)
+all subsidiary legislation made under the Cinematograph Ordinance and in force immediately
+before the commencement of this Act shall continue in force and be deemed to have been
+lawfully made under this Act until it is revoked, and may be varied or amended accordingly;
+(b)
+until new appointments are made under this Act, any appointment made under the
+Cinematograph Ordinance shall be deemed to have been made under this Act;
+(c)
+all authorities, licences and permits issued or granted under the Cinematograph Ordinance
+and which are valid immediately before the commencement of the Act shall be deemed
+to have been lawfully issued or granted under the corresponding provision of this Act and
+shall continue in force until they are revoked or cancelled, and may be varied or amended
+accordingly.
+38.
+Regulations
+The Minister may make regulations generally for the better carrying out of the purposes and provisions of
+this Act, and, without prejudice to the generality of the foregoing, may make regulations—
+(a)
+prescribing fees to be paid for any certiﬁcate of approval, ﬁlm permit or theatre licence under this
+Act;
+(b)
+prescribing charges for, or for matters incidental to, the attendance of any public ofﬁcer at the
+making of a ﬁlm under section 5 of this Act, or the attendance of any ofﬁcer or other person,
+designated for that purpose, at any exhibition or performance under section 11 of this Act;
+(c)
+prescribing the conditions to be observed with regard to the erection, alteration and equipment of
+any theatre;
+(d)
+prescribing the conditions to be observed with regard to the safety of theatres from ﬁre or other
+danger, the safety and control of persons attending at theatres;
+(e)
+prescribing the conditions to be observed for the purposes of protecting the health of persons
+attending at theatres;
+(f)
+regulating the duties, functions, proceedings and the conduct of the business of Censorship Boards
+appointed under section 13 of this Act and the manner in which the censorship of ﬁlms and posters
+shall be conducted;
+1
+R.L. Cap. 230
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Films and Stage Plays Act (Chapter 230) 
+ Tanzania
+(g)
+regulating the constitution, duties, functions, proceedings and the conduct of the business of stage
+plays authorities appointed under section 22 of this Act and the manner in which the censorship of
+stage plays shall be conducted;
+(h)
+prescribing forms for and the manner of making applications for certiﬁcates of approval, ﬁlm
+permits and theatre licences under this Act;
+(i)
+making provision with regard to the form and manner in which applications for exemptions under
+section 8, 12 or 27 of this Act shall be made;
+(j)
+prescribing the conditions subject to which certiﬁcates of approval, ﬁlm permits and theatre
+licences under this Act shall be granted;
+(k)
+providing for the classiﬁcation of ﬁlms by Censorship Boards and the manner in which such
+classiﬁcation shall be made;
+(l)
+prohibiting or restricting the exhibition of any class of cinematograph picture before persons below
+any age which may be speciﬁed or prohibiting or restricting such exhibition before any person
+below such age, unless he is accompanied by a parent or guardian or prohibiting or restricting such
+exhibition upon such other conditions as may be speciﬁed;
+(m)
+making provision with regard to the giving of notice to intending viewers of any conditions and
+restrictions attached to the exhibition of any cinematograph picture or any class thereof and the
+manner in which such notice shall be given;
+(n)
+prescribing the conditions to be observed with regard to the conduct of any person or persons
+charged with, or concerned or acting in, the control or management of the admission, on payment,
+of persons to any public exhibition or public performance;
+(o)
+prohibiting or restricting the participation by any person or category of persons in the sale or
+distribution of any tickets or authorisation of authorities for admission of persons to any public
+exhibition or public performance, and making provision with regard to the manner in which and
+the places and times at which the sale or distribution of such tickets or such authorisation by
+authorities shall be made;
+(p)
+prescribing the periods for which certiﬁcates of approval under this Act shall be granted;
+(q)
+prescribing the procedure for appeals to the Minister under this Act;
+(r)
+prescribing anything which under this Act is to be or may be prescribed.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12

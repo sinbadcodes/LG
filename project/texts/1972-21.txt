@@ -1,0 +1,582 @@
+Tanzania
+Motor Vehicles (Tax on Registration and Transfer) Act,
+Chapter 124
+Legislation as at 30 November 2019
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 8 of 2020, Act 3 of 2021, Act 6 of 2024.
+There may have been updates since this ﬁle was created.
+PDF created on 25 February 2025 at 09:48.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1972/21/eng@2019-11-30
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Motor Vehicles (Tax on Registration and Transfer) Act, (Chapter 124)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – Registration tax .................................................................................................................................................................................. 2
+3. Application of Part II .............................................................................................................................................................................. 2
+4. Registration ................................................................................................................................................................................................. 2
+5. Payment of registration tax ................................................................................................................................................................. 2
+6. Exemption ................................................................................................................................................................................................... 3
+Part III – Tax on transfer .................................................................................................................................................................................. 3
+7. Application ..................................................................................................................................................................................................  3
+8. Tax on transfer .......................................................................................................................................................................................... 4
+9. Payment of tax on transfer .................................................................................................................................................................. 4
+10. Exemption ................................................................................................................................................................................................. 5
+Part IV – General provisions ...........................................................................................................................................................................  5
+11. Interpretation ..........................................................................................................................................................................................  5
+12. *** ................................................................................................................................................................................................................. 5
+13. Powers of licensing authority ........................................................................................................................................................... 5
+14. Receipt for tax ........................................................................................................................................................................................ 5
+15. Repealed .................................................................................................................................................................................................... 6
+16. Forfeiture ..................................................................................................................................................................................................  6
+17. *** .................................................................................................................................................................................................................  6
+18. *** ................................................................................................................................................................................................................. 6
+19. *** ................................................................................................................................................................................................................. 6
+20. Burden of proof ...................................................................................................................................................................................... 6
+21. *** ................................................................................................................................................................................................................. 6
+22. Fees under Road Trafﬁc Act ..............................................................................................................................................................  6
+23. Regulations ............................................................................................................................................................................................... 6
+24. Construction of First Schedule ......................................................................................................................................................... 7
+25. Omitted ...................................................................................................................................................................................................... 7
+26. Omitted ...................................................................................................................................................................................................... 7
+27. Omitted ...................................................................................................................................................................................................... 7
+28. Omitted ...................................................................................................................................................................................................... 7
+First Schedule (Section 4) ................................................................................................................................................................................. 7
+Second Schedule (Section 8) ...........................................................................................................................................................................  8
+ii
+Motor Vehicles (Tax on Registration and Transfer) Act, (Chapter 124) 
+ Tanzania
+Tanzania
+Motor Vehicles (Tax on Registration and Transfer) Act,
+Chapter 124
+Commenced on 16 June 1972
+[This is the version of this document as it was at 30 November 2019 to 30 June 2020.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Amended by Finance Act, 2008 (Act 13 of 2008) on 1 July 2008]
+[Amended by Finance Act, 2010 (Act 15 of 2010) on 1 July 2010]
+[Amended by Finance Act, 2012 (Act 8 of 2012) on 1 July 2012]
+[Amended by Tax Administration Act (Chapter 438) on 1 August 2015]
+[Amended by Finance Act, 2016 (Act 2 of 2016) on 1 July 2016]
+[Acts Nos. 21 of 1972; 16 of 1974; 29 of 1974; 12 of 1981; 1 of 1983; 16 of 1983; 15 of 1985; 10 of 1987; 17 of 1990; 3
+of 1993; 2 of 1994; 16 of 1994; 17 of 1995; 13 of 1996; 25 of 1997; 13 of 2008; 10 of 2015; 2 of 2016]
+An Act to make provisions for the registration and transfer of motor vehicles and motor cycles and for
+other related matters.
+Part I – Preliminary provisions
+1.
+Short title
+This Act may be cited as the Motor Vehicles (Tax on Registration and Transfer) Act, and shall be read as
+one with the Road Trafﬁc Act.
+[Cap. 168]
+2.
+Interpretation
+(1)
+In this Act, unless the context otherwise requires—
+"Commissioner" means the Commissioner General appointed under the Tanzania Revenue
+Authority Act:
+"licensing authority", "owner" and "motor vehicle" shall have the meanings assigned to those
+expressions by the Road Trafﬁc Act;
+"Minister" means the Minister responsible for ﬁnance;
+"registration" means registration of a motor vehicle under Part I of the Road Trafﬁc Act;
+"registration tax" means the tax imposed by Part II of this Act;
+"tax on transfer" means the tax imposed by Part III of this Act; and
+"transfer" means any transaction whereby the property, or any interest in the property, in a motor
+vehicle is transferred from one person to another person whether pursuant to any sale, mortgage or
+other arrangement of any kind, and whether or not the transfer is for any valuable consideration.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Motor Vehicles (Tax on Registration and Transfer) Act, (Chapter 124) 
+ Tanzania
+(2)
+For purposes of this Act, a transfer of motor vehicle shall be deemed to have been completed—
+(a)
+where the transfer is accompanied by delivery of the possession of the motor vehicle, on the
+date on which such delivery is effected; and
+(b)
+where the transfer is endorsed or required to be endorsed on any registration card or register
+issued or maintained pursuant to the provisions of the Road Trafﬁc Act, on the date on which
+the endorsement is effected, whichever date ﬁrst occurs.
+[Cap. 168]
+(3)
+[Deleted.]
+[Act No. 10 of 2015 s. 150; Cap. 399; Cap. 168; Cap. 4 s. 8; G.N. No. 665 of 1998]
+Part II – Registration tax
+3.
+Application of Part II
+(1)
+This Part shall apply to—
+(a)
+a motor vehicle constructed or adapted solely or mainly for the carriage of passengers and
+their personal luggage and having a seating capacity, as assessed by the licensing authority,
+for not more than ﬁfteen persons including the driver;
+(b)
+a motor-cycle; and
+(c)
+pick-up, panel truck or similar vehicle of less than three tons load-carrying capacity.
+(2)
+For purposes of subsection (1), a station wagon, shooting brake or similar vehicle shall be deemed
+to be constructed mainly for the carriage of passengers and their personal luggage.
+(3)
+References in this Part to a "motor vehicle" shall, unless the context requires otherwise, be
+construed as references to a motor vehicle to which this Part applies.
+4.
+Registration
+(1)
+Subject to the provisions of this Part, there shall be charged, levied and collected a tax, to be known
+as motor vehicle registration tax, at the rate set out in the First Schedule to this Act—
+(a)
+upon ﬁrst registration of any motor vehicle to which this Act applies;
+(b)
+where in the case of any motor vehicle to which this Act applies registration tax has not been
+paid by reason of an exemption under section 6 upon the expiry of the exemption or upon
+transfer of the motor vehicle to a person not enjoying similar exemption; or
+(c)
+where subsequent to ﬁrst registration of a motor vehicle to which this Act does not apply the
+motor vehicle is so adapted as to bring it within a category of motor vehicles to which this
+Act applies upon the adaptation.
+(2)
+[Omitted.]
+[Cap. 4 s. 8]
+5.
+Payment of registration tax
+(1)
+The registration tax payable under section 4 shall be paid to the licensing authority—
+(a)
+in any case to which paragraph (a) of subsection (1) of section 4 applies, by the person
+applying for the registration upon the date on which the application for ﬁrst registration is
+made;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Motor Vehicles (Tax on Registration and Transfer) Act, (Chapter 124) 
+ Tanzania
+(b)
+in any case to which paragraph (b) of subsection (1) of section 4 applies—
+(i)
+if the registration tax becomes payable by reason of expiry of the exemption which is
+referred to in that paragraph, by the owner within fourteen days of the date on which
+the exemption expires;
+(ii)
+if the registration tax becomes payable by reason of the transfer of the motor vehicle
+to such person who is referred to in that paragraph, by that person upon completion
+of the transfer; or
+(c)
+in any case to which paragraph (c) of subsection (1) of section 4 applies, by the owner within
+fourteen days of the date on which the adaptation which is referred to in the paragraph is
+effected.
+(2)
+Where the person liable to pay registration tax in respect of any motor vehicle fails to pay the same
+on the due date or within the period on or during which it is required by subsection (1) to be paid,
+the person so liable shall thereupon become liable to pay a penalty of twenty ﬁve per centum of the
+tax due and a further amount of ten per centum in respect of each period of thirty days during which
+any tax remains unpaid.
+(3)
+[Deleted]
+(4)
+Where the owner has, subsequent to becoming liable to pay registration tax or any penalty,
+transferred the vehicle to any other person, the owner and that person to whom the vehicle is so
+transferred and also every other person to whom it may be subsequently transferred shall be jointly
+and severally liable to pay the registration tax and penalty if any, or any unpaid portion of the
+registration tax or penalty:
+Provided that, these provisions shall not apply only in respect of any person enjoying an exemption
+in relation to the motor vehicle by virtue of an order made under section 6.
+[Cap. 4 s. 8]
+(5)
+[Deleted]
+(6)
+[Deleted]
+(7)
+[Deleted]
+[Acts Nos. 12 of 1981 s. 25; 25 of 1997 s. 30; 10 of 2015 s. 151]
+6.
+Exemption
+The Minister may, if in his opinion it is in the public interest so to do by order published in the Gazette—
+(a)
+exempt any category or categories of motor vehicles from the registration tax imposed by this Act;
+and
+(b)
+exempt any person or class of persons from payment of any registration tax in respect of any motor
+vehicle or any category or number of motor vehicles owned by that person or class of persons.
+Part III – Tax on transfer
+7.
+Application
+(1)
+This Part shall apply to a motor vehicle of any description other than a tractor, which is or has been
+registered under Part I of the Road Trafﬁc Act.
+[Cap. 168]
+(2)
+References in this Part to a "motor vehicle" shall be construed as reference to a motor vehicle to
+which this Part applies.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Motor Vehicles (Tax on Registration and Transfer) Act, (Chapter 124) 
+ Tanzania
+8.
+Tax on transfer
+(1)
+Subject to the provisions of this Part there shall be charged, levied and collected a tax to be known
+as tax on transfer, at the rate speciﬁed in the Second Schedule to this Act, upon the transfer of any
+motor vehicle to which this Act applies.
+(2)
+Notwithstanding the provisions of subsection (1), tax on transfer shall not be payable—
+(a)
+upon the transfer of a motor vehicle by the owner to his or her spouse;
+(b)
+upon the transfer of a motor vehicle to the personal representatives of a deceased owner;
+(c)
+where a motor vehicle is registered jointly in the names of two or more persons as owners,
+upon the transfer by any one of them of his interest in it to any other of them;
+(d)
+upon the transfer of a motor vehicle to the trustee in bankruptcy of the owner;
+(e)
+upon transfer of a motor vehicle by any body corporate to any other body corporate which is
+an associate of the ﬁrst named body corporate, in the course of the transfer of all the assets
+of that body corporate to the associate body corporate:
+Provided that, the provisions of this paragraph shall not apply if a consideration for the
+transfer has been or is to be provided directly or indirectly by a person other than the
+associate body corporate or any body corporate which, at the time of the transfer, was an
+associate of either the transferor or the transferee.
+(3)
+For purposes of this section—
+(a)
+a body corporate means anybody of persons incorporated by or under any written law;
+(b)
+a body corporate shall be deemed to be an associate of another body corporate if—
+(i)
+one of them is the beneﬁcial owner of not less than ninety per centum of the issued
+share capital of the other; or
+(ii)
+not less than ninety per centum of the issued share capital of each of them is owned by
+a third body corporate.
+[Cap. 4 s. 8]
+9.
+Payment of tax on transfer
+(1)
+The tax on transfer payable under section 8 shall be paid by the transferee to the licensing authority
+upon the completion of the transfer of the vehicle, and if it is not paid upon the completion of the
+transfer, the transferee shall be liable to pay a penalty of a sum of money equal to twenty ﬁve per
+centum of the tax on transfer and a further penalty of ten per centum for each successive period of
+thirty days during which the tax on transfer remains unpaid.
+(2)
+Where a transferee has, subsequent to becoming liable to pay tax on transfer or any penalty,
+transferred the vehicle to any other person, such ﬁrst named transferee and the person to whom
+it is so subsequently transferred and any other subsequent transferee shall be jointly and severally
+liable to pay the tax on transfer and any penalty due in respect of the ﬁrst mentioned transfer, or
+any portion of the tax or penalty remaining unpaid:
+Provided that, this subsection shall not apply in respect of any person enjoying an exemption in
+relation to the motor vehicle by virtue of an exemption under an order made under section 10.
+[Cap. 4 s. 8]
+[Acts Nos. 25 of 1997 s. 31; 10 of 2015 s. 152; G.N. No. 665 of 1998]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Motor Vehicles (Tax on Registration and Transfer) Act, (Chapter 124) 
+ Tanzania
+10.
+Exemption
+(1)
+The Minister may, if he is satisﬁed that it is in the public interest so to do, by order published in the
+Gazette—
+(a)
+exempt any category of motor vehicles from tax on transfer;
+(b)
+exempt any person in respect of any category or number of motor vehicles transferred to
+him;
+(c)
+remit in part the tax on transfer payable under this Act in respect of—
+(i)
+any category of motor vehicles;
+(ii)
+any category or number of motor vehicles transferred to the person speciﬁed in the
+order.
+(2)
+The Minister may, by order under subsection (1), authorise any person or body of persons, to
+perform, subject to such limitations and restrictions as he may impose, all or any of his functions
+under this section in relation to any region or district.
+Part IV – General provisions
+11.
+Interpretation
+In this Part, unless the context otherwise requires—
+"appropriate tax" or "tax" means either the registration tax payable under Part II or the tax on transfer
+payable under Part III; and
+"motor vehicle" in relation to registration tax means a motor vehicle to which Part II applies, and in
+relation to tax on transfer, means a motor vehicle to which Part III applies.
+[Cap. 4 s. 8]
+12.
+***
+[Repealed by Act No. 10 of 2015 s. 153]
+13.
+Powers of licensing authority
+It shall be lawful for the licensing authority—
+(a)
+to refuse to register a motor vehicle or a transfer until the appropriate tax has been fully paid;
+(b)
+to call for any evidence, by afﬁdavit or otherwise, to satisfy himself—
+(i)
+of the amount of the tax payable; or
+(ii)
+whether any vehicle, any person or any transaction is exempt from payment of any tax.
+14.
+Receipt for tax
+The licensing authority to whom any tax is paid under this Act shall give a receipt for it to the person
+paying the same:
+Provided that, where any payment is made by cheque the licensing authority may refuse to give the receipt
+until after the cheque has been duly honored by payment.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Motor Vehicles (Tax on Registration and Transfer) Act, (Chapter 124) 
+ Tanzania
+15.
+Repealed
+[Repealed by Act No. 10 of 2015 s. 154; Cap. 4 s. 8]
+16.
+Forfeiture
+Where a person is convicted of an offence under the Tax Administration Act with respect to tax payable
+under this Act, the court may in addition to any tax, penalty or ﬁne imposed if the offence involves willful
+non-payment or evasion of tax, may order that the motor vehicle in relation to which the tax was not paid
+or was evaded be forfeited to the United Republic.
+[Act No. 10 of 2015 s. 154; Cap. 4 s. 8]
+17.
+***
+[Repealed by Act No. 10 of 2015 s. 155.]
+18.
+***
+[Repealed by Act No. 10 of 2015 s. 155.]
+19.
+***
+[Repealed by Act No. 10 of 2015 s. 155.]
+20.
+Burden of proof
+In proceedings for an offence under this Act or under regulations made hereunder, the burden to prove
+that—
+(a)
+a person is exempt from payment of any tax;
+(b)
+a person has duly paid any tax; or
+(c)
+by virtue of any provisions of this Act a person, or the motor vehicle or the transfer in relation to
+which that person is charged, is exempt from any tax,
+shall lie on the accused.
+[Cap. 4 s. 8]
+21.
+***
+[Repealed by Act No. 10 of 2015 s. 155]
+22.
+Fees under Road Trafﬁc Act
+A person shall not, by reason only of any tax under this Act be deemed to be exempt from liability to pay
+any registration fee or transfer fee payable under the Road Trafﬁc Act.
+[Cap. 4 s. 8; Cap. 168]
+23.
+Regulations
+The Minister may make regulations for the better carrying out of the purposes and provisions of this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Motor Vehicles (Tax on Registration and Transfer) Act, (Chapter 124) 
+ Tanzania
+24.
+Construction of First Schedule
+For purposes of the First Schedule to this Act—
+"a new vehicle" means a vehicle which prior to its ﬁrst registration in Tanzania was not registered
+elsewhere, or which is ﬁrst registered in Tanzania within one year after its having been registered for the
+ﬁrst time outside Tanzania;
+"registration outside Tanzania" means the registration of the vehicle in the name of its owner not being
+the manufacturer of the vehicle or his agent or any dealer in motor vehicles as such in accordance with the
+law of any country:
+Provided that where the Minister is satisﬁed that any motor vehicle has been in the possession of any
+person other than the manufacturer of the vehicle or his agent or any dealer in motor vehicles as such
+for a period of more than one year in any country under the law of which vehicles are not required to be
+registered in the name of the owner, he may deem that vehicle to have been registered outside Tanzania
+for that period;
+"the appropriate percentage" in relation to paragraph (2) of the said Schedule shall be—
+(a)
+for the ﬁrst year, twenty per centum;
+(b)
+for the second year, ﬁfteen per centum;
+(c)
+for the third and each subsequent year, ten per centum;
+"value" in relation to a motor vehicle means the current retail price inclusive of customs duty at Dar es
+Salaam of a vehicle of the current model of the same make, type and description or, as nearly as may be of
+the same type and description where the price cannot be ascertained with reasonable accuracy, the value
+as assessed by the licensing authority.
+25.
+Omitted
+Repeals and amendments.
+26.
+Omitted
+Repeals and amendments.
+27.
+Omitted
+Repeals and amendments.
+28.
+Omitted
+Repeals and amendments.
+First Schedule (Section 4)
+Rates of registration tax
+1.
+In the case of a new vehicle the registration tax shall be—
+(a)
+where the vehicle is a motor cycle, 15% of the value of the motor cycle;
+(b)
+in any other case, where the maximum cylinder capacity of the vehicle—
+(i)
+does not exceed 1200 c.c., 20% of the value of the vehicle;
+(ii)
+exceeds 1200 c.c. but does not exceed 1500 c.c., 25% of the value of the vehicle;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Motor Vehicles (Tax on Registration and Transfer) Act, (Chapter 124) 
+ Tanzania
+(iii)
+exceeds 1500 c.c. but does not exceed 1750 c.c., 25% of the value of the vehicle;
+(iv)
+exceeds 1750 c.c. but does not exceed 2000 c.c., 25% of the value of the vehicle;
+(v)
+exceeds 2000 c.c. but does not exceed 2250 c.c., 30% of the value of the vehicle; and
+(vi)
+exceeds 2250 c.c., 40% of the value of the vehicle.
+[Acts Nos. 10 of 1974 s. 34; 10 of 1983 s. 83; 10 of 1987 s. 34; 17 of 1990 s. 39; 3 of 1993 s. 10; 13 of 1996 s. 37;
+13 of 2008 s. 23; 2 of 2016 s. 40]
+2.
+In the case of a motor vehicle other than a new vehicle, the registration tax shall be the sum payable under
+paragraph 1 of this Schedule on a new vehicle of the same make, type or description or as nearly as may
+be of the same type and description less the appropriate percentage of that sum for each full year from the
+date when the vehicle was registered, either within Tanzania or outside Tanzania, for the ﬁrst time.
+3.
+Notwithstanding the provisions of paragraphs 1 and 2 of this Schedule, where value added tax under
+the Value Added Tax Act, has been paid in respect of a motor vehicle or where there exists an exemption
+order exempting a motor vehicle from value added tax, the registration tax payable in respect of that
+motor vehicle, notwithstanding the cylinder capacity of the motor vehicle shall be two hundred and ﬁfty
+thousand shillings (250,000/=):
+Provided that, registration tax for personalised identiﬁcation shall be ten million shillings renewable after
+every three years.
+4.
+In case of motor cycle, ninety ﬁve thousand shillings (95,000/=).
+Second Schedule (Section 8)
+Rates of tax on transfer
+1.
+In the case of a motorcycle, twenty seven thousand shillings (27,000/=).
+2.
+In the case of a motor vehicle of carrying capacity of up to three 13ones, or sixteen passengers including
+the driver, the motor vehicle transfer tax shall be the tax payable in accordance with paragraph 4 and in
+addition, thirty thousand shillings.
+3.
+Notwithstanding paragraphs 1 and 2 of this Schedule, where value added tax under the Value Added
+Tax Act has been paid in respect of a motor vehicle or where there exists an exemption order exempting
+a motor vehicle from value added tax, the transfer tax payable in respect of that motor vehicle,
+notwithstanding the cylinder capacity of that motor vehicle, shall be ﬁfty thousand shillings (50,000/=).
+[Cap. 148]
+4.
+In the case of any motor vehicle of a carrying capacity exceeding three tonnes or sixteen passengers
+including the driver and the maximum cylinder capacity of which is within the range speciﬁed in the ﬁrst
+column of the table below, the motor vehicle transfer tax shall be—
+(a)
+where the transfer takes place within three years immediately following that vehicle’s ﬁrst
+registration in Tanzania, the sum of money speciﬁed opposite to it in the second column of that
+table;
+(b)
+where the transfer takes place after three years from the date of the ﬁrst registration but within six
+years of it, the sum of money speciﬁed opposite to it in the third column of that table;
+(c)
+where the transfer takes place after six years from the date of the ﬁrst registration but within nine
+years of it, the sum of money speciﬁed opposite to it in the fourth column of that table; and
+(d)
+where the transfer takes place after nine years from the date of the ﬁrst registration, the sum of
+money speciﬁed opposite to it in the ﬁfth column of the table.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Motor Vehicles (Tax on Registration and Transfer) Act, (Chapter 124) 
+ Tanzania
+Table of Rates of tax on transfer
+First
+column
+Second column
+Third column
+Fourth column
+Fifth column
+Range of
+cylinder
+capacity
+Where transfer
+within three
+years
+Where transfer
+after three years
+but within six
+years
+Where transfer
+after six years
+but within nine
+years
+Where transfer
+after nine years
+Shs. Cts
+Shs. Cts
+Shs. Cts
+Shs. Cts
+(i) Not
+exceeding
+1200c.c
+500 00
+1,500 00
+750 00
+250 00
+(ii). Exceeds
+1500c.c
+but does not
+exceed 1500c.c.
+600 00
+1,750 00
+875 00
+350 00
+(iii). Exceeds
+1500c.c but
+does not exceed
+1750c.c.
+750 00
+2,000 00
+1,000 00
+450 00
+(iv).Exceeds
+1750c.c. but
+does not exceed
+2000c.c.
+1,000 00
+2,500 00
+1,250 00
+600 00
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Motor Vehicles (Tax on Registration and Transfer) Act, (Chapter 124) 
+ Tanzania
+Table of Rates of tax on transfer
+(v).Exceeds
+2000c.c. but
+does not exceed
+2250 c.c.
+1,250 00
+3,000 00
+1,500 00
+750 00
+(vi). Exceeds
+2250c.c.
+1,500 00
+5,000 00
+2,500 00
+1,250 00
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10

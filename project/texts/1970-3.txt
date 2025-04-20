@@ -1,0 +1,574 @@
+Tanzania
+National Security Act
+Chapter 47
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 21 of 2002.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:27.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1970/3/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+National Security Act (Chapter 47)
+Contents
+1. Short title ........................................................................................................................................................................................................... 1
+2. Interpretation .................................................................................................................................................................................................... 1
+3. Espionage and sabotage ..............................................................................................................................................................................  3
+4. Communication of certain information ................................................................................................................................................... 4
+5. Protection of classiﬁed information ......................................................................................................................................................... 4
+6. Unauthorised use of uniforms, passes, etc. ..........................................................................................................................................  5
+7. Interfering with persons on guard at protected places ....................................................................................................................  6
+8. Possession of offensive weapons or materials ....................................................................................................................................  6
+9. Repealed ............................................................................................................................................................................................................. 6
+10. Harbouring ......................................................................................................................................................................................................  6
+11. Attempts, etc. ................................................................................................................................................................................................. 7
+12. Presumptions .................................................................................................................................................................................................. 7
+13. Search warrants ............................................................................................................................................................................................. 7
+14. Arrest without warrant ............................................................................................................................................................................... 8
+15. Duty to give information as to commission of offences ................................................................................................................ 8
+16. Authority of Director of Public Prosecutions required for prosecution ..................................................................................... 8
+17. Power to exclude public from court proceedings ............................................................................................................................. 8
+18. Production of telegrams ............................................................................................................................................................................  9
+19. Bail ..................................................................................................................................................................................................................... 9
+20. Extra-territorial application of Act, and place of trial .................................................................................................................... 9
+21. Liability of ofﬁcers ....................................................................................................................................................................................... 9
+22. Repeal of R.L. Cap. 45 ................................................................................................................................................................................ 9
+ii
+National Security Act (Chapter 47) 
+ Tanzania
+Tanzania
+National Security Act
+Chapter 47
+Published in Tanzania Government Gazette
+Commenced on 30 March 1970
+[This is the version of this document as it was at 31 July 2002 to 14 June 2003.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Acts Nos. 3 of 1970; 17 of 1989; 32 of 1994; 9 of 1996; 12 of 1998]
+An Act to make better provisions relating to state security; to deal with espionage, sabotage and other
+activities prejudicial to the interests of the United Republic and for other related purposes.
+1.
+Short title
+This Act may be cited as the National Security Act.
+2.
+Interpretation
+(1)
+In this Act, unless the context otherwise requires—
+"authorised ofﬁcer", in relation to any provision of this Act, means a person authorised by the
+Minister to exercise the powers or perform the duties conferred or imposed by such provision;
+"classiﬁed matter" means any information or thing declared to be classiﬁed by an authorised
+ofﬁcer, examination papers prepared and administered by the National Examination Council or
+other institution duly authorised to prepare, distribute and conduct examinations;
+"Defence Forces" has the meaning assigned to it in section 10 of the National Defence Act1;
+"disaffected person" includes any person carrying on a seditious activity, that is to say, an activity
+constituting an offence under section 56 of the Penal Code2;
+"foreign agent" includes any person who is or has been or is reasonably suspected of being or
+having been directly or indirectly employed by a state other than the United Republic for the
+purpose of doing in the United Republic or elsewhere any act prejudicial to the safety or interests of
+the United Republic, or who has or is reasonably suspected of having done or attempted to do such
+an act in the United Republic or elsewhere in the interests of a state other than the United Republic;
+"Minister" means the Minister for the time being responsible for national security;
+"model" includes a design, pattern or specimen;
+"munitions of war" means any article, material, or device, including military stores, or any part
+thereof, whether actual or proposed, intended or adapted for use in war or the defence of the United
+1
+Cap. 192
+2
+Cap. 16
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+National Security Act (Chapter 47) 
+ Tanzania
+Republic or capable of being adapted for such use, or any article used, or capable of being used or
+converted or adapted for use, in the production thereof;
+"necessary service" includes—
+(a)
+any service relating to the generation, supply or distribution of electricity;
+(b)
+any ﬁre brigade or ﬁre service;
+(c)
+any sewerage, rubbish disposal or other sanitation service;
+(d)
+any health, hospital or ambulance service;
+(e)
+any service relating to the supply or distribution of water;
+(f)
+any service relating to the production, supply, delivery or distribution of food or fuel;
+(g)
+mining;
+(h)
+any communications service;
+(i)
+any transport service;
+(j)
+any road, railway, bridge, ferry, pontoon, pipeline for the supply of water or fuel, airﬁeld,
+harbour or dock;
+(k)
+any other service or facility, whether or not of a kind similar to the foregoing, declared by the
+President, by notice published in the Gazette, to be a necessary service for the purposes of
+this Act;
+"offensive weapon" means any article made or adapted for use for causing or threatening injury to
+the person, or intended by the person in question for such use, and includes any knife, spear, arrow,
+stone, axe handle, stick or similar article;
+"ofﬁcer in charge of police" means a police ofﬁcer in charge of a police station;
+"ofﬁcial document" includes a passport, any pass of the Defence Forces, any police or other ofﬁcial
+pass, permit, certiﬁcate, licence examination papers prepared and administered by the National
+Examination Council or other institution duly authorised to prepare, distribute and conduct
+examination or other similar document;
+"protected place" means—
+(a)
+any place or area declared by the President by order published in the Gazette to be a
+protected place for the purposes of this Act;
+(b)
+any area or premises declared to be a "protected area" or "protected place" under the
+Protected Places and Areas Act3;
+"public ofﬁce" means an ofﬁce in the service of the United Republic or any ofﬁce in the service of
+any speciﬁed authority; and the term "a person holding a public ofﬁce" includes—
+(a)
+a member of the National Assembly;
+(b)
+a member of a local government authority;
+(c)
+an employee, ofﬁcer or member (whether or not such ofﬁcer or member is an employee) of a
+speciﬁed authority;
+"safety or interests of the United Republic" includes safety or interests of a speciﬁed authority;
+"sketch" includes any photographic or other copy or representation of any place or thing;
+3
+Cap. 74
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+National Security Act (Chapter 47) 
+ Tanzania
+"speciﬁed authority" means—
+(a)
+a local government authority;
+(b)
+a body corporate established by or under any written law other than the Companies Act4;
+(c)
+a trade union registered under the Trade Unions Act 5;
+(d)
+any company registered under the Companies Act6, having not less than ﬁfty-one per centum
+of the issued share capital of which is owned by the Government or by a speciﬁed authority
+or, where the company is limited by guarantee, a company in respect of which the amount
+that the Government or the speciﬁed authority which is a member of such company has
+undertaken to contribute in the event of the company being wound up is not less than ﬁfty
+per centum of the aggregate amount which all the members have undertaken to contributed;
+and references in this paragraph to a speciﬁed authority include references to any such
+company;
+"telegram" means any communication transmitted or intended to be transmitted by telegraph or
+delivered or intended to be delivered from any post ofﬁce or telegraph ofﬁce as a communication
+transmitted either wholly or partially by telegraph, and includes a communication transmitted or
+intended to be transmitted by means or a radio-communication service which is reduced to writing,
+or by means of other apparatus for transmitting messages by electric signals, whether or not a wire
+is used in such transmission.
+(2)
+For the purposes of this Act—
+(a)
+expressions referring to communicating or receiving include the communicating or receiving
+of part of the sketch, plan, model, note or other document, article or information, or of the
+substance, effect or description thereof;
+(b)
+expressions referring to obtaining or retaining any sketch, plan, model, note or other
+document or article include the copying or causing to be copied the whole or any part
+thereof;
+(c)
+expressions referring to the communication of any sketch, plan, model, note or other
+document or article include the transfer or transmission thereof.
+3.
+Espionage and sabotage
+Any person who, for any purpose prejudicial to the safety or interests of the United Republic—
+(a)
+approaches, inspects, passes over, is in the vicinity of or enters any protected place;
+(b)
+makes any sketch, plan, model or note or in any manner whatsoever makes a record of or relating
+to any thing which might be or is intended to be directly or indirectly useful to a foreign power or
+disaffected person;
+(c)
+obtains, collects, records, publishes or communicates to any person any code, password, sketch,
+plan, model, note or other document, article or information which might be or is intended to be
+directly or indirectly useful to a foreign power or disaffected person;
+4
+Cap. 212
+5
+Cap. 244
+6
+Cap. 212
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+National Security Act (Chapter 47) 
+ Tanzania
+(d)
+without lawful excuse, damages, hinders or interferes with, or does any act which is likely to
+damage, hinder or interfere with, any necessary service or the carrying on thereof, shall be guilty of
+an offence and liable on conviction to imprisonment for life.
+4.
+Communication of certain information
+(1)
+any person who has in his possession or under his control any code, password, sketch, plan, model,
+note or other document, article or information, which relates to or is used in a protected place
+or anything in such a place, or which has been made or obtained in contravention of this Act, or
+which has been entrusted in conﬁdence to him by any person holding a public ofﬁce, or which he
+has obtained or to which he has had access owing to his position as a person who holds or has held
+such ofﬁce or as a person who is or was a party to a contract with the Government or a speciﬁed
+authority or a contract the performance of which in whole or in part is carried out in or in relation
+to a protected place, or as a person who is or has been employed by or under a person who holds or
+has held such an ofﬁce or is or was a party to such a contract, and who—
+(a)
+uses the same in any manner or for any purpose prejudicial to the safety or interests of the
+United Republic; or
+(b)
+communicates the same to any person other than a person to whom he is authorised
+to communicate it or to whom it is in the interests of the United Republic his duty to
+communicate it; or
+(c)
+fails to take proper care of, or so conducts himself as to endanger the safety of, the same; or
+(d)
+retains the sketch, plan, model, note, document or article in his possession or under his
+control when he has no right or when it is contrary to his duty so to do, or fails to comply
+with any lawful directions with regard to the return or disposal thereof,
+shall be guilty of an offence and liable on conviction to imprisonment for a term not exceeding
+twenty years.
+(2)
+Any person who has in his possession or under his control any sketch, plan, model, note or other
+document, article or information, relating to munitions of war and who communicates it directly or
+indirectly to any person in any manner for any purpose prejudicial to the safety or interests of the
+United Republic shall be guilty of an offence and liable on conviction to imprisonment for a term
+not exceeding twenty years.
+(3)
+Any person who receives any code, password, sketch, plan, model, note or other document, article
+or information, knowing or having reasonable grounds to believe at the time when he receives it
+that the same is communicated to him in contravention of the provisions of this Act, shall, unless
+he proves that the communication thereof to him was against his wish, be guilty of an offence and
+liable on conviction to imprisonment for a term not exceeding twenty years.
+(4)
+Any person who communicates to any person other than a person to whom he is authorised by an
+authorised ofﬁcer to communicate it or to whom it is in the interests of the United Republic his
+duty to communicate it, any information relating to the defence or security of the United Republic
+shall be guilty of an offence and liable on conviction to imprisonment for a term not exceeding
+twenty years.
+(5)
+For the purposes of subsection (4) "information relating to the defence or security of the United
+Republic" includes information relating to the movements or locations of the Defence Forces or
+the Police Force, the steps taken to protect any vital installations or protected places, and the
+acquisition or disposal of munitions of war.
+5.
+Protection of classiﬁed information
+(1)
+Any person who communicates any classiﬁed matter or causes the leakage of such classiﬁed matter
+to any person other than a person to whom he is authorised to communicate it or to whom it is in
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+National Security Act (Chapter 47) 
+ Tanzania
+the interests of the United Republic his duty to communicate it shall be guilty of an offence and
+liable on conviction to imprisonment for a term not exceeding twenty years.
+(2)
+In a prosecution for a contravention of subsection (1) it shall be no defence for the accused person
+to prove that when he communicated the matter he did not know and could not reasonably have
+known that it was classiﬁed matter.
+6.
+Unauthorised use of uniforms, passes, etc.
+(1)
+Any person who, for the purpose of gaining or assisting any other person to gain admission to a
+protected place or for any other purpose prejudicial to the safety or interests of the United Republic
+—
+(a)
+without lawful authority uses or wears any uniform of the Defence Forces or of the Police
+Force or any other ofﬁcial uniform of the United Republic or any uniform so closely
+resembling the same as to be likely to deceive, or falsely represents himself to be a person
+who is or has been entitled to wear or use any such uniform; or
+(b)
+without lawful authority uses any vehicle belonging to the Government or any branch
+thereof, or any vehicle which because of false number-plates or other reason so closely
+resembles such a vehicle as to be likely to deceive, or falsely represents himself to be a
+person who is entitled to use such a vehicle; or
+(c)
+orally or in writing in any declaration or application or in any document signed by him or on
+his behalf, omits any material fact or makes any statement which in any particular he knows
+to be false or does not believe to be true; or
+(d)
+forges, alters or tampers with any ofﬁcial document or uses or has in his possession any
+forged, altered or irregular ofﬁcial document; or
+(e)
+personates or falsely represents himself to be a person holding, or in the employ of a person
+holding, a public ofﬁce, or to be or not to be a person to whom an ofﬁcial document or
+a secret ofﬁcial code or password has been duly issued or communicated, or, with intent
+to obtain, whether for himself or for any other person, an ofﬁcial document or any secret
+ofﬁcial code or password, makes any statement which in any particular he knows to be false
+or does not believe to be true; or
+(f)
+without lawful authority uses or has in his possession or under his control any die, seal
+or stamp of or belonging to or used, made or provided by any Government department, a
+speciﬁed authority or any diplomatic, naval, army or air force authority appointed by or
+acting under the authority of the Government, or any die, seal or stamp so closely resembling
+any such die, seal or stamp as aforesaid as to be likely to deceive, or counterfeits any such
+die, seal or stamp or uses or has in his possession or under his control any such counterfeit
+die, seal or stamp,
+shall be guilty of an offence and liable on conviction to imprisonment for a term not exceeding
+twenty years.
+(2)
+Any person who—
+(a)
+retains any ofﬁcial document, whether or not completed or issued for use, when he has no
+right or when it is contrary to his duty so to do, or fails to comply with any lawful directions
+with regard to the return or disposal thereof; or
+(b)
+allows any other person to have possession of any ofﬁcial document issued for his use alone,
+or communicates to any person any secret ofﬁcial code or password so issued, or without
+lawful authority or excuse has in his possession any ofﬁcial document or secret ofﬁcial
+code or password issued for the use of some person other than himself, or, on obtaining
+possession of any ofﬁcial document, whether by ﬁnding or otherwise, neglects or fails to
+hand it over to the person or authority by whom or for whose use it was issued or to a police
+ofﬁcer; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+National Security Act (Chapter 47) 
+ Tanzania
+(c)
+without lawful authority or excuse manufactures or sells, or has in his possession for sale,
+any die, seal or stamp referred to in paragraph (f) of subsection (1),
+shall be guilty of an offence and liable on conviction to imprisonment for a term not exceeding
+twenty years.
+7.
+Interfering with persons on guard at protected places
+Any person who, in the vicinity of any protected place, knowingly obstructs, misleads or otherwise
+interferes with any person engaged on guard, sentry, patrol or other similar duty in relation to the
+protected place shall be guilty of an offence and liable on conviction to imprisonment for a term not
+exceeding ten years.
+8.
+Possession of offensive weapons or materials
+(1)
+Any person who, without lawful authority or excuse, the burden of proof whereof shall lie upon
+him, has in his possession in or upon any premises occupied by him any offensive weapon or any
+offensive material shall be guilty of an offence and liable on conviction to imprisonment for a term
+not exceeding ten years.
+(2)
+In this section, "offensive material" means any substance, material or article made or adapted
+for use for causing or threatening injury to the person or property, or intended by the person in
+question for such use, and includes—
+(a)
+any explosive as deﬁned in the Explosives Act7,
+(b)
+any ammunition as deﬁned in the Arms and Ammunition Act8;
+(c)
+any inﬂammable liquid or substance, and any acid or gas.
+9.
+Repealed
+[Repealed by Act No. 32 of 1994 Sch.]
+10.
+Harbouring
+Any person who—
+(a)
+knowingly harbours or conceals any person whom he knows or has reasonable grounds for believing
+to be a person who is about to commit or has committed an offence under this Act, or knowingly
+permits any such persons to meet or assemble in any premises in his occupation or under his
+control; or
+(b)
+having harboured or concealed any such person or permitted any such persons to meet or assemble
+in any premises in his occupation or under his control, wilfully omits or refuses to disclose to a
+police ofﬁcer any information that it is in his power to give in relation to any such person,
+shall be guilty of an offence and liable on conviction to imprisonment for a term not exceeding twenty
+years.
+7
+Cap. 45
+8
+Cap. 223
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+National Security Act (Chapter 47) 
+ Tanzania
+11.
+Attempts, etc.
+Any person who attempts to commit any offence under this Act, or solicits or incites or endeavours to
+persuade another person to commit any such offence, or aids or abets or does any act preparatory to the
+commission of such an offence, shall be guilty of an offence and liable on conviction to the same penalties
+as if he had been convicted of that offence.
+12.
+Presumptions
+(1)
+If in any prosecution against any person for an offence under section 3 it is proved that he has
+been in communication with, or attempted to communicate with, a foreign agent in the United
+Republic or elsewhere it shall, unless the contrary is proved, be presumed that he has, for a purpose
+prejudicial to the safety or interests of the United Republic, obtained or attempted to obtain
+information which might be or is intended to be directly or indirectly useful to a foreign power.
+(2)
+For the purposes of subsection (1), but without derogating from the generality of that subsection,
+a person shall, unless he proves the contrary, be deemed to have been in communication with a
+foreign agent if—
+(a)
+he has, whether within or outside the United Republic, visited or addressed any
+communication to the address of, or associated with, a foreign agent; or
+(b)
+whether within or outside the United Republic, the name or address of, or any other
+information regarding, a foreign agent has been found in his possession or under his control,
+or has been supplied by him to any other person or has been obtained by him from any other
+person.
+(3)
+Any address, whether within or outside the United Republic, reasonably suspected of being an
+address used for the receipt of communications intended for a foreign agent, or at which a foreign
+agent resides or to which he resorts or at which he carries on business, shall be deemed to be the
+address of a foreign agent.
+(4)
+If in a prosecution under this Act it is alleged that the accused acted for a purpose prejudicial to the
+safety or interests of the United Republic he shall, unless the contrary is proved, be deemed so to
+have acted if, from the circumstances of the case or his character or general conduct as proved, it
+appears that he acted for such a purpose.
+(5)
+If in a prosecution under this Act it is alleged that anything was made, obtained, collected,
+recorded, published or communicated for a purpose prejudicial to the safety or interests of the
+United Republic and it is proved that the making, obtaining, collecting, recording, publishing or
+communicating was by any person other than a person acting under lawful authority it shall, unless
+the contrary is proved, be presumed that the purpose of the act or conduct in question was for a
+purpose prejudicial to the safety or interests of the United Republic.
+(6)
+Where the lack of lawful authority or excuse is an element of an offence under this Act, the burden
+of proving such authority or excuse shall be on the accused and in the absence of such proof such
+lack shall be presumed.
+13.
+Search warrants
+(1)
+If a magistrate is satisﬁed by information on oath that there is reasonable ground for suspecting
+that an offence under this Act has been or is about to be committed he may grant a search warrant
+authorising any police ofﬁcer named therein of or above the rank of assistant inspector, together
+with such other police ofﬁcers and other persons who may be authorised by such named police
+ofﬁcer, at any time to enter any premises, place, aircraft, ship, boat, train or other vehicle as the
+case may be, named or described in the warrant, if necessary by force, and to search the same and
+every person, or receptacle found thereon or therein or in the vicinity thereof, and to seize anything
+which he may ﬁnd in the course of such search which is or may be evidence of an offence under this
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+National Security Act (Chapter 47) 
+ Tanzania
+Act having been or being about to be committed or with regard to or in connection with which he
+has reasonable grounds for suspecting that an offence has been or is about to be committed.
+(2)
+Where it appears to a police ofﬁcer of or above the rank of assistant inspector or to an ofﬁcer in
+charge of police that the matter is one of such urgency that in the interests of the United Republic
+immediate action is necessary, he may by written order under his hand give to any police ofﬁcer the
+like authority as may be given by the warrant of a magistrate under this section.
+(3)
+Notwithstanding any written law to the contrary it shall not be necessary for anything found in the
+course of any search conducted in terms of a warrant or authority issued or given under this section
+to be brought before any court.
+(4)
+If, at the conclusion of any proceedings, including proceedings on appeal, before any court against
+any person for an offence under this Act, application is made by or on behalf of the Director of
+Public Prosecutions for any property or article seized in the course of a search conducted in terms
+of a warrant or authority issued or given under this section to be forfeited to the Government on
+the ground that the return of such property or article would be prejudicial to the safety or interests
+of the United Republic, the court shall order that such property or article be forfeited to the United
+Republic notwithstanding that the accused may have been acquitted of the offence charged.
+14.
+Arrest without warrant
+(1)
+Any person who is found committing an offence under this Act or who is reasonably suspected of
+having committed or having attempted to commit or being about to commit such an offence may be
+arrested by any police ofﬁcer and detained.
+(2)
+Any person arrested under the provisions of this section shall, whether or not the police enquiries
+are completed, be brought before a magistrate as soon as practicable.
+15.
+Duty to give information as to commission of offences
+(1)
+Where the Director of Public Prosecutions is satisﬁed that there is reasonable ground for suspecting
+that an offence under this Act has been or is about to be committed, and for believing that some
+person may be able to furnish information with regard thereto, he may, by writing under his hand,
+authorise a named ofﬁcer to require that person to give such police ofﬁcer any information in his
+power relating to such suspected or anticipated offence and, further, to require such person, upon
+tender to him of his reasonable expenses to attend at such reasonable time and place as may be
+speciﬁed by such police ofﬁcer.
+(2)
+Any person who, having been required in terms of subsection (1) to give information or to attend at
+a speciﬁed time and place, wilfully fails to comply with such requirement or knowingly gives false
+information shall be guilty of an offence and shall be liable, on conviction, to imprisonment for a
+term not exceeding ﬁve years.
+16.
+Authority of Director of Public Prosecutions required for prosecution
+Where any person is brought before a court on a charge under this Act no further proceedings in respect
+thereof shall be taken against him without the consent in writing of the Director of Public Prosecutions,
+save such as may be necessary by remand to secure the due appearance of the person charged.
+17.
+Power to exclude public from court proceedings
+Upon application in that behalf made by the prosecutor—
+(a)
+to the court conducting a preliminary inquiry or hearing a charge of an offence under this Act; or
+(b)
+to the court hearing an appeal from the decision of the court which heard such a charge,
+on the ground that the publication of any evidence given or to be given or any statement made or to be
+made at such inquiry or hearing would be prejudicial to the interests of the United Republic, such court
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+National Security Act (Chapter 47) 
+ Tanzania
+shall order that all or any portion of the public shall be excluded from the court during the whole or any
+part of the hearing.
+18.
+Production of telegrams
+(1)
+Where it appears to the Minister that it is expedient in the public interest so to do he may, by
+warrant under his hand, require any person who owns or controls any apparatus within the United
+Republic used for the sending or receipt of telegrams to produce to the person named in the warrant
+the originals and transcripts of all telegrams or of telegrams of any speciﬁed class or description, or
+of telegrams sent from or addressed to any speciﬁed person or place, and all other papers relating to
+any such telegram, and to allow the person so named to take copies or abstracts from all or any such
+originals, transcripts or papers.
+(2)
+Any person who is required under subsection (1) to produce to the person named in the warrant
+any of the documents referred to in that subsection, or to allow such person to take copies of or
+abstracts from any such document, fails or refuses to produce to such person such document or,
+as the case may be, to allow such person to take a copy or abstract from such document, shall be
+guilty of an offence and shall be liable on conviction to imprisonment for a term not exceeding
+three years.
+19.
+Bail
+(1)
+Notwithstanding anything in this section contained, no police ofﬁcer, after a person is arrested
+and while he is awaiting trial or appeal may admit that person to bail if the Director of Public
+Prosecutions certiﬁes in writing that it is likely that the safety or interests of the Republic would
+thereby be prejudiced.
+(2)
+The certiﬁcate issued by the Director of Public Prosecutions under this section shall take effect from
+the date it is ﬁled in court or notiﬁed to the ofﬁcer in charge of a police station and shall remain
+in effect until the proceedings concerned are concluded or the Director of Public Prosecutions
+withdraws it.
+20.
+Extra-territorial application of Act, and place of trial
+(1)
+Any act, omission or other conduct constituting an offence under this Act shall constitute such
+offence wherever such conduct took place, whether within or outside the United Republic.
+(2)
+Where an offence under this Act has been committed outside Tanzania—
+(a)
+if the offence is triable by the High Court, the High Court shall have jurisdiction to try the
+person charged;
+(b)
+in any other case, the person charged may be tried either by the High Court or by such court
+of a resident magistrate as the Chief Justice may direct.
+21.
+Liability of ofﬁcers
+Where any offence under this Act is committed by a body corporate, then, as well as the body corporate,
+any person who, at the time of the commission of the offence, was concerned, as a director or ofﬁcer,
+with the management of the affairs of such body corporate shall be guilty of the offence and be liable
+to be proceeded against and punished accordingly unless he proves to the satisfaction of the court that
+he had no knowledge, and could not by the exercise of reasonable diligence have had knowledge of the
+commission of the offence.
+22.
+Repeal of R.L. Cap. 45
+[Repeals the Ofﬁcial Secrets Ordinance.]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9

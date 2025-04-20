@@ -1,0 +1,2756 @@
+Tanzania
+Deep Sea Fisheries Management and Development Act, 2020
+Chapter 388
+Legislation as at 11 October 2024
+There may have been updates since this ﬁle was created.
+PDF created on 7 March 2025 at 10:35.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2020/5/eng@2024-10-11
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title and commencement .......................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 1
+4. Scope of Act ............................................................................................................................................................................................... 4
+Part II – Establishment of the deep sea ﬁshing authority ................................................................................................................... 5
+5. Establishment of Authority ................................................................................................................................................................... 5
+6. Functions of Authority ...........................................................................................................................................................................  5
+Part III – Administration of the Authority .................................................................................................................................................. 6
+7. Organs of Authority ................................................................................................................................................................................. 6
+8. Executive Committee .............................................................................................................................................................................. 6
+9. Functions of Executive Committee .................................................................................................................................................... 7
+10. Meeting and procedure of Executive Committee ......................................................................................................................  7
+11. Technical Advisory Committee .......................................................................................................................................................... 7
+12. Functions of Technical Advisory Committee ...............................................................................................................................  8
+13 Meeting and procedure of Technical Advisory Committee ...................................................................................................... 8
+14. Management of Authority ..................................................................................................................................................................  8
+15. Appointment of Director General and Deputy Director General .......................................................................................... 9
+16. Functions and powers of Director General .................................................................................................................................. 9
+17. Staff and ofﬁcers of Authority ........................................................................................................................................................ 11
+18. Limitation of liability ......................................................................................................................................................................... 11
+19. Power to delegate functions of Authority .................................................................................................................................  11
+20. Conﬂict of interest .............................................................................................................................................................................. 11
+Part IV – Fisheries conservation, management and development .................................................................................................  12
+21. Conservation and management measures ................................................................................................................................. 12
+22. Fisheries research in Exclusive Economic Zone ......................................................................................................................  12
+23. Implementation of regional conservation and management measures .......................................................................... 13
+24. Fisheries Management Plans .......................................................................................................................................................... 13
+25. Marking and protection of set ﬁshing gears ............................................................................................................................  14
+26. Control of ﬁshing efforts .................................................................................................................................................................. 14
+27 Prohibition to tamper with, use or destroy property of another in Exclusive Economic Zone ................................. 14
+28. Prohibition to use, possess on vessel, import, purchase or sell prohibited gear ......................................................... 15
+29. Prohibition of interference with inspected ﬁsh and ﬁsh products .................................................................................... 15
+30. Prohibition of possession, trade or export of ﬁsh or ﬁsh products .................................................................................. 15
+ii
+31. Prohibition of trade of ﬁsh and ﬁsh products taken or obtained in contravention of laws of another State ...... 15
+32. Declaration of and prohibitions respecting protected, threatened or endangered species .....................................  16
+33. Designation of zones or areas ....................................................................................................................................................... 16
+34. Marine environmental quality ........................................................................................................................................................ 17
+Part V – Requirements for ﬁshing vessels and ﬁsheries access ......................................................................................................  17
+(a) – General Requirements for Fishing Vessels ............................................................................................................................. 17
+35. Licences, authorization or other permission required .................................................................................................... 17
+36. Terms and conditions for compliance by holders of licenses, authorizations or other permissions ...............  17
+37. Gear stowage .................................................................................................................................................................................. 18
+38. Prohibitions on use of ﬁshing vessels for transnational organized crime ............................................................... 18
+39 Trans-shipment at sea prohibited ........................................................................................................................................... 18
+(b) – National ﬁshing vessels ................................................................................................................................................................ 19
+41. Requirements for nationals ﬁshing vessels in areas beyond national jurisdiction ............................................... 19
+42. Requirements for conditions of personnel on board in vessels in areas beyond national jurisdiction and
+licensed vessels in United Republic Exclusive Economic Zone .......................................................................................... 19
+43. Fishing beyond Exclusive Economic Zone of United Republic .................................................................................... 19
+44. Requirements for Tanzanian vessels to provide cooperation in other states' ports ............................................. 20
+45. Provisions for incentives to citizens intending to undertake ﬁshing activities .....................................................  20
+(c) – Foreign Fishing Vessels and Fisheries Access ....................................................................................................................... 20
+46. Foreign ﬁshing vessels to comply with legislation of United Republic ................................................................... 20
+47. Fisheries access by foreign ﬁshing vessels ......................................................................................................................... 21
+48. Fisheries Management Agreement ........................................................................................................................................ 21
+49. Requirements for joint venture and charter agreements and vessel licensing for foreign ﬁshing vessels
+...................................................................................................................................................................................................................... 21
+50. Agents ............................................................................................................................................................................................... 22
+Part VI – information, data and statistics ................................................................................................................................................ 22
+51. Establishment of information system and register ................................................................................................................  22
+52. Public access to information ..........................................................................................................................................................  23
+53. Conﬁdential information ................................................................................................................................................................... 23
+54. Conﬁdentiality of information in relation to vessel monitoring operations centre ....................................................  23
+55. Technical requirements for Vessel Monitoring System .........................................................................................................  23
+56. Ownership of information ................................................................................................................................................................ 24
+57. Information sharing ............................................................................................................................................................................ 24
+58. Information to be submitted to relevant RFMOs and others .............................................................................................  24
+Part VII – Quality control, import and export .......................................................................................................................................  24
+59. Quality control for export of ﬁsh .................................................................................................................................................. 24
+iii
+60. Documentation required for import, export or re-export .................................................................................................... 24
+Part VIII – Monitoring, control and surveillance ................................................................................................................................... 25
+61. Monitoring, control and surveillance ........................................................................................................................................... 25
+62. Port State Measures application and implementation .......................................................................................................... 25
+63. Designation of ports .......................................................................................................................................................................... 26
+64. Hot pursuit ............................................................................................................................................................................................  26
+Part IX – Arrest, seizure, disposal, release and forfeiture of seized items .................................................................................. 26
+65. Arrest or detention and release of foreign ﬁshing vessels and crew or members ...................................................... 26
+66. Seizure of vessels, aircraft, etc. ..................................................................................................................................................... 27
+67. Disposal of perishable seized goods ............................................................................................................................................ 27
+68. Release of seized items upon bond or other security ........................................................................................................... 28
+69. Release of seized items by Director General or Court ..........................................................................................................  29
+70. Failure to comply with conditions of bond or other security ............................................................................................. 30
+71. Forfeiture ................................................................................................................................................................................................ 30
+72. Disposal of forfeited items .............................................................................................................................................................. 30
+Part X – Jurisdiction, procedure and liabilities ...................................................................................................................................... 30
+73. Jurisdiction and standing ................................................................................................................................................................. 30
+74. Liability for loss or damage ............................................................................................................................................................ 31
+75. Liability of operators ......................................................................................................................................................................... 31
+Part XI – Evidence ............................................................................................................................................................................................ 31
+76. Presumptions ........................................................................................................................................................................................  31
+77. Interfering with evidence .................................................................................................................................................................  32
+Part XII – Financial provisions ..................................................................................................................................................................... 32
+78. Funds of Authority .............................................................................................................................................................................. 32
+79. Distribution of funds .......................................................................................................................................................................... 32
+80. Annual budget and estimates ........................................................................................................................................................ 33
+81. Investment of funds of Authority .................................................................................................................................................  33
+82. Remuneration of members of Committees ................................................................................................................................ 33
+83. Account and audit ............................................................................................................................................................................... 34
+84. Laying of report before National Assembly .............................................................................................................................. 34
+85. Director General's report .................................................................................................................................................................. 34
+86. Borrowing by Authority ....................................................................................................................................................................  34
+87. Procurement and disposal of assets ............................................................................................................................................  34
+Part XIII – Offences and penalties ............................................................................................................................................................. 35
+88. Offences and penalties ..................................................................................................................................................................... 35
+iv
+89. General penalties ................................................................................................................................................................................ 35
+90. Deprivation of monetary beneﬁts ................................................................................................................................................. 35
+91. Court may order additional penalties and compensation .................................................................................................... 35
+92. Increased maximum ﬁne for body corporate ...........................................................................................................................  35
+93. Continuing offences and repeat offenders ................................................................................................................................  35
+94. Banning order ....................................................................................................................................................................................... 36
+95. Compounding of offences ................................................................................................................................................................ 36
+Part XIV – General provisions ...................................................................................................................................................................... 36
+96. Relationship with other laws of United Republic ................................................................................................................... 36
+97. Notiﬁcations ........................................................................................................................................................................................... 36
+98. Authority may enter into agreements with Mainland Tanzania and Tanzania Zanzibar ............................................ 37
+99. Afﬁliation ................................................................................................................................................................................................ 38
+100. Appeals ................................................................................................................................................................................................. 38
+101. Regulations .........................................................................................................................................................................................  38
+102. Repeal and savings .......................................................................................................................................................................... 39
+First Schedule (Made under section 62(2) ............................................................................................................................................... 40
+Second Schedule (Made under section 88) .............................................................................................................................................  40
+v
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+Tanzania
+Deep Sea Fisheries Management and Development Act, 2020
+Chapter 388
+Published in Tanzania Government Gazette 5 on 19 June 2020
+Assented to on 15 June 2020
+Commenced on 12 October 2020 by  Deep Sea Fisheries
+Management and Development (Commencement Date) Notice, 2020
+[This is the version of this document from 11 October 2024.]
+[Amended by Written Laws (Miscellaneous Amendments) Act, 2024 (Act 12 of 2024) on 11 October 2024]
+An Act to make provisions for recognition of the existence of the Deep Sea Fishing Authority, provide
+for administration of the Authority, management and development of ﬁsheries conservation and related
+activities in all areas which the United Republic exercises jurisdiction; for the exercise of effective
+control of ﬁshing and related activities of nationals of the United Republic in areas beyond national
+jurisdiction; for the repeal of the Deep Sea Fishing Authority Act, Cap. 388 and to provide for related
+matters.
+ENACTED by Parliament of the United Republic.
+Part I – Preliminary provisions
+1.
+Short title and commencement
+This Act may be cited as the Deep Sea Fisheries Management and Development Act, 2020 and shall come
+into operation on such date as the Minister may, by notice published in the Gazette, appoint.
+2.
+Application
+(1)
+This Act shall apply to Mainland Tanzania as well as Tanzania Zanzibar.
+(2)
+This Act shall be construed as being in addition to and not in derogation of the Territorial Sea and
+Exclusive Economic Zone Act for ﬁshing purposes in the Exclusive Economic Zone and other areas
+which the United Republic exercises jurisdiction rights or sovereign rights, and shall for all ﬁshing
+intents and purposes complement that Act.
+[Cap. 238]
+(3)
+This Act shall have extraterritorial application according to its provisions and tenor.
+3.
+Interpretation
+In this Act, unless the context otherwise requires—
+“aircraft” includes any craft capable of self-sustained movement through the atmosphere, helicopters and
+unmanned or remotely operated airborne devices;
+“associated electronic equipment” means any device or system which is used to locate, track or
+otherwise monitor a ﬁsh aggregating device;
+“Authorized Fishing Vessel” which is also known by its acronym as “AFV”, in relation to an international
+conservation and management measure, means a ﬁshing vessel on the record of ﬁshing vessels of an
+applicable regional ﬁsheries management organization that is:
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(a)
+larger than twenty four meters in length overall; or
+(b)
+in case of ﬁshing vessels less than twenty four meters in length overall, those operating in waters
+outside the Exclusive Economic Zone of the ﬂag state, and hold a valid and applicable authorization
+to ﬁsh in the area of competence of such regional ﬁsheries management organization;
+“authorized ofﬁcer” means ofﬁcers of the Authority, ﬁsheries ofﬁcers of the Government, ministries
+responsible for ﬁsheries, members of police force, members of defense force, KMKM, ofﬁcers of Customs
+and Revenue Department or any other person designated as such by the Minister;
+“Authority” means the Authority established under section 5;
+“Automatic Identiﬁcation System (AIS)” means a system required pursuant to Chapter V, Regulation 19
+of the International Convention for the Safety of Life at Sea as may be applicable to ﬁshing vessels from
+time to time;
+“bycatch” means part of a catch of a ﬁshing unit taken incidentally in addition to the target species
+towards which ﬁshing effort is directed;
+“carcass” in relation to sharks means all parts of the shark except for the head and viscera;
+“Court” means the High Court of Tanzania or the High Court of Zanzibar, as the case may be;
+“data buoy” means ﬂoating devices, either drifting or anchored, that are deployed by governmental
+organizations, recognized scientiﬁc organizations or entities for the purpose of electronically collecting
+and measuring environmental data and excludes ﬁshing activities;
+“Director General” or “Deputy Director General” means the Director General or Deputy Director General
+of the Authority appointed under section 15 of this Act;
+“Exclusive Economic Zone” shall have a meaning ascribed to it under the Territorial Sea and Exclusive
+Economic Zone Act;
+[Cap. 238]
+“Executive Committee” means the Committee established under section 8;
+“ﬁsh” means all forms of aquatic or amphibious marine life and includes ﬁnﬁsh, shell ﬁsh, dugong, turtle,
+dolphins and whales and their spat, brood, fry, spawn, ova or young;
+“Fish Aggregating Device” which is also known by its acronym as “FADS” means an object or group
+of objects of any size, whether drifting, anchored or deployed or not, that is natural, manufactured or
+a combination of both and includes buoys, ﬂoats, netting, webbing, plastics, metals, bamboo, logs and
+objects with electronic devices afﬁxed ﬂoating or designed to ﬂoat on or near the surface of the water with
+which ﬁsh may associate, and any natural ﬂoating object on which associated electronic equipment has
+been placed to facilitate its location;
+“ﬁsher” includes a person employed or engaged in any capacity or carrying out an activity on board any
+ﬁshing vessel and persons working on board who are paid on the basis of a share of the catch;
+“ﬁshery” means—
+(a)
+one or more stocks of ﬁsh, or parts thereof, which can be treated as a unit for the purposes of
+conservation and management, taking into account geographical, scientiﬁc, technical, customary,
+recreational, economic and other relevant characteristics; or
+(b)
+any ﬁshing for such stocks;
+“ﬁshery inspector” means any person appointed under section 16(1)(n);
+“ﬁshery observer” means any person appointed under section 16(1)(n);
+“ﬁsh stock” means a population of ﬁsh, including migratory species, which constitute coherent
+reproductive unit;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+“ﬁshing” means searching for, attracting, locating, catching, taking or harvesting ﬁsh or any activity
+which can reasonably be expected to result in the attracting, locating, catching, taking or harvesting of
+ﬁsh, and includes the deployment, monitoring and retrieving of Fish Aggregating Devices;
+“ﬁshing vessel” means any vessel used for, equipped to be used for or of a type that is normally used for
+ﬁshing or related activities;
+“ﬂag state” means the state under whose laws the vessel is registered, and whose ﬂag a ship ﬂies and is
+entitled to ﬂy;
+“foreign ﬁshing vessel” means any ﬁshing vessel other than a Tanzanian ﬁshing vessel;
+“gear” in relation to ﬁshing, means any equipment, implement or other item that can be used in the act
+of ﬁshing, and includes any net, rope, line, ﬂoat, trap, hook, Fish Aggregating Device, winch, boat, craft or
+aircraft carried on board a vessel or aircraft or vehicle used in association with this Act;
+“instrumented buoy” means a buoy, associated with a drifting Fish Aggregating Device, with a clearly
+marked reference number allowing its identiﬁcation and equipped with a satellite tracking system to
+monitor its position;
+“international agreement” means a treaty, convention or other form of agreement or arrangement
+legally binding upon the United Republic entered into with another state or other states;
+“KMKM” is an acronym of the words “Kikosi Maalum cha Kuzuia Magendo;
+“International Conservation and Management Measure” which is also known by its acronym as
+“ICMM”” means any measure to conserve and manage ﬁsh or ﬁsheries that are adopted and applied
+consistently with the relevant rules of international law, including those reﬂected in the 1982 United
+Nations Convention on the Law of the Sea and the 1995 United Nations Fish Stocks Agreement, by any
+regional ﬁsheries management organization, treaty, agreement or arrangement applicable to the United
+Republic;
+“landing” in relation to ﬁsh, means bringing any ﬁsh or ﬁsh product to a port or other landing site and
+ofﬂoading it from the vessel, and “landed ﬁsh" may refer to the number or weight of such ﬁsh;
+“licensing ofﬁcer” means a person appointed under section 16 (1)(n);
+“Minister” means the Minister responsible for ﬁsheries in Mainland Tanzania;
+“Ministers” means the Minister responsible for ﬁsheries in Mainland Tanzania and the Minister
+responsible for ﬁsheries in Tanzania Zanzibar;
+“Mobile Transceiver Unit” which is also known by its acronym as “MTU” means a device approved
+by the Director General, which is installed on board a ﬁshing vessel and designed to automatically
+transmit, whether independently or in conjunction with another device or devices, information or data
+concerning position, ﬁshing, catch and such other activities as may be required, and allows detection and
+identiﬁcation of the ﬁshing vessel at all times;
+“national”, when referring to a national of the United Republic, includes persons as well as vessels
+registered in accordance with the laws relating to maritime transport and other applicable laws of the
+United Republic;
+“national ﬁshing logbook” or “ﬁshing logbook” means any permanently bound logbook issued by the
+ﬂag state of a vessel and required for any purpose relating to ﬁshing or related activities, with irremovable
+pages, each of which is consecutively numbered and printed with an applicable serial number;
+"operator" means any person who is in charge of, responsible for the operations of, directs or controls a
+vessel, including the owner, charterer, master and the beneﬁciary of the economic or ﬁnancial beneﬁt of
+the vessel's operations;
+“organized criminal group” shall have a meaning as ascribed to it under the 2003 United Nations
+Convention against Transnational Organized Crime and includes a group of three or more persons that
+were not randomly formed and has existed over a period of time and that acts in concert with the aim
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+of committing a crime punishable by at least four years' incarceration in order to obtain, directly or
+indirectly, a ﬁnancial or other material beneﬁt;
+“public notice” includes the posting of relevant requirements of an applicable international conservation
+and management measure upon a publicly available website associated with the Authority;
+"Regional Fisheries Management Organization" which is also known by its acronym as “RFMO” means
+an intergovernmental ﬁsheries organization or arrangement, as appropriate, that has the competence to
+establish international conservation and management measures;
+“related activities”, in relation to ﬁshing or “ﬁshing related activities”, includes any operation in
+support of, or in preparation for ﬁshing including the landing, packaging, processing, transshipping
+or transporting of ﬁsh that have not been previously landed at a port, as well as the provisioning of
+personnel, fuel, gear and other supplies at sea;
+“relevant RFMO” means an RFMO in which the United Republic is a member or is otherwise legally
+bound by ICMMs adopted in accordance with its procedures;
+“Tanzanian Fishing Vessel” means a ﬁshing vessel registered in accordance with this Act and other
+applicable laws of Tanzania and which holds a valid and applicable registration issued by Tanzania
+Maritime Authorities and ﬂies the Tanzanian ﬂag and does not have a registration issued by any other
+state;
+“targeted species” means main ﬁsh species which a ﬁshing vessel is licensed to harvest;
+“Technical Advisory Committee” means the Technical Advisory Committee established under section
+11;
+“transnational crime” includes—
+(a)
+offences committed in more than one state and offences which take place in one state but are
+planned or controlled in another;
+(b)
+crimes in one state committed by groups that operate in more than one state; and
+(c)
+crimes committed in one state that impact on other states;
+“trans-shipment” means the transfer of ﬁsh or ﬁsh products to or from any vessel, and includes the
+transfer of ﬁsh or ﬁsh products from a vessel to a land-based facility exclusively for purposes of promptly
+on loading to another vessel, without being subject to importation into the country where the land-based
+facility is located;
+“use of port” means use for landing, trans-shipping, packaging or processing of ﬁsh or for other port
+services including, re-fueling, resupplying, maintenance and dry docking;
+"vessel" means any boat, ship, hovercraft or other water going craft, and includes ﬁshing vessels;
+“vessel monitoring operations centre” means a centre established pursuant to this Act; and
+“Vessel Monitoring System which is also known by its acronym as “VMS” means a satellite-
+based reporting system to monitor position and activities of ﬁshing vessels for the purpose of effective
+management of ﬁsheries.
+4.
+Scope of Act
+The scope of this Act shall include—
+(a)
+all ﬁshing and related activities and any other activity or matter, and all persons, vessels and
+vehicles falling within the scope of this Act or any applicable international conservation and
+management measure;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(b)
+all persons and all vessels in, and in relation to areas beyond national jurisdiction—
+(i)
+following hot pursuit initiated in waters under the jurisdiction of the United Republic and
+conducted in accordance with international law; or
+(ii)
+as required pursuant to this Act or international conservation and management measures or
+permitted by international law or any international agreement; and
+(c)
+all Tanzanian ﬁshing vessels and persons on Tanzanian ﬁshing vessels or dealing with or having
+any relevant relationship to them or persons associated with them, in and in relation to any areas
+within or beyond national jurisdiction in so far as this is not in conﬂict with the jurisdiction of
+another state.
+Part II – Establishment of the deep sea ﬁshing authority
+5.
+Establishment of Authority
+(1)
+There is hereby established an Authority to be known as the Deep Sea Fishing Authority.
+(2)
+The Authority shall be a body corporate and shall—
+(a)
+have perpetual succession and a common seal;
+(b)
+in its corporate name, be capable of suing and being sued;
+(c)
+be capable of acquiring, holding and disposing of movable and immovable property;
+(d)
+have exclusive authority for the exploration, exploitation, conservation and management of
+ﬁsheries in the Exclusive Economic Zone in accordance with the law relating to Territorial
+Sea and Exclusive Economic Zone;
+(e)
+exercise such other powers and perform such functions which are necessary for the proper
+performance of its functions or which may be performed under this Act.
+(3)
+The headquarters of the Authority shall be in Tanzania Zanzibar, and for purposes of the smooth
+execution of its functions, the Authority may establish branches in any part of the United Republic.
+6.
+Functions of Authority
+The functions of the Authority shall be to—
+(a)
+formulate, implement and monitor the implementation of national policy and strategies concerning
+the conservation, management, development and sustainable use of ﬁshery resources in the
+Exclusive Economic Zone;
+(b)
+develop, manage and control all activities relating to ﬁsheries, including ﬁshing and related
+activities, in relation to the Exclusive Economic Zone and all other areas, persons and activities
+within the application and scope of this Act, including:
+(i)
+formulating appropriate standards on management, development and protection of the
+ﬁshery resources that occur in the Exclusive Economic Zone;
+(ii)
+developing guidelines for the preparation of ﬁsheries speciﬁc management plans and
+developing plans for ﬁshery resources that occur in the Exclusive Economic Zone;
+(iii)
+concluding agreements for ﬁsheries access by non-citizens and non-nationals, including
+foreign ﬁshing vessels;
+(iv)
+in collaboration, as may be appropriate, with Mainland Tanzania and Tanzania Zanzibar,
+managing ﬁshing by citizens of the United Republic in or from vessels registered in the
+United Republic;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(v)
+regulating and administering the issuance of licences, authorizations and other required
+permissions for activities within the scope of this Act;
+(vi)
+collecting and analysing data relating to ﬁshery resources and related activities in the
+Exclusive Economic Zone and other areas in which the United Republic exercises jurisdiction
+or rights or has responsibilities pursuant to any international conservation and management
+measure; and
+(vii)
+coordinating or undertaking monitoring, control, surveillance and enforcement of all
+activities within the scope of this Act;
+(c)
+determine fees, charges, resource rent or royalties;
+(d)
+identify and promote any necessary means toward generating income and social beneﬁts;
+(e)
+formulate and coordinate programmes for scientiﬁc, economic, social or other research in relation
+to the ﬁsheries;
+(f)
+negotiate and enter into any contract, agreement or cooperation with any national and regional
+ﬁsheries management institution or organization, international organization or other institution in
+relation to any matter within the scope of this Act;
+(g)
+safeguard the marine environment of the Exclusive Economic Zone; and
+(h)
+do or undertake any other act or thing required or permitted to be done in furtherance of the
+objectives, purposes and provisions of this Act.
+Part III – Administration of the Authority
+7.
+Organs of Authority
+(a)
+The Authority shall consist of the following organs:
+(b)
+the Executive Committee;
+(c)
+the Technical Advisory Committee; and the Management.
+8.
+Executive Committee
+(1)
+The Executive Committee shall consist of the following members;
+(a)
+Permanent Secretary of the Ministry responsible for ﬁsheries in Mainland Tanzania;
+(b)
+Principal Secretary of the Ministry responsible for ﬁsheries in Tanzania Zanzibar;
+(c)
+Permanent Secretary of the Ministry responsible for defense;
+(d)
+Permanent Secretary of the Vice President's ofﬁce responsible for Union matters;
+(e)
+Principal Secretary of the Second Vice President's Ofﬁce;
+(f)
+Principal Secretary responsible for special departments in Tanzania Zanzibar;
+(g)
+Permanent Secretary of the Ministry responsible for ﬁnance in Mainland Tanzania;
+(h)
+Principal Secretary of the Ministry responsible for ﬁnance in Tanzania Zanzibar; and
+(i)
+the Director General who shall be the Secretary of the Executive Committee.
+(2)
+The Deputy Director General and directors of ﬁsheries from both sides of the Union shall be
+members of the Secretariat.
+(3)
+For the purposes of smooth, transparent and effective discharge of the functions of the Authority,
+the Chairmanship of the Executive Committee shall alternate after one meeting between the
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+Permanent Secretary of the Ministry responsible for ﬁsheries in Mainland Tanzania and the
+Principal Secretary of the Ministry responsible for ﬁsheries in Tanzania Zanzibar.
+9.
+Functions of Executive Committee
+The Executive Committee shall have the following functions:
+(a)
+appoint ofﬁcers of the rank of director or manager as the case may be, in the management of the
+Authority, on the criteria, terms and conditions determined by the Committee;
+(b)
+establish committees, sub-committees, working groups or other subsidiary body of the Authority as
+may be considered necessary;
+(c)
+receive and review an annual report;
+(d)
+approve and monitor the budget, work programmes and projects of the Authority;
+(e)
+approve and monitor implementation of any policy concerning any or all matters under this Act;
+(f)
+consider and as appropriate, take action on performance reports relating to the Authority;
+(g)
+approve criteria for the issuance of licences and authorizations; and
+(h)
+perform any other functions as may be directed or approved by the Ministers for better
+implementation of this Act.
+10.
+Meeting and procedure of Executive Committee
+(1)
+The Executive Committee shall ordinarily meet at least twice a year, and may hold an extraordinary
+meeting if a Chairman, considering the effective discharge of the functions of the Authority, so
+determines.
+(2)
+The Executive Committee shall meet at such times and places as may be speciﬁed by notice in
+writing, to members of the impending meeting.
+(3)
+The quorum at any meeting of the Executive Committee shall be at least half of the members from
+each sides of the Union:
+Provided that in all meetings the Permanent Secretaries responsible for ﬁsheries for both sides of
+the Union shall be present.
+(4)
+The Executive Committee shall adopt ﬁnancial and staff regulations for the Authority.
+(5)
+The Executive Committee shall regulate its own proceedings.
+(6)
+The Executive Committee shall report to the Ministers.
+(7)
+Where the Executive Committee fails, for any reason, to reach a decision on any matter within
+its jurisdiction, the Chairman shall refer that matter to the Minister who shall consult with the
+Minister responsible for ﬁsheries in Tanzania Zanzibar, and their decision shall be binding upon
+both sides of the Union.
+11.
+Technical Advisory Committee
+(1)
+The Technical Advisory Committee shall consist of the following members:
+(a)
+the Director responsible for Fisheries of Mainland Tanzania;
+(b)
+the Director responsible for Fisheries of Tanzania Zanzibar;
+(c)
+two law ofﬁcers from the ofﬁce of the Attorney General one from each side of the Union;
+(d)
+two ﬁsheries economists one from each side of the Union;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(e)
+two marine scientiﬁc researchers from research institutions, one from each side of the
+Union; and
+(f)
+two other members having knowledge and experience in the ﬁshing industry one from each
+side of the Union.
+(2)
+The Director General shall be the Secretary to the Technical Advisory Committee.
+(3)
+The members referred to in paragraphs (c), (d), (e) and (f) of subsection (1) shall be appointed by
+the Minister in consultation with the Minister responsible for ﬁsheries in Tanzania Zanzibar.
+[subsection (3) added by section 4 of Act 12 of 2024]
+(4)
+The tenure of ofﬁce for members referred to in subsection (1) shall be three years but shall be
+eligible for reappointment for another term.
+[subsection (4) added by section 4 of Act 12 of 2024]
+12.
+Functions of Technical Advisory Committee
+The functions of the Technical Advisory Committee shall be to:
+(a)
+consider technical aspects of ﬁsheries, including scientiﬁc, biological, social, economic and
+cultural, and provide advice in accordance with the objectives of this Act;
+(b)
+make proposals for ﬁsheries policies to be formulated by the Executive Committee;
+(c)
+evaluate proposed ﬁsheries projects and monitor ongoing projects of the Authority and report to
+the Executive Committee for consideration or approval;
+(d)
+evaluate and advise on the type of ﬁshing vessels, ﬁshing gears and sustainable ﬁshing methods to
+be permitted in the management of ﬁsheries under this Act;
+(e)
+evaluate performance reports on the administration and management of the Authority and report
+to the Executive Committee;
+(f)
+consider the budget proposed by the Director General and submit it to the Executive Committee for
+its consideration and approval; and
+(g)
+perform any other functions as may be directed by the Executive Committee for better
+implementation of this Act.
+13
+Meeting and procedure of Technical Advisory Committee
+(1)
+The Technical Advisory Committee shall ordinarily meet twice yearly and may hold an
+extraordinary meeting if the Chairman, considering the effective discharge of the functions of the
+Authority, so determines.
+(2)
+The Technical Advisory Committee shall meet at such times and places as may be speciﬁed in the
+notice in writing, notifying members of the impending meeting.
+(3)
+The Technical Advisory Committee shall regulate its own procedure.
+(4)
+The Chairmanship of the Technical Advisory Committee shall alternate after one meeting between
+the Director responsible for ﬁsheries of Mainland Tanzania and Tanzania Zanzibar.
+14.
+Management of Authority
+(1)
+There shall be a Management of the Authority which shall perform institutional management and
+administrative functions, and be headed by the Director General.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(2)
+The Management of the Authority shall consist of the following members:
+(a)
+the Director General;
+(b)
+the Deputy Director General;
+(c)
+Directors of the Departments; and
+(d)
+other ofﬁcers as may be required subject to the need of the organization structure of the
+authority.
+(3)
+The Director General shall be the chief executive ofﬁcer of the Authority.
+(4)
+The Deputy Director General shall be the chief assistant to the Director General and shall assist him
+in day to day activities of the Authority.
+15.
+Appointment of Director General and Deputy Director General
+(1)
+There shall be the Director General and Deputy Director General of the Authority who shall be
+appointed by the President of the United Republic after consultation with the President of Zanzibar.
+(2)
+The Director General and Deputy Director General shall hold ofﬁce for a term of three years and
+shall be eligible for reappointment after rotation.
+(3)
+For the purpose of ensuring equal representation of both sides of the Union, the Director General
+and Deputy Director General shall, at any given time, be appointed one from Mainland Tanzania
+and the other from Tanzania Zanzibar, and subsequent appointments for each position shall
+alternate between the two sides of the Union.
+(4)
+A person qualiﬁes to be appointed as a Director General or Deputy Director General if that person
+has at least a ﬁrst degree related to ﬁsheries from a recognized university, and experience in that
+ﬁeld for at least seven years of which ﬁve years shall be in managerial level.
+16.
+Functions and powers of Director General
+(1)
+The functions and powers of the Director General shall be to:
+(a)
+supervise, manage and control the affairs of the Authority;
+(b)
+coordinate and facilitate the preparation of policy, plans and strategies concerning ﬁsheries
+conservation, management, development and sustainable use of ﬁshery resources;
+(c)
+prepare an annual report, including the budget and work programme of the Authority;
+(d)
+manage and coordinate as may be appropriate, through cooperating with other agencies of
+government, other governments, nongovernmental organizations, regional bodies, regional
+ﬁsheries management organizations and international organizations:
+(i)
+the conservation, management, development and sustainable use of ﬁshery resources;
+(ii)
+the monitoring, control and surveillance of activities;
+(iii)
+relevant quality control activities; and
+(iv)
+any other activity that falls within the scope of this Act;
+(e)
+give effect to the responsibilities under paragraph (d) by recommending for consideration
+and implementation such measures as may be necessary to implement conservation and
+management measures in accordance with the objectives of this Act and any international
+agreement;
+(f)
+give directives to the members of management and other staff of the Authority;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(g)
+monitor and advise on international developments in ﬁshery matters and ensure the
+fulﬁllment of obligations of the United Republic under international agreements;
+(h)
+make decisions relating to the issuance, refusal, suspension and revocation of licences,
+authorizations and other forms of permission required under this Act;
+(i)
+establish and maintain an information system concerning activities within the scope of this
+Act, including:
+(i)
+all information required under any international agreement, including applicable
+regional ﬁsheries management organizations;
+(ii)
+all relevant information on the application and grant of licences, authorizations or
+other forms of permission required under this Act;
+(iii)
+all information on activities of vessels, including their operators, operating under
+licence, authorization or other permission given under this Act relating to catches, by
+catches, discards, trans-shipments and other related activities;
+(iv)
+activities carried out in violation of this Act, including details of any relevant legal or
+administrative action; and
+(v)
+any other information that may, from time to time be required by the Director General
+or the Executive Committee.
+(j)
+romote and facilitate:
+(i)
+ﬁsheries research, training and education;
+(ii)
+the development of Fisheries Management Plans;
+(iii)
+the sustainable development of the ﬁsheries and associated industry, taking into
+account the objectives of this Act;
+(k)
+liaise with the Technical Advisory Committee;
+(l)
+make recommendations on any matter under the Director General's authority and take into
+account the advice and recommendations of any committees established under this Act;
+(m)
+appoint the staff of the Secretariat, other than those appointed by the Executive Committee
+pursuant to section 9 of this Act, in accordance with the staff regulations of the Authority
+and other procedures and requirements that may be established;
+(n)
+appoint in writing—
+(i)
+such persons from amongst ofﬁcers of the Authority to be licensing ofﬁcers, ﬁsheries
+inspectors, or authorised ofﬁcers; and
+(ii)
+such persons from amongst ofﬁcers of the Authority or other qualiﬁed and accredited
+individuals, to be ﬁsheries observers;
+who shall carry out duties as prescribed in the regulations.
+[paragraph (n) substituted by section 5 of Act 12 of 2024]
+(o)
+perform such functions or exercise such powers as may be prescribed or necessary to carry
+out the objectives and provisions of this Act.
+(2)
+For the purpose of subsection (1)(i)(iii), the term “discard” means the portion of the total catch
+which is thrown away or slipped at sea, because it is of little or no economic interest to the ﬁsher, or
+management regulations which may restrict landings inter alia the minimum size or quota.
+(3)
+The Director General may, either generally or as otherwise provided by instrument of delegation,
+delegate to any ofﬁcer any power or duty conferred or imposed to the Director General by this Act,
+other than powers stipulated under subsection (1)(h), (l), (m) and (n).
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+17.
+Staff and ofﬁcers of Authority
+(1)
+There shall be employed by the Authority such number of employees in such categories and titles as
+may be necessary for the efﬁcient discharge of the functions of the Authority and on such terms and
+conditions as may be determined by the Authority.
+(2)
+Employment of staff for the Authority shall, other than the Director General and Deputy Director
+General, be permanent employment governed by employment and labour laws for the time being
+applicable to the United Republic.
+(3)
+The Director General may, in consultation with the Executive Committee, employ persons for
+speciﬁc task on temporary basis.
+18.
+Limitation of liability
+A person authorized to perform the functions of the Authority shall not be personally liable for any loss or
+damage suffered to any person by reason of anything done or not done in good faith.
+19.
+Power to delegate functions of Authority
+(1)
+The Authority may, in consultation with the Executive Committee, delegate some of its functions to
+any authorised person to act on its behalf.
+(2)
+The functions under subsection (1) may be exercised subject to such conditions, qualiﬁcations,
+limitations or exceptions as the Authority may direct.
+20.
+Conﬂict of interest
+(1)
+Where a person discharges responsibilities or performs functions or duties that fall within the scope
+of this Act, such person shall, if has an interest of a ﬁnancial or ﬁduciary nature or otherwise that
+conﬂicts with such functions or duties, be required to promptly disclose in writing the nature of
+such interest.
+(2)
+Where a disclosure is made pursuant to subsection (1), the Minister or the Director General, as the
+case may be, shall appoint another ofﬁcer to perform such functions in respect of that matter.
+(3)
+For the purposes of this section, a person has an interest in a matter if he:
+(a)
+may derive a ﬁnancial or in-kind beneﬁt from the matter;
+(b)
+is the spouse, child or parent of a person who may derive a ﬁnancial beneﬁt from the matter;
+(c)
+may have a ﬁnancial interest in a person to whom the matter relates;
+(d)
+may have a ﬁduciary relationship with a person to whom the matter relates;
+(e)
+is a partner, director, ofﬁcer, board member or trustee of a person who may have a ﬁnancial
+interest in a person to whom the matter relates; or
+(f)
+may be interested in the matter because this Act so provides.
+(4)
+The Authority shall not engage in any activity which would result in a conﬂict of interest with its
+functions and objectives.
+(5)
+A person who contravenes subsection (1) commits an offence and shall, on conviction, be liable to
+a ﬁne as set out in the Second Schedule or to a term of imprisonment not exceeding ﬁve years or to
+both.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+Part IV – Fisheries conservation, management and development
+21.
+Conservation and management measures
+(1)
+The Authority shall, in giving effect to its responsibilities pursuant to this Act, develop, implement,
+monitor and enforce conservation and management measures necessary to ensure the long-term
+sustainable use of ﬁshery resources.
+(2)
+Subject to subsection (1), the conservation and management measures shall be prescribed in the
+Regulations.
+(3)
+Without prejudice to the jurisdiction and sovereign rights of the United Republic over resources in
+the Exclusive Economic Zone, conservation and management measures shall implement applicable
+international conservation and management measures, action plans and as may be appropriate,
+scientiﬁc recommendations adopted by any relevant regional ﬁsheries management organization.
+(4)
+Conservation and management measures shall be developed, where necessary, taking into account
+consultations with stakeholders.
+(5)
+A person who contravenes any conservation and management measure taken pursuant to this Act
+commits an offence and shall, on conviction, be liable to a ﬁne as set out in the Second Schedule or
+any other penalty that may be provided under this Act.
+22.
+Fisheries research in Exclusive Economic Zone
+(1)
+The Director General shall, in collaboration with relevant research institutions and other
+stakeholders or as may be advised by the Technical Advisory Committee, arrange for research to be
+carried out concerning ﬁsheries in the Exclusive Economic Zone.
+(2)
+Research conducted under subsection (1) may include—
+(a)
+ﬁsh stock assessment;
+(b)
+studies on ﬁsh migratory patterns;
+(c)
+ﬁshing season;
+(d)
+ﬁsh biology;
+(e)
+biodiversity;
+(f)
+environment;
+(g)
+ecology;
+(h)
+socio-economic factors;
+(i)
+Monitoring Control and Surveillance; or
+(j)
+any other research relating to ﬁsheries.
+(3)
+Where a research under this section involves an operator of a ﬁshing vessel holding a licence or
+authorization issued under this Act, the Director General may enter into an agreement with such
+operator to participate in such research or tagging programme, and such agreement shall include
+requirements for the operator to—
+(a)
+retain the tags onboard; and
+(b)
+report to the Director General together with data on vessel name, catch position, date of
+capture, length and weight of individual tagged ﬁsh and name of person reporting the
+capture.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+23.
+Implementation of regional conservation and management measures
+(1)
+The requirements of any applicable ICMM in the United Republic shall, without prejudice to the
+jurisdiction and sovereignty of the United Republic and upon such public notice of the applicable
+ICMM requirements, apply to:
+(a)
+any owner, operator or master of any Tanzanian ﬁshing vessel that holds a valid licence or
+authorization issued by the Authority and is entered on the Record of Authorized Vessels of
+a relevant RFMO and authorized to ﬁsh for the species and in the area of competence under
+the mandate of such RFMO;
+(b)
+any owner, operator or master of any other ﬁshing vessel that falls under this Act and the
+applicable ICMM; or
+(c)
+any Tanzanian citizen.
+(2)
+It shall be a condition of every licence, authorization or other permission issued pursuant to this
+Act that each of the owner, operator and master of a relevant ﬁshing vessel shall comply with the
+requirements of any ICMM from the date of public notice unless the Director General notiﬁes an
+extension for a reasonable period of time to allow arrangements for compliance to be made.
+(3)
+The Director General shall notify holders of licences and authorizations of the relevant obligations
+of each applicable ICMM upon its date of public notice to this Act.
+(4)
+A person who contravenes this section commits an offence and shall, on conviction, be liable to a
+ﬁne set out in the Second Schedule to this Act.
+24.
+Fisheries Management Plans
+(1)
+The Executive Committee may designate priority ﬁshery or ﬁsheries for the purpose of developing
+Fisheries Management Plans and in doing so shall take into account recommendations of the
+Technical Advisory Committee, applicable regional ﬁshery bodies and international conservation
+and management measures adopted by applicable regional ﬁsheries management organizations.
+(2)
+The Director General may, in consultation with the stakeholders, prepare or cause to be prepared
+Fisheries Management Plans for any ﬁshery or ﬁsheries under this Act.
+(3)
+Subject to subsection (2), the Director General shall prepare or cause to be prepared Fisheries
+Management Plans for any ﬁshery designated as a priority by the Executive Committee in
+accordance with subsection (1).
+(4)
+A Fisheries Management Plan under sub section (2) shall be approved by the Ministers.
+(5)
+A Fisheries Management Plan shall:
+(a)
+identify the ﬁshery and its characteristics, including the:
+(i)
+current status of the ﬁshery and resource, including area, species and ﬁshing;
+(ii)
+possible adverse effects of ﬁshing on the resource and environment;
+(iii)
+regional and international context, if applicable;
+(b)
+specify the management objectives for the ﬁshery;
+(c)
+identify the process for development and implementation of the Fisheries Management Plan;
+(d)
+specify management measures to be applied to the ﬁshery;
+(e)
+specify plans for monitoring and review of the ﬁshery and the Fisheries Management Plan;
+and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(f)
+where appropriate, make provision in relation to any other matter necessary for effective
+conservation and sustainable use of the ﬁshery resources.
+(6)
+When approval has been given for a Fisheries Management Plan pursuant to subsection (4), the
+Minister shall cause:
+(a)
+the Plan to be published in the Gazette; and
+(b)
+copies of the Plan to be made available on the Authority website and any other place as the
+Minister considers appropriate.
+(7)
+The Minister may make Regulations prescribing for the management measures, ﬁnes and penalties,
+as well as the licensing and enforcement powers and other requirements in Fisheries Management
+Plan.
+25.
+Marking and protection of set ﬁshing gears
+The operator of any ﬁshing vessel in the Exclusive Economic Zone or of any Tanzanian ﬁshing vessel
+within the area of competence of a relevant RFMO shall ensure that ﬁshing gear set in the sea is clearly
+marked in a manner prescribed in the Regulations.
+26.
+Control of ﬁshing efforts
+The Minister may, in consultation with the Executive Committee and the Minister responsible for
+ﬁsheries in Tanzania Zanzibar, make regulations prescribing for control of ﬁshing efforts including Fish
+Aggregating Devices; ﬁsh on data buoys, ﬁshing methods and gears, the use of aircraft and artiﬁcial light.
+27
+Prohibition to tamper with, use or destroy property of another in Exclusive Economic
+Zone
+(1)
+A person shall not, within the Exclusive Economic Zone—
+(a)
+remove any ﬁsh from any ﬁshing gear unless such person is the owner or is acting with the
+authority of the owner;
+(b)
+tamper with, destroy, damage or impair the functioning of any ﬁshing gear which belongs to
+another person;
+(c)
+tamper with, destroy, damage, remove or take any part of a ﬁsh aggregating device, artiﬁcial
+reef, mooring buoy, ﬂoat, trap or other devices which have been authorized and deployed in
+accordance with this Act and belongs to another person; or
+(d)
+engage in ﬁshing for ﬁsh aggregated by, or within half a nautical mile from a ﬁsh aggregating
+device that belo ngs to another person, unless such other person has expressly been given
+permission to do so.
+(2)
+Nothing in this section shall limit powers of an authorized ofﬁcer or prevent the disposal of
+unauthorized gear or equipment in accordance with this Act.
+(3)
+Any person who contravenes this section commits an offence and shall, on conviction be liable to a
+ﬁne not exceeding the maximum amount set out in the Second Schedule to this Act.
+(4)
+For the purposes of this section, “property” includes things and rights that can be owned or that
+have a monetary value, and includes ﬁshing vessels, gear and any ﬁsh caught, enmeshed, encircled
+or controlled by a person.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+28.
+Prohibition to use, possess on vessel, import, purchase or sell prohibited gear
+(1)
+A person shall not—
+(a)
+use for ﬁshing any ﬁshing gear which does not conform to requirements of this Act and no
+operator of a vessel shall, where it is prohibited, permit such ﬁshing gear on board any vessel
+in the Exclusive Economic Zone; or
+(b)
+import, buy or sell a driftnet or any other ﬁshing gear prohibited under this Act.
+(2)
+A person who contravenes this section commits an offence and shall, on conviction, be liable
+to a ﬁne not exceeding the maximum amount set out in the Second Schedule to this Act, and in
+addition, the prohibited gear shall be seized by the court.
+29.
+Prohibition of interference with inspected ﬁsh and ﬁsh products
+(1)
+A person shall not, except with the written permission of the Director General:
+(a)
+remove, alter or interfere with a trade description, seal, stamp or other mark applied to
+a container or a container system unit containing any ﬁsh or ﬁsh product that has been
+inspected by an authorized ofﬁcer;
+(b)
+add to, remove from or otherwise change the composition of any consignment of ﬁsh that
+has been certiﬁed as inspected by an authorized ofﬁcer; or
+(c)
+unseal or leave unsealed any boxes that have been inspected by an authorized ofﬁcer.
+(2)
+A person who contravenes this section commits an offence and shall, on conviction, be liable
+to a ﬁne not exceeding the maximum amount set out in the Second Schedule to this Act, and in
+addition, any ﬁsh or ﬁsh products shall be seized by the court.
+30.
+Prohibition of possession, trade or export of ﬁsh or ﬁsh products
+(1)
+A person shall not buy, sell, possess, export or otherwise trade ﬁsh or ﬁsh products taken or
+obtained in contravention of this Act.
+(2)
+A person who contravenes this section commits an offence and shall, upon conviction, be liable
+to a ﬁne not exceeding the maximum amount described in the Second Schedule to this Act, and in
+addition, all ﬁsh or ﬁsh products shall be seized by the court.
+31.
+Prohibition of trade of ﬁsh and ﬁsh products taken or obtained in contravention of
+laws of another State
+(1)
+A person shall not, in any area under the jurisdiction of the United Republic, on their own account
+or in any other capacity—
+(a)
+cause or permit a person acting on their behalf to take, import, export, land, transship,
+transport, trade, sell, receive, acquire or buy any ﬁsh or ﬁsh product that was caught in
+contravention of the laws of another state; or
+(b)
+use or permit a vessel to be used to engage in ﬁshing or related activities for a purpose
+referred to in paragraph (a).
+(2)
+This section applies to all persons, vessels, ﬁshing, related activities and other activities governed
+by this Act.
+(3)
+In this section, “illegal ﬁsh or ﬁsh product” means ﬁsh or ﬁsh product taken, possessed, transported
+or sold in violation of any law or regulation of another state or of any international conservation
+and management measure.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(4)
+Any person who contravenes this section commits an offence and shall, on conviction, be liable to a
+ﬁne not exceeding the maximum amount set out in the Second Schedule to this Act.
+(5)
+Where an international agreement with another State provides for a ﬁne, penalty or other
+determination or any portion of it to be remitted to that State on conviction or other process, such
+remittance shall be made after all costs and expenses incurred by the United Republic have been
+deducted.
+32.
+Declaration of and prohibitions respecting protected, threatened or endangered
+species
+(1)
+The Minister may, on the advice of the Director General and in consultation with the Minister
+responsible for ﬁsheries in Tanzania Zanzibar and the Ministers responsible for environment in
+Mainland Tanzania and Tanzania Zanzibar, by order published in the Gazette, declare any ﬁsh as
+protected, threatened or endangered:
+(a)
+that are designated as protected or endangered under an international agreement; or
+(b)
+that the Director General recommends to be declared as protected, threatened or
+endangered, based on the best available scientiﬁc evidence.
+(2)
+A person shall not take, land, sell, deal in, transport, receive, buy, possess, import or export any ﬁsh
+or ﬁsh product declared as protected or endangered in accordance with this section.
+(3)
+A person who contravenes subsection (2) commits an offence and shall, on conviction, be liable to a
+ﬁne not exceeding the maximum amount set out in the Second Schedule to this Act, and in addition
+the ﬁsh or ﬁsh products shall be seized by the court.
+33.
+Designation of zones or areas
+(1)
+The Minister may, upon the recommendation of the Executive Committee and in consultation with
+the Minister responsible for ﬁsheries in Tanzania Zanzibar, and by order published in the Gazette,
+declare any zone or area within the Exclusive Economic Zone for:
+(a)
+purpose that is consistent with the objectives of this Act;
+(b)
+the conservation, management or protection of ﬁshery resources;
+(c)
+the development of the ﬁshing industry in the United Republic; or
+(d)
+any other purposes that are consistent with the objectives of this Act.
+(2)
+The Director General shall, as appropriate, ensure the development and implementation of
+conservation and management measures for any zone or area established pursuant to subsection
+(1), and effectively monitor the activities and attainment of purposes for which they were
+established.
+(3)
+A person shall not engage, permit or allow any other person to engage in any activity that:
+(a)
+is prohibited under an order made pursuant to subsection (1);
+(b)
+results in destruction or adverse impacts on the ﬁshery resource in the zone or area declared
+pursuant to subsection (1); or
+(c)
+causes the objective of establishing such area to be unattainable.
+(4)
+A person who contravenes subsection (3) commits an offence and shall, on conviction, be liable to a
+ﬁne not exceeding the maximum amount set out in the Second Schedule to this Act:
+Provided that in the event of contravention of subsection (3)(b), the offender shall be liable to full
+compensation for any destruction or adverse impacts and restoration of the zone or area to its
+original state.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+34.
+Marine environmental quality
+(1)
+A person shall not introduce into the Exclusive Economic Zone, directly, indirectly, deliberately or
+accidentally, any deleterious substance, including substances which may have toxic, hazardous or
+other harmful properties or effects in relation to ﬁsh or marine environment.
+(2)
+The operator of any ﬁshing vessel shall:
+(a)
+take back to port for disposal any unused bait and waste generated on a ﬁshing vessel by ﬁsh
+processing or other human activities; and
+(b)
+carry out bunkering operations in compliance with subsection (1).
+(3)
+A person shall not, without a written authorization of the Director General, leave in or in a position
+to enter the Exclusive Economic Zone any ﬁshing gear or any other non-biodegradable object used
+for ﬁshing after the termination of ﬁshing activity, except in an emergency when the incident is
+promptly reported to the Director General.
+(4)
+The Director General may cause the ﬁshing gear or any other non-biodegradable object referred
+to in subsection (3) to be removed by any other person authorized for that purpose, and any cost
+incurred in connection with such removal may be recovered from the person or persons responsible
+for leaving the gear or object.
+(5)
+A person who contravenes subsections (1), (2) or (3), commits an offence and shall, on conviction,
+be liable to a ﬁne not exceeding the maximum amount set out in the Second Schedule to this
+Act, and be liable for full compensation in respect of any loss or damage as well as the full cost of
+restoring the affected habitat to its previous state.
+Part V – Requirements for ﬁshing vessels and ﬁsheries access
+(a) – General Requirements for Fishing Vessels
+35.
+Licences, authorization or other permission required
+(1)
+A person shall not, being an operator of a ﬁshing vessel, engage in any ﬁshing activities unless such
+person has a valid and applicable licence, authorization or other permission issued in accordance
+with this Act.
+(2)
+Subject to subsection (1), the terms and conditions of licence, authorization and other permission
+shall be prescribed in the Regulations.
+(3)
+A person who contravenes the provision of subsection (1) commits an offence and on conviction,
+shall be liable to a ﬁne not exceeding the maximum amount set out in the Second Schedule to this
+Act, and in addition, all ﬁsh or ﬁsh products shall be seized by the court.
+[subsection (3) added by section 6 of Act 12 of 2024]
+36.
+Terms and conditions for compliance by holders of licenses, authorizations or other
+permissions
+(1)
+The holder of a licence, authorization or other permission issued under this Act shall:
+(a)
+comply with the terms and conditions of the licence, authorization or other permission;
+(b)
+comply with this Act, and any other written law, applicable Access Agreement and any
+applicable international conservation and management measure; and
+(c)
+comply with all relevant provisions of the laws of the United Republic relating to
+navigational standards, seaworthiness and safety of vessels at sea.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(2)
+A person who contravenes this section commits an offence and shall, on conviction, be liable
+to a ﬁne not exceeding the maximum amount set out in the Second Schedule to this Act, and in
+addition, the person's licence may be suspended or cancelled.
+37.
+Gear stowage
+(1)
+The operator of a:
+(a)
+ﬁshing vessel in any place or at any time in the Exclusive Economic Zone if it is not licensed
+or authorized for ﬁshing or related activities, or where this Act or any written law prohibits
+ﬁshing or related activities; or
+(b)
+Tanzanian ﬁshing vessel when navigating in areas beyond the Exclusive Economic Zone
+where it has not been authorized for ﬁshing or related activities pursuant to this Act,
+shall ensure that all gear on board is at all times stowed or secured in such a manner that it is not
+readily available for ﬁshing.
+(2)
+An operator who contravenes this section commits an offence and shall, on conviction, be liable to
+a ﬁne set out in the Second Schedule to this Act.
+38.
+Prohibitions on use of ﬁshing vessels for transnational organized crime
+(1)
+A person, being an operator of any ﬁshing vessel in the Exclusive Economic Zone, or of a ﬁshing
+vessel registered in the United Republic that is within or beyond areas under national jurisdiction of
+the United Republic shall not-
+(a)
+use the ﬁshing vessel; or
+(b)
+cause or allow the ﬁshing vessel to be used, whether or not there was knowledge or intention
+of such use,
+for any purpose related to transnational organized crime.
+(2)
+A person, being a member of, or associated with a transnational criminal group shall not be
+permitted to engage in any activity under this Act, and any licence, authorization or other
+permission issued without knowledge of such association shall be immediately cancelled upon
+reasonable proof of such membership or association.
+(3)
+A person who contravenes this section commits an offence and shall, on conviction, be liable to
+a ﬁne not exceeding the maximum amount as set out in the Second Schedule to this Act, or to a
+term of imprisonment not exceeding ten years, or to both, and such person shall not be issued
+with a licence, authorization or other permission for any activity within the scope of this Act for a
+minimum period of ten years from the time the contravention was established.
+39
+Trans-shipment at sea prohibited
+(1)
+A person shall not engage in trans-shipment activities at sea:
+(a)
+in the Exclusive Economic Zone; or
+(b)
+in respect of any national of the United Republic including any Tanzanian ﬁshing vessel, in
+areas beyond national jurisdiction,
+except in accordance with a written permission under section 29 of this Act.
+(2)
+A person who contravenes this section commits an offence and shall, on conviction, be liable to a
+ﬁne not exceeding the maximum amount set out in the Second Schedule to this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+18
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+40.
+Clearance for registration of ﬁshing vessels in United Republic
+(1)
+A person who intends to register a ﬁshing vessel within the United Republic under the law
+relating maritime transport shall, prior to an application for registration request a clearance
+letter from the Director General.
+(2)
+A clearance letter for registration under subsection (1) shall be issued by the Director
+General in a manner prescribed in the regulations.
+(b) – National ﬁshing vessels
+41.
+Requirements for nationals ﬁshing vessels in areas beyond national jurisdiction
+(1)
+All nationals of the United Republic and the operators of any Tanzanian ﬁshing vessel operating or
+engaging in any ﬁshing or related activities in areas beyond national jurisdiction shall:
+(a)
+comply with applicable international conservation and management measures;
+(b)
+not undermine the effectiveness of international conservation and management measures in
+an area to which such measures apply; and
+(c)
+when in waters under the national jurisdiction of another state, comply with the legislation
+of such state.
+(2)
+Where any Tanzanian ﬁshing vessel is used in contravention of subsection (1), the operator of such
+vessel commits an offence, and shall, on conviction, be liable to a ﬁne not exceeding the maximum
+amount set out in the Second Schedule to this Act.
+42.
+Requirements for conditions of personnel on board in vessels in areas beyond national
+jurisdiction and licensed vessels in United Republic Exclusive Economic Zone
+(1)
+The operator of any:
+(a)
+Tanzanian ﬁshing vessel, of twenty four meters in length overall or above, or of less than
+twenty four meters in length overall that remains at sea for three days or more, or navigates
+beyond the Exclusive Economic Zone, at all times, while within the Exclusive Economic Zone
+or beyond the national jurisdiction of the United Republic; and
+(b)
+foreign ﬁshing vessel carrying a valid and applicable licence, authorization or other
+permission granted for any activity within the scope of this Act, while in the Exclusive
+Economic Zone or any other place under the jurisdiction of the United Republic,
+shall comply with all requirements of the International Labour Organization Work in Fishing
+Convention, No. 188 of 2007 and other related International Conventions, and in particular shall
+implement such requirements that may be prescribed or required by the Director General.
+(2)
+A person who contravenes this section commits an offence and shall, on conviction, be liable to a
+ﬁne not exceeding the maximum amount set out in the Second Schedule to this Act.
+43.
+Fishing beyond Exclusive Economic Zone of United Republic
+(1)
+A person who intends to ﬁsh or undertake ﬁshing related activities beyond the United Republic
+Exclusive Economic Zone shall, before commencing intended ﬁshing activities, be required to apply
+for a certiﬁcate of authorization to ﬁsh from the Director General.
+(2)
+The Director General shall, upon receipt of application under subsection (1), issue a certiﬁcate of
+authorization to ﬁsh in a manner prescribed in the regulations.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+19
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(3)
+A person who is granted Certiﬁcate of Authorization to Fish under this Act and who undertakes
+ﬁshing or ﬁshing related activities beyond Exclusive Economic Zone of the United Republic shall be
+bound by conditions prescribed in the regulations.
+44.
+Requirements for Tanzanian vessels to provide cooperation in other states' ports
+(1)
+The operator of each Tanzanian ﬁshing vessel shall:
+(a)
+cooperate fully with inspections carried out in the ports of other states in accordance with
+their laws and procedures; and
+(b)
+engage in any use of port, including landing, transshipping, packaging or processing
+ﬁsh or using other port services, in a port state identiﬁed by a relevant regional ﬁsheries
+management organization in accordance with, or in a manner consistent with, applicable
+international or regional instruments relating to port state measures.
+(2)
+Any operator of a Tanzanian ﬁshing vessel who contravenes this section commits an offence
+and shall, on conviction, be liable to a ﬁne set out in the Second Schedule to this Act, and the
+authorization of the ﬁshing vessel may be cancelled.
+45.
+Provisions for incentives to citizens intending to undertake ﬁshing activities
+(1)
+For the purpose of promoting access to and ﬁsheries in the Exclusive Economic Zone, the Authority
+may—
+(a)
+on application by citizens or entities owned by citizens of the United Republic;
+(b)
+after consultation with the Ministers responsible for ﬁsheries in Mainland Tanzania and
+Tanzania Zanzibar; and
+(c)
+subject to the list of incentives issued pursuant to subsection (2) and the regulations
+prescribed pursuant to subsection (3),
+recommend to the relevant institutions responsible for investment incentives in Mainland Tanzania
+and Tanzania Zanzibar for provision of incentives for matters regulated under this Act.
+(2)
+The Minister may, after consultation with the Minister responsible for ﬁsheries in Tanzania
+Zanzibar and by notice in the Gazette, prescribe a list of incentives to be granted under subsection
+(1).
+(3)
+The Minister may after consultation with the Minister responsible for ﬁsheries in Tanzania
+Zanzibar make regulations prescribing for procedures and manner for application of incentives
+under this section.
+(c) – Foreign Fishing Vessels and Fisheries Access
+46.
+Foreign ﬁshing vessels to comply with legislation of United Republic
+(1)
+Unless otherwise provided in this Act, no foreign ﬁshing vessel shall be used for ﬁshing or related
+activities in the Exclusive Economic Zone except under and in accordance with an applicable
+ﬁsheries access agreement, licence or other permission for activities within the scope of this Act.
+(2)
+The owner or the operator of a foreign ﬁshing vessel who contravenes sub section (1), commits an
+offence and shall, upon conviction be liable to a ﬁne not exceeding the maximum amount set out in
+the Second Schedule to this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+20
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+47.
+Fisheries access by foreign ﬁshing vessels
+(1)
+The foreign ﬁshing vessels may be used in the Exclusive Economic Zone for ﬁshing or related
+activities subject to a written agreement made in accordance with this Act, any applicable Fisheries
+Management Plan, international agreement, ﬁsheries management agreement and national policy
+or strategy, and subject to stated terms and conditions.
+(2)
+The Minister may, in consultation with the Minister responsible for ﬁsheries in Tanzania Zanzibar
+and after consultation with Executive Committee, enter into an agreement referred to in subsection
+(1) with states or regional economic integration organizations by way of an international
+agreement, joint venture or other written agreement or arrangement.
+(3)
+The Director General may enter into an agreement referred to in subsection (1) by way of written
+agreement with:
+(a)
+a ﬁshing association or similar body;
+(b)
+a publicly incorporated company; or
+(c)
+such other persons or bodies as may be agreed by the Executive Committee.
+(4)
+The Minister may make regulations prescribing procedure and requirements for ﬁsheries access by
+foreign ﬁshing vessels.
+48.
+Fisheries Management Agreement
+The Minister may, upon the recommendation of the Director General, enter into a Fisheries Management
+Agreement, other than an Access Agreement, with other states for purpose of cooperation or coordination
+of ﬁsheries management measures.
+49.
+Requirements for joint venture and charter agreements and vessel licensing for
+foreign ﬁshing vessels
+(1)
+No agreement governing joint ventures or the chartering of any foreign ﬁshing vessel for ﬁshing or
+ﬁshing related activities within or beyond the Exclusive Economic Zone, whether or not it involves
+changing the registration of the vessel, shall be valid unless it is approved by the Ministers on the
+advice of the Director General.
+(2)
+A joint venture or charter agreement may be approved if the following requirements are fully met:
+(a)
+a charter agreement vests operational control of the foreign ﬁshing vessel to a Tanzanian
+citizen, resident or registered company;
+(b)
+the joint venture or charter agreement provides clearly identiﬁable beneﬁts with no adverse
+effects to the United Republic, its ﬁsheries or its marine environment, including:
+(i)
+development of the Tanzanian ﬁshing industry;
+(ii)
+training of Tanzanian citizens;
+(iii)
+foreign exchange earnings for the United Republic;
+(iv)
+investment in the United Republic;
+(v)
+landing and domestic distribution activities;
+(vi)
+development of export activities; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+21
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(vii)
+establishment of a company under the Companies Act of Mainland Tanzania or the
+Companies Act of Tanzania Zanzibar with speciﬁed ownership, control and equity by
+Tanzanian citizens;
+[Cap. 212]
+(c)
+the joint venture, charter agreement, right or vessel approved under this Act shall:
+(i)
+be registered in Mainland Tanzania or Tanzania Zanzibar;
+(ii)
+pay taxes and satisfy other ﬁnancial obligations fully and promptly;
+(iii)
+comply with all applicable laws in the United Republic;
+(d)
+a legally binding undertaking is submitted that all ﬁnancial obligations of the foreign ﬁshing
+vessel will be met promptly and effectively, including payment of all fees and any applicable
+ﬁne, penalty or other determination which may result from the vessel's activities; and
+(e)
+in respect of a charter agreement, that the ﬂag state is responsible for exercising full and
+effective control over the vessel when it is in areas beyond the national jurisdiction of the
+United Republic.
+(3)
+Unless a company is otherwise established under a joint venture or charter agreement, where
+the operator of the foreign ﬁshing vessel is a company incorporated outside the United Republic
+and doing business within the United Republic, it shall establish a place of business within the
+United Republic that includes the requirements for signiﬁcant beneﬁt to the United Republic as
+provided for under subsection (2)(b) and shall comply with the requirements of the Companies Act
+of Mainland Tanzania and Tanzania Zanzibar.
+[Cap. 212]
+(4)
+Any vessel ﬁshing under an approved charter agreement shall be subject to all requirements of this
+Act in respect of foreign ﬁshing vessels, including licensing and compliance agreements.
+50.
+Agents
+(1)
+The operator of each foreign ﬁshing vessel that applies for a licence under this Act shall designate
+a corporate person as an agent authorized to accept on behalf of such vessel service of process and
+any notices required to be served on the vessel and to provide such information as may be required
+under this Act with respect to the vessel and its activities, operator, master and crew members.
+(2)
+A corporate person may be designated as agent only if it has been established pursuant to the laws
+applicable in the United Republic, and has provided full and correct information to the Director
+General as prescribed in the regulations.
+Part VI – information, data and statistics
+51.
+Establishment of information system and register
+(1)
+There shall be established and maintained an information system and a register in order to meet
+national, regional and international requirements relating to information and data, and for
+purposes of supporting the objectives of this Act.
+(2)
+The information system shall contain such information, data and statistics as may be prescribed in
+the regulations.
+(3)
+The Director General shall appoint a registrar and assistant registrar of ﬁshing licences and
+authorizations from amongst licensing ofﬁcers who shall keep and maintain the register.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+22
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+52.
+Public access to information
+A person may, upon payment of such fee as may be prescribed by the Director General, access any non-
+conﬁdential information from the register.
+53.
+Conﬁdential information
+(1)
+Any person carrying out duties or responsibilities under this Act shall not, unless authorized under
+this Act or in accordance with data conﬁdentiality policy and procedures of a relevant regional
+ﬁsheries management organization, reveal conﬁdential information acquired by virtue of their
+duties and responsibilities to any person not having such duties and responsibilities.
+(2)
+The Minister may make regulations prescribing the manner of revealing conﬁdential information.
+(3)
+For the purposes of this Act, “conﬁdential information” means information referred to under
+section 54 and includes information that the Director General declares to be conﬁdential.
+54.
+Conﬁdentiality of information in relation to vessel monitoring operations centre
+(1)
+Information received and recorded by the equipment in the vessel monitoring operations centre
+shall be treated as conﬁdential and may only be revealed:
+(a)
+to a person who is gathering information in order to decide whether criminal proceedings
+may be instituted against any person;
+(b)
+to a prosecutor or legal representative who requires such information for the purpose of
+prosecuting or defending criminal proceedings;
+(c)
+to a person who is empowered to ensure compliance of the United Republic with obligations
+under international law;
+(d)
+to a relevant regional ﬁsheries management organization, in accordance with its policy on
+conﬁdentiality;
+(e)
+when the revealing of such information is necessary in order to conduct search or rescue
+operations in relation to any vessel; and
+(f)
+where the operator of the relevant ﬁshing vessel gives permission for the revealing of the
+information.
+(2)
+A person who obtains information for a purpose referred to in subsection (1) shall use the
+information for the purpose as requested and such information shall not be revealed to any other
+person.
+(3)
+A person who reveals or uses the information contrary to this section commits an offence and shall,
+on conviction, be liable to a ﬁne set out in the Second Schedule to this Act.
+55.
+Technical requirements for Vessel Monitoring System
+(1)
+The Director General shall approve the technology to be used in relation to the Vessel Monitoring
+System required pursuant to this Act.
+(2)
+The Director General may, in writing, prescribe or determine, technical requirements for mobile
+transceiver units.
+(3)
+Any operator who fails to comply with the technical requirements designated by the Director
+General pursuant to subsection (2) in respect of the registered mobile transceiver unit commits an
+offence and shall, on conviction, be liable to a ﬁne set out in the Second Schedule to this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+23
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(4)
+The Director General may suspend or cancel the certiﬁcate of registration of a vessel where he is
+satisﬁed on reasonable grounds that part or all of the technical requirements designated pursuant
+to this Act are not being fulﬁlled.
+56.
+Ownership of information
+Ownership of any information required to be reported, notiﬁed or otherwise given to the Authority and
+all information generated by mobile transceiver units or similar device that is part of a vessel monitoring
+system or Automatic Identiﬁcation System under this Act shall be vested in the Authority.
+57.
+Information sharing
+The Director General may prepare ﬁsheries and vessel statistics and share the same with the Food and
+Agricultural Organization of the United Nations, regional or international organizations which the United
+Republic is a party.
+58.
+Information to be submitted to relevant RFMOs and others
+The Director General shall ensure that such information in relation to foreign ﬁshing vessels and
+Tanzanian ﬁshing vessels that hold a valid and applicable licence or authorization is submitted in
+electronic format, to a relevant regional ﬁsheries management organisation as may be required by an
+applicable international conservation and management measure.
+Part VII – Quality control, import and export
+59.
+Quality control for export of ﬁsh
+(1)
+The Minister may, in consultation with the Executive Committee and the Minister responsible for
+ﬁsheries and ﬁsh products in Tanzania Zanzibar and on adoption of any applicable international
+conservation and management measure or international agreement, make regulations imposing
+or prescribing conditions, speciﬁcations or any requirement on any matter of quality of ﬁsh or ﬁsh
+products to be exported, including processing establishments.
+(2)
+The Minister shall, in consultation with the Minister responsible for ﬁsheries in Tanzania Zanzibar,
+designate a competent authority for quality control of ﬁsh or ﬁsh products to be exported.
+(3)
+A person who fails to comply with any condition, speciﬁcation or requirement prescribed in the
+regulations made under subsection (1), commits an offence and shall, on conviction, be liable to a
+ﬁne set out in the Second Schedule to this Act.
+60.
+Documentation required for import, export or re-export
+(1)
+The Director General shall ensure implementation of statistical documentation requirements of a
+relevant regional ﬁsheries management organization for import, export or re-export of such species
+in accordance with such requirements as may be prescribed and by requiring:
+(a)
+submission of statistical documents by any person who imports, causes to import or intends
+to import any species of ﬁsh into the United Republic, including such statistical documents
+that may be adopted by a relevant regional ﬁsheries management organization or prescribed
+under this Act;
+(b)
+validation by a government ofﬁcial or other authorized persons or institution of the ﬂag
+state of the vessel that harvested targeted species, if the vessel is operating under a charter
+arrangement, by a government ofﬁcial or other authorized persons of the exporting state;
+and
+(c)
+validation of a re-export certiﬁcate by the Director of Fisheries for Mainland Tanzania or
+Tanzania Zanzibar as the case may be.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+24
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(2)
+The operator of any ﬁshing vessel or any person who imports or causes to be imported an
+illegitimate shipment as may be prescribed in the regulations or any person who exports, causes
+to be exported or intends to export or re-export ﬁsh from the United Republic contrary to any
+requirements made under this Act commits an offence and shall, on conviction, be liable to a ﬁne
+set out in the Second Schedule to this Act.
+Part VIII – Monitoring, control and surveillance
+61.
+Monitoring, control and surveillance
+(1)
+The Authority shall ensure compliance with, and enforce the provisions of this Act, applicable
+international conservation and management measures and relevant international obligations of the
+United Republic through effective monitoring, control and surveillance.
+(2)
+Monitoring, control and surveillance shall be carried out by ﬁshery inspectors, authorized ofﬁcers,
+observers and such other ofﬁcers as the Director General may determine.
+(3)
+The persons under subsection (2) shall have powers, authorities and responsibilities as provided for
+in this Act and any other relevant law.
+(4)
+The Authority may, in discharging its duties, be equipped with such vehicles, aircrafts, patrol
+boats, communications equipment and any other equipment necessary for efﬁcient and effective
+implementation of the provisions of this Act.
+62.
+Port State Measures application and implementation
+(1)
+The Port State Measures application and implementation shall apply to:
+(a)
+foreign ﬁshing vessels and ﬁshing vessels not entitled to ﬂy the ﬂag of the United Republic
+that are seeking entry to a port or are in a port of the United Republic, except for:
+(i)
+ﬁshing vessels of a neighbouring state that are engaged in artisanal ﬁshing for
+subsistence, provided that there is cooperation between the United Republic and
+such neighbouring state to ensure that such ﬁshing vessels do not engage in illegal,
+unreported and unregulated “IUU” ﬁshing; and
+(ii)
+container vessels that are not carrying ﬁsh or, if carrying ﬁsh, are ﬁsh that have been
+previously landed, provided that there are no clear grounds for suspecting that such
+vessels have engaged in ﬁshing related activities in support of IUU ﬁshing; persons,
+vessels, vehicles, aircraft, export facilities or places engaged in or otherwise connected
+with any activity falling within the scope of this Act; and
+(b)
+all ﬁshing and ﬁshing related activities in support of such ﬁshing—
+(i)
+in areas over which the United Republic exercises jurisdiction or sovereign rights; or
+(ii)
+in areas beyond national jurisdiction—
+(aa)
+by nationals of the United Republic, including ﬁshing vessels, persons and all
+persons on board such vessels or dealing with them or having any relevant
+relationship to them, to the extent that it does not conﬂict with the jurisdiction
+of another state;
+(bb)
+as required pursuant to this Act, international agreement, relevant regional
+ﬁsheries management organization or applicable international conservation
+and management measures; and
+(cc)
+otherwise in relation to illegal, unreported and unregulated “IUU” ﬁshing
+and ﬁshing related activities in support of such ﬁshing consistent with
+international law.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+25
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(2)
+For the purposes of this section, the provisions of the First Schedule to this Act shall have effect to
+the illegal, unreported and unregulated “IUU” ﬁshing.
+63.
+Designation of ports
+(1)
+The Ministers shall, in consultation with the Ministers responsible for maritime authorities—
+(a)
+designate and publicise the port or ports to which foreign ﬁshing vessels may request entry;
+and
+(b)
+provide a list of each port designated pursuant to paragraph (a) to any international
+organization and to any relevant regional ﬁsheries management organization in accordance
+to an applicable conservation and management measure.
+(2)
+The Minister may, by regulations, prescribe the manner and procedure for port entry, inspection
+and use of ports by ﬁshing vessel.
+64.
+Hot pursuit
+(1)
+A ﬁshery inspector or authorised ofﬁcer shall, in accordance with the Territorial Sea and Exclusive
+Economic Zone Act or any other relevant law, have power to pursue a vessel beyond waters of the
+United Republic based on evidence from:
+(a)
+vessel monitoring system;
+(b)
+geographical positioning system;
+(c)
+air photographing;
+(d)
+satellite system; or
+(e)
+any other accepted international technological communication system.
+[Cap. 238]
+(2)
+A ﬁshery inspector or authorised ofﬁcer shall, in the exercise of the right of hot pursuit take into
+consideration relevant bilateral, regional or international instrument to which the United Republic
+is a party.
+(3)
+A ﬁshery inspector or any authorized ofﬁcer shall, after exercising powers under subsection (1),
+inform the Director General who through the Ministry responsible for foreign affairs shall further
+inform the embassy of the ﬂag state.
+(4)
+An operator of any ﬁshing vessel who fails to comply with the order to stop or with any powers
+exercised by a ﬁsheries inspector or authorized ofﬁcer, commits an offence and shall, on conviction,
+be liable to a ﬁne set out in the Second Schedule to this Act, and the licence or authorization of the
+ﬁshing vessel may be cancelled and ﬁsh or ﬁsh products on board be forfeited.
+Part IX – Arrest, seizure, disposal, release and forfeiture of seized items
+65.
+Arrest or detention and release of foreign ﬁshing vessels and crew or members
+(1)
+In cases of arrest or detention of foreign ﬁshing vessels for a contravention of this Act, the Director-
+General shall promptly notify the ﬂag state, through appropriate channels, on action taken and
+penalties subsequently imposed.
+(2)
+Any foreign ﬁshing vessels and its crew arrested for the contravention of any provisions of this Act
+relating to any act of ﬁshing or ﬁshing related activity shall be promptly released upon the posting
+of a reasonable bond or other security in the manner provided for under this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+26
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+66.
+Seizure of vessels, aircraft, etc.
+(1)
+The Director General or an authorized ofﬁcer may seize:
+(a)
+any vessel or other conveyance, ﬁshing gear, implement, appliance, material, container,
+goods, equipment or thing which the Director General or an authorized ofﬁcer believes on
+reasonable grounds is being, has been or is intended to be used in the commission of an
+offence under this Act;
+(b)
+any ﬁsh or ﬁsh product, including any other ﬁsh with which such ﬁsh are intermixed,
+and the authorized ofﬁcer believes on reasonable grounds are being or have been taken,
+killed, transported, bought or sold or have been found in the possession of any person in
+contravention of this Act;
+(c)
+any article, record or thing that the Director General or an authorized ofﬁcer believes on
+reasonable grounds may provide evidence of an offence under this Act or contravention of an
+applicable international conservation and management measure;
+(d)
+any passport and seaman's record book:
+(i)
+of the master and crew of a vessel directed to return to and remain in port pursuant to
+this Act until the vessel is permitted to depart;
+(ii)
+of any person arrested, until that person is brought before a court; or
+(iii)
+pursuant to any order of the court; and
+(e)
+any other item which the authorized ofﬁcer has reasonable grounds to believe has been:
+(i)
+or is being used or intended to be used to commit an offence under this Act;
+(ii)
+forfeited under this Act; or
+(iii)
+unlawfully removed from custody under this Act.
+(2)
+An authorized ofﬁcer shall deliver anything seized under subsection (1) into the custody of the
+Director General who shall ensure its safety under such procedures as may be prescribed.
+(3)
+A written notice of the seizure and grounds for such seizure shall be given to the person from whom
+any article or thing was seized or to any other person whom the authorized ofﬁcer believes is the
+owner or person otherwise entitled to possession of the article or thing seized.
+(4)
+For purposes of this section, a vessel's equipment, gear, furniture, appurtenances, stores and cargo
+shall be deemed to form part of the vessel.
+67.
+Disposal of perishable seized goods
+(1)
+Any perishable item, including ﬁsh and ﬁsh products, that has been seized or conﬁscated under this
+Act is subject to disposition by the Director General who may, after consultation with the Director
+of Public Prosecutions:
+(a)
+sell or authorize its sale;
+(b)
+otherwise dispose of the item at such time and place as the Director General determines; or
+(c)
+destroy the item.
+(2)
+The Director General shall notify the owner or apparent owner of any perishable item seized at a
+reasonable time before selling the item in accordance with subsection (1), and such owner or his
+nominee may be present at the sale.
+(3)
+Where the Director General cannot ascertain the true ownership of an item at the time of seizure,
+he shall make reasonable enquiries to ascertain the true owner, and if he has not ascertained the
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+27
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+true owner within a reasonable time, taking into account the perishable nature of the item seized,
+he may sell, dispose of or destroy the item in accordance with subsection (1).
+(4)
+A purchaser for valuable consideration of any item sold under this section shall derive good and
+unencumbered title in respect of that item.
+(5)
+All items seized pursuant to this Act, and the proceeds from the sale of such items, shall be held in
+trust by the Director General until—
+(a)
+the Director of Public Prosecutions decides not to lay any information or charge in respect of
+any alleged offence which relates to the seizure of the item; or
+(b)
+the Court—
+(i)
+has completed its proceedings in respect of a charge or information laid for an offence
+which relates to the seizure of the item; and
+(ii)
+has issued an order in relation to the proceeds of sale of the item.
+(6)
+The decision whether or not to lay any information or charge in respect of an alleged offence in
+relation to any item seized under this Act shall be made as soon as reasonably practicable after the
+item is seized, taken possession of or detained.
+(7)
+The Director General, ﬁshery inspector or an authorized ofﬁcer lawfully exercising any power under
+this Act shall not be liable for any spoilage or deterioration in the quality of any ﬁsh or other item
+seized, taken possession of, or detained.
+68.
+Release of seized items upon bond or other security
+(1)
+A person from whom any item was seized pursuant to this Act or the owner or person entitled to
+possession of such item may, within sixty days after the seizure, apply to the Court for the release
+of the item.
+(2)
+Upon receipt of an application under subsection (1) relating to the seizure of a foreign ﬁshing
+vessel, the Court shall order:
+(a)
+that the owner or operator of the vessel pay into court a bond, surety or other security having
+regard to:
+(i)
+the fair market value of the vessel and any items, including ﬁsh and ﬁsh products on
+board;
+(ii)
+the maximum ﬁne that applies for the offences or alleged offences that led to the
+seizure of the foreign ﬁshing vessel; and
+(iii)
+the costs likely to be recovered by the prosecution if a conviction is entered; and
+(b)
+that the vessel to be released upon receipt of the bond, surety or other security, subject to
+such conditions as the court may determine, unless the vessel is reasonably required as
+evidence in court proceedings or for any further investigation of offences under this Act.
+(3)
+Upon receipt of an application under subsection (1) that does not relate to the seizure of a foreign
+ﬁshing vessel, the Court may order—
+(a)
+that the owner or operator of the item pay into the court a bond, surety or other security
+having regard to—
+(i)
+the fair market value of the item and, in the case of a vessel, any other items including
+ﬁsh and ﬁsh products on board the vessel;
+(ii)
+the maximum ﬁne or ﬁnes that apply for the offences or alleged offences that led to
+the seizure of the item; and
+(iii)
+the costs likely to be recovered by the prosecution if a conviction is entered; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+28
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(b)
+the item to be released upon receipt of the bond, surety or other security and subject to such
+conditions as the court deems ﬁt.
+(4)
+In the event of an appeal from an order of forfeiture, the Court may, pending the ﬁnal disposition of
+the appeal and of any retrial or rehearing on remand—
+(a)
+continue any bond, surety or other security deposited in accordance with subsection (2) or
+(3); or
+(b)
+require an additional bond, surety or other security to be deposited with it.
+(5)
+Exoneration of any bond, surety or other security deposited in accordance with subsection (2) or (3)
+is conditional upon—
+(a)
+the return of the released item to the court without any impairment of its value; or
+(b)
+ﬁnal disposition of, or discontinuation of proceedings under this Act and payment of any
+ﬁnes, penalties and other determination imposed by the Court.
+(6)
+An item seized under this Act or a bond, surety or other security paid under subsection (2) or (3)
+shall be held until any proceedings under this Act have been disposed of or discontinued and any
+ﬁnes, penalties and other determinations imposed have been paid.
+(7)
+Where a bond, surety or other security has been paid under subsection (2) or (3) and the item has
+been released—
+(a)
+the sum paid in respect of the value of the vessel or property shall be forfeited from the
+bond, surety or other security;
+(b)
+any ﬁne or penalty ordered upon the conviction of any person who committed an offence
+which led to the seizure of the item shall be paid from the bond, surety or other security; and
+(c)
+any order for costs against a person accused of committing an offence against this Act which
+led to the seizure of the item shall be applied against the bond, surety or other security.
+69.
+Release of seized items by Director General or Court
+(1)
+Subject to subsection (2), the Director General shall immediately release an item seized under
+section 66 of this Act, or immediately release the proceeds from the sale of such item, to the person
+entitled to the item, where—
+(a)
+the Director of Public Prosecutions decides not to lay an information or charge;
+(b)
+the persons charged with the offences that led to the forfeiture of the item have all been
+acquitted; or
+(c)
+all court proceedings relating to offences which led to the forfeiture of the item have been
+ﬁnally disposed of without any order for forfeiture have being made in accordance with this
+Act.
+(2)
+The Court may direct:
+(a)
+that the release of any item seized or proceeds from the sale of the item under subsection (1),
+be contingent on payment of all ﬁnes, penalties, orders for costs and other determinations
+imposed in respect of any offence; and
+(b)
+that failing the payment referred to in paragraph (a), within the time allowed, the item
+seized be sold and the balance of the proceeds of sale be returned to the owner, his nominee
+or the apparent owner in accordance with this Act, after deducting all ﬁnes, penalties, orders,
+costs and other determinations imposed and the costs for the sale.
+(3)
+Notwithstanding anything in this section, where an authorized ofﬁcer returns to the water at the
+time of seizure any ﬁsh seized pursuant to this Act that he believes to be alive, the authorized
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+29
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+ofﬁcer shall have no criminal liability or civil liability to the person from whom the ﬁsh was seized,
+in the event of a decision being made not to lay an information or charge in respect of the ﬁsh or of
+the person being acquitted of the charge.
+70.
+Failure to comply with conditions of bond or other security
+Where a person to whom an item is released under section 69 fails to comply with the conditions of the
+bond or other security posted for release of that item:
+(a)
+the Director General may direct the item to be reseized at any time; or
+(b)
+the bond or security shall be automatically forfeited.
+71.
+Forfeiture
+(1)
+Where a court convicts a person of an offence against this Act, it may order the forfeiture of any of
+the following:
+(a)
+any ﬁsh, ﬁsh product, vessel, including its gear, furniture, accessories, stores, cargo and
+aircraft gear, equipment, explosive or noxious substance or other item taken, used or
+otherwise involved in the commission of the offence, or otherwise as may be provided in this
+Act;
+(b)
+where a vessel was used in the commission of the offence, any ﬁsh on board the vessel at the
+time of the offence;
+(c)
+where an export storage facility was used in the commission of the offence, any ﬁsh or ﬁsh
+product in the facility at the time of the offence; or
+(d)
+where any ﬁsh has been sold under section 67, the proceeds of the sale of the ﬁsh.
+(2)
+Notwithstanding section 67, where any ﬁsh or ﬁsh product which is subject to a ban imposed under
+this Act is seized and conﬁscated pursuant to this Act, it shall be forfeited.
+(3)
+Any person who is aggrieved by a decision made pursuant to subsection (2) may apply to the Court
+for relief.
+72.
+Disposal of forfeited items
+Any item or security forfeited or conﬁscated under this Act shall be the property of the Government.
+Part X – Jurisdiction, procedure and liabilities
+73.
+Jurisdiction and standing
+(1)
+Any act or omission committed in areas beyond national jurisdiction of the United Republic to
+which this Act applies which constitutes a contravention of this Act shall be dealt with and judicial
+proceedings taken as if such act or omission had taken place in the United Republic within the
+jurisdiction of the High Court of Tanzania or the High Court of Zanzibar.
+(2)
+Where an authorized person appointed under this Act is exercising any powers or performing duties
+conferred on such authorized person by this Act in areas beyond the Exclusive Economic Zone in
+connection with any act or omission of any person in contravention of this Act, that act or omission
+shall be deemed to have been committed within the jurisdiction of the High Court provided for
+under subsection (1).
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+30
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+74.
+Liability for loss or damage
+A person who commits an offence under this Act may, on conviction or a determination under summary
+proceedings, be liable to the United Republic for—
+(a)
+any loss or damage caused by the offence;
+(b)
+any costs incurred in detecting, apprehending, investigating or prosecuting the offence; and
+(c)
+any costs incurred in detaining or seizing any property, ﬁsh, article or thing in respect of that
+offence,
+and the amount of compensation for such loss, damage or costs may be awarded by the court or
+determined in summary proceedings as restitution in addition to, and recovered in the same manner as, a
+ﬁne or determination.
+75.
+Liability of operators
+In any proceedings under this Act, the act or omission of a crew member of a ﬁshing vessel or a person
+working in association with a ﬁshing vessel is deemed to be that of the operator of the vessel, unless
+otherwise expressly provided.
+Part XI – Evidence
+76.
+Presumptions
+(1)
+All ﬁsh found on board in any ﬁshing vessel which has been used in the commission of an offence
+under this Act shall be presumed to have been caught during the commission of that offence, unless
+the contrary is proved.
+(2)
+Where in any legal proceedings under this Act—
+(a)
+the place in which an event is alleged to have taken place is in issue, the place stated in the
+relevant entry in the logbook or other ofﬁcial record of any enforcement vessel or aircraft as
+being the place in which the event took place is presumed to be the place in which the event
+took place; and
+(b)
+the production of a written copy or extract of the entry certiﬁed by an authorized ofﬁcer as
+a true copy of the accurate extract shall be prima facie evidence of an entry in a logbook or
+other ofﬁcial record of an enforcement vessel or aircraft.
+(3)
+Where in any legal proceedings relating to an offence under this Act:
+(a)
+an authorized ofﬁcer or observer gives evidence of reasonable grounds to believe any ﬁsh to
+which the charge relates were taken in a speciﬁed area of the Exclusive Economic Zone; and
+(b)
+the court considers that, having regard to that evidence the grounds are reasonable,
+the ﬁsh shall be presumed to have been so taken, unless the contrary is proved.
+(4)
+Where in any legal proceedings for an offence under this Act—
+(a)
+an authorized ofﬁcer gives evidence of reasonable grounds to believe that any ﬁsh to which
+the charge relates were taken by the use of driftnets; and
+(b)
+the court considers that, having regard to the evidence, the grounds are reasonable, the ﬁsh
+shall be presumed to have been so taken, unless the contrary is proved.
+(5)
+Where any information is given in respect of any ﬁshing or related activity of a ﬁshing vessel, it is
+presumed to have been given by the operator, including the master, owner or charterer of the vessel
+concerned, unless it is proved that it was not given or authorized to be given by any of them.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+31
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(6)
+Any entry in writing or other mark in or on a log, chart or other document required to be
+maintained under this Act or used to record the activities of a ﬁshing vessel is deemed to be that of
+the operator, including the master, owner and charterer of the vessel.
+(7)
+Any position ﬁxing instrument on board a vessel or aircraft used for the enforcement of this Act is
+presumed to be accurate.
+77.
+Interfering with evidence
+(1)
+A person shall not interfere with evidence which may be related to an offence under this Act.
+(2)
+Without prejudice to the generality of subsection (1), a person shall not—
+(a)
+being on board any ﬁshing vessel being pursued, about to be boarded, being boarded or
+notiﬁed that it will be boarded by an authorized ofﬁcer, whether within or beyond the
+Exclusive Economic Zone, throw overboard or destroy any ﬁsh, ﬁsh product, equipment,
+document, explosive, noxious substance or other thing with intent to avoid its seizure or the
+detection of any offence against this Act;
+(b)
+remove from custody any ﬁshing vessel, ﬁsh, ﬁsh product, equipment or other item held in
+custody under this Act, or act or omit to act so that a vessel, ﬁsh, ﬁsh product, equipment or
+other item held in custody under this Act may be removed from custody, whether or not such
+person knew that the vessel, ﬁsh, ﬁsh product, equipment or other item was being held in
+custody;
+(c)
+destroy, damage, render inoperative or otherwise interfere with any premises or facilities
+licensed under this Act; or
+(d)
+where a mobile transceiver unit is required under this Act, whether within or beyond the
+Exclusive Economic Zone, destroy, damage, render inoperative or otherwise interfere with
+any part of such mobile transceiver unit aboard a vessel, or feed or input into a mobile
+transceiver unit or an applicable vessel monitoring system information or data which is not
+ofﬁcially required or is meaningless.
+(3)
+A person who contravenes any provision of this section commits an offence and shall, on
+conviction, be liable to a ﬁne set out in the Second Schedule to this Act.
+Part XII – Financial provisions
+78.
+Funds of Authority
+The funds and resources of the Authority shall consist of:
+(a)
+any sums which Authority may be appropriated by Parliament and the House of Representatives for
+the purposes of the Authority;
+(b)
+such sums of monies as may be payable to the Authority by way of borrowings, donations, gifts,
+grants, loans or bequests; and
+(c)
+such sums of monies as may be payable to or vested in the Authority as a result or in the course of
+discharging its functions under this Act.
+79.
+Distribution of funds
+(1)
+Any sum of monies vested in the Authority as a result or in the cause of discharging its functions
+under this Act, shall be distributed in the following manner:
+(a)
+ﬁfty percent shall be retained by the Authority for the purposes of running operational costs
+of the Authority;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+32
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(b)
+thirty percent shall be provided to the Government of the United Republic of Tanzania; and
+(c)
+twenty percent shall be provided to the Revolutionary Government of Zanzibar.
+(2)
+The funds of the Authority shall be used as budgeted for.
+(3)
+Without prejudice to subsection (2), the Authority may reserve some of its funds to meet future
+contingent liabilities as the Executive Committee may consider ﬁt.
+80.
+Annual budget and estimates
+(1)
+At least three months before the commencement of any ﬁnancial year, the Director General shall
+prepare or cause to be prepared for the approval of the Executive Committee annual estimates of
+the revenue and expenditure of the Authority for the ensuing ﬁnancial year.
+(2)
+The Executive Committee shall consider and approve, subject to any modiﬁcations and
+amendments which it may consider appropriate, the estimates prepared in accordance with
+subsection (1).
+(3)
+The annual budget estimates shall contain provisions for all the estimated expenditure during the
+ensuing ﬁnancial year and in particular:
+(a)
+for the payment of salaries allowances and other charges in respect of the staff, Executive
+Committee or any Committee of the Authority;
+(b)
+for the payment of construction, improvement, maintenance and replacement of any
+building or other immovable property of the Authority;
+(c)
+for the proper maintenance and replacement of furniture and equipment of the Authority;
+(d)
+for reserve funds to meet future contingent liabilities as the Executive Committee may think
+ﬁt;
+(e)
+for the carrying out of surveillance, monitoring and control of ﬁshing activities; and
+(f)
+for training of ofﬁcers and staff and for scientiﬁc research.
+(3)
+No expenditure shall be incurred for the purpose of the Authority except in accordance with
+the provisions of the annual budget estimates or any supplementary estimates approved by the
+Executive Committee.
+(4)
+A copy of annual budget, supplementary budget and audit report of account approved by the
+Executive Committee shall be submitted to the Minister one month after commencement of
+ﬁnancial year.
+(5)
+A copy of the report under subsection (4) shall be submitted to the Minister responsible for ﬁsheries
+in the Revolutionary Government of Zanzibar.
+(6)
+The ﬁnancial year of the Authority shall be the period of one year ending on the 30th June.
+81.
+Investment of funds of Authority
+The Executive Committee shall, with the approval of the Ministers after consultation with the Minister
+responsible for ﬁnance in Mainland Tanzania and Minister responsible for ﬁnance in Tanzania Zanzibar,
+have power to invest funds of Authority.
+82.
+Remuneration of members of Committees
+The Executive Committee may, with the approval of the Ministers and from time to time, prescribe
+emoluments and other allowances payable to members of Committees.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+33
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+83.
+Account and audit
+(1)
+The Authority shall cause to be provided and kept proper books of accounts and records with
+respect to the receipt and expenditure of monies by, and other ﬁnancial transactions of the
+Authority and assets and liabilities of the Authority, and shall cause to be made out of every
+ﬁnancial year a balance sheet showing the details of the income and expenditure of the Authority
+and all its assets and liabilities.
+(2)
+Within three months after the close of each ﬁnancial year, the accounts, including the balance sheet
+of the Authority in respect of that ﬁnancial year, shall be submitted to and audited by the Controller
+and Auditor General.
+(3)
+As soon as the accounts of the Authority have been audited, and in any case not later than six
+months after the closure of each ﬁnancial year, the Executive Committee shall submit to the
+Ministers a copy of the audited statement of accounts, together with a copy of the report made by
+the Controller and Auditor General on the statements of the accounts.
+84.
+Laying of report before National Assembly
+The Ministers shall, as soon as practicable and after receiving statements of accounts, lay them before the
+National Assembly and the House of Representatives, as the case may be and such a report shall contain—
+(a)
+a copy of the audited accounts of the Authority;
+(b)
+a copy of audit report, if any; and
+(c)
+a copy of the Director Generals' report on the activities of the Authority in the preceding ﬁnancial
+year.
+85.
+Director General's report
+(1)
+The Director General shall, at the end of each ﬁnancial year, prepare a report on the activities of the
+Authority during that ﬁnancial year.
+(2)
+The report referred to under subsection (1) shall contain—
+(a)
+activities conducted by the Authority;
+(b)
+activities conducted jointly with other organizations; and
+(c)
+ﬁnancial position of the Authority.
+86.
+Borrowing by Authority
+(1)
+The Director General may, where circumstances require the Authority to borrow funds, prepare and
+submit to the Executive Committee for approval, a ﬁnancial plan showing the amount of monies to
+be borrowed, how monies will be used and how the Authority will beneﬁt from the loan.
+(2)
+Upon approval by the Executive Committee and the Minister responsible for ﬁnance in Mainland
+Tanzania, the Authority may borrow funds from any ﬁnancial institution.
+87.
+Procurement and disposal of assets
+A Tender Board of the Authority shall be established by the Executive Committee in accordance with the
+Public Procurement Act to address the procurement of goods and services including consultancies, works
+and disposal of public assets.
+[Cap. 411]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+34
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+Part XIII – Offences and penalties
+88.
+Offences and penalties
+(1)
+Unless otherwise provided in this Act, the maximum ﬁnes shall be as set out in the Second Schedule
+to this Act.
+(2)
+The maximum ﬁne referred to under subsection (1) may be paid in Tanzanian shillings equivalent
+to the United States dollars set out in the Second Schedule.
+89.
+General penalties
+(1)
+For an offence for which no other ﬁne or penalty is speciﬁcally provided, the Court may subject a
+person guilty of any offence under this Act to the following:
+(a)
+a ﬁne of up to ten thousand United States dollars or twice the economic beneﬁt that the
+person obtained through the violation, whichever is greater;
+(b)
+for intentional violations or violations resulting from gross negligence, a ﬁne of up to one
+hundred thousand United States dollars or three times the economic beneﬁt that the person
+obtained through the violation, whichever is greater.
+(2)
+For violations resulting in damage to ﬁsh or the marine environment in general, an additional
+ﬁne equal to twice the value of the reduction in market value caused by the violation, twice the
+total cost of restoration of the ﬁsheries resources or twice the total cost of restoration of the
+environment, whichever is greater.
+90.
+Deprivation of monetary beneﬁts
+Where a person is convicted of an offence under this Act, and the court is satisﬁed that as a result of
+committing the offence the person acquired monetary beneﬁts or monetary beneﬁts accrued to the person,
+the court may, notwithstanding the maximum amount of any ﬁne that may otherwise be imposed under
+this Act, order the person to pay an additional ﬁne in an amount equal to the court's ﬁnding of the amount
+of those monetary beneﬁts.
+91.
+Court may order additional penalties and compensation
+In addition to any ﬁne provided for under this Act, the court may order:
+(a)
+compensation to be paid to the owner of any property damaged or destroyed as a direct result of the
+offence; and
+(b)
+compensation for the cost of clearing any pollution of the Exclusive Economic Zone that may have
+been caused as a direct result of the offence or removing any objects that continue to cause such
+pollution.
+92.
+Increased maximum ﬁne for body corporate
+Where a body corporate is convicted of an offence under this Act, the court may impose a ﬁne of up to
+three times of the maximum ﬁne speciﬁed for the offence.
+93.
+Continuing offences and repeat offenders
+(1)
+Each day of a continuing offence shall be considered a separate offence.
+(2)
+Subject to subsection (1) and without prejudice to any other penalty which may be imposed under
+this Act, a ﬁne imposed shall be twice times the ﬁne imposed for the previous offence.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+35
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+94.
+Banning order
+(1)
+In addition to any other ﬁne or penalty provided under this Act, the court or the Director General
+in consultation with the Director of Public Prosecutions may order an owner or operator to be
+banned from ﬁshing in the Exclusive Economic Zone for a period of up to ﬁve years if that person
+has committed:
+(a)
+an offence involving unlicensed ﬁshing; or
+(b)
+multiple offences against this Act, and shall order owner or operator to be banned from
+ﬁshing in the Exclusive Economic Zone if that owner or operator has been found by a court to
+have committed any offence or offences against this Act on three separate occasions.
+(2)
+The operator or master who contravenes any provision of this Act, commits an offence and shall, on
+conviction, be liable to the maximum ﬁne set out in the Second Schedule to this Act.
+95.
+Compounding of offences
+(1)
+Notwithstanding the provisions of this Act relating to penalties, where a person admits in writing
+that he has committed an offence under this Act or any other sector legislation, the Director
+General or a person authorised by him in writing may, at any time prior to the commencement of
+the proceedings by a court of competent jurisdiction, compound such offence and order such person
+to pay a sum of money not exceeding two thirds of the amount of the ﬁne to which such person
+would otherwise have been liable to pay if he had been convicted of such offence.
+(2)
+Where the person fails to comply with the compounding order issued under this section within the
+prescribed period, the Director General or a person authorised by him may, in addition to the sum
+ordered, require the person to pay an interest at the rate prescribed in the regulations.
+(3)
+Where the person fails to comply with subsection (2), the Director General may enforce the
+compounding order and interest accrued thereof in the same manner as a decree of a court.
+(4)
+The Director General shall submit quarterly reports of all compounded offences under this section
+to the Director of Public Prosecutions.
+(5)
+The forms and manner of compounding of offences shall be as prescribed in the regulations made
+under this Act.
+Part XIV – General provisions
+96.
+Relationship with other laws of United Republic
+Without prejudice to section 2(2), in the event of a conﬂict or inconsistency between this Act and
+any other written law enforced relating to deep sea ﬁshing in the United Republic, this Act shall take
+precedence.
+97.
+Notiﬁcations
+(1)
+Any notiﬁcation required under this Act shall be in writing.
+(2)
+Except as otherwise speciﬁed in this Act, if under this Act any notice or other document is to be
+given, served on or furnished to any person, that notice or other document may be:
+(a)
+given to the person personally;
+(b)
+given personally to any other person authorized to act on behalf of the person;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+36
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(c)
+in the case of a notice or document to be given or served in the course of or for the purpose
+of any proceedings for an offence under this Act, given to such person as the court may
+direct;
+(d)
+except in the case of a notice or document referred to in paragraph (c), submitted by post
+to the person or any other person authorized to act on that person's behalf, at the person's
+usual or last known place of business or abode;
+(e)
+except in the case of a notice or document referred to in paragraph (c), submitted by
+electronic transmission to the person, or any other person authorized to act on the person's
+behalf, at the person's usual or last known address, and for the purpose of this paragraph:
+(i)
+“electronic transmission” means any transmission of information sent electronically
+and includes any transmission sent by facsimile, electronic mail or electronic data
+transfer; and
+(ii)
+“address” includes a facsimile number or an electronic mail address.
+(3)
+Where an operator of a foreign ﬁshing vessel is a defendant in a prosecution for an offence against
+this Act, and notwithstanding any other law, service on the defendant of any summons or other
+documents may also be effected:
+(a)
+by being delivered personally to the agent of the vessel on behalf of the defendant or
+being brought to the notice of the agent if that agent refuses to accept it on behalf of the
+defendant;
+(b)
+by being submitted to the agent of the vessel, by registered letter to that agent on behalf of
+the defendant at the agent's last known or usual place of residence or that agent's place of
+business; or
+(c)
+where no agent has been nominated in respect of any foreign vessel, by being delivered or
+submitted under paragraph (a) or (b) to the master of the vessel.
+(4)
+Any notice or document so submitted by post or electronic transmission is deemed to have been
+given, served or received seven working days after the date on which it was posted or submitted,
+unless the person to whom it was posted or submitted proves that, otherwise than through that
+person's fault, the notice or document was not received.
+98.
+Authority may enter into agreements with Mainland Tanzania and Tanzania Zanzibar
+(1)
+The Director General may, upon the recommendation of the Executive Committee, enter into
+an agreement with ﬁsheries and other relevant authorities in Mainland Tanzania and Tanzania
+Zanzibar to further the purposes of this Act, including an agreement with respect to one or more of
+the following:
+(a)
+facilitating cooperation between the parties to the agreement, including facilitating joint
+action in areas of common interest, reducing overlap between their respective programs and
+otherwise harmonizing those programs;
+(b)
+facilitating enhanced communication between the parties, including the exchange of
+scientiﬁc, economic, social and other information;
+(c)
+facilitating public consultation or the entry into arrangements with third-party stakeholders;
+and
+(d)
+such other area that may be agreed by the parties.
+(2)
+An agreement may establish:
+(a)
+the roles, powers and functions of the parties;
+(b)
+programs and projects;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+37
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(c)
+principles and objectives of the parties' respective programs and projects;
+(d)
+standards, guidelines and codes of practice to be followed by the parties in the
+administration of their respective programs and projects;
+(e)
+processes for policy development, operational planning and communication between the
+parties, including the exchange of scientiﬁc and other information;
+(f)
+the administrative structures that will be used to carry out the agreement's objectives;
+(g)
+the power of the parties to create committees and public panels and to conduct public
+consultations;
+(h)
+the circumstances and manner in which each party is to provide information on and
+cooperate in the administration and enforcement of its legislation that is relevant to the
+other parties; and
+(i)
+such other area that may be agreed by the parties.
+99.
+Afﬁliation
+The Authority may, in performing its functions under this Act, establish and maintain a system of
+collaboration, afﬁliation, consultation and cooperation with Defence and Security Organs, Treasury,
+Customs, Marine Research Institutions, the Commission for Science and Technology and any other person
+or body of persons established by or under any relevant law and having functions related to those of the
+Authority.
+100.
+Appeals
+(1)
+A person who is aggrieved by any decision or order issued by the Authority under this Act may
+appeal to the Minister.
+(2)
+Subject to subsection (1), procedures for appeals shall be prescribed in the regulations.
+101.
+Regulations
+(1)
+The Minister may, in consultation with the Minister responsible for ﬁsheries in Tanzania Zanzibar,
+make regulations prescribing:
+(a)
+management of the Authority;
+(b)
+managing, regulating or controlling ﬁshing and related activities;
+(c)
+implementing any provisions of, or giving effect to, any international agreement, including
+international conservation and management measures;
+(d)
+requirements, processes and other relevant matters for access agreements, licences,
+authorizations and other forms of permission within the scope of this Act;
+(e)
+monitoring, control and surveillance of ﬁshing and related activities, including rules for
+procedures for the conduct of boarding and inspection of ﬁshing vessels within and beyond
+the Exclusive Economic Zone;
+(f)
+regulating or prohibiting activities which may have an adverse impact on ﬁshery resources or
+the marine environment;
+(g)
+regulating, controlling and managing research, statistical data, surveys, education and
+training regarding ﬁsh, ﬁsheries activities and the marine environment;
+(h)
+entering into agreements with Mainland Tanzania and Tanzania Zanzibar for cooperation
+and coordination in matters relating to this Act;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+38
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+(i)
+forms, schedules and other documentation required under this Act;
+(j)
+conditions of use and marking of vessels, gear, equipment and other items permitted in
+accordance with this Act;
+(k)
+disposition of bycatch, possession, processing, and disposal of ﬁsh or ﬁsh products;
+(l)
+the account, record, document or information that any person or class of persons may be
+required to keep or provide for the purposes of this Act, including:
+(i)
+the manner and form in which such account, record, document or information is to be
+kept, furnished or communicated;
+(ii)
+the time for or within which such account, record, document or information is to be
+kept, furnished or communicated;
+(iii)
+the person by or to whom such account, record, document or information is to be kept,
+furnished or communicated; and
+(iv)
+the places where such account, record, document or information is to be kept,
+furnished or communicated;
+(m)
+for the making of orders for any purpose under this Act; or
+(n)
+any other matter under the scope of this Act which is required or otherwise consistent with
+the objective and needed to be prescribed.
+(2)
+The Minister may, in consultation with the relevant authority in respect of each of the following
+matters, make regulations:
+(a)
+prescribing fees, charges, levies, resource rent or royalties payable in respect of any matter
+under this Act;
+(b)
+regulating the construction and import of ﬁshing vessels and prescribing construction
+standards for ﬁshing vessels;
+(c)
+deﬁning required prerequisites for the registration of ﬁshing vessels in the United Republic;
+(d)
+prescribing safety standards and requirements for ﬁshing vessels;
+(e)
+prescribing conditions for working on ﬁshing vessels taking into account agreed
+international standards; and
+(f)
+prescribing manning and competency requirements for national ﬁshing vessels.
+102.
+Repeal and savings
+(1)
+The Deep Sea Fishing Authority Act, is hereby repealed.
+(2)
+Notwithstanding the repeal under subsection (1):
+(a)
+regulations or orders made under the repealed Act prior to the commencement of this
+Act shall remain effective and in force unless they are amended, revoked or replaced by
+regulations made under this Act;
+(b)
+all licences, permits, authorizations and other instruments or documents granted or issued
+under the repealed Act, shall, so long as they on the date of commencement of this Act
+continue in full force and effect until they expire, cease to have effect or are replaced; and
+(c)
+the current employees of the Authority shall continue to execute their duties until their
+employments or appointments expire or are terminated.
+[Cap. 388]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+39
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+First Schedule (Made under section 62(2)
+Illegal, Unreported and Unregulated Fishing
+“Illegal, Unreported and Unregulated Fishing” shall have the same meaning that appears in the 2001 FAO
+International Plan of Action to Prevent, Deter, and Eliminate Illegal, Unreported and Unregulated Fishing, as
+shown below.
+1.
+Illegal ﬁshing refers to activities:
+1.1
+conducted by national or foreign vessels in waters under the jurisdiction of a State, without the
+permission of that State, or in contravention of its laws and regulations;
+1.2
+conducted by vessels ﬂying the ﬂag of States that are parties to a relevant regional ﬁsheries
+management organization but operate in contravention of the conservation and management
+measures adopted by that organization and by which the States are bound, or relevant provisions of
+the applicable international law; or
+1.3
+in violation of national laws or international obligations, including those undertaken by
+cooperating States to a relevant regional ﬁsheries management organization.
+2.
+Unreported ﬁshing refers to ﬁshing activities:
+2.1
+which have not been reported, or have been misreported, to the relevant national authority, in
+contravention of national laws and regulations; or
+2.2
+undertaken in the area of competence of a relevant regional ﬁsheries management organization
+which have not been reported or have been misreported, in contravention of the reporting
+procedures of that organization.
+3.
+Unregulated ﬁshing refers to ﬁshing activities:
+3.1
+in the area of application of a relevant regional ﬁsheries management organization that are
+conducted by vessels without nationality, or by those ﬂying the ﬂag of a State not party to that
+organization, or by a ﬁshing entity, in a manner that is not consistent with or contravenes the
+conservation and management measures of that organization; or
+3.2
+in areas or for ﬁsh stocks in relation to which there are no applicable conservation or management
+measures and where such ﬁshing activities are conducted in a manner inconsistent with State
+responsibilities for the conservation of living marine resources under international law.
+Second Schedule (Made under section 88)
+Offences and ﬁnes
+Section, subsection
+including any part thereof
+Contents of the
+Section Contravened
+Maximum ﬁneUS Dollars
+20(5)
+Conﬂict of Interest
+1 million
+21(5)
+Conservation and management
+measures
+200 000
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+40
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+Section, subsection
+including any part thereof
+Contents of the
+Section Contravened
+Maximum ﬁneUS Dollars
+23(4)
+Implementation of Regional
+conservation and management
+measures
+200 000
+27(3)
+Prohibition to tamper with or
+destroy property of another in the
+EEZ
+500 000
+28(2)
+Prohibition to use, possess on
+a vessel, import, purchase, sell
+prohibited gear
+750 000
+29(2)
+Prohibition of interference with
+inspected ﬁsh and ﬁsh products
+500 000
+30(2)
+Prohibition of possession, trade or
+export in ﬁsh, ﬁsh products taken
+or obtained in contravention of
+Act
+500 000
+31(4)
+Prohibition of trade in ﬁsh and
+ﬁsh products taken or obtained
+in contravention of the laws of
+another State
+750 000
+32(3)
+Declaration of and prohibitions
+respecting protected, threatened
+or endangered species
+250 000
+33(4)
+Designation of zones or areas
+750 000
+34(5)
+Marine environmental quality
+1 million
+35(3)
+operator of a ﬁshing vessel,
+engaged in any ﬁshing activities
+without a valid and applicable
+licence, authorisation or other
+permission
+1 million
+[item 35(3) inserted by section 7 of Act 12 of 2024]
+36(2)
+Terms and conditions for
+compliance by holders of licences,
+authorizations, other permissions
+750 000
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+41
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+Section, subsection
+including any part thereof
+Contents of the
+Section Contravened
+Maximum ﬁneUS Dollars
+37(2)
+Gear stowage
+750 000
+38(3)
+Prohibitions on the use of ﬁshing
+vessels for purposes related to
+transnational organized crime and
+on individuals in or associated
+with a transnational criminal
+group to engage in any activity
+under the scope of this Act
+2 million
+39(2)
+Trans shipment at sea prohibited
+750 000
+41(2),
+Requirements for nationals and
+vessels of the United Republic in
+areas beyond national jurisdiction
+1 million
+42(2)
+Requirements for conditions
+of personnel on board United
+Republic vessels in areas beyond
+national jurisdiction and licensed
+vessels in EEZ
+2 million
+44(2)
+Requirement for vessel operator
+of Tanzanian vessel to provide
+cooperation in other state's ports
+1 million
+46 (2)
+Foreign ﬁshing vessels to comply
+with legislation of the United
+Republic
+1 million
+54(3)
+Conﬁdentiality of information
+in relation to Vessel Monitoring
+Operations Centre
+250 000
+Section, subsection including any
+part thereof
+Contents of the Section
+Contravened
+Maximum ﬁneUS Dollars
+55(3)
+Technical requirements for Vessel
+Monitoring System
+250 000
+59(3)
+Quality control of ﬁsh or ﬁsh
+products
+250,000
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+42
+Deep Sea Fisheries Management and Development Act, 2020 (Chapter 388) 
+ Tanzania
+Section, subsection
+including any part thereof
+Contents of the
+Section Contravened
+Maximum ﬁneUS Dollars
+60(2)
+Requirement to keep documents
+for export or import of ﬁsh
+1 million
+64(4)
+Hot pursuit
+1 million
+77(3)
+Interfering with evidence
+750 000
+94(2)
+Banning Order
+750 000
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+43

@@ -1,0 +1,1809 @@
+Tanzania
+Land Registration Act
+Chapter 334
+Legislation as at 30 November 2019
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:56.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/ord/1953/36/eng@2019-11-30
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Land Registration Act (Chapter 334)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+3. Maintenance of land registry ............................................................................................................................................................... 3
+4. Administration ........................................................................................................................................................................................... 3
+5. Signature of Registrar to be judicially noticed ............................................................................................................................. 3
+6. Seal of ofﬁce .............................................................................................................................................................................................. 3
+7. Indemnity of ofﬁcers ...............................................................................................................................................................................  3
+Part II – First registration of existing titles .............................................................................................................................................. 4
+8. Registrable estates ..................................................................................................................................................................................  4
+9. Power to make orders rendering registration compulsory in certain areas ........................................................................ 4
+10. Application for registration ................................................................................................................................................................ 4
+11. Applications not to abate ................................................................................................................................................................... 5
+12. Advertisement ......................................................................................................................................................................................... 5
+13. Objections ................................................................................................................................................................................................. 5
+14. Investigation of title ............................................................................................................................................................................. 5
+15. Certain roots or title acceptable ...................................................................................................................................................... 5
+16. Adverse possession ............................................................................................................................................................................... 6
+17. Registrar’s discretion to suspend compromise ............................................................................................................................ 6
+18. Decision allowing application ..........................................................................................................................................................  6
+19. Dismissal of application ...................................................................................................................................................................... 7
+20. Decision of Registrar to be evidence in other proceedings ................................................................................................... 7
+21. Applications not to be repeated ...................................................................................................................................................... 7
+22. Registrar to record reasons for his decision ................................................................................................................................ 7
+23. Registration to be deferred in certain cases ............................................................................................................................... 7
+24. Conditions imposed by former German government to run with land .............................................................................. 7
+25. Incumbrances subsisting at ﬁrst registration .............................................................................................................................. 8
+26. Disposal documents of title ..............................................................................................................................................................  8
+Part III – Grants of public land ...................................................................................................................................................................... 8
+27. Grants of public land and certiﬁcates of occupancy to be registered ................................................................................ 8
+28. Covenants and conditions in grants and certiﬁcates of occupancy ....................................................................................  8
+29. Mortgages of agreements for rights of occupancy ................................................................................................................... 9
+Part IV – Manner and effect of registration .............................................................................................................................................. 9
+30. Form and contents of land register ................................................................................................................................................ 9
+ii
+31. Manner of registration ......................................................................................................................................................................... 9
+32. Time of registration .............................................................................................................................................................................. 9
+33. Estate of registered owner paramount .......................................................................................................................................... 9
+34. Memorials to give actual notice ...................................................................................................................................................  10
+Part V – Certiﬁcates of title .......................................................................................................................................................................... 10
+35. Owner entitled to receive certiﬁcate ........................................................................................................................................... 10
+36. Endorsement of certiﬁcates of title ............................................................................................................................................. 10
+37. Registrar may require production of certiﬁcates of title ......................................................................................................  11
+38. Lost certiﬁcates .................................................................................................................................................................................... 11
+39. Mutilated certiﬁcates to be replaced ..........................................................................................................................................  11
+40. Certiﬁcate of title to be evidence ................................................................................................................................................. 11
+Part VI – Dispositions ...................................................................................................................................................................................... 11
+(a) General provisions ...............................................................................................................................................................................  11
+41. Disposition of land ...................................................................................................................................................................... 11
+42. Power of Registrar to reject deeds ........................................................................................................................................ 12
+43. Implied convents may be varied ............................................................................................................................................ 12
+44. Covenants to be joint and several ......................................................................................................................................... 12
+45. Joint tenant and tenancy in common ................................................................................................................................... 12
+46. Implied receipt .............................................................................................................................................................................. 12
+47. Deeds not include unregistered land .................................................................................................................................... 12
+48. Original deeds to be retained ................................................................................................................................................. 12
+(b) Special provisions relating to transfers ....................................................................................................................................... 12
+49. Transfer of lease ........................................................................................................................................................................... 12
+50. Transfers subject to mortgages ..............................................................................................................................................  13
+51. Transfers in exercise of power of sale ................................................................................................................................. 13
+52. Owner may transfer to himself ..............................................................................................................................................  13
+53. Division on transfers be vertical ............................................................................................................................................ 13
+(c) Special provisions relating to leases ............................................................................................................................................ 13
+54. Certain leases not registrable ................................................................................................................................................. 13
+55. Reversionary leases ..................................................................................................................................................................... 14
+56. Implied convents and powers ................................................................................................................................................. 14
+(d) Special provisions relating to mortgages ................................................................................................................................... 14
+57. Effect of registered mortgage .................................................................................................................................................. 14
+58. Mortgages may secure future debts ..................................................................................................................................... 15
+59. Mortgages by companies and cooperative societies ......................................................................................................  15
+iii
+60. Priority .............................................................................................................................................................................................. 15
+61. Consolidation ................................................................................................................................................................................. 15
+62. Implied convents by borrower ................................................................................................................................................  15
+63. Deposit of mortgage money .................................................................................................................................................... 16
+64. Creation of liens by deposit ....................................................................................................................................................  16
+(e) Special provisions relating to partitions ..................................................................................................................................... 16
+65. Partition subject to mortgage ................................................................................................................................................. 16
+66. Parcels to be divided vertically .............................................................................................................................................. 17
+Part VII – Transmissions ................................................................................................................................................................................. 17
+(a) Transmissions on death ..................................................................................................................................................................... 17
+67. Registration of legal personal representatives .................................................................................................................. 17
+68. Dispositions and assents by legal personal representative .........................................................................................  17
+69. Registration of survivor of joint owners .............................................................................................................................. 17
+70. Cancellation of lease determinable on death ................................................................................................................... 17
+(b) Other transmissions ............................................................................................................................................................................  17
+71. Registrar to record changes by operation of law ............................................................................................................. 17
+72. Titles acquired by adverse possession ................................................................................................................................. 18
+Part VIII – Orders of court ............................................................................................................................................................................  18
+73. Entry of prohibitory orders and injunctions .............................................................................................................................. 18
+74. Authorities and direction .................................................................................................................................................................  18
+75. Bankruptcy .............................................................................................................................................................................................  18
+76. Winding up ............................................................................................................................................................................................ 19
+77. Appointment of receivers and managers generally ................................................................................................................ 19
+Part IX – Caveats and injunctions .............................................................................................................................................................. 19
+78. Caveats .................................................................................................................................................................................................... 19
+79. Power of Registrar to enter injunctions .....................................................................................................................................  19
+Part X – Trusts ...................................................................................................................................................................................................  20
+80. Trusts ........................................................................................................................................................................................................ 20
+81. Settled land ........................................................................................................................................................................................... 20
+Part XI – Mutations .......................................................................................................................................................................................... 21
+82. Combination of parcels ..................................................................................................................................................................... 21
+83. Division of parcels .............................................................................................................................................................................. 21
+84. Combination or division subject lease ........................................................................................................................................ 21
+85. Reparcellations ..................................................................................................................................................................................... 21
+iv
+Part XII – Maps, plans and boundaries .................................................................................................................................................... 22
+86. Index map .............................................................................................................................................................................................. 22
+87. Power of Registrar to rectify index map ..................................................................................................................................... 22
+88. Plans to support applications, dispositions and mutations ................................................................................................  22
+89. Boundaries only general ..................................................................................................................................................................  23
+90. Foreshore ................................................................................................................................................................................................ 23
+Part XIII – Execution of deeds ..................................................................................................................................................................... 23
+91. Execution by all parties required .................................................................................................................................................  23
+92. Manner of execution .......................................................................................................................................................................... 23
+93. Attestation .............................................................................................................................................................................................. 23
+94. Presumption of due execution under corporation seal ......................................................................................................... 24
+95. Employment of agents ...................................................................................................................................................................... 24
+96. Filing of power of attorney ............................................................................................................................................................. 24
+Part XIV – Searches and copies ..................................................................................................................................................................  25
+97. Searches .................................................................................................................................................................................................. 25
+98. Copies ......................................................................................................................................................................................................  25
+Part XV – Rectiﬁcation of the land register and indemnity .............................................................................................................. 25
+99. Rectiﬁcation of land register ..........................................................................................................................................................  25
+100. Right to indemnity in certain cases .......................................................................................................................................... 26
+Part XVI – Appeals from decision of the Registrar .............................................................................................................................. 27
+101. Decisions to be in writing ............................................................................................................................................................. 27
+102. Appeals to High Court .................................................................................................................................................................... 27
+Part XVII – Miscellaneous provisions ........................................................................................................................................................ 28
+103. Power for Registrar to record acts in exercise of powers .................................................................................................. 28
+104. Power of Registrar to state case ................................................................................................................................................. 28
+105. Power of Registrar to require attendance of witnesses .....................................................................................................  28
+106. Power of Registrar to take statutory declarations ................................................................................................................ 28
+107. Power of Registrar to make order as to costs ........................................................................................................................ 28
+108. Power to register without prior payment of fees ................................................................................................................. 29
+109. Power to destroy obsolete documents ..................................................................................................................................... 29
+110. Service of notice ............................................................................................................................................................................... 29
+111. Estate duty .......................................................................................................................................................................................... 29
+112. Provisions of Registration of Documents Act excluded ...................................................................................................... 29
+113. Omitted ................................................................................................................................................................................................. 30
+114. Rules ...................................................................................................................................................................................................... 30
+v
+115. Repeal of laws ................................................................................................................................................................................... 30
+vi
+Land Registration Act (Chapter 334) 
+ Tanzania
+Tanzania
+Land Registration Act
+Chapter 334
+Published in Tanzania Government Gazette
+Commenced on 1 June 1954
+[This is the version of this document at 30 November 2019.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Amended by Mortgage Financing (Special Provisions) Act,2008 (Act 17 of 2008) on 1 May 2009]
+[Ords. Nos. 36 of 1953; 26 of 1958; 3 of 1959; 13 of 1960; 22 of 1960; 35 of 1961; Acts Nos. 4 of 1963; 24 of 1963; 64 of
+1963; 38 of 1964; 10 of 1971; 12 of 1981; 31 of 1997; 17 of 2008; G.Ns. Nos. 322 of 1962; 478 of 1962]
+An Act to provide for title registration on land and for related matters.
+Part I – Preliminary provisions
+1.
+Short title
+This Act may be cited as the Land Registration Act.
+2.
+Interpretation
+(1)
+In this Act, unless the context otherwise requires—
+"approved plan" means a plan approved for the purposes of this Act by the Commissioner for
+Surveys, of the Survey Division
+"borrower" means the owner of an estate which is subject to mortgage;
+"certiﬁcate of occupancy" means a certiﬁcate of occupancy issued under the provisions of the Land
+Act;
+[Cap. 113]
+"co-owner" means the owner of an undivided share in any estate;
+"deed" means an instrument in writing whereby a disposition is or is intended to be effected;
+"disposition" means any act performed inter vivos whereby the owner of a registered estate or
+interest transfers or mortgages that estate or interest or any pad thereof or creates any lesser estate
+or interest thereout or whereby any such estate or interest is varied or extinguished, other than—
+(a)
+a lease expressed to be for a term of ﬁve years or less or any estate or interest derived
+from such a lease, unless such lease contains an option whereby the tenantcan require the
+landlord to grant him a further term or terms which, together with the original term, exceed
+ﬁve years; or
+(b)
+a lease from year to year or for periods of less than a year, whether or not the lease includes
+an initial ﬁxed term or any estate or interest derived from such lease, unless such initial ﬁxed
+term exceeds four years;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Land Registration Act (Chapter 334) 
+ Tanzania
+"enter" means to inscribe in the land register a memorial recording any notice, caveat, injunction or
+prohibitory order, and "entry" and' "entered" shall be construed accordingly;
+"estate" means a freehold estate, a lease or any estate which under the provisions of this Act is
+deemed to be freehold or leasehold or a right of occupancy in respect of, which a certiﬁcate of
+occupancy has been issued, but does not include the title to any building, tree or other thing
+erected on or growing out of or afﬁxed to land and owned separately from the land;
+"index map" means the land register to be maintained by the Registrar under the provisions of
+section 86;
+"land register" means the land register to be maintained by the Registrar under the provisions of
+subsection (2) of section 3;
+"lease" includes a sub-lease and a term created out of a right of occupancy in respect of which a
+certiﬁcate of occupancy has been issued, but does not include—
+(a)
+a right of occupancy whether a certiﬁcate of occupancy has been issued in respect thereof or
+not; or
+(b)
+a lease of, or any rights in or over, mines, minerals or mineral oils and "leasehold" shall be
+construed accordingly;
+"legal personal representative" means the executor, original or by representation or administration
+for the time being of a deceased person;
+"lender" means the owner of a mortgage;
+"memorial" means any inscription in the land register and without prejudice to the generality of the
+foregoing, includes the description of any registered land, the record of the ownership thereof and
+the record of any incumbrance affecting the same;
+"Minister" means the Minister responsible for matters relating to land;
+"mortgage" includes a sub-mortgage;
+"mutation" means the combination of two or more parcels into one or the division of a parcel into
+two or more parcels or a reparcellation;
+"ofﬁce copy" means a copy of a proceeding ﬁled in the proper ofﬁce of a court and sealed with the
+seal of such ofﬁce;
+"owner" means, in relation to any estate or interest, the person for the time being in whose name
+that estate or interest is registered;
+"parcel" means an area of registered land separately shown on the index map;
+"partition" means the division and appropriation among co-owners of any parcel or the
+appropriation among co-owners of two or more parcels;
+"public land" means all land other than land—
+(a)
+registrable under Part II;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Land Registration Act (Chapter 334) 
+ Tanzania
+(b)
+required to be registered under Part II;
+"register" means to inscribe in the land register a memorial recording the title to any estate in
+land or any disposition or transmission of any registered estate or interest, and "registration" and
+"registered" shall be construed accordingly;
+[Cap 4 s. 8]
+"registered land" means land in respect of which an estate has been registered;
+"registrar" means the Registrar of Titles appointed under the provisions of section 4 and includes a
+Deputy Registrar and an Assistant Registrar;
+"re-parcelation" means the alteration of the boundaries of two or more contiguous parcels to form
+new parcels differing in area or layout; and
+"unregistered land" means land other than registered land.
+(2)
+In this Act and in every deed made under this Act, reference to a landlord, tenant, lender, borrower,
+transferor or transferee shall be deemed to include his legal personal representative and successors
+in title.
+(3)
+Unless the context otherwise requires, nothing contained in this Act shall be construed as
+permitting any disposition, mutation or other act which is forbidden under the express provisions
+of any other law for the time being in force or as overriding any provision of any such law requiring
+the consent or approval of any person to any disposition, mutation or other act.
+[Ord. No. 22 of 1960 s. 6; G.N. No. 322 of 1962]
+3.
+Maintenance of land registry
+(1)
+There shall be maintained at Dar es Salaam or such other place as the Minister may, by order,
+declare a land registry.
+(2)
+The Registrar shall maintain in the land registry a land register for the registration of the title to
+land in Tanzania and the recording of dispositions, transmissions and in cumbrance of and over
+registered land.
+[G.N. No. 478 of 1962]
+4.
+Administration
+The Minister shall appoint a Registrar of Titles to perform the duties and exercise the powers imposed and
+conferred by this Act and may appoint a Deputy Registrar and any number of Assistant Registrars, who
+shall be subject to the directions of the Registrar of Titles.
+[G.N. No. 478 of 1962]
+5.
+Signature of Registrar to be judicially noticed
+All courts, judges and persons acting judicially shall take judicial notice of the signature of the Registrar.
+6.
+Seal of ofﬁce
+There shall be a seal of the land registry and any document purporting to be sealed with that seal shall be
+admissible in evidence.
+7.
+Indemnity of ofﬁcers
+The Registrar shall not, nor shall any person acting under the authority of the Registrar or under any rule
+made in pursuance of this Act, be personally liable for or in respect of any act or matter done or omitted
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Land Registration Act (Chapter 334) 
+ Tanzania
+to be done in good faith in the exercise or supposed exercise of the powers conferred by this Act or by any
+rule made in pursuance of this Act.
+Part II – First registration of existing titles
+8.
+Registrable estates
+(1)
+For the purposes of this Part, the expression—
+"registrable estate" means a freehold estate or a lease or any estate which is by the provisions of the
+Act deemed to be freehold or leasehold, but does not inc1ude—
+(a)
+a lease for an unexpired term of ﬁve years or less unless such lease contains an option
+whereby the tenant can require the landlord to grant him a further term or terms which,
+together with the original unexpired term, exceed ﬁve years;
+(b)
+a lease from year to year or for periods of less than a year whether or not the lease includes
+an initial ﬁxed term, unless such initial ﬁxed term exceeds four years; or
+(c)
+a right of occupancy whether a certiﬁcate of occupancy has been issued in respect thereof or
+not.
+(2)
+An estate of absolute ownership acquired before the 26th day of January, 1923, shall be deemed to
+be a freehold estate.
+(3)
+An Erbbaurecht or hereditary right of construction granted under German law during the period of
+German administration of Tanganyika shall be deemed to have created a lease of the land thereby
+affected.
+(4)
+Any land previously held in absolute ownership which has been validly endowed or dedicated
+as wakf under Muslim law shall be deemed to be freehold, notwithstanding such endowment or
+dedication.
+[Ord. No. 22 of 1960 s. 6]
+9.
+Power to make orders rendering registration compulsory in certain areas
+(1)
+The Registrar may, by order published in the Gazette, require every person who claims to be
+entitled, whether beneﬁcially or as a trustee, to a registrable estate in any unregistered land to
+apply for registration of his title to such estate within such period as shall be speciﬁed in such order
+—
+(2)
+An order under this section may be' made in respect of registrable estates within an area deﬁned in
+the order or in respect of a particular registrable estate (in which case the order shall also be served
+on the person whom the Registrar believes to have the greatest estate therein and shall be afﬁxed in
+a prominent place on the land).
+[Act No. 24 of 1963 4th Sch.]
+10.
+Application for registration
+(1)
+Any person who claims to be entitled to a registrable estate in any unregistered land, whether
+beneﬁcially or as a trustee, may apply to the Registrar in the prescribed manner for registration
+(hereinafter referred to as "ﬁrst registration") of his estate:
+Provided that, no person who has failed to comply with an order made under section 9 or an
+order made under section 5A of the Land Registry Ordinance, as contained in the Land Registry
+(Amendment) Act, 1947-1949, shall, without the leave of the Registrar be entitled to apply for ﬁrst
+registration.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Land Registration Act (Chapter 334) 
+ Tanzania
+(2)
+Every application for ﬁrst registration shall be accompanied by all documents of title to such land in
+the possession or under the control of the applicant.
+[Ord. No. 26 of 1958 s. 2; G.N. No. 478 of 1962; R.L. Cap. 116; Ord. No. 33 of 1947-1949]
+11.
+Applications not to abate
+An application for ﬁrst registration shall not abate by reason of the death, bankruptcy or disability of the
+applicant or of any disposition made by him, but may be adopted and continued by his legal personal
+representative, trustee, committee or successor in title, as the case may be, and any reference in this Act to
+an applicant shall include any such legal personal representative, trustee, committee or successor in title
+so adopting and continuing an application.
+12.
+Advertisement
+(1)
+Every application for ﬁrst registration shall be advertised by the Registrar at the expense of the
+applicant in the Gazette and in such one or more newspapers, if any, as the Registrar may decide.
+(2)
+The Registrar may give notice of any application to such persons as he may think ﬁt and shall,
+whenever practicable, give such notice to the reputed owners of all land adjoining that comprised
+in the application, except where such adjoining land is in an area deﬁned in a notice made under
+section 9 or is already registered or where the reputed owner or such adjoining land acknowledges
+in writing that he has no objection to the application.
+13.
+Objections
+Any person who claims to have any estate or interest in the land comprised in an application for ﬁrst
+registration may, at any time prior to the determination of the application by the Registrar, give the
+Registrar notice in writing objecting to the ﬁrst registration of the land in the name of the applicant and
+setting out the grounds of his objection.
+14.
+Investigation of title
+(1)
+The Registrar shall investigate the title to the registrable estate claimed and in the course of his
+investigation he may, in his absolute discretion, admit evidence which would not be admissible in
+a court of law and may use evidence adduced in any other application or contained in any ofﬁcial
+records and may call evidence of his own motion.
+(2)
+The Registrar may make such registration on title as may seem to him proper and may withdraw
+any such requisitions where he is satisﬁed that they cannot be complied with or can only be
+complied with at undue expense or after undue delay.
+(3)
+The Registrar may, at any time, and by notice in writing, require an applicant for ﬁrst registration to
+comply with any requisition he may have made within such period as may be speciﬁed in the notice,
+not being less than one month and in default of compliance with such notice within that period, the
+Registrar may dismiss the application:
+Provided that, the Registrar may in his absolute discretion from time to time extend the period
+mentioned in such notice either before or after the expiration of such period.
+15.
+Certain roots or title acceptable
+(1)
+An entry made in any Grundbuch, Land register, Kata.sterbuch or in the Grundstruecksbuch for
+Tabora or a ﬁnding made by a Land Commission or a certiﬁcate of ownership issued by a public
+authority, during the period of German administration of Tanganyika, may be accepted by the
+Registrar as a good root of title.
+(2)
+A grant by the Landsﬁskus, the Deutsch— Ostafrikanische Gesellschaft; the Ostafrikanische
+Eisebahn Gesellschaft, the Ostafrikanische Land gesellschaft, or by any Communalverband or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Land Registration Act (Chapter 334) 
+ Tanzania
+Stadtgemeinde, made during the period of German administration of Tanganyika, shall be deemed
+to be a grant made by the former German Government and to constitute a good root of title.
+(3)
+A conveyance or assignment made by the Custodian of Enemy Property appointed under the
+provisions of the Enemy Property (Vesting), shall be deemed to constitute a good root of title:
+Provided that, where the Custodian of Enemy Property purported to conveyance or assignment
+subject to conditions or restrictions imposed by the former German Government, the Registrar shall
+look behind such conveyance or assignment to discover the nature and extent of such conditions or
+restrictions.
+[Proclamation No. 5 of 1917]
+(4)
+Where the Registrar is satisﬁed that an Administrative Ofﬁcer or the Commissioner for Lands, after
+due investigation, has in any document issued before the third day of September, 1939, recognised
+the title of any applicant to any estate, the Registrar shall accept that document as a good root of
+title.
+(5)
+The Registrar may, in his absolute discretion, assume the root of title shown in an application
+for ﬁrst registration to be good in any case where he has received no notice of objection to the
+application denying the root of title.
+16.
+Adverse possession
+For the avoidance of doubt, it is hereby declared that an application for ﬁrst registration may be made by
+a person claiming to have acquired a title to a registrable estate by adverse possession or by reason of any
+law of prescription.
+17.
+Registrar’s discretion to suspend compromise
+(1)
+The Registrar may, at any time prior to determining an application for the ﬁrst registration of
+any registrable estate, in respect of which the Commissioner for Lands on behalf of the President
+has given notice of objection denying the root of title, suspend the proceedings for such period
+or periods as he may determine if it appears to him that the matter might be compromised by the
+withdrawal of the application and the grant of right of occupancy.
+(2)
+Where the applicant and the Commissioner for Lands fail to reach Land agreement, the proceedings
+shall be resumed and neither party shall be prejudiced by any offer or admission or statement made
+during the period of suspension.
+(3)
+The provisions of subsection (1) shall be construed as in addition to and not in derogation of the
+discretion of the Registrar to adjourn proceedings.
+18.
+Decision allowing application
+(1)
+Where the Registrar is satisﬁed that a good title has been shown, he shall allow the application:
+Provided that, the Registrar shall not allow any application until after the expiration of two months
+from the date of publication of the advertisement in the Gazette relating thereto:
+And provided, further that the Registrar shall not allow any application to which he has received a
+notice of objection without giving the objector an opportunity of being heard unless the notice of
+objection is ﬁrst withdrawn or the application is amended to comply with the notice of objection.
+(2)
+Where the Registrar is satisﬁed that the applicant has a registrable estate other than that claimed
+he may, with the consent of the applicant, allow the application for ﬁrst registration in respect of
+such other estate.
+(3)
+In any class of case which may be prescribed and subject to any rules made under this Act, the
+Registrar may allow an application notwithstanding any defect in the title deduced, not being
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Land Registration Act (Chapter 334) 
+ Tanzania
+a defect in the root of title, where it appears to him equitable or necessary in order to achieve
+substantial justice.
+19.
+Dismissal of application
+Where the Registrar is not satisﬁed that a good title has been shown, he shall dismiss the application.
+20.
+Decision of Registrar to be evidence in other proceedings
+Subject to the provisions of section 102, the decision of the Registrar allowing or dismissing any
+application shall, in any subsequent civil suit, cause or matter between the applicant and any person who
+gave notice of objection to the application, be conclusive evidence of the matters therein contained and
+shall, in any subsequent civil suit, cause or matter between the applicant and any person who did not give
+such notice of objection, be prima facie evidence of the matters therein contained.
+21.
+Applications not to be repeated
+(1)
+Where an application for ﬁrst registration of a registrable estate has been dismissed by the Registrar
+under this Act, no subsequent application shall be made by the same person or any person claiming
+through or under him for the same estate in the land therein comprised or any part thereof.
+(2)
+Notwithstanding the provisions of subsection (1), the Registrar may in his absolute discretion allow
+any such subsequent application, subject to such conditions as he may think ﬁt to impose—
+(a)
+where he is satisﬁed that further evidence can be adduced which was not available when the
+original application was determined; or
+(b)
+where the original application was made before the ﬁrst day of June, 1954, and the title
+was deduced from a document which is prima facie acceptable as a good root of title under
+subsection (4) of section 15, and in making any such subsequent application, an applicant
+shall not be stopped on account of his having accepted a right of occupancy nor shall his
+claim be defeated by reason of his having yielded up possession of the land to the President
+on or after the dismissal of his application.
+[Ord. No. 26 of 1958]
+22.
+Registrar to record reasons for his decision
+In every case where a notice of objection has been given under the provisions of section 13 and has not
+been withdrawn and in every case where the Registrar dismisses an application, he shall, when allowing or
+dismissing the application, record his reasons therefor.
+23.
+Registration to be deferred in certain cases
+Where the Registrar allows an application he shall register the estate in the name of the applicant:
+Provided that, where the application is one in respect of which a notice of objection has been given under
+the provisions of section 13, he shall defer ﬁrst registration for the period of one month and within that
+period a notice of intention to appeal against his decision is delivered to him under the provisions of
+section 102, he shall defer registration until such appeal has been determined.
+24.
+Conditions imposed by former German government to run with land
+Any subsisting covenants or conditions contained in any grant of land made by German Government or
+imposed by that Government at the time of any disposition of land under any law formerly in force shall,
+on ﬁrst registration, be recorded in the land register and when so recorded shall be deemed to run with the
+land so registered.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Land Registration Act (Chapter 334) 
+ Tanzania
+25.
+Incumbrances subsisting at ﬁrst registration
+(1)
+Where any registrable estate comprised in an application for ﬁrst registration is subject to any
+estate or interest which, had such registrable estate been registered, would have required or been
+capable of registration or entry, such estate or interest shall be registered or entered in the land
+register at the time of ﬁrst registration.
+(2)
+A legal mortgage made before ﬁrst registration and registered under subsection (1) shall be deemed
+to be a mortgage within the meaning of section 57 notwithstanding that it may have been expressed
+to be a conveyance or assignment or sub-lease subject to redemption.
+(3)
+Where documents of title have, prior to ﬁrst registration, been deposited with any person with
+the intention of creating an equitable mortgage and such equitable mortgage is subsisting at the
+time of ﬁrst registration, the certiﬁcate of title issued shall be deemed to be deposited with that
+person under the provisions of section 64 at the time of issue, and notice under subsection (2) of
+that section shall be deemed to have been given by that person.
+(4)
+Where on ﬁrst registration the Registrar is satisﬁed that any building, tree or other thing erected on
+or growing out of or afﬁxed to the registered land is owned by a person other than the applicant for
+ﬁrst registration he may inscribe a memorial to that effect in the land register
+26.
+Disposal documents of title
+The Registrar shall retain all documents of title produced to him in support of any application for ﬁrst
+registration:
+Provided that, where any such documents relate also to unregistered land not comprised in the
+application, the Registrar shall endorse them with a note of the application and return them to the person
+who produced them.
+Part III – Grants of public land
+27.
+Grants of public land and certiﬁcates of occupancy to be registered
+Every grant of public land for a Government lease and every certiﬁcate of occupancy made or issued after
+the coming into force of this Act shall be delivered to the Registrar who shall thereupon register the estate
+therein comprised in the name of the grantee or occupier:
+Provided that, the Registrar shall not register a certiﬁcate of occupancy in respect of a right of occupancy:
+(a)
+for a term of ﬁve years or less, unless such right of occupancy contains an option whereby the
+occupier may require the President to grant him a further term or terms which together with the
+original term exceed ﬁve years; or
+(b)
+from year to year or for periods of less than a year, whether or not such right of occupancy includes
+an initial ﬁxed terms unless such initial ﬁxed term exceeds four years.
+[Ord. No. 22 of 1960 s. 6; Act No. 24 of 1963 4th Sch.]
+28.
+Covenants and conditions in grants and certiﬁcates of occupancy
+All covenants and conditions contained in any grant of public land or certiﬁcate of occupancy shall, on the
+registration of the grant or of the certiﬁcate of occupancy, be recorded in the land register in such manner
+as the Registrar may determine and when so recorded shall be deemed to run with the land.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Land Registration Act (Chapter 334) 
+ Tanzania
+29.
+Mortgages of agreements for rights of occupancy
+Where any person to whom the President has agreed to grant a right of occupancy over any land has
+mortgaged or charged his interest under such agreement and such mortgage or charge is subsisting at
+the time when a certiﬁcate of occupancy relating to that land is delivered for registration, the Registrar
+shall register the mortgage or charge as an incumbrance against the title and when so registered it shall be
+deemed to be a mortgage within the meaning of section 57.
+Part IV – Manner and effect of registration
+30.
+Form and contents of land register
+(1)
+The land register shall be comprised of folios for every estate in every parcel, every such folio being
+divided into three parts containing respectively a brief description of the land together with its
+appurtenances, particulars of in ownership and particulars of incumbrances.
+(2)
+Public land when registered shall be registered in the name of the President under the description
+"His Excellency the President".
+(3)
+The Registrar may, from time to time, prepare a new folio in substitution for any folio of the land
+register, showing all subsisting entries and omitting any matter which he consider obsolete.
+31.
+Manner of registration
+(1)
+The ﬁrst registration of any estate shall be effected by the preparation of a folio of the land register
+in accordance with section 30 and the signing or initialing by the Registrar of the particulars of
+ownership and the particulars of incumbrance, if any, appearing thereon.
+(2)
+Every subsequent registration or entry shall be effected by the inscription in the land register of
+appropriate memorials which shall be in such form as the Registrar may determine and shall be
+signed or initialed by the Registrar.
+32.
+Time of registration
+(1)
+A document presented for registration or entry in the land register which satisﬁes the requirements
+of this Act and of any other relevant law shall be deemed to be registered or entered, as the case
+may be, at the moment when it is presented, notwithstanding that the actual inscription in the land
+register may be delayed.
+(2)
+Documents sent by post or under cover and received during the hours of business shall be deemed
+to be received simultaneously immediately before the closing of the ofﬁce for that day and those
+received between the time of closing and the next opening of the ofﬁce for business shall be deemed
+to be received simultaneously immediately after such opening.
+(3)
+Where two or more documents relating to the same estate or interest in any registered land are
+presented simultaneously for registration or entry in the land register and one of such documents
+is accompanied by the certiﬁcate of title, that document shall be deemed to have been received
+immediately before the other or others.
+33.
+Estate of registered owner paramount
+(1)
+The owner of any estate shall, except in case of fraud, hold the same free from all estates and
+interests whatsoever, other than—
+(a)
+any incumbrance registered or entered in the land register;
+(b)
+the interest of any person in possession of the land whose interest is not registrable under
+the provisions of this Act;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Land Registration Act (Chapter 334) 
+ Tanzania
+(c)
+any rights subsisting under any adverse possession or by reason of any law of prescription;
+(d)
+any public rights of way;
+(e)
+any charge on or over land created by the express provisions of any other law, without
+reference to registration under this Act, to secure any unpaid rates or other moneys;
+(f)
+any rights conferred on any person under the provisions of the Mining Act, the Petroleum
+Act, the Forests Act or the Water Resource Managment Act (other than easements created or
+saved under the provisions of the last mentioned Act); and
+[Cap. 123; Cap. 328; Cap. 323; Cap. 331]
+(g)
+any security over crops registered under the provisions of the Chattels Transfer Act.
+[Cap. 210]
+(2)
+For the avoidance of doubt it is hereby declared that an owner of an estate shall not take the same
+free of any easement registered in the Water Grants Records maintained under the Water Ordinance
+between the ﬁrst day of October, 1954, and the date upon which the Water Ordinance came into
+operation, by reason only that such easement was not registered in the land register.
+[R.L Cap. 257; R.L Cap. 410]
+[Ord. No. 3 of 1959 s. 40]
+34.
+Memorials to give actual notice
+Every person acquiring any estate or interest in any registered land shall be deemed to have actual notice
+of every subsisting memorial relating to such land in the land register at the moment when he acquires
+such estate or interest and, in the case of subsisting memorials inscribed in those parts of the land register
+which contain the description of the land and the particulars of incumbrance, of any ﬁled documents to
+which those memorials refer.
+Part V – Certiﬁcates of title
+35.
+Owner entitled to receive certiﬁcate
+The owner of an estate in any parcel shall be entitled to receive a certiﬁcate of title under the seal of
+the certiﬁcate land registry in respect thereof, showing the subsisting memorials in the land register
+relating thereto and co-owners may, if they so desire, receive separate certiﬁcates of title in respect of
+their respective shares:
+Provided that, it shall not be necessary to issue a certiﬁcate of title in respect of any public land registered
+in the name of the President.
+36.
+Endorsement of certiﬁcates of title
+(1)
+No registration shall be effected, nor shall a notice of deposit under section 64 be entered,
+unless the certiﬁcate of title to the estate is produced and the Registrar, when effecting any such
+registration or entry shall either -
+(a)
+endorse on the certiﬁcate of title a memorial similar to that inscribed in the land register; or
+(b)
+cancel the certiﬁcate of title and issue a new certiﬁcate of title or new certiﬁcates of title in
+its place,
+whichever may in the opinion of the Registrar be appropriate.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Land Registration Act (Chapter 334) 
+ Tanzania
+(2)
+As soon as practicable after the entry in the land register of any prohibitory order, injunction,
+caveat or notice (other than a notice of deposit), the Registrar shall endorse on the certiﬁcate of
+title a memorial similar to that inscribed in the land register.
+37.
+Registrar may require production of certiﬁcates of title
+(1)
+The Registrar may, at any time, give notice in writing to any person whom he believes to be in
+possession of a certiﬁcate of title requiring such person to produce the same for endorsement of
+or cancellation within the period named in such notice, not being less than fourteen days from the
+date thereof, and any such notice shall state the reason why the production of such certiﬁcate of
+title is required.
+(2)
+Where any person refuses or neglects to comply with any such notice as aforesaid, the Registrar or
+any interested person may apply to the High Court, for an order summoning such person to show
+cause why the certiﬁcate of title should not be produced to the Registrar and upon the appearance
+before the High Court of any person so summoned, the High Court may make such order as it thinks
+ﬁt.
+(3)
+Where a summons has been issued under the provisions of subsection (2), the Registrar or other
+applicant shall not be required to prove that the certiﬁcate of title is in the possession of the person
+so summoned.
+38.
+Lost certiﬁcates
+(1)
+Where it is proved to the satisfaction of the Registrar that a certiﬁcate of title has been lost or
+destroyed or that there is other sufﬁcient cause therefor, he may, after taking such indemnities as
+he may consider necessary, and giving, at the expense of the applicant, such public notice in the
+Gazette and in such local or other newspapers and in such other manner as shall appear to him
+sufﬁcient in each case, issue a new certiﬁcate of title.
+(2)
+A new certiﬁcate of title issued under the provisions of subsection (1) shall be deemed to replace
+for all purposes the certiﬁcate of title previously issued, and any person discovering the certiﬁcate
+previously issued shall surrender it to the Registrar for cancellation by him.
+39.
+Mutilated certiﬁcates to be replaced
+Where any certiﬁcate of title has been mutilated or is soiled or damaged or otherwise rendered illegible,
+the Registrar may in his absolute discretion and at the expense of the owner, issue a new certiﬁcate of title
+in lieu thereof and may destroy the certiﬁcate of title so replaced.
+40.
+Certiﬁcate of title to be evidence
+A certiﬁcate of title shall be admissible as evidence of the several matter therein contained.
+Part VI – Dispositions
+(a) General provisions
+41.
+Disposition of land
+(1)
+The disposition of land shall be registered by the Registrar.
+(2)
+An applicant for disposition of land shall submit to the Registrar all relevant documents
+accompanied by a prescribed fee.
+(3)
+When so registered, a disposition shall be effectual to create, transfer, vary or extinguish any estate
+or interest in any registered land.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Land Registration Act (Chapter 334) 
+ Tanzania
+(4)
+Upon registration, the Registrar shall submit a notice accompanied by the relevant document to
+the Commissioner for Lands who shall enter in the register particulars relating to such change of
+ownership.
+[Act No. 17 of 2008 s. 21]
+42.
+Power of Registrar to reject deeds
+Where it appears to the Registrar that any deed presented for registration is improper in form or in
+substance or is not clearly expressed, or does not indicate with sufﬁcient precision the particular estate
+which it is intended to affect, or contains material provisions which are not the proper subject of
+registration under this Act or covenants or conditions which do not in law run with the land or are not
+capable of being annexed thereto, or is otherwise expressed in a manner inconsistent with the principles
+on which the land register is to be kept, he may refuse registration, either absolutely or subject only to
+such modiﬁcations therein as he shall approve.
+43.
+Implied convents may be varied
+Every provision, covenant and power implied in any deed by virtue of this Act may be negatived or
+modiﬁed by express declaration in the deed or in any deed made supplemental thereto.
+44.
+Covenants to be joint and several
+Where in any deed a covenant is made or implied by or on the part of two or more persons, such covenant
+shall, unless the deed otherwise provides, be construed to bind such persons jointly and severally.
+45.
+Joint tenant and tenancy in common
+No deed drawn in favour of two or more persons shall be registered unless it expresses whether such
+persons are joint tenants or tenants in common, and, in the case of a tenancy in common, the share of
+each coowner.
+46.
+Implied receipt
+Where any deed is expressed to be made in consideration of a sum of money, there shall be implied in the
+deed a receipt for such sum.
+47.
+Deeds not include unregistered land
+A deed may relate to two or more parcels but no deed shall be registered which relates to unregistered as
+well as registered land.
+48.
+Original deeds to be retained
+(1)
+The Registrar shall retain all deeds registered by him.
+(2)
+Where a lease or mortgage submitted for registration in duplicate or triplicate is registered, the
+Registrar shall endorse the duplicate and the triplicate, with particulars of the registration and
+return them to the person who submitted them.
+(b) Special provisions relating to transfers
+49.
+Transfer of lease
+(1)
+In every transfer of a registered lease, there shall be implied a covenant by the transferee with
+the transferor to pay, perform and observe the rent, covenants and conditions by and in the lease
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Land Registration Act (Chapter 334) 
+ Tanzania
+reserved contained and implied and on the part of the tenant to be paid, performed and observed,
+and to keep the transferor indemniﬁed against all suits, expenses and claims on account of the non-
+payment of the said rent or any part thereof, or the breach of the said covenants and conditions, or
+any of them.
+(2)
+On a transfer of part of the land held under a registered lease, the covenant implied on the part
+of the transferee under subsection (1) shall be limited to the payment of the apportioned rent, if
+any, and the performance and observance of the covenants by the tenant and conditions in the
+registered lease so far only as they affect the part transferred.
+50.
+Transfers subject to mortgages
+In every transfer of a registered estate subject to mortgage, there shall be implied a covenant by the
+transferee with the transferor, to pay the interest secured by the mortgage at the rate and at the times and
+in the manner therein speciﬁed and to keep the transferor indemniﬁed against the principal sum secured
+by the mortgage and from and against all liability in respect of any of the covenants therein contained or
+implied on the part of the transferor.
+51.
+Transfers in exercise of power of sale
+(1)
+A bona ﬁde purchaser for value of a registered estate from a lender selling in professed exercise
+of his power of sale shall not be bound, nor shall the Registrar when a transfer is presented for
+registration be bound, to inquire whether default has occurred, or whether any notice has been duly
+served or otherwise into the propriety or regularity of any such sale, but the Registrar shall serve
+notice ‘of such transfer on the owner of the estate and shall suspend registration of such transfer
+for one month from the date of such notice, and at the expiration of such period the Registrar shall
+register the transfer as at the date of presentation, unless in the meanwhile the High Court shall
+otherwise order, and thereafter the transfer shall not be defeasible by reason that default had not
+occurred, or that any notice was not duly served or on account of any impropriety or irregularity in
+the sale.
+(2)
+Every such transfer, when registered shall vest the mortgaged estate in the purchaser freed and
+discharged from all liability on account of such mortgage or of any other incumbrance registered
+or entered subsequent thereto, except a lease to which the lender has consented in writing, or to
+which the consent of the lender is not required.
+52.
+Owner may transfer to himself
+For the avoidance of doubt, it is hereby declared that any person may make a transfer to himself and
+another person or, together with any other person, to himself alone.
+53.
+Division on transfers be vertical
+No transfer of the freehold estate in, or of a right of occupancy in respect of which a certiﬁcate of
+occupancy has been issued over part of a parcel shall be registered unless the division thereof is made
+vertically.
+(c) Special provisions relating to leases
+54.
+Certain leases not registrable
+(1)
+No lease shall be registered unless it is expressed to be for a term exceeding ﬁve years or contains
+an option whereby the tenant can require the landlord to grant him a further term or terms which,
+together with the original term, exceed ﬁve years.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Land Registration Act (Chapter 334) 
+ Tanzania
+(2)
+Where any registered estate is subject to a mortgage, no lease of the land by the owner of that
+estate shall be registered until the consent in writing of the lender is produced to the Registrar,
+unless the mortgage otherwise provides.
+(3)
+No lease of land by a co-owner shall be registered unless the tenant is the owner of all the
+remaining shares in the estate.
+55.
+Reversionary leases
+A lease of registered land may be made for a term to begin on a future date, not being later than twenty
+one years from the date on which the lease is executed.
+56.
+Implied convents and powers
+(1)
+There shall be implied in every registered lease covenants by the tenant with the landlord, binding
+the tenant—
+(a)
+to pay the rent reserved by the lease at the times therein mentioned and all rates and taxes
+which may be payable in respect of the land leased during the continuance of the lease
+unless the same are or, shall be payable exclusively by the landlord under any law;
+(b)
+not to cut down, injure or destroy any living tree being upon the land leased and to keep and
+yield up the land leased, in the case of agricultural land, in good heart, and in the case of
+buildings, in good and substantial repair and condition; and
+(c)
+to permit the landlord or his agent at all convenient times and after reasonable notice
+to enter on the land leased and examine the state and condition thereof, and to repair or
+otherwise make good any defect or breach of covenant of which notice shall, if practicable, be
+given within three months after the giving of such notice.
+(2)
+There shall be implied in every registered lease a covenant by the landlord with the tenant that
+the tenant, paying the rent reserved by the lease and observing and performing the covenants
+and conditions contained or implied in the lease and on the part of the tenant to be observed
+and performed, shall and may peaceably and quietly possess and enjoy the land leased during the
+term of the lease without any lawful interruption from or by the landlord or any person rightfully
+claiming from or under him.
+(3)
+There shall be an implied provision in every registered lease that the landlord may re-enter upon
+and take possession of the land leased if, at any time, the rent or any part thereof is in arrear for one
+month, whether or not any legal or formal demand has been made for payment thereof, or in case
+of any breach or non observance of any of the covenants and conditions contained or implied in the
+lease and on the part of the tenant to be observed and performed, if such breach or non observance
+has continued for one month.
+(d) Special provisions relating to mortgages
+57.
+Effect of registered mortgage
+A mortgage shall, when registered, have effect as a security and shall not operate as a transfer of the estate
+thereby mortgaged, but the lender shall have all the powers and remedies in case of default and be subject
+to all the obligations that would be conferred or implied in a transfer of the estate subject to redemption:
+Provided that, in the case of a mortgage of a registered lease, the lender shall not be liable to the landlord
+for rent or in respect of the covenants and conditions contained or implied in the lease to any greater
+extent than he would have been had the mortgage been by way of sub-lease; and the court may grant the
+lender the like protection against the forfeiture of the lease as it may grant to a sub-lessee.
+[Act No. 24 of 1963 4th Sch.]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Land Registration Act (Chapter 334) 
+ Tanzania
+58.
+Mortgages may secure future debts
+For the avoidance of doubt, it is hereby declared that a mortgage of a registered estate may be made to
+secure the payment of an existing or a future or a contingent debt or obligation.
+59.
+Mortgages by companies and cooperative societies
+(1)
+Where a mortgage is created by a company registered in Tanzania or by a company incorporated
+outside Tanzania which has established a place of business within Tanzania, such mortgage shall
+not be registered under the provisions of this Act unless and until it is proved to the satisfaction of
+the Registrar that it has been registered in accordance with the provisions of the Companies Act.
+(2)
+Wher e a mortgage is created by a cooperative society registered under the Co-operative Societies
+Act such mortgage shall not be registered under the provisions of this Act unless and until it
+is proved to the satisfaction of the Registrar that it has been registered in accordance with the
+provisions of the Cooperative Societies Act.
+[Ord. No. 13 of 1960; Acts Nos. 4 of 1963 s. 9; 38 of 1964 s. 46; Cap. 212; Cap. 211]
+60.
+Priority
+(1)
+Two or more mortgages of the same estate shall rank according to the order in which they are
+registered and not according to the order in which they are created, save where the prior lender
+otherwise agrees in writing of where an obligation in a prior mortgage to make further advances
+creates a right to tack.
+(2)
+The Registrar shall, on the application of a lender whose mortgage creates a right to tack further
+advances record such right in the land register, and no such right shall be exercisable to the
+prejudice of any subsequent lender whose mortgage was registered prior to the inscription of such
+right in the land register.
+61.
+Consolidation
+Where a lender has the right to consolidate his mortgage with any other mortgage, the Registrar shall,
+on the application of the lender, record such right in the land register against such of the mortgages as
+are registered and no such right shall be exercisable to the prejudice of any person acquiring any estate or
+interest in registered land prior to the inscription of such right in the land register.
+62.
+Implied convents by borrower
+There shall be implied in every registered mortgage covenants by the borrower with the lender binding the
+borrower—
+(a)
+to pay the principal money therein mentioned on the day therein appointed and, so long as the
+principal money or any part thereof remains unpaid, to pay interest thereon or on so much thereof
+as for the time being remains unpaid at the rate and on the days and in manner therein speciﬁed;
+(b)
+to repair and keep in repair all buildings or other improvements upon the mortgaged land and to
+permit the lender or his agent, at all reasonable times until such mortgage is discharged and after
+reasonable notice to the borrower, to enter upon the mortgaged land and examine the state and
+condition of such buildings and improvements;
+(c)
+to insure and keep insured all buildings upon the mortgaged land against loss or damage by ﬁre
+in the joint names of the borrower and the lender with insurers approved by the lender to the full
+value thereof;
+(d)
+not to lease the mortgaged land or any part thereof for any period longer than one year without the
+previous consent in writing of the lender; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Land Registration Act (Chapter 334) 
+ Tanzania
+(e)
+in the case of leasehold estate, to pay, perform and observe the rent, covenants and conditions by
+and in the registered lease reserved, contained and implied and on the part of the tenant to be paid,
+performed and observed and to keep the lender indemniﬁed against all proceedings, expenses and
+claims on account of the non-payment of the said rent or any part thereof or the breach or non-
+observance of the said covenants and conditions or any of them.
+63.
+Deposit of mortgage money
+(1)
+Where a lender is under any disability or is absent from Tanzania or his whereabouts are unknown
+and there is no person authorised to discharge the mortgage at or after the date appointed for
+payment thereof, it shall be lawful for the Registrar to receive such mortgage money with all arrears
+of interest due thereon in trust for the lender or other person entitled thereto; and thereupon the
+interest upon such mortgage shall cease to run or accrue and the Registrar may cancel the memorial
+in the land register relating to the mortgage.
+(2)
+The Registrar may, in his absolute discretion, invest any moneys paid to him under the provisions of
+subsection (1) in any trustee security and he shall account to the lender for any interest so earned.
+(3)
+The Registrar may, in his absolute discretion, employ any broker or agent in connection with the
+investment of any funds under the provisions of this section and may pay fees or commission to
+such broker or agent and other expenses out of such funds or the income thereof.
+64.
+Creation of liens by deposit
+(1)
+Any person with whom a certiﬁcate of title has been deposited with the intention of creating a lien
+thereover may give to the Registrar notice in the prescribed form of such deposit and thereupon the
+Registrar shall enter the same in the land register as an incumbrance.
+(2)
+Any person who has given notice of deposit under subsection (1) may, at any time, withdraw the
+same by a notice in the prescribed form executed and attested in the manner required for deeds by
+sections 92 and 93.
+(3)
+Where a memorial of a notice of deposit has been entered under subsection(1)—
+(a)
+no transfer of the estate to which the certiﬁcate of title relates shall be registered until such
+notice has been withdrawn; and
+(b)
+subject to the provisions of section 103, no other disposition of that estate shall be registered
+unless the consent in writing of the person who gave the notice is produced to the Registrar:
+Provided that, a transfer of part of the land therein comprised free from such lien may be registered
+with the consent in writing of the person who gave the notice.
+[Act No. 64 of 1963 s. 2]
+(e) Special provisions relating to partitions
+65.
+Partition subject to mortgage
+(1)
+Where any undivided share in a registered estate is subject to a mortgage, no partition of that
+estate shall be registered unless the consent in writing of the lender is produced to the Registrar.
+(2)
+Upon the registration of a partition with the consent of a lender, the land appropriated to the
+borrower shall be deemed to be subject to the mortgage for all purposes as if it had originally been
+comprised therein and the land appropriated to his co-owners shall be released therefrom.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Land Registration Act (Chapter 334) 
+ Tanzania
+66.
+Parcels to be divided vertically
+No partition shall be registered which entails the division of a parcel, unless such division is made
+vertically.
+Part VII – Transmissions
+(a) Transmissions on death
+67.
+Registration of legal personal representatives
+On the death of the owner of any estate or interest, his legal personal representative, on application to
+the Registrar in the prescribed form and on delivering to him an ofﬁce copy of the probate of the will or
+letters of administration to the estate of the owner, or of his appointment under Part VIII of the Probate
+and Administration of Estates Act or the Fourth Schedule to the Magistrates' Courts Act shall be entitled
+to be registered as owner in the place of the deceased.
+[Ord. No. 35 of 1961 s. 140; Cap. 352; Cap. 11]
+68.
+Dispositions and assents by legal personal representative
+(1)
+No assent to the vesting of any devises of bequest of any registered estate or interest, or disposition
+by a legal personal representative, shall be registered unless such estate or interest is registered in
+the name of such legal personal representative.
+(2)
+Every assent to the vesting of any devise or bequest of any registered estate or interest shall be in
+the prescribed form.
+69.
+Registration of survivor of joint owners
+(1)
+Where one or two or more joint owners of an estate or interest dies, his name shall be deleted from
+the land register on the application of any interested person, accompanied by proof of death.
+(2)
+For the purpose of this section and section 70, the death of a person shall be proved by the
+production of a certiﬁed copy of the relevant entry in a register of deaths, issued under the
+provisions of the Births and Deaths Registration Act or, in the case of a person the registration of
+whose death was not compulsory under that Act, or of a person dying outside Tanzania, by such
+evidence as the Registrar may accept as sufﬁcient.
+[Cap. 108]
+70.
+Cancellation of lease determinable on death
+Where any registered lease is expressed to be determinable on the death of the tenant, the memorial
+in the land register relating to such lease shall be cancelled on the application of any interested person
+accompanied by proof of the death of the tenant.
+(b) Other transmissions
+71.
+Registrar to record changes by operation of law
+Subject to the provisions the Law of Limitation Act, where the Registrar is satisﬁed that any person has
+become entitled to any estate or interest in any registered land by the express provision of any written
+law, or by any order, declaration or certiﬁcate made, granted or issued under the provisions of any written
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17
+Land Registration Act (Chapter 334) 
+ Tanzania
+law or by operation of law not herein otherwise provided for, he may, on the application of any interested
+person, supported by such evidence as he may require, record the same by registration or entry.
+[Cap. 89]
+72.
+Titles acquired by adverse possession
+(1)
+Any person who claims that he has acquired any estate in any registered land by adverse possession
+or by reason of any law of prescription may apply to the Registrar in the prescribed manner for
+registration of his estate or interest.
+(2)
+Any such application shall be advertised by the Registrar at the expense of the applicant in the
+Gazette and in such one or more newspapers, if any, as the Registrar may decide.
+(3)
+The Registrar shall give notice of the application to the owner of the estate thereby affected and
+may give notice to any other persons who may, in his opinion, be affected thereby.
+(4)
+The Registrar shall not allow any application under the provisions of this section until after the
+expiration of six months from the date of publication of the advertisement in the Gazette relating
+thereto.
+(5)
+The Registrar may, on being satisﬁed as to the title of the applicant, allow the application and
+register his estate, but such estate shall be subject to any estate or interests which have not been
+extinguished by such adverse possession.
+Part VIII – Orders of court
+73.
+Entry of prohibitory orders and injunctions
+The Registrar shall enter in the land register as an incumbrance any order or injunction issued by a
+court restraining any disposition or staying any registration, where an ofﬁce copy of such order or
+injunction is served upon him by or on behalf of any interested person, and any memorial so entered
+shall, while subsisting, operate to prevent the registration of any disposition incompatible with such
+order or injunction, and any such memorial shall be cancelled by the Registrar if an ofﬁce copy of an order
+annulling or rescinding such order or injunction is served upon him by or on behalf of any interested
+person.
+74.
+Authorities and direction
+An order of a court authorising or directing any person to execute any deed or make any application or do
+any other thing under this Act shall not require registration or entry, but an ofﬁce copy of the order shall
+be annexed to the deed, application or other document before the same is presented for registration or
+entry.
+75.
+Bankruptcy
+(1)
+When a receiving order is made against the owner of any estate or interest, the ofﬁcial receiver
+or any interested person may serve on the Registrar an ofﬁce copy of such order, and thereupon
+the Registrar shall enter the same in the land register as an incumbrance against the estate or
+interest of the debtor; and any memorial so entered shall, while subsisting, operate to prevent the
+registration of any disposition or transmission of that estate or interest other than the registration
+as owner of the estate or interest of the ofﬁcial receiver or any trustee appointed in the bankruptcy;
+and any such memorial may be cancelled by the Registrar on proof to his satisfaction that the
+receiving order has been annulled or on the registration of the ofﬁcial receiver or any trustee
+appointed in the bankruptcy as owner of that estate or interest.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+18
+Land Registration Act (Chapter 334) 
+ Tanzania
+(2)
+When the owner of any estate or interest is adjudged bankrupt, the ofﬁcial receiver may, serve
+on the Registrar an ofﬁce copy of the adjudication order and shall thereupon be entitled to be
+registered as owner of that estate or interest.
+(3)
+On the appointment of a trustee (other than the ofﬁcial receiver) in the bankruptcy of the owner of
+any estate or interest, such trustee may serve on the Registrar an ofﬁce copy of the certiﬁcate of his
+appointment and shall thereupon be entitled to be registered as owner of that estate or interest.
+76.
+Winding up
+Where a company within the meaning of the Companies Act is being wound up by the High Court and the
+High Court makes an order vesting any registered estate or interest in the liquidator, the liquidator may
+serve on the Registrar an ofﬁce copy of such order and shall thereupon be entitled to be registered by his
+ofﬁcial name as owner of that estate or interest.
+[Cap. 212]
+77.
+Appointment of receivers and managers generally
+An order of a court appointing any person as a receiver or manager of the property of any owner which
+does not operate to vest the property of such owner shall not be registered or entered, but any such
+receiver or manager may lodge a caveat under the provisions of section 78.
+Part IX – Caveats and injunctions
+78.
+Caveats
+(1)
+Any person who claims an interest in any registered land, or any person who has presented a
+bankruptcy petition against the owner of any estate or interest, may present a caveat in the
+prescribed form.
+(2)
+Every such caveat shall be supported by a statutory declaration stating the facts upon which the
+claim is based.
+(3)
+Upon receipt of any such caveat, the Registrar shall enter the same in the land register as an
+incumbrance and shall notify the same to the owner of the estate or interest thereby affected.
+(4)
+The High Court, on the application of the owner of the estate or interest affected, may summon the
+caveator to attend and show cause why such caveat should not be removed and thereupon the High
+Court may make such order, either ex parte or otherwise as it thinks ﬁt.
+(5)
+Any person who has presented a caveat may at any time withdraw the same by a notice in the
+prescribed form executed and attested in the manner required for deeds by sections 92 and 93.
+(6)
+Where a deed is presented for registration which purports or appears to affect any registered estate
+or interest in respect of which a caveat is entered, the Registrar shall give notice thereof to the
+caveator and shall suspend registration of such deed for one month from the date of such notice,
+and at the expiration of such period the caveat shall lapse and the deed shall be registered as at the
+date of presentation unless in the meanwhile the application for registration has been withdrawn or
+the High Court otherwise directs.
+(7)
+The interest protected by a caveat may not be made the subject of a second caveat so as to defeat
+the provisions of subsection (6).
+79.
+Power of Registrar to enter injunctions
+(1)
+It shall be lawful for the Registrar, for the prevention of any fraud or improper dealing or for any
+other sufﬁcient cause, at any time, to enter an injunction in the land register as an incumbrance
+and any such injunction shall operate to prevent any disposition of the estate or interest thereby
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+19
+Land Registration Act (Chapter 334) 
+ Tanzania
+affected until such conditions as may be speciﬁed therein have been satisﬁed or the injunction has
+been withdrawn by the Registrar or the High Court otherwise directs.
+(2)
+Notice of any such injunction shall be given to the owner of the estate or interest
+(3)
+The High Court may, on the application of the owner of the estate or interest affected by such
+injunction or of any other interested person, summon the Registrar to attend and show cause why
+the injunction should not be removed and thereupon the High Court may make such order, either ex
+parte or otherwise, as it thinks ﬁt.
+Part X – Trusts
+80.
+Trusts
+(1)
+A legal personal representative may be registered as the owner of an estate or interest with the
+addition after his name of the words "as executor of the will of........................... deceased " or" as
+administrator of the will of......................... deceased" as the case may be, and in any such case
+a bona ﬁde purchaser for value from such legal personal representative shall not be required, nor
+shall the Registrar be required, to enquire into any provisions of the will if any, of the deceased
+or enquire whether the consent of court, if necessary, has been obtained, or otherwise into the
+propriety or regularity of such disposition and no such disposition shall be defeasible by reason of
+the fact that such disposition amounted to a breach of trust.
+(2)
+A trustee in bankruptcy may be registered as the owner of an estate or interest with the addition
+after his name of the words "as trustee of the property of.............................. bankrupt".
+(3)
+Trustees for sale or the trustees of any settled land my be registered as the owners of an estate or
+interest with the addition after their names of the words "as trustees" and in any such case a bona
+ﬁde purchaser for value from such trustees, not being fewer than two, shall not be required, nor
+shall the Registrar be required, to enquire into the terms of the trust or the appointment of the
+trustees or the right of the trustees to sell or as to the disposal of the proceeds of sale and no such
+disposition shall be defeasible by reason of the fact that such disposition amounted to a breach of
+trust.
+(3A)
+Trustees of charities may be registered as the owners of any estate or interest with the addition
+after their names of the words "as trustees upon charitable trust" and in any such case the Registrar
+shall not register any disposition of such estate or interest, other than a transfer consequent upon
+an appointment of new trustees, unless there is produced to him an ofﬁce copy of an order of the
+High Court authorising such disposition.
+(4)
+An estate which has been validly dedicated or endowed as wakf, when registered, shall be registered
+in the name of the trustee or mutawalli, with the addition after his name of the words "as
+mutawalli" or in the name of the Wakf Commission, as the case may be.
+(5)
+Save as provided for in subsections (1), (2), (3), (3A) and (4), no memorial shall be inscribed in the
+land register disclosing or giving notice of any trust, whether express, implied or constructive,
+except so far as any other law may otherwise expressly require.
+[Cap 4 s. 8]
+(6)
+Nothing in subsection (1) or subsection (3) contained shall operate to relieve a legal personal
+representative or a trustee for sale or a trustee of settled land from any liability on account of any
+breach of trust.
+[Ord. No. 2(1) of 1958 s. 4]
+81.
+Settled land
+(1)
+The tenant for life of settled land shall not be entitled to be registered as the owner of any estate.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+20
+Land Registration Act (Chapter 334) 
+ Tanzania
+(2)
+The trustees of a settlement which includes registered land shall, when so directed by the tenant
+for life, effect any disposition of such registered land which the tenant for life could lawfully have
+effected had such land not been registered.
+Part XI – Mutations
+82.
+Combination of parcels
+The Registrar may, on the application in the prescribed form made with the consent of the Commissioner
+for Lands, of the owner of Government leases or of rights of occupancy over any contiguous parcels,
+combine such parcels by cancelling the folios of the land register relating thereto and preparing a new
+folio or new folios in respect of the parcel resulting from such combination:
+Provided that, parcels may only be combined—
+(a)
+if each parcel is held for a Government lease or each is held on a right of occupancy;
+(b)
+if each parcel is subject in all respects to the same rights and obligations;
+(c)
+in the case of a tenancy in common, if each co-owner has the same share in each parcel; and
+(d)
+if, where each parcel, or the corresponding share in each parcel is subject to a mortgage, the
+consent in writing of the lender is produced to the Registrar.
+[Act. No. 24 of 1963 4th Sch.]
+83.
+Division of parcels
+The Registrar may, on the application in the prescribed form made with the consent of the Commissioner
+for Lands, of the owner of Government leases or of a right of occupancy over any parcel, divide such parcel
+into two or more parcels by cancelling the folio or folios of the land register relating thereto and preparing
+new folios in respect of the new parcels.
+Provided that, where the Government lease or the right of occupancy, as the case may be, is subject to a
+mortgage the parcel shall not be divided unless the consent in writing of the lender is ﬁrst produced to the
+Registrar:
+And provided further that, no parcel shall be divided otherwise than vertically.
+[Act. No. 24 of 1963 4th Sch.]
+84.
+Combination or division subject lease
+The Registrar may effect the combination of any parcels or the division of a parcel whether or not any such
+parcel is subject to a lease.
+85.
+Reparcellations
+(1)
+The Registrar may, on the, application in the prescribed form of the owners of the Government
+lease in, or rights of occupancy over, any contiguous parcels who are desirous of changing the
+layout of such parcels, and with the consent in writing of all other persons in whose names any
+estate or interest in such parcels is registered or entered and of any caveator and the Commissioner
+for Lands, cancel the folios of the land register relating to such parcels and prepare new folios in
+accordance with the revised layout:
+Provided that, where in the opinion of the Registrar a proposed reparcellation involves substantial
+changes of ownership which should be effected by transfers without invoking the provisions of this
+section, he may, in his absolute discretion, refuse to effect such reparcellation or any part thereof.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+21
+Land Registration Act (Chapter 334) 
+ Tanzania
+(2)
+Upon any such reparcellation, the new parcels shall, notwithstanding the provisions of section 41,
+vest in the persons in whose names they are registered, for the estates which those persons enjoyed
+in the corresponding former parcels, and with and subject to all rights and obligations which were
+subsisting in respect of the corresponding former parcels at the time of the reparcellation in all
+respects as though such rights and obligations had been created or had arisen over or for the beneﬁt
+of such new parcels.
+[Act No. 24 of 1964 4th Sch.]
+Part XII – Maps, plans and boundaries
+86.
+Index map
+(1)
+The Registrar shall keep an index map showing the boundaries of all registered land and containing
+such other information as the Registrar shall determine.
+(2)
+For the purposes of the index map, Tanzania shall be divided into areas to be known as "blocks" and
+every block shall be given a reference number; and the boundaries of blocks shall be determined by
+the Registrar, who shall have power from time to time to vary such boundaries or to combine or to
+divide blocks.
+(3)
+The parcels in each block shall be numbered consecutively and for the purposes of this Act, the
+numbers of the block and the parcel shall together be a sufﬁcient reference to any parcel.
+87.
+Power of Registrar to rectify index map
+(1)
+The Registrar may, from time, to time, after giving an opportunity of being heard to all persons who
+may, in his opinion, be affected thereby, amend the index map upon such evidence as he may in his
+absolute discretion accept as sufﬁcient.
+(2)
+The Registrar may, from time to time, cause to be prepared a new edition of the index map or any
+part thereof and may omit there from any matter which he considers obsolete.
+88.
+Plans to support applications, dispositions and mutations
+(1)
+No estate shall be registered under Part II or Part III of this Act and no parcel shall be divided on a
+disposition, transmission or mutation except in accordance with an approved plan:
+Provided that, the Registrar may dispense temporarily with the production of an approved plan
+where he is satisﬁed that a plan which is not an approved plan or, in the case of a lease, the
+description in the deed, sufﬁciently identiﬁes the land to enable it to be located by survey and that
+the production of an approved plan would entail unreasonable delay or expense.
+(2)
+Where any estate is registered without the production of an approved plan, the Registrar shall, as
+soon as practicable, cause the land to be surveyed at the expense of the owner, unless it would be
+unreasonable so to do having regard to the nature and term of that estate, and the cost of any such
+survey shall be recorded in the land register and when so recorded shall, until paid, constitute a
+charge upon such estate.
+(3)
+Notwithstanding anything contained in the Government Proceedings Act, the cost of any such
+survey may be sued for and recovered by the Registrar.
+[Cap. 5]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+22
+Land Registration Act (Chapter 334) 
+ Tanzania
+89.
+Boundaries only general
+(1)
+Subject to the provisions of subsection (2), the description in the land register shall not, nor shall
+the index map or any plan ﬁled in the land registry, be conclusive as to the boundaries or extent of
+any registered land but shall be deemed to indicate the general boundaries only.
+(2)
+The Registrar may, at any time at the request of the owner of any estate and after giving all persons
+who may, in his opinion, be affected thereby an opportunity of being heard, accept an approved
+plan as deﬁning the precise position of any boundary or part of a boundary of the land therein
+comprised and thereupon that approved plan shall be deemed to deﬁne such boundary or part of a
+boundary accurately.
+(3)
+Where the Registrar exercises the power conferred by subsection (2) he shall endorse on the index
+map a note to that effect any parcel.
+90.
+Foreshore
+No land below high water mark at ordinary spring tides of the sea or of a tidal river shall be deemed to be
+included in any parcel unless the contrary is expressly stated in the land register.
+Part XIII – Execution of deeds
+91.
+Execution by all parties required
+No deed shall be registered unless executed by all persons who are parties thereto and attested in
+accordance with the provisions of this Act:
+Provided that, a discharge of a mortgage shall not require execution by the borrower:
+Provided further that, the Registrar may for good cause dispense with the signature of a transferee.
+92.
+Manner of execution
+A deed shall be deemed to have been executed—
+(a)
+if signed and delivered by a natural person;
+(b)
+if sealed with the common seal of a corporation and delivered;
+(c)
+in the case of a corporation not required by law to have a common seal, if signed and delivered by
+such persons as may be authorised in that behalf by any law or by the statute of the corporation or,
+in the absence of any express provision, by two or more persons appointed for that purpose by the
+corporation in the general meeting.
+93.
+Attestation
+(1)
+A deed shall be deemed to be attested if—
+(a)
+when signed by a natural person either as a party thereto or on behalf of a corporation not
+having a common seal, it is attested by an authorised witness;
+(b)
+when sealed with the common seal of a corporation, it is attested by such persons as may be
+required by law or by the charter or articles of association of the corporation and also, where
+such seal is afﬁxed outside Tanzania, by an authorised witness, and the person witnessing
+the signature of the deed or the afﬁxing of the seal thereto signs an attestation clause in the
+prescribed form and adds his postal address and qualiﬁcation to act as witness.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+23
+Land Registration Act (Chapter 334) 
+ Tanzania
+(2)
+In this section, the expression "authorised witness" means a person authorised in that behalf by
+rules made under this Act or expressly so authorised under the hand of the Minister.
+[Ord. No. 26 of 1958 s. 5]
+94.
+Presumption of due execution under corporation seal
+Where a seal purporting to be the seal of a corporation has been afﬁxed to a deed and attested by persons
+purporting to be those whose attestation is required by the provisions of section 93, the Registrar
+may accept the deed as duly executed and no disposition effected by such deed in favour of a bona ﬁde
+purchaser for value shall be defeasible by reason of any irregularity in such sealing or attestation.
+95.
+Employment of agents
+No application for ﬁrst registration, a deed or withdrawal of any caveat, a notice of deposit, signed by
+any person as agent for any other person shall be accepted for registration or an entry unless the person
+signing the same was authorised in that behalf by a power of attorney executed and attested in the manner
+prescribed for deeds by sections 92 and 93.
+96.
+Filing of power of attorney
+(1)
+The Registrar shall, on the joint application of the donor and the donee of a power of attorney
+which contains any power to make applications under this Act to effect dispositions of, or otherwise
+to act in relation to registered land, ﬁle such power of attorney, and every such application shall
+be in writing in the prescribed form and shall be executed and attested in the manner required for
+deeds by sections 92 and 93.
+(2)
+The grantor of a power of attorney ﬁled in accordance with the provisions of subsection (1) may,
+at any time, give the Registrar notice in the prescribed form that such power has been revoked,
+and thereupon the Registrar shall ﬁle such notice and endorse notice of such revocation upon the
+power.
+(3)
+Any interested person may give the Registrar notice in writing that any power of attorney which
+has been ﬁled under subsection (1) has been revoked by the death, bankruptcy or disability of the
+grantor or the death or disability of the grantee, accompanied by such evidence as the Registrar may
+require, and thereupon the Registrar shall ﬁle the same and endorse notice of such revocation upon
+the power.
+(4)
+The provisions of subsections (2) and (3) shall not apply to a power expressed to be granted for
+value and expressed to be irrevocable.
+(5)
+A power of attorney which has been ﬁlled under subsection (l) and of which no notice of revocation
+has been ﬁled under subsection (2) or subsection (3) shall be deemed to be subsisting and no
+disposition effected in exercise of the powers therein contained shall be defeasible by reason that
+such power has been revoked unless the person for the time being claiming under such disposition
+or any person through whom he claims otherwise than as a purchaser for value had actual notice of
+such revocation:
+Provided that, the Registrar may, in his absolute discretion and notwithstanding the foregoing
+provisions, require evidence in any particular case that a power of attorney by virtue of which an
+application or disposition is expressed to be made or effected has not been revoked.
+(6)
+The Registrar shall reject any document signed by an attorney purporting to act under a power of
+attorney of which notice of revocation has been ﬁled under subsection (2) or subsection (3).
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+24
+Land Registration Act (Chapter 334) 
+ Tanzania
+Part XIV – Searches and copies
+97.
+Searches
+(1)
+Any person may inspect the land register, any ﬁled documents, the index map or any plan ﬁled in
+the land registry, during the hours of business.
+(2)
+Any person may require an ofﬁcial search in respect of any parcel and shall be entitled to receive
+particulars of the subsisting memorials appearing in the land register relating thereto.
+98.
+Copies
+(1)
+Any person shall, on application to the Registrar, be entitled to receive certiﬁed or uncertiﬁed
+copies of the memorials appearing in the land register in respect of any parcel, ﬁled document, the
+index map or any plan ﬁled in the land registry.
+(2)
+Copies certiﬁed under the hand of the Registrar and bearing the seal of the land registry shall be
+admissible in evidence in all actions and matters, and between all persons and parties to the same
+extent as the originals would be admissible, and no advocate, trustee, legal personal representative
+or other person in a ﬁduciary position shall be answerable in respect of any loss occasioned by
+relying on any such certiﬁed copy.
+(3)
+No process for compelling the production of the land register, any ﬁled document, the index map or
+any plan ﬁled in the land registry shall issue from any court except with the leave of that court and
+any such process if issued shall bear thereon a statement that it is issued with the leave of the court.
+Part XV – Rectiﬁcation of the land register and indemnity
+99.
+Rectiﬁcation of land register
+(1)
+Subject to any express provisions of this Act, the land register may be rectiﬁed pursuant to an order
+of the High Court or by the Registrar subject to an appeal to the High Court, in any of the following
+cases—
+(a)
+where the High Court has decided that any person is entitled to any estate or interest in any
+registered land and as a consequence of such decision the High Court is of opinion that a
+rectiﬁcation of the land register is required, and makes an order to that effect;
+(b)
+where the High Court, on the application of any person who is aggrieved by any memorial
+made in, or by the omission of any memorial from the land register, or by any default being
+made, or unnecessary delay taking place in the inscription of any memorial in the land
+register, makes an order for the rectiﬁcation of the land register;
+(c)
+in any case and at any time with the consent of all persons interested;
+(d)
+where the High Court or the Registrar is satisﬁed that any memorial in the land register, has
+been obtained by fraud;
+(e)
+where any memorial has become wholly obsolete; and
+(f)
+in any other case, where by reason of any error or omission in the land register or by reason
+of any memorial made under a mistake, or for other sufﬁcient cause it may be deemed just to
+rectify the land register.
+(2)
+The land register shall not be rectiﬁed so as to affect the title of an owner of an estate who is in
+possession—
+(a)
+unless such owner is a party or privy or has caused or substantially contributed to the fraud,
+mistake or omission in consequence of which such rectiﬁcation is sought;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+25
+Land Registration Act (Chapter 334) 
+ Tanzania
+(b)
+unless the immediate disposition to him was void, or the disposition to any person through
+whom he claims otherwise than for value was void; or
+(c)
+unless for any other reason, in any particular case, it is considered that it would be unjust not
+to rectify the register against him.
+(3)
+Where the land register is rectiﬁed, the Registrar shall not erase or render illegible the original
+memorial and shall afﬁx the date on which such rectiﬁcation is made and initial the same.
+100.
+Right to indemnity in certain cases
+(1)
+Any person suffering loss by reason of any rectiﬁcation of the land register under this Act shall,
+subject to the provisions of this Act, be entitled to be indemniﬁed by the Government.
+(2)
+Where an error or omission has occurred in the land register but the land register is not rectiﬁed,
+any person suffering loss by reason of such error or omission shall, subject to the provisions of this
+Act, be entitled to be indemniﬁed by the Government.
+(3)
+Where any person suffers loss by reason of an error in a copy of, or extract from the land register or
+from a document or plan ﬁled in the land registry, certiﬁed under the provisions of this Act, he shall
+be entitled to be indemniﬁed by the Government.
+(4)
+No indemnity shall be payable under this Act to any person who has himself caused or substantially
+contributed to the loss by his fraud or negligence, or derives title (otherwise than under registered
+disposition for value) from a person who so caused or substantially contributed to the loss.
+(5)
+Where an indemnity is paid in respect of the loss of an estate or interest in any registered land, the
+amount so paid shall not exceed—
+(a)
+where the land register is not rectiﬁed, the value of the estate or interest at the time when
+the error or omission which caused the loss was made; or
+(b)
+where the land register is rectiﬁed, the value of the estate or interest immediately before the
+time of rectiﬁcation.
+(6)
+The Registrar may, on the application of any interested party and subject to an appeal to the High
+Court, determine whether a right to indemnity has arisen under this section, and if so, award
+indemnity.
+(7)
+In granting any indemnity, the Registrar may have regard to any costs and expenses properly
+incurred in relation to the matter, and may add the same to the amount of the indemnity which
+would otherwise be payable.
+(8)
+Notwithstanding anything contained in the Government Proceedings Act, where indemnity is
+paid for a loss, the Registrar, on behalf of the Government, shall be entitled to recover by suit or
+otherwise amount so paid from any person who has caused or substantially contributed to the loss
+by his fraud or negligence, and enforce any express or implied covenant or other right which the
+person who is indemniﬁed would have been entitled to enforce in relation to the matter in respect
+of which indemnity has been paid.
+[Cap. 5]
+(9)
+Notwithstanding the foregoing provisions of this section, no person shall be entitled to any
+indemnity from the Government for any loss occasioned by—
+(a)
+any alteration made in the land register in accordance with the provisions of section 61 of
+the Freehold Titles (Conversion) and Government Leases Act.
+[Cap. 393]
+(b)
+the retention on the land register of a memorial relating to any estate or interest created
+before the commencement of that Act which is not amended to disclose the nature of any
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+26
+Land Registration Act (Chapter 334) 
+ Tanzania
+conversion or the extent of any diminution thereof in accordance with the provisions of that
+Act
+[Act. No. 24 of 1963 4th Sch.]
+Part XVI – Appeals from decision of the Registrar
+101.
+Decisions to be in writing
+Where under this Act the Registrar makes any decision or order or does any act he shall, on the application
+of any person affected thereby, give that decision or order in writing and state his reasons therefor or, as
+the case may be, give his reasons in writing for that act.
+102.
+Appeals to High Court
+(1)
+Any person aggrieved by a decision, order or act of the Registrar may appeal to the High Court
+within three months from the date of such decision, order or act:
+Provided that—
+(a)
+no such appeal shall lie unless the appellant or his advocate shall, within one month from
+the date of such decision, order or act, have given to the Registrar and to the High Court
+notice of intention of appeals; and
+(b)
+in the case of a decision allowing or dismissing an application for ﬁrst registration—
+(i)
+no such appeal shall lie except on a matter of law or on a matter of mixed law and fact;
+and
+(ii)
+no such appeal shall lie except at the instance of the applicant or a person who has
+given notice of objection to such application under the provisions of section 13:
+And provided further that, the High Court may, for good cause, admit an appeal notwithstanding
+that the periods of limitation prescribed in this subsection have elapsed.
+(2)
+For the purposes of subparagraph (ii) of paragraph (b) of subsection (1), the Government shall be
+deemed to have given notice of objection under the provisions of section 13, whether or not any
+such objection was given by or on behalf of the Government.
+(3)
+Every appeal shall be made in the form of a petition in writing presented to the High Court by the
+appellant or his advocate and every such petition shall be accompanied by a copy of the decision,
+order or act appealed against.
+(4)
+A copy of every such petition shall be delivered to the Registrar of the proceedings before him, if
+any, and the names of any persons who ought, in his opinion, to be given an opportunity of being
+heard on the appeal.
+(5)
+The High Court shall cause notice of the time and place at which such appeal will be heard to be
+given to the appellant or his advocate and to any other person who, in the opinion of the High
+Court, should be given an opportunity of being heard on the appeal.
+(6)
+Any person who has been given notice in accordance with subsection (5) shall, on application to the
+High Court, be entitled to a copy of the decision, order or act appealed against, a copy of the record
+of proceedings, if any, and a copy of the petition.
+(7)
+On the hearing of the appeal, the appellant and any person who has been given notice in
+accordance with subsection (5) may appear and be heard in person on by advocate.
+(8)
+The provisions of the Civil Procedure Code relating to the production of additional evidence on an
+appeal shall apply, mutatis mutandis, to an appeal from the Registrar to the High Court.
+[Cap. 33]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+27
+Land Registration Act (Chapter 334) 
+ Tanzania
+(9)
+The High Court may make such order on the appeal as the circumstances may require, including an
+order as to costs:
+Provided that, the Registrar shall not be ordered to pay any costs unless, in the opinion of the High
+Court, the appeal was occasioned by his willful misconduct.
+[Ord. No. 26 of 1958 s. 6]
+Part XVII – Miscellaneous provisions
+103.
+Power for Registrar to record acts in exercise of powers
+(1)
+Where the Registrar is satisﬁed that any estate or interest has been varied or determined by the
+lawful power or by efﬂuxion of time, he may, on the application of any interested person, supported
+by such evidence as he may require, or of his own motion record the same by registration or entry.
+(2)
+Notwithstanding the provisions of subsection (2) of section 41, for the purposes of this section,
+the lawful exercise of a power shall not be deemed ineffectual to vary or determine any estate or
+interest solely by reason of its not having been previously registered.
+[Act No. 64 of 1965 s. 3]
+104.
+Power of Registrar to state case
+Whenever any question arises with regard to the performance of any duty or the exercise of any of the
+functions by this Act conferred or imposed on him, the Registrar may state a case for the opinion of the
+High Court; and thereupon the High Court shall give its opinion thereon, which shall be binding upon the
+Registrar.
+105.
+Power of Registrar to require attendance of witnesses
+Where any question arises as to whether any registration or entry should or should not be made, or
+whether any memorial inscribed in the land register should or should not be corrected or cancelled
+or where by this Act or any rule made thereunder the Registrar is expressly or impliedly authorised or
+required to inquire into, investigate, give any decision on or exercise any discretion as to any matter, he
+may order any person—
+(a)
+to attend before him at such time and place as he may appoint and be examined on oath, which he
+is hereby authorised to administer; and
+(b)
+to produce to and allow him to inspect and take copies of all material documents in the possession,
+power or control of such person.
+106.
+Power of Registrar to take statutory declarations
+(1)
+The Registrar may take any statutory declaration for the purposes of this Act.
+(2)
+Every statutory declaration made for the purposes of this Act shall be exempt from stamp duty.
+107.
+Power of Registrar to make order as to costs
+The Registrar shall have power to order that the costs, charges and expenses incurred by him or by any
+other person in connection with any investigation, hearing or inquiry held by him for the purposes of this
+Act shall be borne and paid by such person and in such proportions as he may think ﬁt, and any such order
+shall be deemed to be a rule of court.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+28
+Land Registration Act (Chapter 334) 
+ Tanzania
+108.
+Power to register without prior payment of fees
+(1)
+The Registrar may, in his absolute discretion, register any under the provisions of Part II
+notwithstanding that the prescribed fee or any part thereof may not have been paid any such fee
+or the balance of any such fee, remaining unpaid, whether or not formally demanded, shall be
+recorded in the land register, and when so recorded shall, until paid, constitute a charge upon such
+estate.
+(2)
+The Registrar may refuse to register a disposition of any estate which is subject to a charge for
+unpaid fees until such fees are paid.
+(3)
+Notwithstanding anything contained in the Government Proceedings Act, any unpaid fees may be
+sued for and recovered by the Registrar.
+[Cap. 5]
+109.
+Power to destroy obsolete documents
+The Registrar may destroy any documents or plans in his possession or custody where in his opinion they
+have become obsolete or have ceased to have any effect.
+110.
+Service of notice
+(1)
+A notice under this Act shall be deemed to have been served on or given to any person—
+(a)
+if served on him personally;
+(b)
+if left for him at his last known address; or
+(c)
+if sent by registered post addressed to him at his last known address.
+(2)
+No person shall be entitled as of right to any notice which the Registrar is required to give under
+the provisions of this Act unless he has furnished to the Registrar a postal address for service in
+Tanzania
+111.
+Estate duty
+(1)
+Where in any case the Registrar is of the opinion that any estate is or may be subject to a charge for
+estate duty under the provisions of the Probate and Administration of Estates Act, he may enter a
+memorial of the same as an incumbrance in the land register:
+Provided that, the Registrar shall not be required to satisfy himself as to the payment of estate duty
+in respect of any estate administered by the Administrator General.
+[Cap. 352]
+(2)
+The Registrar may cancel any such memorial on production of a certiﬁcate from the Estate Duty
+Commissioners that all duty charged on the estate has been paid or that no duty is payable.
+(3)
+The entry of a memorial under subsection (1) shall not operate to prevent the registration of any
+disposition.
+112.
+Provisions of Registration of Documents Act excluded
+The registration of a document under the provisions of the Registration of Documents Act shall not affect,
+with notice thereof, any person acquiring any estate or interest in any registered land.
+[Cap. 117]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+29
+Land Registration Act (Chapter 334) 
+ Tanzania
+113.
+Omitted
+Amendments incorporated in relevant Ordinances.
+114.
+Rules
+(1)
+The High Court may make rules of court for regulating proceedings before it and for applications
+and appeals thereto, under the provisions of this Act and for the fees to be paid in respect thereof.
+(2)
+Subject to the provisions of subsection (1), the Minister may make rules prescribing anything which
+may be prescribed under this Act and for the better carrying into effect of the provisions of this Act
+and, without prejudice to the generality of the foregoing, such rules may provide for the procedure
+in the land registry, the hours in which the land registry is to be open for business and the forms
+to be used and the fees to be paid in respect of any matter under this Act required, permitted or
+entitled to be done.
+[G.N. No. 478 of 1962]
+115.
+Repeal of laws
+Repeals the Land Registry Ordinance and the Land Registry (Amendment) Ordinance, 1947-1949, with
+transitional and consequential provisions.
+[R.L. Cap. 116; Ord. No. 33 of 1947—1949]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+30

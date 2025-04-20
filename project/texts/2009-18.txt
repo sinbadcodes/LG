@@ -1,0 +1,806 @@
+Tanzania
+Cashewnut Industry Act, 2009
+Act 18 of 2009
+Legislation as at 25 December 2009
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 15 of 2010, Act 4 of 2018, Act 5 of 2022, Act 6 of 2024.
+There may have been updates since this ﬁle was created.
+PDF created on 25 February 2025 at 09:54.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2009/18/eng@2009-12-25
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Cashewnut Industry Act, 2009 (Act 18 of 2009)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title and commencement .......................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – The Cashewnut Board of Tanzania .............................................................................................................................................  3
+3. Establishment of the Board .................................................................................................................................................................  3
+4. Composition of the Board ..................................................................................................................................................................... 3
+5. Functions of the Board .......................................................................................................................................................................... 3
+6. Committees of the Board ...................................................................................................................................................................... 4
+7. Delegation of powers .............................................................................................................................................................................. 4
+8. Directions of the Minister ..................................................................................................................................................................... 4
+9. Director General .......................................................................................................................................................................................  5
+10. Employees of the Board ...................................................................................................................................................................... 5
+11. Appointment of agents and contractors ....................................................................................................................................... 5
+Part III – Registration of cashewnut growers and traders ................................................................................................................... 5
+12. Registration of cashewnuts dealers ................................................................................................................................................ 5
+13. Maintenance of register ...................................................................................................................................................................... 6
+14. Contract farming .................................................................................................................................................................................... 6
+Part IV – Licensing, marketing and inspection ........................................................................................................................................  6
+15. Issuance of licence ................................................................................................................................................................................ 6
+16. Forms of licence ....................................................................................................................................................................................  7
+17. Cancellation or suspension of licences .......................................................................................................................................... 7
+18. Offences relating to licences ............................................................................................................................................................  7
+19. Grading of cashewnuts ........................................................................................................................................................................ 7
+20. Appointment of cashewnuts grading expert ............................................................................................................................... 7
+21. Appointment of cashewnuts inspectors ........................................................................................................................................ 8
+22. Powers of inspectors ............................................................................................................................................................................  8
+23. Prohibition of adulteration of cashewnut ....................................................................................................................................  8
+Part V – Financial provisions .......................................................................................................................................................................... 9
+24. Assets and liabilities to vest in the Board ................................................................................................................................... 9
+25. Funds and resources of the Board .................................................................................................................................................. 9
+26. Books of accounts and audit ............................................................................................................................................................. 9
+27. Annual report ..........................................................................................................................................................................................  9
+28. Remuneration of members ................................................................................................................................................................. 9
+ii
+Part VI – Miscellaneous provisions ............................................................................................................................................................... 9
+29. General offences and penalties ........................................................................................................................................................ 9
+30. Forfeiture ................................................................................................................................................................................................ 10
+31. Offences committed by body corporate .....................................................................................................................................  10
+32. Liability of agent and principal ..................................................................................................................................................... 10
+33. Notiﬁcation of order and directions ............................................................................................................................................  10
+34. Burden of proof ...................................................................................................................................................................................  10
+35. Protection of members .....................................................................................................................................................................  10
+36. Stakeholder meeting .......................................................................................................................................................................... 10
+37. Powers to make regulations ............................................................................................................................................................ 11
+38. Powers to make by-laws ..................................................................................................................................................................  11
+39. Repeals .................................................................................................................................................................................................... 11
+40. Savings .................................................................................................................................................................................................... 11
+Schedule (Made under section 4(3)) ........................................................................................................................................................... 12
+iii
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+Tanzania
+Cashewnut Industry Act, 2009
+Act 18 of 2009
+Published in Tanzania Government Gazette 52 on 25 December 2009
+Assented to on 20 November 2009
+Commenced on 1 November 2010 by  Cashewnut Industry Act (Date of Commencement) Notice, 2010
+[This is the version of this document as it was from 25 December 2009 to 30 June 2010.]
+An Act to make provisions for the establishment of the Cahewnut Board, to provide for the regulation of
+cashewnut production, grading, processing and marketing and kernels, and to provide for other related
+matters.
+ENACTED by Parliament of the United Republic of Tanzania.
+Part I – Preliminary provisions
+1.
+Short title and commencement
+This Act may be cited as the Cashewnut Industry Act, 2009 and shall come into operation on such date as
+the Minister may, by notice published in the Gazette, appoint.
+2.
+Interpretation
+(1)
+In this Act, unless the context otherwise requires—
+“adulteration” means a situation whereby foreign materials such as stones, sand, brick, water
+and useless organic materials have been added and mixed with raw cashewnut for purposes of
+increasing weight;
+“association” means an association formed and registered under the Societies Act;
+“Board” means the Cashewnut Board of Tanzania established under section 3;
+“buying centre” means a place designated by a local authority and approved by the Board to be a
+cashewnut buying centre;
+“cashewnut” means raw cashewnut after harvesting;
+“cashewnut by-product” means products obtained from processing cashewnuts including
+cashewnut shell liquid, cashew waste and cashew apple;
+“cashewnut dealer” means any person engaged in production, marketing, storage, processing,
+importation or exportation of cashewnuts;
+“contract farming” means farming under an agreement between cashewnuts growers, farmers or
+producers on one part and cashewnut industry ﬁnanciers such as cashewnut buyers and sellers,
+cashewnut processors or bankers on the other part;
+“Director” means an ofﬁcer in-charge of the department in the Ministry responsible for crop
+development services;
+“Director General” means the Chief Executive Ofﬁcer of the Board appointed under section 9;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+“former Board” means the Board established by the provisions of the Cashewnut Board of
+Tanzania Act;
+[Cap 203]
+“input” means planting material, agrochemical, fertilizer, packaging material and farm
+implements;
+“inspector” means any ofﬁcer authorized by the Board or District Authority to act as an inspector
+in accordance with the provisions of this Act;
+“kernels” means nuts produced from processed cashewnuts;
+“large scale processor” means any person doing the activity of processing cashewnut with the
+capacity of above ﬁve tons per year.
+“large scale farmer” means any person doing the activity of growing cashewnut with the capacity
+of producing above ﬁve tons per year:
+“local government” means district authority established under the Local Government (District
+Authorities) Act or urban authority established under the Local Government (Urban Authorities)
+Act;
+[Cap. 287; Cap.288]
+“member” in relation to the Board, means a member of the Board and includes a Chairman of the
+Board;
+“Minister” means the Minister responsible for agriculture;
+“premises” includes land, building, factory, erection, vehicle, article, or receptacle used for the
+purpose of growing, sorting, processing, transporting or in any activity connected with the handling
+of cashewnut;
+“processing” with its grammatical variations and cognate expressions means any act or thing done
+to cashewnuts for the purpose of extracting kernels there from;
+“senior ofﬁcer” means an ofﬁcer who is the head of a unit, section or department;
+“small scale farmer or grower” means any person doing the activity of growing cashewnuts with
+the capacity of less than one ton per year;
+“small scale processor” means any person doing the activity of processing cashewnuts with the
+capacity of less than one ton per day;
+“medium scale processor” means any person doing the activity of processing cashewnuts with the
+capacity of one to ﬁve tons per day;
+“stakeholders meeting” means the meeting of all cashewnuts stakeholders held at least once a
+year to agree on the funding and implementation or otherwise of the shared functions and other
+matters of common interest to the cashewnuts stakeholders;
+“stakeholder” means a public dealer in the cashewnut industry including the Central Government,
+local government authorities, cooperative societies, the Cashewnut Board, Cashewnut Research
+Institutes, Cashewnut traders, processors and farmers orgnisations;
+“shared function” means joint function to be undertaken by all cashewnuts stakeholders as agreed
+from time to time and includes research, extension, input supply crop promotion and development,
+promotion of fair trade and competition; and
+“regulatory function” includes data collection; data analysis and dissemination; market
+information; enforcement of law and order; making and enforcing rules and regulations for proper
+production processing, marketing, importation, exportation and storage of cashewnut and inputs,
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+inspection and quality control of raw cashewnuts, kernels and cashewnut by products, setting
+indicative prices and all functions ﬁnanced exclusively by the Government.
+Part II – The Cashewnut Board of Tanzania
+3.
+Establishment of the Board
+(1)
+There is hereby established a Board to be known as the Cashewnut Board of Tanzania.
+(2)
+The Board established under subsection (1) shall be a body corporate and shall—
+(a)
+have perpetual succession and a common Seal;
+(b)
+in its corporate name be capable of suing and being sued;
+(c)
+be capable of purchasing or acquiring in any manner and alienating any movable and
+immovable property;
+(d)
+be capable of entering into any contract or agreement as it may be necessary or expedient for
+the proper performance of its functions under the provisions of this Act; and
+(e)
+perform all such other things which a body corporate may lawfully perform.
+4.
+Composition of the Board
+(1)
+The Board shall consist of the Chairman to be appointed by the President upon the advice of the
+Minister, and other eight members to be appointed by the Minister as follows—
+(a)
+one member representing large scale cashewnut processors;
+(b)
+two members representing cashewnut farmers;
+(c)
+one member representing small scale cashewnut processors ;
+(d)
+one member representing the Ministry;
+(e)
+one member representing cashewnut researchers; and
+(f)
+two members who posses experience and knowledge in the cashewnuts industry.
+(2)
+The Minister shall, in appointing members of the Board under subsection (1) ensure that
+appointment is made from three names of candidates as nominated or elected by the relevant
+sector.
+(3)
+The provisions of the Schedule to this Act shall have effects as to the tenure of ofﬁce and
+termination of membership and the procedure for the proceedings of the meeting of the Board and
+other matters related to the Board.
+(4)
+The Minister may amend or replace any provisions of the Schedule to this Act.
+5.
+Functions of the Board
+(1)
+The Board shall carry out regulatory functions and other activities necessary, advantageous or
+proper for the beneﬁt of the cashewnut industry.
+(2)
+The functions of the Board under subsection (1) shall in particular include to—
+(a)
+advise the Government on the policies and strategies for the development of cashewnut
+industry in order to improve the quality and increase in production competitiveness in local
+and international market;
+(b)
+regulate and control the quality of cashewnuts, kernels and cashewnuts by-products;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+(c)
+collect, reﬁne, maintain, use or disseminate information or data concerning the cashewnut
+industry;
+(d)
+promote and facilitate the formation of associations;
+(e)
+enforce the implementation of regulations in respect of farming, marketing, processing,
+transporting and storage of cashew nuts;
+(f)
+represent the Government in local and international fora dealing with matters relating to
+cashewnut industry; and
+(g)
+link efforts of stakeholders in expanding and modernizing the cashewnut industry in
+Tanzania.
+(3)
+The Board shall, subject to subsection (2), have powers to—
+(a)
+grant licences or permits for buying, processing and exporting of cashewnuts;
+(b)
+register cashewnuts growers, buyers, sellers, processors and exporters;
+(c)
+appoint inspectors for the inspection of cashewnuts farms, cashewnuts, kernels, premises,
+processing facilities, ware-houses and any other facility that may be inspected for the better
+carrying out of any of the provisions of this Act;
+(d)
+provide the basis or method of pricing of cashewnuts and other products related thereto;
+(e)
+arbitrate between farmers, traders, processors, warehouse operators and others in disputes
+relating to cashewnuts business; and
+(f)
+do anything which in the opinion of the Board is calculated to facilitate and enhance the
+proper exercise of the functions of the Board under this Act.
+(4)
+The Board shall for the interest of the cashewnuts industry development and subject to approval of
+the Minister and any other relevant written laws, perform any commercial activity or hold interest
+in any undertaking, enterprise or project associated with the cashewnut industry.
+(5)
+The Board shall, in the exercise of its powers and in the performance of its functions under this
+Act, act in such manner as may be appropriate to promote the quality and competitiveness in the
+cashewnut industry within and outside Tanzania.
+6.
+Committees of the Board
+The Board may, for the purpose of facilitating performance of its functions, establish such number of
+committees as may be appropriate for proper performance of the functions of the Board.
+7.
+Delegation of powers
+(1)
+The Board may, upon such terms and conditions as it may specify, delegate to any committee of the
+Board, the Director General or any other employee of the Board some of its functions, powers and
+duties conferred under this Act.
+(2)
+The delegation made under subsection (1) shall not prevent the Board from performing the
+functions or exercising the powers delegated.
+8.
+Directions of the Minister
+The Minister may, in writing give to the Board directions of a general or speciﬁc character about the
+exercise of its powers or performance of its functions and the Board shall give effect to every such
+direction.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+9.
+Director General
+(1)
+The Board shall, upon approval of the Minister, employ a Director General who shall be the Chief
+Executive Ofﬁcer of the Board.
+(2)
+The Director General employed under subsection (1) shall—
+(a)
+perform the functions and exercise the powers of the Board provided for under this Act as
+delegated by the Board;
+(b)
+manage the budget, personnel and property of the Board;
+(c)
+keep all records of the affairs and the meetings of the Board; and
+(d)
+ensure the implementation of decisions and directives of the Board.
+(3)
+The Director General may delegate his powers to ofﬁcers and employees of the Board.
+(4)
+The Director General shall hold ofﬁce for a term of ﬁve years and shall be eligible for re-
+appointment subject to the satisfaction of the Board.
+10.
+Employees of the Board
+(1)
+The Board, shall employ such number of senior ofﬁcers to the management of the Board, under the
+supervision of the Director General.
+(2)
+The Director General shall employ such other employees as may be necessary for efﬁcient
+performance of the functions of the Board under his supervision on such terms and conditions,
+stipulated in their employment contracts.
+13.
+Every person who was an employee of the former Board shall be deemed to have been employed
+by the Board on the same terms and conditions which were applicable to his employment by the
+former Board.
+(4)
+Where any person by virtue of the provision of subsection (2) becomes an employee of the Board,
+his employment by the former Board and his employment by the Board shall be deemed to be
+continuous.
+11.
+Appointment of agents and contractors
+(1)
+The Board may appoint and employ upon such terms and conditions such agent’s contractors as it
+may deem necessary for the better carrying out of its functions as provided for under the provisions
+of this Act.
+(2)
+The agents or contractors appointed pursuant to subsection (1), shall perform speciﬁc functions as
+may be assigned to them by the Board and shall be answerable to the Board.
+Part III – Registration of cashewnut growers and traders
+12.
+Registration of cashewnuts dealers
+(1)
+Every cashewnut dealer, being a buyer, processor, importer, exporter or warehouse owner or
+operator shall be required to register with the Board.
+(2)
+Application for registration shall be made to the Board in the form and manner prescribed in the
+regulations.
+(3)
+Upon registering cashewnut dealers, the Director General shall issue or cause to be issued a
+registration number to dealer.
+(4)
+Procedures for registration of cashewnut dealer shall be prescribed in the Regulations.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+13.
+Maintenance of register
+(1)
+There shall be a register of cashewnuts dealer into which all matters relating to cashewnuts
+industry referred to under this Act shall be entered.
+(2)
+The Board shall cause a register of all land on which cashewnut is planted, owners, occupiers and
+managers of such lands, all buildings used or intended to be used for grading cashewnuts, market
+centres, warehouses and cashewnuts processing factories to be kept and maintained.
+(3)
+The register shall be a public document and may be accessible to the public upon request.
+(4)
+Any person shall have the right to demand and be given an extract from the register upon payment
+of fee as may be prescribed.
+14.
+Contract farming
+(1)
+A registered farmer may, for the purpose of facilitating farming activities, enter into contract for
+farming with any cashewnuts production ﬁnancier, buyer, processor or any other person interested
+in sponsoring production and marketing of the farmer’s produce.
+(2)
+The contract farming shall be in the prescribed standard form approved by the Board and shall
+contain—
+(a)
+names and address and status of the registered farmer;
+(b)
+name address and status of the ﬁnancier;
+(c)
+obligations of the parties;
+(d)
+type or kind of facilitation to be granted to the farmer;
+(e)
+terms and conditions imposed on the farmer; and
+(f)
+such other information as may be necessary for the purpose of the contract for farming.
+(3)
+Every contract for farming made shall be submitted to the Board for perusal and registration.
+(4)
+The Board shall have the mandate to monitor the implementation of contract for farming in order
+to protect interest of both parties.
+(5)
+No person being a ﬁnancier shall facilitate a registered farmer in any manner without a contract for
+farming made in accordance with the provisions of this Act.
+(6)
+A person who contravenes this section commits an offence and is liable on conviction to a ﬁne of
+not less than ﬁve million shillings or to imprisonment for a term of not less than six months and
+not more than two years or to both.
+Part IV – Licensing, marketing and inspection
+15.
+Issuance of licence
+(1)
+A person registered as a cashewnut buyer, seller, processor, exporter, importer, warehouse owner or
+operator shall be required to apply for a licence.
+(2)
+Application for licence shall be made in the prescribed form as set out in the regulations and
+contains the particulars of the applicant, the cashewnuts activities involved, location of the
+business and such other information as may be required for that purpose.
+(3)
+The Board may, after consideration of application—
+(a)
+issue licence upon such terms and conditions as it may prescribe; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+(b)
+refuse to issue such licence and direct the Director General to inform the applicant the
+reasons for refusal.
+(4)
+A person shall, not buy, sell, process, own or operate a warehouse or export any cashewnuts on
+commercial basis without a licence issued by the Board.
+16.
+Forms of licence
+All licences granted under the provisions of this Act shall be issued subject to such terms and conditions as
+the Board may impose and be stamped by the seal of the Board dully signed by an authorized ofﬁcer.
+17.
+Cancellation or suspension of licences
+(1)
+The Board may suspend or cancel a licence issued under this Act where it is satisﬁed that—
+(a)
+the terms or conditions prescribed in the licence have been violated; or
+(b)
+the licence holder has ceased to exist.
+(2)
+Where a licence has been suspended or cancelled, the Board shall direct the Director General—
+(a)
+to notify the licence holder of the cancellation or suspension and require that person to stop
+his operation; and
+(b)
+to remove the name of such licence holder from the Register.
+(3)
+Procedures for suspension or cancellation of the licence issued under this Act shall be as may be
+prescribed in the regulations.
+(4)
+Any person aggrieved by the decision of the Board made pursuant to subsection (1) may, within
+sixty days from the date of the decision appeal to the Minister.
+18.
+Offences relating to licences
+(1)
+Any person who markets, imports, exports or processes cashewnuts without a licence issued under
+this Act commits an offence and on conviction is liable to a ﬁne of not less than ten million shillings
+and not more than ﬁve hundred million shillings or to imprisonment for a term not less than two
+years and not more than ﬁve years or to both.
+(2)
+Any holder of a licence issued under this Act, who in any way, transfers that licence to another
+person, commits an offence and on conviction is liable to a ﬁne of not less than ten million shillings
+and not more than ﬁve hundred million shillings or to imprisonment for a term not less than two
+years and not more than ﬁve years or to both.
+19.
+Grading of cashewnuts
+All cashewnuts brought at the buying centres for sale shall be kept in grades depending on the quality of
+the cashewnuts.
+20.
+Appointment of cashewnuts grading expert
+(1)
+The Board shall appoint a technically qualiﬁed person to be a grading expert who shall verify grades
+of all cashewnuts to be stored or kept in warehouses, factories and ports awaiting to be exported.
+(2)
+A person appointed to be a grading expert shall be registered by the Board as a grading expert prior
+to assumption of duty.
+(3)
+A person who trades in cashewhuts, which have not been graded by a grading expert duly registered
+by the Board commits an offence and shall be liable on conviction to a ﬁne of not less than two
+million shillings and not more than ﬁve hundred million shillings or to imprisonment for a term of
+not less than one year and not more than ten years or to both.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+(4)
+Any person who purports to grade cashewnuts without qualiﬁcation as a grading expert registered
+by the Board commits an offence and is liable on conviction to a ﬁne of not less than two million
+shillings and not more than ﬁve hundred million shillings or to imprisonment for a term of not less
+than one year and not more than ﬁve years or to both.
+(5)
+The Board shall, subject to the approval by the Minister, make regulations in respect of procedures
+for grading, processing, storage, transportation and marketing of cashewnuts.
+21.
+Appointment of cashewnuts inspectors
+(1)
+The Board may, subject to prior consultation with other relevant sectors, engage competent persons
+to be cashewnuts inspectors who shall have and exercise powers generally to—
+(a)
+supervise the arrangement for land preparation, cultivation, nurseries, farm management,
+harvesting, drying, packing, transportation and storage of cashewnuts
+(b)
+inspect cashewnuts farms, processing plants, marketing centres; and
+(c)
+take samples and certify the weight and quality of cashewnuts as are provided for in this Act
+or as may be prescribed by the cashewnuts regulations.
+(2)
+A person engaged by the Board shall perform duties upon such terms and conditions as may be
+determined by the Board.
+22.
+Powers of inspectors
+(1)
+A cashewnuts inspector or any other person duly authorised in writing in that behalf may, at
+any reasonable time, enter into any vehicle or carrier or any place where cashewnuts are grown,
+processed, packed, stored or sold and inspect or examine the same for the purpose of ensuring
+compliance with the provisions of this Act, regulations or rules made and directions given or order
+made by the Minister, the Director or the Board.
+(2)
+The cashewnuts inspector or any authorised person may, for the purpose of securing compliance
+with the provisions of this Act, Regulations, by-laws, order or directions take samples of any
+cashewnuts found in any store, plant or carrier, or any other place or premises including any land
+and may, subject such samples to a test as he may deem necessary.
+(3)
+Any person who obstructs the cashewnuts inspector or any other authorized person in the
+exercise of the power conferred upon him by this Act, or who neglects or refuses to produce to
+the cashewnuts inspector or any other authorized person book, record or anything which the
+cashewnuts inspector or any other authorised person request to be produced for his inspection,
+commits an offence.
+23.
+Prohibition of adulteration of cashewnut
+A person who adds, cause or permit to be added any foreign or extraneous matter to any cashewnuts for
+the purposes of adulteration, commits an offence and on conviction—
+(a)
+in case of a small holder farmers shall be liable to a ﬁne of not less than ten million shillings but not
+more than ﬁfty million shillings or to imprisonment for a term of not less than two years but not
+more than ﬁve years or to both; and
+(b)
+in case of large scale farmer, processor or trader, shall be liable to a ﬁne of not less than ﬁfty million
+shillings but not exceeding two hundred million shillings or to imprisonment for a term of not less
+than ﬁve years but not more than ten years or to both.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+Part V – Financial provisions
+24.
+Assets and liabilities to vest in the Board
+Subject to any directions of the Minister, the assets and liabilities of the former Board shall, by virtue of
+this Act and without further assurance, vest in the Board.
+25.
+Funds and resources of the Board
+The funds and resources of the Board shall consist of—
+(a)
+such sums of money as may be provided by the Parliament;
+(b)
+any money raised by way of loans, donations or grants made within and outside the United Republic
+of Tanzania;
+(c)
+any loan or subsidy granted to the Board by the Government or any other person; and
+(d)
+such sums of money or property which may become payable to, or vested in the Board under
+this Act or any other written law or in respect of any matter incidental to the carrying out of its
+functions.
+26.
+Books of accounts and audit
+(1)
+The Board shall cause to be kept and maintained proper books of accounts with respect to—
+(a)
+all sums of money received and expended by the Board and matters in respect of which the
+receipt and expenditure take place;
+(b)
+all the assets and liabilities of the Board; and
+(c)
+the income and expenditure statement of the Board;
+(2)
+The auditing of the ﬁnancial reports and books of accounts of the Board shall be done by the
+Controller and Auditor General.
+27.
+Annual report
+(1)
+The Board shall, not later than six months after the end of ﬁnancial year, submit to the Minister a
+copy of the audited accounts and annual report on the activities of the Board in respect of that year.
+(2)
+The Minister shall within a period of six months after the accounts have been audited lay the
+audited accounts and audit report before the National Assembly.
+(3)
+For the purpose of this section “ﬁnancial year” means the period not exceeding twelve consecutive
+months which is in conformity with the ﬁnancial year of the Government.
+28.
+Remuneration of members
+The Chairman and other members of the Board shall be paid such allowances at such rates as the Minister
+may, in consultation with the Minister responsible for ﬁnance, approve from time to time.
+Part VI – Miscellaneous provisions
+29.
+General offences and penalties
+Any person who contravenes any of the provisions of this Act where no speciﬁc penalty has been provided
+commits an offence and shall on conviction be liable to a ﬁne of not less than two million shillings and not
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+more than ten million shillings or to imprisonment for a term of not less than two years and not more than
+ten years or to both.
+30.
+Forfeiture
+(1)
+The Court may, where it convicts a person of an offence under this Act, order in addition to any
+penalty imposed, the property in respect of which the offence has been committed be forfeited by
+the Government.
+(2)
+Any property forfeited under this section shall be delivered to the Government and be vested in the
+Board free of any mortgage, charge, lien or other encumbrance.
+31.
+Offences committed by body corporate
+Where any offence under this Act is committed by a body corporate, such body corporate, as well as
+any person who at the time of the commission of the offence was concerned, as a director or an ofﬁcer,
+with the management of the affairs of the body corporate commits an offence and shall be liable and be
+punished accordingly unless he proves to the satisfaction of the court that he had no knowledge and could
+not by the exercise of reasonable diligence have knowledge of the commission of the offence.
+32.
+Liability of agent and principal
+Where an offence under this Act or any Subsidiary legislation made under it is committed by a person as
+an agent or employee of the principal, the principal or employer shall be guilty of the offence and be liable
+and be punished accordingly unless he proves to the satisfaction of the court that he had no knowledge
+and could not by the exercise of reasonable diligence have knowledge of the commission of the offence.
+33.
+Notiﬁcation of order and directions
+Where any order or direction made or given by the Minister to the Director or the Board under this Act is
+not required to be published in the Gazette, the order or direction shall be brought to the notice of persons
+affected or likely to be affected thereby in a manner determined by the Minister or the Board.
+34.
+Burden of proof
+In any proceedings for an offence under this Act the burden to prove that the order, direction or
+requirements, the contravention of which constitutes the offence with which the accused is charged, shall
+not lie on the accused, and in the case of an order, direction or requirement not published in the Gazette,
+that he had no notice of the contents of the order, direction or requirement shall lie on the accused.
+35.
+Protection of members
+No matter or thing done or omitted to be done by any member, ofﬁcer, servant or agent of the Board
+shall, if done in good faith for the purpose of carrying out the provisions of this Act or of any order or
+Regulations made there under, subject any person to any action, liability, claim or demand whatsoever.
+36.
+Stakeholder meeting
+(1)
+For the purposes of promoting the development of the cashewnut industry, there shall be a
+stakeholder’s forum which shall be responsible for—
+(a)
+putting in place, mechanisms for the management and funding of the shared functions;
+(b)
+making procedures for conducting annual general meetings;
+(c)
+determining modalities for ﬁnancing its activities and meetings;
+(d)
+establishing stakeholders’ secretariat and other organs for better carrying out the shared
+functions.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+(2)
+The stakeholders’ meeting shall be held at least once in every year for the purpose of agreeing on
+the funding and implementation of the shared functions and other matters of common interest.
+37.
+Powers to make regulations
+(1)
+The Minister may, upon consultation with the Board, make Regulations for the better carrying out
+of the provisions and purposes of this Act.
+(2)
+Without prejudice to the generality of subsection (1), the Minister may make Regulations—
+(a)
+prescribing various forms to be used under this Act;
+(b)
+regulating and governing all aspects in dealing with cashewnuts;
+(c)
+prescribing procedures for registration, issuance, suspension and cancellation of licences;
+(d)
+providing for the, grading, classiﬁcation and deﬁnitions of grades of cashewnuts whether
+processed or not;
+(e)
+making provisions for better farming and trading of cashewnuts;
+(f)
+providing for the inspection of cashewnuts grown, processed, imported or exported and for
+the appointment of inspectors and prescribing their duties;
+(g)
+providing for the procedures for sampling, inspection, weighing and determination of quality
+of cashewnuts;
+(h)
+providing for records or information to be kept by cashewnuts dealers;
+(i)
+prescribing the forms and particulars to be included in any return, information or statistics
+to be submitted by the cashewnuts traders under the provisions of this Act;
+(j)
+prescribing procedures for appeals under this Act;
+(k)
+prescribing procedures for management and maintenance of the Register;
+(l)
+providing for any fee or levies to be chargeable under this Act and the management of such
+fees or levies; and
+(m)
+prescribing anything which is to be or may be prescribed under this Act.
+38.
+Powers to make by-laws
+Subject to this Act and Regulations made thereto, a local government authority may, upon consultation
+with the Minister, make by-laws for the better carrying out of the shared functions agreed upon by
+cashewnuts stakeholders.
+39.
+Repeals
+The Cashewnut Board of Tanzania Act is hereby repealed.
+[Cap. 203]
+40.
+Savings
+Notwithstanding the repeal of the Cashewnut Board of Tanzania Act, all the directions given and all
+Regulations, orders, notices or rules made shall be deemed to be directions given and Regulations made
+by or on behalf of the Board under the provisions of this Act and shall remain in force until revoked by
+directions given or regulations made under this Act.
+[Cap. 203]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+Schedule (Made under section 4(3))
+Provisions relating to the Board
+1.
+Tenure of ofﬁce
+(1)
+The members of the Board shall hold ofﬁce for a period of three years from the date of appointment
+and shall be eligible for re-appointment for one more term.
+(2)
+Notwithstanding subparagraph (1), any member of the Board may at any time resign from the Board
+by giving notice in writing to the Minister and from the date speciﬁed in the notice or, if no date
+speciﬁed, from the date of receipt of the notice by the Minister, he shall cease to be a member.
+(3)
+A Board member, who is a member by virtue of his holding some ofﬁce, shall cease to be a member
+upon his ceasing to hold that ofﬁce.
+(4)
+Where a person ceases to be a member for any reason before the expiration of his term of ofﬁce, the
+Minister shall appoint another person in his place and the person so appointed shall hold ofﬁce for
+the remainder of the term of ofﬁce of his predecessor.
+2.
+Meetings of the Board
+(1)
+The Board shall meet four times a year for ordinary business and may convene extra ordinary
+meetings as it may be deemed necessary for the discharging its functions under this Act.
+(2)
+The Board of Directors shall appoint one of their members to be a Vice-Chairman.
+(3)
+All meetings of the Board shall be convened by the Chairman or in the absence by the Vice-
+Chairman and in the absence of both, the members present shall elect one of their members to be
+an interim Chairman of that meeting.
+(4)
+The Chairman, or in the absence, the Vice Chairman, shall convene a special meeting of the Board
+upon a request in writing signed by not less than four members of the Board for such a meeting and
+shall cause such a meeting to be held within twenty one days of receiving such request.
+3.
+Co-opted members
+The Board may co-opt any person to attend any deliberations of the meeting of the Board as an expert but
+such person so co-opted shall not have the right to vote.
+5.
+Quorum and decision of the Board
+(1)
+The quorum of the meetings of the Board shall be two thirds of the total number of members, and
+matters or things to be done by the Board shall be decided by a simple majority of the members
+present at the meeting.
+(2)
+Each member of the Board of Directors shall have one vote and in the event of equality of votes, the
+Chairman of the meeting shall have a casting vote.
+(3)
+Notwithstanding subparagraphs (1) and (2), decisions may be made by the Board by circulation of
+papers to the members whereby each member shall express his views in writing:
+Provided that any member may require that any such decision be deferred for discussion at a full meeting
+of the Board.
+[please note: numbering as in original]
+6.
+Members to declare interest
+A member who is in any way directly or indirectly interested in a contract or proposed contract or any
+matter being deliberated by the Board shall declare the nature of his interest to the other directors.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Cashewnut Industry Act, 2009 (Act 18 of 2009) 
+ Tanzania
+7.
+Minutes
+Minutes of each meeting of the Board of Directors shall be kept in proper form and be conﬁrmed by the
+Board at its next meeting and signed by the Chairman of the meeting.
+8.
+Defects in appointment not to invalidate proceedings
+Subject to the provisions of paragraph 5 relating to quorum, the Board may act, notwithstanding any
+vacancy in the members thereof and no act or proceedings of the Board shall be invalid by reason only of
+some defect in the appointment of a person who purports to be a member thereof.
+9.
+Seal of the Board
+(1)
+There shall be a Common Seal of the Board which shall be of such shape, size and form as the Board
+may determine.
+(2)
+The Seal of the Board shall not be afﬁxed to any deed, instrument, contracts or agreements, to
+which the Board is a party except in the presence of Chairman or a member authorised by him and
+the Director General or a person authorised by him.
+10.
+Power to regulate its procedures
+Subject to the provisions of this Act the Board shall have power to regulate its own proceeding in respect
+of the meetings and the proper conduct of its business.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13

@@ -1,0 +1,360 @@
+Tanzania
+Insurance (Vesting of Interests and Regulation) Act
+Chapter 349
+Legislation as at 31 July 2002
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:57.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1967/4/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Insurance (Vesting of Interests and Regulation) Act (Chapter 349)
+Contents
+Part I – Preliminary provisions (ss. 1-2) .....................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – Vesting of shares and compensation (ss. 3-6) ........................................................................................................................  2
+3. Vesting of shares ...................................................................................................................................................................................... 2
+4. Effect of reduction in member ship of the Corporation ............................................................................................................ 2
+5. Construction of instruments affecting shares ...............................................................................................................................  2
+6. Compensation ............................................................................................................................................................................................ 2
+Part III – Duty of the Corporation (s. 7) .....................................................................................................................................................  3
+7. Duty of Corporation to provide adequate insurance services ..................................................................................................  3
+Part IV – Life insurance (ss. 8-11) ................................................................................................................................................................  3
+8. Corporation may carry on life insurance business ......................................................................................................................  3
+9. Subsisting life policies ........................................................................................................................................................................... 3
+10. Investment of premium income ....................................................................................................................................................... 3
+11. Policies payable in foreign currency .............................................................................................................................................. 4
+Part V – Insurance other than life insurance (ss. 12-15) ...................................................................................................................... 4
+12. Application of Part IV ..........................................................................................................................................................................  4
+13. *** ................................................................................................................................................................................................................. 5
+14. Subsisting policies ................................................................................................................................................................................  5
+15. Minister may restrict insurance business in interim period ..................................................................................................  5
+Part VI – General powers of Minister for protection of policy holders (ss. 16-18) ...................................................................... 5
+16. Minister may require information ...................................................................................................................................................  5
+17. Minister may require deposit of securities ................................................................................................................................... 5
+18. Minister may appoint receiver .......................................................................................................................................................... 6
+Part VII – Miscellaneous provisions (ss. 19-20) ....................................................................................................................................... 6
+19. Responsibilities of directors, managers, etc. ............................................................................................................................... 6
+20. Regulations ............................................................................................................................................................................................... 6
+ii
+Insurance (Vesting of Interests and Regulation) Act (Chapter 349) 
+ Tanzania
+Tanzania
+Insurance (Vesting of Interests and Regulation) Act
+Chapter 349
+Published in Tanzania Government Gazette
+Commenced on 12 February 1967
+[This is the version of this document at 31 July 2002.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[s. 1(2); Acts Nos. 4 of 1967; 18 of 1996]
+An Act to take over shares in the National Insurance Corporation and to make provision for the
+protection of policy holders.
+Part I – Preliminary provisions (ss. 1-2)
+1.
+Short title
+This Act may be cited as the Insurance (Vesting of Interests and Regulation) Act.
+2.
+Interpretation
+(1)
+In this Act unless the context requires otherwise—
+"approved securities" means securities issued by the United Republic and such other securities as
+the Minister shall by notice in the Gazette approve;
+"contingent obligation dependent on human life" means—
+(a)
+an obligation to pay to a particular person certain sums of money at speciﬁed intervals or a
+certain sum of money or to provide for a particular person a certain other beneﬁt–
+(i)
+on the occurrence of the death of a particular person or on the occurrence of the birth
+of a child to a particular person at any time or within a speciﬁed period; or
+(ii)
+in the event of a particular person continuing to live throughout a speciﬁed period or
+speciﬁed periods; or
+(b)
+an obligation assumed—
+(i)
+until the occurrence of the death of a particular person; or
+(ii)
+during a speciﬁed period or until the occurrence of the death of a particular person
+before the expiration of that period;
+"Corporation" means the National Insurance Corporation of Tanzania Limited;
+"insurance business" means the business of assuming the obligations of an insurer in any class of
+insurance business but does not include re-insurance business.
+"insurer" means a person, ﬁrm, company or association of brokers, carrying on insurance business;
+"life insurance business" means the business of assuming the obligations of an insurer under life
+policies;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Insurance (Vesting of Interests and Regulation) Act (Chapter 349) 
+ Tanzania
+"life policy" means a policy whereby the insurer assumes, in return for the payment, or the
+promise of payment of a sum or sums of money or the promise of a periodical payment of a certain
+premium, a contingent obligation dependent on human life and includes any contract of insurance
+customarily regarded as a life insurance contract;
+"Minister" means the Minister responsible for ﬁnance;
+"policy" means a valid insurance contract whatever the form in which the rights and obligations of
+the parties to the contract are expressed or created;
+"Treasury Registrar" means the corporation sole established under that name by the Treasury
+Registrar (Powers and Functions) Act 1.
+(2)
+For the purposes of this Act, an association of individuals with no share capital established for the
+purpose of rendering aid to the members or their dependants, commonly called a friendly society,
+which does not at any time after the commencement of this Act employ or remunerate a person
+for inducing persons to become members of the association or for collecting from members of the
+association contributions or subscriptions, shall be deemed not to be an insurer.
+Part II – Vesting of shares and compensation (ss. 3-6)
+3.
+Vesting of shares
+All the shares in the Corporation, of shares other than those already vested in the Treasury Registrar,
+shall, by virtue of this section and without further assurance, vest, free of any trust, mortgage, charge lien,
+interest or any other encumbrance, in the Treasury Registrar and shall be deemed to have so vested upon
+the effective date.
+4.
+Effect of reduction in member ship of the Corporation
+Every provision in any written law or in the Articles of Association of the Corporation providing for any
+consequences to follow, or requiring any act or thing to be done, or entitling any person to do any act or
+thing or to take any action as a result of a reduction in the number of the members of the Corporation
+below a certain number, shall be of no effect in relation to the Corporation.
+5.
+Construction of instruments affecting shares
+Any power of attorney or other instrument—
+(a)
+which is executed before the effective date; and
+(b)
+which operates in relation to any of the shares vested in the Corporation by virtue of section 3,
+shall have the like operation in relation to the right to payment of compensation in respect of the
+acquisition of the shares in relation to which that power of attorney or other instrument relates.
+6.
+Compensation
+(1)
+The United Republic shall pay full and fair compensation in respect of the shares taken over under
+section 3.
+(2)
+When the amount of compensation payable to any person entitled to it by virtue of subsection (1)
+has been determined, the Minister shall issue to that person a certiﬁcate setting out such amount
+and that amount shall constitute a charge on and be paid out of the Consolidated Fund:
+1
+Cap. 370
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Insurance (Vesting of Interests and Regulation) Act (Chapter 349) 
+ Tanzania
+Provided that the said amount of compensation shall be payable in the manner and in instalments
+which the Minister, after consultation with the person entitled, shall determine.
+(3)
+Nothing in this Act shall be construed so as to affect in any way the rights of the holder of a
+certiﬁcate issued under the Tanzania Investment Act 2.
+Part III – Duty of the Corporation (s. 7)
+7.
+Duty of Corporation to provide adequate insurance services
+As from the effective date and notwithstanding any provision which may be contained in the
+Memorandum of Association or the Articles of Association of the Corporation, it shall be the duty of the
+Corporation—
+(a)
+to provide, in accordance with the conditions appropriate in the normal and proper conduct of
+insurance business, adequate and proper insurance services and facilities throughout Tanzania;
+(b)
+to conduct its business without discrimination, except upon any grounds as are essential in the
+normal and proper conduct of insurance business.
+Part IV – Life insurance (ss. 8-11)
+8.
+Corporation may carry on life insurance business
+(1)
+The Corporation may carry on life insurance business in Tanzania.
+(2)
+For the purposes of subsection (1)—
+(a)
+insurance business shall be carried on in Tanzania if in the course of that business an
+insurance contract is concluded, whether in the United Republic or elsewhere, under which–
+(i)
+provision is made for the payment of a premium in Tanzania or in Tanzanian
+currency; or
+(ii)
+provision is made for the payment of a beneﬁt in Tanzania or in Tanzanian currency;
+or
+(iii)
+the proper law of the policy is the law of the United Republic;
+(b)
+the collection of premiums, adjustment and satisfaction of claims and other servicing of
+subsisting policies and the assuming of new obligations pursuant to a term of a group
+policy subsisting on the effective date shall not constitute the carrying on of life insurance
+business.
+(3)
+Any person who contravenes the provisions of subsection (1) commits an offence and upon
+conviction is liable to a ﬁne not exceeding twenty thousand shillings.
+9.
+Subsisting life policies
+Nothing in this Act shall be construed so as to affect in any respect the validity or the terms of, or the
+conditions or obligations contained in, any life policy which is subsisting on the effective date.
+10.
+Investment of premium income
+(1)
+The Minister may, by notice in the Gazette, direct that a person, who before the effective date
+carried on life insurance business in Tanzania shall in the course of a period of twelve months
+2
+Cap. 38
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Insurance (Vesting of Interests and Regulation) Act (Chapter 349) 
+ Tanzania
+speciﬁed in the said notice invest in approved securities or deposit with the National Bank of
+Commerce within Tanzania a speciﬁed proportion of the premium income received by that person
+during the said period in respect of his subsisting obligations under his former life insurance
+business in Tanzania.
+(2)
+Any notice issued under subsection (1) shall express the speciﬁed proportion referred to in that
+subsection as a percentage of the net premium income remaining after the deduction from the total
+premium income received of the legitimate relevant business expenses of the person concerned
+during the speciﬁed period and all payments made in respect of claims under or surrenders of life
+policies or loans made on the security of life policies.
+(3)
+Except as may be authorised by the Minister and subject to any conditions which the Minister may
+impose and subject to subsection (4)—
+(a)
+no investment or deposit, or interest in it, made by any person pursuant to subsection (1)
+may be realised, pledged, mortgaged or otherwise used as a security, sold, transferred or
+otherwise disposed of or dealt with;
+(b)
+the income deriving from the investment or deposit shall be and remain invested or
+deposited as if it were premium income required to be invested or deposited under
+subsection (1);
+(c)
+any return of capital or other capital payment relating to or deriving from the an investment
+or deposit shall be and remain invested or deposited as if it were premium income required
+to be invested or deposited under subsection (1).
+(4)
+When the assets of a person, who before the effective date carried on life insurance business in
+Tanzania, which are invested in approved securities or deposited within Tanzania and are set aside
+and freely available only for the purpose of meeting liabilities arising from that person's former life
+insurance business in Tanzania, exceed one hundred and ten percent of a valuation of the liabilities
+in respect of the whole of that person's former life insurance business in Tanzania made by an
+actuary approved by the Minister, the provisions of this section, shall not apply to premium income
+or other assets so in excess.
+(5)
+When the liabilities of a person who before the effective date carried on life insurance business in
+Tanzania have been satisﬁed no obligation shall attach under this section to any remaining assets
+on such person.
+(6)
+Any person who contravenes or fails to comply with any or the provisions of this section commits
+an offence and upon conviction is liable to a ﬁne not exceeding one hundred thousand shillings.
+11.
+Policies payable in foreign currency
+(1)
+For the purposes of section 10, in reckoning premium income no account shall be taken of, and no
+liability shall attach under that section in respect of, the investment of premium income received
+on account of any life policy the beneﬁt under which is expressed in it to be payable in a currency
+other than Tanzanian shillings.
+(2)
+For the purposes of section 10, in reckoning a person's liabilities in respect of the whole of that
+person's former life insurance business in Tanzania on account shall be taken of liabilities under
+a life policy the beneﬁt under which is expressed in it to be payable in a currency other than
+Tanzanian shillings.
+Part V – Insurance other than life insurance (ss. 12-15)
+12.
+Application of Part IV
+This Part shall have no application to the carrying on of life insurance business.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Insurance (Vesting of Interests and Regulation) Act (Chapter 349) 
+ Tanzania
+13.
+***
+[Repealed by R.E. Cap. 394 s. 140]
+14.
+Subsisting policies
+Nothing in this Act shall be construed so as to affect in any respect the validity or the terms of or the
+conditions or obligations contained in any subsisting insurance contract.
+15.
+Minister may restrict insurance business in interim period
+(1)
+The Minister may, if in his discretion he considers it necessary for the protection of existing or
+prospective policy holders; by Order published in the Gazette prohibit an insurer from continuing to
+carry on insurance business in Tanzania as from a date speciﬁed in the Order.
+(2)
+If the Minister proposes to make an order under subsection (1), he shall ﬁrst notify the insurer in
+writing of his intention to do so and in general terms his reasons for so doing and he shall invite the
+insurer to show cause why the order should not be made.
+(3)
+Within seven days of the receipt of a notice given under subsection (2), an insurer may make
+submissions or representations in writing showing cause why an order should not be made
+under subsection (1) and the Minister shall not make that order until he has ﬁrst considered any
+submissions or representations made within the time by or on behalf of the insurer.
+(4)
+Any person who acts in contravention of an order made under subsection (1) commits an offence
+and upon conviction is liable to a ﬁne not exceeding one hundred thousand shillings.
+Part VI – General powers of Minister for protection of policy holders (ss. 16-18)
+16.
+Minister may require information
+(1)
+The Minister may, by notice in writing, demand from an insurer, or from a person who in the case
+of life insurance business was an insurer prior to the effective date, any document, information or
+explanation relating to any matter connected with his business or transactions or otherwise.
+(2)
+Any person who having been served with a demand under subsection (1) without lawful excuse
+neglects or refuses to comply with the demand commits an offence and upon conviction is liable a
+ﬁne not exceeding ten thousand shillings.
+(3)
+If a person who has been served with a notice under subsection (1) supplies to the Minister a
+document, information or explanation which is false in any material respect, that person and every
+other person who took part in the preparation or issue of or who signed the document, information
+or explanation, shall unless he proves, the onus of which shall lie on him, that he had no knowledge
+of the falsity when the document, information or explanation issued, commit an offence and
+upon conviction shall be liable to a ﬁne not exceeding ten thousand shillings and in the case of
+an accused who is an individual in addition to the ﬁne is liable to imprisonment for a term not
+exceeding two years.
+17.
+Minister may require deposit of securities
+(1)
+The Minister may where he considers it necessary for the protection of existing or prospective
+policy holders, by notice in writing require that an insurer, or a person who in the case of life
+insurance business was an insurer prior to the effective date, shall deposit with the Minister any
+approved securities, securities and other assets which the Minister shall deem sufﬁcient to meet the
+liabilities of that insurer or other person's insurance business in Tanzania.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Insurance (Vesting of Interests and Regulation) Act (Chapter 349) 
+ Tanzania
+(2)
+Any person upon whom a notice has been served under subsection (1) who without lawful excuse
+neglects or refused to comply with that notice commits an offence and upon conviction is liable to a
+ﬁne not exceeding twenty thousand shillings.
+18.
+Minister may appoint receiver
+(1)
+The Minister may, where he considers it necessary for the protection of policy holders, by order
+published in the Gazette, appoint a receiver of the assets and liabilities of an insurer or a former
+insurer.
+(2)
+The Minister may make regulations prescribing the powers and duties of receivers appointed under
+subsection (1) and these regulations may prescribe penalties not exceeding ten thousand shillings
+for offences against the regulations.
+Part VII – Miscellaneous provisions (ss. 19-20)
+19.
+Responsibilities of directors, managers, etc.
+Where an offence under this Act committed by a company, co-operative society or other body of persons
+corporate or unincorporate, is proved to have been committed with the consent or connivance of, or
+to have been facilitated by any neglect on the part of any director, chairman, manager, secretary or
+other ofﬁcer of the company, co-operative society or other body of persons he, as well as that company,
+co-operative society or other body of persons, is deemed to be guilty of the offence and is liable to be
+proceeded against and punished accordingly.
+20.
+Regulations
+The Minister may make regulations for carrying out or giving effect to the purposes and provisions of
+this Act and those regulations may prescribe penalties not exceeding ten thousand shillings for offences
+against the regulations.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6

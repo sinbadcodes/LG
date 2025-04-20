@@ -1,0 +1,1607 @@
+Tanzania
+Cereals and Other Produce Act, 2009
+Act 19 of 2009
+Legislation as at 25 December 2009
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 13:14.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2009/19/eng@2009-12-25
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Cereals and Other Produce Act, 2009 (Act 19 of 2009)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title and commencement .......................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 1
+Part II – The Cereals and other Produce Board ....................................................................................................................................... 2
+4. Establishment of the Board .................................................................................................................................................................  2
+5. Composition of the Board ..................................................................................................................................................................... 2
+6. Functions of the Board .......................................................................................................................................................................... 3
+7. Commercial functions .............................................................................................................................................................................  3
+8. Powers of the Board ............................................................................................................................................................................... 4
+9. Establishment of the Committees .....................................................................................................................................................  4
+10. Delegation of functions of the Board ............................................................................................................................................ 4
+11. Disciplinary, functions of the Board ............................................................................................................................................... 4
+12. Appointment of Director General .................................................................................................................................................... 4
+13. Appointment of senior ofﬁcers and other staff .......................................................................................................................... 4
+14. Appointment of agents and contractors ....................................................................................................................................... 5
+Part III – Zonal Councils of Cereals and Other Produce ....................................................................................................................... 5
+15. Establishment of Zonal Councils .....................................................................................................................................................  5
+16. Procedures and meetings of the Councils .................................................................................................................................... 6
+Part IV – Financial provisions ......................................................................................................................................................................... 6
+17. Funds and resources of the Board ..................................................................................................................................................  6
+18. Books of accounts and audit ............................................................................................................................................................. 6
+19. Annual reports ........................................................................................................................................................................................ 6
+20. Remuneration of members ................................................................................................................................................................. 6
+Part V – General provisions ............................................................................................................................................................................. 7
+21. Direction of the Minister .................................................................................................................................................................... 7
+22. Offences and penalties ........................................................................................................................................................................ 7
+23. Offence by body corporate ................................................................................................................................................................  7
+24. Offence by agents .................................................................................................................................................................................  7
+25. General offences and penalty ........................................................................................................................................................... 7
+26. Powers to make Regulations ............................................................................................................................................................. 7
+27. Power to make rules ............................................................................................................................................................................. 7
+28. Powers to make by-laws ..................................................................................................................................................................... 8
+ii
+Part VI – Consequential amendments to the food security Act ......................................................................................................... 8
+29. Construction ............................................................................................................................................................................................. 8
+Schedule (Made under section 5(3)) ........................................................................................................................................................... 26
+iii
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+Tanzania
+Cereals and Other Produce Act, 2009
+Act 19 of 2009
+Published in Tanzania Government Gazette 52 on 25 December 2009
+Assented to on 20 November 2009
+Commenced
+[This is the version of this document from 25 December 2009.]
+An Act to make provisions for the establishment of the Cereals and Other Produce Board, for promotion
+and development of cereals and other agricultural produce and to provide for other related matters.
+ENACTED by parliament of the united republic of Tanzania.
+Part I – Preliminary provisions
+1.
+Short title and commencement
+This Act may be cited as the Cereals and Other Produce Act, 2009 and shall come into operation on such
+date as the Minister may, by notice published in the Gazette, appoint.
+2.
+Application
+This Act shall apply in Mainland Tanzania.
+3.
+Interpretation
+In this Act, unless the context otherwise requires—
+“Board” means the Cereals and other Produce Board of Tanzania established under section 4 of this Act;
+“cereals” means edible grains such as maize, oat, wheat, rice, millet and sorghum;
+“contract farming” means farming under an agreement between growers, farmers or producers on one
+part and ﬁnanciers such as buyers, sellers, processors or bankers on the other part;
+“Council” means zonal stakeholders forums for cereals and other produce as established under section 15
+of this Act;
+“crop” means the produce of what is planted or a part of plant which is harvested after cropping, cut, or
+gathered from a plant or agricultural ﬁeld, or of a single kind of grain, legume or fruit gathered in a single
+season;
+“Director General” means Chief Executive Ofﬁcer of the Board appointed under this Act;
+“input” includes planting material, agrochemical, fertilizer, farm implements and packaging material;
+“Inspector” means an ofﬁcer authorized by the Board or Local Government Authority to act as an
+inspector in accordance with the provisions of this Act;
+“member” means a member of the Board and includes a Chairman;
+“Minister” means the Minister responsible for agriculture;
+“Ministry” means the Ministry responsible for agriculture;
+“natural agricultural resource” includes agricultural land, water and natural vegetation;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+“other produce” means agricultural produce as may be gazetted by the Minister under this Act;
+“premise” means land, building, factory, erection, vehicle, article, or receptacle whatsoever used for the
+purpose of growing, sorting, processing, storage, transporting or for any other activity connected to the
+handling of cereals or other agricultural produce;
+“processing” with its grammatical variations and cognate expression means any act or thing done to
+cereals or other produce for the purpose of adding its value and the word “processor” shall be construed
+accordingly;
+“Senior Ofﬁcer” means an ofﬁcer who is the head of a Unit, Section or Department;
+“shared functions” means functions to be undertaken by all stakeholders as agreed from time to time and
+may include research, provision of extension services, inputs supply, crop promotion and development,
+promotion of fair trade and competition, setting indicative prices, collecting, reﬁning, maintaining and
+disseminating data and information relating to the speciﬁc crop industry, improving technologies and
+delivery system;
+“stakeholders’ meetings” means meetings of the Cereal and other produce Council provided for under
+this Act;
+“stakeholder” means a dealer in the speciﬁed crop industry, such as the central Government, local
+government authorities, cooperative societies, the Board, research and training institutes, traders and
+input suppliers, producers and other private actors in cereals and other produce.
+Part II – The Cereals and other Produce Board
+4.
+Establishment of the Board
+(1)
+There is established a Board to be known as the Cereals and other Produce Board of Tanzania.
+(2)
+The Board established under subsection (1) shall be a body corporate and shall—
+(a)
+have perpetual succession and a common seal;
+(b)
+in its corporate name be capable of suing and being sued;
+(c)
+be capable of purchasing or acquiring in any manner and alienating any movable and
+immovable property;
+(d)
+be capable of entering into any contract or agreement as may be necessary or expedient for
+the proper performance of its functions under the provisions of this Act; and
+(e)
+do all such other acts and perform such functions which a body corporate may lawfully
+perform.
+5.
+Composition of the Board
+(1)
+The Board shall consist of the Chairman to be appointed by the President and twelve other
+members to be appointed by the Minister as follows:
+(a)
+a member representing northern agricultural zone;
+(b)
+a member representing southern agricultural zone;
+(c)
+a member representing eastern agricultural zone;
+(d)
+a member representing western agricultural zone;
+(e)
+a member representing lake agricultural zone;
+(f)
+a member representing central agricultural zone;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+(g)
+a member representing southern highlands agricultural zone;
+(h)
+one person representing the Ministry;
+(i)
+one person representing the Ministry responsible for marketing of agricultural produce;
+(j)
+one person representing the Ministry responsible for local government; and
+(k)
+two persons who possess adequate knowledge and experience in cereal and other produce.
+(2)
+The Minister shall, in appointing members of the Board, ensure that appointment is made from
+among three names of candidates recommended by Cereals and Other produce Zonal Councils.
+(3)
+The provisions of the First Schedule to this Act shall have effect as to the tenure of ofﬁce of
+members, cessation of membership, proceedings of the Board and other matters relating to the
+Board.
+(4)
+The Minister may, by notice published in the Gazette amend, vary or replace any of the provisions of
+the Schedule.
+6.
+Functions of the Board
+(1)
+The main functions of the Board shall be to carry out commercial activities and such other activities
+as are necessary, advantageous or proper for the development of the cereals and other produce
+industry.
+(2)
+The Board may provide facilitation of—
+(a)
+agricultural research on cereals and other produce;
+(b)
+extension services to growers and other dealers of cereals and other produce;
+(c)
+input services, including fertilizers and agrochemicals;
+(d)
+promotion of production, marketing, processing and storage of cereals and other produce;
+(e)
+the dissemination of information or data relating to cereals and other produce;
+(f)
+the promotion of technological advancement in cereals and other produce; and
+(g)
+the provision of assistance in the formation of farmers Co-operatives or Organizations.
+7.
+Commercial functions
+(1)
+The Board shall, subject to the provisions of this Act and any other written law, perform any
+commercial function or hold interest in any undertaking or project associated with cereals and
+other produce under this Act.
+(2)
+The commercial functions referred to under subsection (1) shall include to—
+(a)
+purchase and sell cereals and other produce at a competitive price;
+(b)
+import or export cereals and other produce;
+(c)
+process cereals and other produce;
+(d)
+provide warehousing services for cereals and other produce;
+(e)
+provide grain and other produce, cleaning, drying, weighing, grading and packaging services
+according to market standards; and
+(f)
+perform any other commercial functions approved by the Minister for the development of
+trade in cereals and other produce.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+8.
+Powers of the Board
+(1)
+The Board shall, in the performance of its functions under this Act, have powers to—
+(a)
+build or otherwise acquire buildings or storage structures, warehouses and processing
+machinery;
+(b)
+establish cereals and other produce market centres, show rooms and exchange centres;
+(c)
+provide training on matters relating to cereals and other produce; and
+(d)
+perform such other functions which advance the objective of this Act.
+(2)
+It shall be the duty of the Board in the exercise of its powers and in the performance of its functions
+under this Act, to act in such a manner as it appears to it appropriate for the purpose of promoting
+the quality and competitiveness of the cereals and other produce industry within and outside
+Tanzania.
+9.
+Establishment of the Committees
+The Board may, for the purpose of facilitating performance of its functions establish such number of
+Committees as may be necessary for effective performance of thp speciﬁc functions as the Board may
+determine.
+10.
+Delegation of functions of the Board
+(1)
+The Board may, subject to the terms, conditions and restrictions as it may specify, delegate to any
+Committee or the Director General or any other employee of the Board some of the functions and
+exercise of power conferred on it under this Act.
+(2)
+Delegation made under subsection (1) shall hot prevent the Board from performing the same
+functions or exercising the powers delegated.
+(3)
+Notwithstanding the powers conferred on the Board to delegate its functions, the Board shall not
+delegate its commercial functions or disciplinary functions.
+11.
+Disciplinary, functions of the Board
+(1)
+The Board shall be—
+(a)
+the disciplinary authority over the Director General and senior employees of the Board; and
+(b)
+the appellate disciplinary authority for other employees of the Board.
+(2)
+The Minister may make general or speciﬁc regulations prescribing procedures for disciplinary
+measures against the management or any employee of the Board.
+12.
+Appointment of Director General
+(1)
+The Minister shall, upon recommendations of the Board, appoint on such terms and conditions a
+Director General who shall be the Chief Executive Ofﬁcer of the Board.
+(2)
+The Director General shall hold ofﬁce for a period of ﬁve years and shall, subject to his satisfactory
+performance, be eligible for re-appointment for a further period of ﬁve years only.
+13.
+Appointment of senior ofﬁcers and other staff
+(1)
+The Board may appoint such number of senior ofﬁcers to the management of the Board.
+(2)
+The Director General shall employ such numbers of other staff to perform the functions of the
+Board on such terms and conditions of employment.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+(3)
+The Board may, for facilitating performance of functions under this Act, establish such number of
+departments, units and sections to be headed by directors and other staff appointed under sub-
+section (1).
+14.
+Appointment of agents and contractors
+(1)
+The Board may appoint and employ, upon such terms and conditions, such number of agents and
+contractors as it may deem necessary for the better carrying out of its functions as stipulated in this
+Act.
+(2)
+Terms and conditions for appointment and employment shall be contained in a written contract or
+agreement entered between the Board and the agent or contractor.
+Part III – Zonal Councils of Cereals and Other Produce
+15.
+Establishment of Zonal Councils
+(1)
+There is established a Cereals and Other Produce Zonal Council in each agricultural zone.
+(2)
+The zones in which Councils are established shall be—
+(a)
+Lake zone - comprising Mara, Mwanza, Kagera and Shinyanga regions;
+(b)
+Central zone - comprising Dodoma and Singida regions;
+(c)
+Northern zone - comprising Arusha, Manyara, Kilimanjaro and Tanga regions;
+(d)
+Southern zone - comprising Mtwara and Lindi regions;
+(e)
+Eastern zone - comprising Dar es Salaam, Coast and Morogoro regions.
+(f)
+Western zone - comprising Tabora and Kigoma regions; and
+(g)
+Southern highland - comprising Ruvuma, Mbeya, Iringa and Rukwa regions.
+(3)
+The functions of Zonal Council shall be to:
+(a)
+promote cereal and other produce including formation of farmers associations and other
+bodies in their respective areas;
+(b)
+act as a consultative forum for cereals and other produce on price negotiations between
+farmers and buyers or traders of the cereals and other produce;
+(c)
+establish and operate a market information system for cereals, other produces and
+agricultural inputs in their respective areas;
+(d)
+promote the use of weights, measures and grading standards for cereals and other produce;
+(e)
+collaborate with the Board and local government authorities in provisions of agricultural
+educations in respect to the cereals and other produces in their areas of jurisdiction;
+(f)
+perform such other functions as the Council deems necessary for the development of the
+cereal and other produce industry; and
+(g)
+prepare and promote zonal production targets.
+(4)
+The qualiﬁcation, tenure of ofﬁce and disciplinary procedure for the members of the Council shall
+be prescribed in the Regulations.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+16.
+Procedures and meetings of the Councils
+(1)
+Subject to the provisions of this Act, the Council shall have power to regulate its own procedures in
+respect of the proper conduct of its business.
+(2)
+The Council shall, from time to time, agree on:
+(a)
+time and place for holding annual stakeholder’s meetings, and other matters of mutual
+interest;
+(b)
+mechanisms for the management and funding of the shared functions; and
+(c)
+organisational structure for the management of its affairs.
+Part IV – Financial provisions
+17.
+Funds and resources of the Board
+The funds and resources of the Board shall consist of—
+(a)
+such sums of money as may be appropriated by Parliament;
+(b)
+any money raised by way of loans, donations or grants from, within and outside Tanzania;
+(c)
+any loan or subsidy granted to the Board by the Government or any other person;
+(d)
+any money derived from commercial activities; and
+(e)
+such sums of money or property which may become payable to or vested in the Board under this Act
+or any other written law or in respect of any matter incidental to the carrying out of its functions.
+18.
+Books of accounts and audit
+(1)
+The Board shall cause to be kept and maintained proper books of accounts with respect to—
+(a)
+sums of money received and expended by the Board and matters in respect of which the
+receipt and expenditure took place;
+(b)
+the assets and liabilities of the Board; and
+(c)
+the income and expenditure statement of the Board;
+(2)
+The auditing of the ﬁnancial reports and books of accounts of the Board shall be done by the
+Controller and Auditor General or a person authorized by him.
+19.
+Annual reports
+(1)
+The Board shall, not later than six months after the end of ﬁnancial year, submit to the Minister a
+copy of the audited accounts and annual report on the activities of the Board in respect of that year.
+(2)
+The Minister shall, within a period of six months after the accounts have been audited, lay the
+audited accounts and audit report before the National Assembly.
+(3)
+For the purpose of this section, “ﬁnancial year” of the Board shall be a period not exceeding twelve
+consecutive months which conform with the ﬁnancial year of the Government.
+20.
+Remuneration of members
+The Chairman and other members of the Board shall be entitled to allowances and fees at the rates as the
+Minister may in consultation with the minister responsible for ﬁnance approve from time to time.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+Part V – General provisions
+21.
+Direction of the Minister
+(1)
+The Minister may give to the Board directions of a general or speciﬁc nature in writing as to the
+exercise or performance of its functions and the Board shall give effect to such direction.
+(2)
+Where the Board fails to perform any of its functions or to give effect to a direction given by the
+Minister without a reasonable cause, the Minister may exercise disciplinary power as may be
+appropriate.
+22.
+Offences and penalties
+Any person who—
+(a)
+buys cereals or other produce in the name of the Board without its authority;
+(b)
+discloses conﬁdential information of the Board; and
+(c)
+obstructs or prevents any ofﬁcer of the Board from exercising his powers under this Act,
+commits an offence and is liable on conviction to a ﬁne of not less than ﬁve million shillings or to
+imprisonment for term of not less than six months but not more than two years or both.
+23.
+Offence by body corporate
+(1)
+Where any offence under this Act or subsidiary legislation made under this Act is committed by a
+body corporate, any person who, at the time of the commission of the offence was concerned, as a
+director or an ofﬁcer, with the management of the affairs of the body corporate, commits an offence
+and is liable to be proceeded against and punished accordingly unless he proves to the satisfaction
+of the court that he had no knowledge and could not by the exercise of reasonable diligence have
+had knowledge of the commission of the offence.
+(2)
+Where an offence under this Act is committed by a body corporate, that body corporate shall be
+liable on conviction to a ﬁne of not less than ten million shillings.
+24.
+Offence by agents
+Where an offence under this Act or any subsidiary legislation made under this Act it is committed by a
+person as an agent or employee then, such agent or employee, the principal or employer commits an
+offence and is liable to be proceeded against and punished accordingly unless he proves to the satisfaction
+of the court that he had no knowledge and could not by the exercise of reasonable diligence have had
+knowledge of the commission of the offence.
+25.
+General offences and penalty
+Any person who commits an offence under this Act to which no speciﬁc penalty is provided shall on
+conviction be liable to a ﬁne of not less than ﬁve million shilling or to imprisonment for a term of not less
+than one year but not exceeding three year or to both.
+26.
+Powers to make Regulations
+The Minister may make Regulations for better carrying out the provisions of this Act.
+27.
+Power to make rules
+The Board shall, with the approval of the Minister, make rules for better farming, grading and trading for
+each category of crops.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+28.
+Powers to make by-laws
+A local government authority may, on consultation with the Minister, make by-laws for better carrying out
+of the shared functions agreed upon with stakeholders.
+Part VI – Consequential amendments to the food security Act
+29.
+Construction
+(1)
+This Part shall read as one with the Food Security Act, hereinafter referred to as the “principal Act”.
+(2)
+The principal Act is amended—
+(a)
+by deleting the long title and substituting for it the following:
+An Act to establish an Authority to regulate production, processing
+and marketing of cereals and other produce; to provide for the
+national food security assurance mechanisms and for other related
+matters.”
+(b)
+in section 2 by deleting and substituting for it the following:
+“2.
+interpretation
+In this Act, unless the context otherwise requires—
+"Authority" means the Cereal and other Produce Regulatory Authority
+as established under section 3;
+“Board” means the Board of Directors of Cereals and Other Produce
+Regulatory Authority established under section 3(1);
+“buying centre” means a place designated by the local government
+authorities and approved by the Authority to be a crop buying centre;
+“cereals” means edible grains such as maize, oat, wheat, rice, millet and
+sorghum;
+“premises” means land, building, factory, erection, vehicle, article,
+or receptacle whatsoever used for the purpose of growing, sorting,
+processing, storage, transporting or for any other activity connected to
+the handling of cereals or other agricultural produce;
+“crop” means the produce of what is planted or a part of plant which is
+harvested after cropping, cut, or gathered from a plant or agricultural
+ﬁeld, or of a single kind of grain, legume or fruit gathered in a single
+season;
+“Director General” means Chief Executive Ofﬁcer of the Authority
+appointed under this Act;
+“inspector” means an ofﬁcer authorized by the Authority to act as an
+inspector in accordance with the provisions of this Act;
+“member” means a member of the Board of the Authority and includes
+a Chairman;
+“Ministry” means the Ministry responsible for agriculture;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+“other produce” means agricultural produce as may be gazetted by the
+Minister to be regulated under this Act;
+“processing” with its grammatical variations and cognate expression
+means any act or thing done to cereals or other produce for the purpose
+of adding its value and the word “processor” shall be construed
+accordingly;
+“Register” means the Register for farming activities established under
+this Act;
+“stakeholders’ meeting” means zonal, cereal and other produce council
+meeting held by speciﬁed crop stakeholders;
+“contract farming” means farming under an agreement between
+growers, farmers or producers on one part and ﬁnanciers such as buyers,
+sellers, processors or bankers on the other part;
+“stakeholder” means a dealer in the speciﬁed crop industry such as
+the Central Government, local government authorities, cooperative
+societies, the Authority, research and training institutes, producers,
+traders and input suppliers;
+“shared functions” means joint functions to be undertaken by all
+stakeholders as agreed from time to time and may include research,
+provision of extension services, inputs supply, crop promotion and
+development, promotion of fair trade and competition, setting indicative
+prices, collecting, reﬁning, maintaining and disseminating data
+and information relating to the speciﬁc crop industry, improving
+technologies and delivery system;
+“input” includes planting material, agrochemical, fertilizer, farm
+implements and packaging material;
+“natural agricultural resource” includes agricultural land, water and
+natural vegetation.
+“dealer” means a person who is engaged in the business of procuring,
+processing, importation, exporting, distribution or sale of cereals or
+other produce;
+"processor" means a person who converts or transforms on a
+commercial scale, any cereal or other produce regulated by this Act into
+a ﬁnished or semi-ﬁnished product;
+"producer" means a person who grows cereals or other produce;
+"trader" means a person who, as broker, dealer, marketing company, or
+other purchaser, acquires any cereals or other produce from a producer
+or any other person through purchases or otherwise, for the purpose of
+resale;
+“food” means any substance or product whether processed, partially
+processed or unprocessed intended to be or reasonably expected to be
+ingested by human in its intended use;
+“food security” means a situation whereby all people at all times have
+physical, social and economic access, to sufﬁcient and safe food to meet
+their nutritional needs and cultural preferences for an active and healthy
+life;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+(c)
+deleting Part II and substituting for it the following new Parts:
+"Part II – The Cereal and other
+Produce Regulatory Authority
+3.
+Establishment of the Authority
+(1)
+There is hereby established a Authority to be
+known as the Cereal and Other Produce Regulatory
+Authority.
+(2)
+The Authority shall be a body corporate and shall—
+(a)
+have perpetual succession and a common
+seal;
+(b)
+in its corporate name be capable of suing
+or being sued;
+(c)
+be capable of purchasing or acquiring in
+any manner and alienating any movable
+and immovable property;
+(d)
+be capable of entering into any contract
+or agreement as may be necessary or
+expedient for the proper performance of
+its functions under the provisions of this
+Act; and
+(e)
+perform such functions which a body
+corporate may lawfully perform for the
+proper discharging of its functions under
+this Act.
+4.
+Functions of the authority
+(1)
+The main functions of the Authority shall be to
+carry out regulatory activities and other matters
+which are necessary, advantageous or proper for the
+beneﬁt of the cereals and other produce industry.
+(2)
+Without prejudice to the generality of subsection
+(1), the regulatory functions of the Authority shall
+include to—
+(a)
+develop and enforce sustainable
+agronomical standards for product,
+processing and marketing of cereals and
+other produce;
+(b)
+ensure fair competition, fair trade, and
+to set and monitor indicative prices as
+established by market forces and other
+matters related thereto;
+(c)
+collect, reﬁne, maintain, or disseminate
+information or data relating to the
+cereals and other produce;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+(d)
+license persons engaged in the marketing
+processing of cereals or other produces
+and their by-products;
+(e)
+make regulations for cultivation,
+marketing, processing of importation,
+exportation and storage of the cereals
+and other produce;
+(f)
+register grower, dealers, and premise
+relating to cereals and other produce;
+(g)
+inspect or cause to be inspected the
+farms, grains, premises and other
+facilities for the cereals and other
+produce;
+(h)
+issue import and export permits for the
+cereals and other produce;
+(i)
+regulate or to control the collection,
+movement, storage, sale, purchase,
+transportation, marketing, processing,
+distribution, importation, exportation,
+disposal and supply of cereal and other
+produces;
+(j)
+establish a system under which cereals
+and other produce trades shall register
+and report, for statistical purposes,
+information on the stocks handled or
+held by them;
+(k)
+advise the Minister on the proper
+production of cereals and other produce
+in relation to the needs of Tanzania
+and the extent to which control over
+the exportation and importation of
+cereals and other produces is desirable or
+necessary; and
+(l)
+perform any other functions as may be
+require under this Act.
+(3)
+In fulﬁlling its functions, the Board shall comply
+with general or speciﬁc directions which the
+Minister may give.
+5.
+Composition of the Board of Authority
+(1)
+There is hereby established a Board of Directors
+which shall be the governing body of the Authority
+and shall consist of the following members—
+(a)
+a Chairman to be appointed by the
+President;
+(b)
+a representative from Tanzania Food and
+Drugs Authority;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+(c)
+a representative from Tanzania Bureau
+of Standards;
+(d)
+a member from the Ministry responsible
+for marketing of agricultural produce;
+(e)
+a member from the Ministry responsible
+for agriculture;
+(f)
+a member representing the Attorney
+General’s Ofﬁce;
+(g)
+a member from the Ministry responsible
+for local government authorities; and
+(h)
+two persons who possess knowledge and
+experience relevant to the cereals and
+other produce industry.
+(2)
+the Director General shall be the Secretary to the
+Board.
+(3)
+Member of the Board of Directors under subsection
+(1) (b) to (h) shall be appointed by the Minister.
+(4)
+The provisions of the Schedule to this Act shall have
+effect to the terms of ofﬁce of members, cessation
+of membership, proceedings of the Board and other
+matters relating to the Board.
+(5)
+The Minister may, by notice published in the
+Gazette, amend, vary or replace any or all provisions
+of the Schedule to this Act.
+6.
+Powers of the Authority
+(1)
+The Authority shall, in performing its functions,
+have powers to—
+(a)
+delegate any of the powers and functions
+of the Authority to any person in
+the Authority or to any Committee
+established by the Authority or, with
+the consent of the Minister, to any other
+person;
+(b)
+arbitrate between farmers and other
+dealers of cereals and other produce; and
+(c)
+train crop grading experts, inspectors,
+farmers and other dealers of cereal and
+other produce.
+(2)
+It shall be the duty of the Authority in the exercise
+of its powers and in the performance of its
+functions to act in such manner as it appears to it
+appropriate for the purposes of promoting quality
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+and competitiveness of the cereal and other produce
+industry within and outside Tanzania.
+7.
+Committees of the authority
+The Board may, for the purposes of facilitating performance of
+its functions, establish such number of Committees to perform
+speciﬁc functions as it may deem necessary.
+8.
+Delegation of powers or functions of the Board
+The Board may delegate to any of those committees such of its
+powers as it may deem ﬁt.
+9.
+Establishment of zonal ofﬁces
+For proper discharging of its functions under this Act, the
+Authority may establish zonal ofﬁces as may be deemed
+appropriate.
+10.
+Disciplinary function of the Board
+(1)
+The Board shall be—
+(a)
+the disciplinary authority over the
+Director General and senior employees of
+the Board; and
+(b)
+the appellate disciplinary authority for
+other employees of the Board.
+(2)
+The Minister may make general or speciﬁc
+regulations prescribing procedures for disciplinary
+measures against the management or any employee
+of the Authority.
+11.
+Appointment of the Director
+(1)
+The Minister shall, upon recommendations of the
+Board, appoint on such terms and conditions a
+Director General who shall be the Chief Executive
+Ofﬁcer of the Board.
+(2)
+The Director General shall hold ofﬁce for a term of
+ﬁve years and may be eligible for re-appointment
+subject to satisfactory performance of his functions.
+12.
+Appointment of senior ofﬁcers and other staff
+(1)
+The Board may appoint such number of senior
+ofﬁcers to the management under the supervision of
+the Director General.
+(2)
+The Director General shall employ number of
+employees to perform the functions of the Board
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+under his supervision on such terms and conditions
+stipulated in their employment contracts.
+13.
+Appointment of agents and contractors
+(1)
+The Authority may appoint and employ upon such
+terms and conditions such number of agents and
+contractors as it may deem necessary for the better
+carrying out of its functions under this Act.
+(2)
+The terms and conditions for appointment and
+employment shall be contained in a written contract
+or agreement entered between the Authority and
+the agent or contractor.
+Part III – Registration and licensing of growers
+and traders of cereals and other produce
+14.
+Registration of growers and traders
+(1)
+Any person who deals in cereals and other produce
+being a trader, processor or warehouse owner or
+operator shall be required to apply for registration
+with the Authority.
+(2)
+Application for registration under subsection (1)
+shall be made in the prescribed form and shall
+be submitted to the Authority which shall upon
+registration of the dealer, issue a registration
+number.
+(3)
+Procedures for registration under this section shall
+be as may be prescribed in the regulations.
+(4)
+The Director General may delegate his powers for
+registration to the Zonal Ofﬁcer in-charge.
+15.
+Registration of processors
+(1)
+The Authority shall, for purposes of facilitating
+registration, require registration of all processors
+of cereals and other produce to be effected in their
+respective districts authorities.
+(2)
+Procedures and other requirements for registration
+under this section shall be prescribed in the
+regulations.
+16.
+Contract farming
+(1)
+A registered farmer may, for the purpose of
+facilitating farming activities, enter into contract for
+farming with a ﬁnancier, buyer, processor, investor
+or banker.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+(2)
+The contract for farming entered under subsection
+(1) shall be in the prescribed standard form and shall
+contain:
+(a)
+name and address of the registered
+farmer;
+(b)
+name and address of the ﬁnancier;
+(c)
+obligations of the parties;
+(d)
+type or kind of facilitation to be granted
+or loaned to the farmer;
+(e)
+terms and conditions imposed on the
+farmer; and
+(f)
+such other information as may be
+necessary for the purpose of such
+contract.
+(3)
+A contract for farming entered to under subsection
+(1) shall, before being signed, be approved by the
+Authority.
+(4)
+A ﬁnancier, buyer, processor, investor or banker
+shall not facilitate a registered farmer in any
+manner if that farmer does not have a contract of
+farming as required under this section, six months
+but not exceeding two years or to both.
+17.
+Registration of contract for farming
+(1)
+A farmer who entered into a contract for farming or
+any agreement with a ﬁnancier, buyer, processor,
+investor or banker shall submit a copy of the
+contract or agreement to the authority for perusal,
+advice and registration.
+(2)
+The Authority shall monitor the implementation
+of contract for farming or agreement in order to
+protect rights of both parties.
+18.
+Maintenance of register
+(1)
+There shall be a Register of growers, traders,
+processors and warehouse owners or operators
+where all matters relating to cereal and other
+produce provided for under this Act shall be entered.
+(2)
+The Authority shall cause to be kept and maintained
+in such form as the Authority deems ﬁt, a register of
+all land planted with cereals or any other produce,
+owners, occupiers and managers thereof and
+of all buildings used or intended to be used for
+grading, market centers, warehouses and processing
+factories.
+(3)
+The register kept or maintained by the Authority
+under subsection (2) shall be a public document and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+shall be accessible to the public upon request and
+payment of prescribed fee.
+(4)
+A person shall have a right to demand and be given
+an extract from the register upon payment of fee as
+prescribed in the Regulations.
+19.
+Issuance of license
+(1)
+A person registered as a cereals and other produce
+dealer under this Act shall apply to the Authority
+for a license for buying, selling, exporting and
+importing and processing cereals and other produce.
+(2)
+Application for licence shall be in the prescribed
+form and shall contain the particulars of the
+applicant, the cereals and other produce activities
+involved, location of the business and any other
+information as may be required for that purpose.
+(3)
+The Authority may, after consideration of an
+application under this section—
+(a)
+issue licence to the applicant upon such
+terms and conditions as the Authority
+may prescribe; or
+(b)
+refuse to issue licence and direct the
+Director General to inform the applicant
+the reasons for refusal.
+(4)
+A person shall not buy, process, sell, operate
+warehouse, import or export any cereals or other
+produce on commercial basis without a licence
+issued by the Authority;
+(5)
+A person who contravenes the provisions of
+this section commits an offence and is liable on
+conviction to a ﬁne of not less than two million
+shillings but not exceeding ﬁve million shillings or
+to imprisonment for a term of not less than one year
+but not more that three years.
+20.
+Form of licenses
+The licences granted under the provisions of this Act shall be in
+the prescribed form and shall contain—
+(a)
+names, and address of the licence holder;
+(b)
+the kind of crops involved;
+(c)
+the Registration number of the licence holder;
+(d)
+terms and conditions as may be imposed on the
+licence by the Authority; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+(e)
+the seal of the Authority and the signature of the
+Director General or a person authorized by him.
+21.
+Cancellation or suspension of licence
+(1)
+The Authority may, where the terms and conditions
+of licence have not been complied with, cancel or
+suspend any licence issued under this Act.
+(2)
+Any person aggrieved by the decision of the
+Authority pursuant to this section may, within sixty
+days from the date of decision of the Authority,
+appeal to the Minister.
+(3)
+Procedures for appeals shall be as may be prescribed
+in the Regulations.
+22.
+Offences relating to licences
+Any person who, buys, imports, exports, or processes cereals
+and other produce, for commercial purposes, without a licence
+issued by the Authority commits an offence and on conviction
+shall be liable to a ﬁne of not less than a two million shillings
+but not exceeding ﬁve million or to imprisonment for a term of
+not less than one year but not more than two years.
+23.
+Power to call information
+(1)
+For the purposes of securing proper performance of
+its functions under this Act, Authority may require
+in writing any department, organization, authority
+or body of persons, to furnish information as may be
+required.
+(2)
+Any person who is required to furnish information
+under subsection (1) shall comply with that
+requirement and any person who refuses or fails to
+comply with that requirement shall be guilty of an
+offence.
+Part IV – Crop grading weighing and inspection
+24.
+Grading of crops
+(1)
+All cereals or any other produce brought at the
+buying Centre for sale shall be kept in such grades
+depending on the quality of such cereals or any
+other produce.
+(2)
+It shall be the duty of the producer or seller of the
+cereals and other produce to ensure appropriate
+grading of the cereal or other produce prior to
+selling at the centre.
+(3)
+A person with a valid trading license in cereals or
+other produce shall grade and weigh the produce by
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+a duly registered grading expert authorized by the
+Authority.
+(4)
+A person who trades in ungraded cereal or other
+produce commits an offence and is liable on
+conviction to a ﬁne not less than ﬁve million
+shillings or to imprisonment for a term not less than
+six months but not more than two years or to both.
+(5)
+Any person who purports to grade the cereals or
+other produce without qualiﬁcation as a grading
+expert registered by the Authority commits an
+offence and is liable on conviction to a ﬁne of not
+less than two million shillings but not exceeding ﬁve
+million shillings or to imprisonment for a term not
+less than one year but not more than three years or
+to both.
+(6)
+The Authority shall make rules in respect of
+procedures for grading, processing, storage,
+transportation and marketing of each crop.
+25.
+Appointment of grading experts
+The Authority shall appoint technically trained persons to be
+grading experts for relevant crops who shall verify grades of the
+crops.
+26.
+Appointment of inspectors
+(1)
+The Authority may appoint competent persons to
+be inspectors who shall have and exercise powers
+generally to supervise the arrangement for land
+preparation, cultivation, processing and export of
+cereals and other produce.
+(2)
+Without prejudice to the generality of subsection
+(1), the inspector shall have and exercise such other
+powers including the inspection of ﬁelds, processing
+plants, marketing centres, the taking of samples and
+the certifying of weight and quality of crops as are
+provided for in this Act or as may be prescribed in
+relevant regulations.
+(3)
+A person appointed by the Authority under
+subsection (1) shall perform duties upon such
+terms and condition as may be determined by the
+Authority.
+27.
+Power of inspectors
+(1)
+An Inspector or any other person duly authorized in
+writing in that behalf may, at any reasonable time,
+enter into any vehicle, carrier or any place where
+cereals or other produce are grown, processed,
+packed, stored or sold and inspect or examine the
+same for the purpose of ensuring compliance with
+the provisions of this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+18
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+(2)
+The Inspector or any authorized person may, in the
+exercise of his powers under this Act, take samples
+of any crop or its by-product found in or in any
+store, plant or carrier, or any other place or premises
+including any land and may tests such samples as he
+may deem necessary.
+(3)
+Any person who obstructs the inspector or any
+other authorized person in the exercise of the power
+conferred upon him by this Act, or who neglects or
+refuses to produce to the inspector or an authorized
+person, books, records or anything which may be
+required for the purpose of inspection commits an
+offence.
+Part V – Financial provisions
+28.
+Funds and resources of the Authority
+The funds and resources of the Authority shall consist of—
+(a)
+such sums of money as may be appropriated by
+Parliament;
+(b)
+money raised by way of loans, donations or grants
+from within and outside Tanzania;
+(c)
+loan or subsidy granted to the Authority by the
+Government or any other person;
+(d)
+such sums of money or property which may become
+payable to or vested in the Authority under this Act
+or any other written law or in respect of any matter
+incidental to the carrying out of its functions.
+29.
+Books of accounts and audit
+(1)
+The Authority shall cause to be kept and maintained
+proper, books of accounts with respect to—
+(a)
+sums of money received and expended by
+the Authority and matters in respect of
+which the receipt and expenditure take
+place;
+(b)
+assets and liabilities of the Authority;
+and
+(c)
+the income and expenditure statement of
+the Authority.
+(2)
+The auditing of the ﬁnancial reports and books
+of accounts of the Authority shall be done by
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+19
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+the Controller and Auditor General or a person
+authorized by him.
+30.
+Annual report
+(1)
+The Authority shall, not later than six months after
+the end of ﬁnancial year, submit to the Minister a
+copy of the audited accounts and annual report on
+the activities of the Authority in respect of that year.
+(2)
+The Minister shall within a period of six months
+after the accounts have been audited lay the
+audited, accounts and audit report before the
+National Assembly.
+(3)
+For the purpose of this section, “ﬁnancial year” of
+the Authority shall be a period not exceeding twelve
+consecutive months which conform to the ﬁnancial
+year of the Government.
+31.
+Remuneration of members
+The Chairman and other members of the Board of the Authority
+shall be entitled to allowances at such rates as the Minister may
+upon the recommendation of the Board approve from time to
+time.
+(d)
+by re-designating Part III as Part VI, and renumbering sections 7 to 13 as sections 32 to
+sections 38 respectively.
+(e)
+By-inserting the following new part
+"Part VII – General provisions
+39.
+Designation of agricultural crop or food
+commodities for the national food security
+The Minister may, by notice published in the Gazette, designate
+any agricultural crop or food commodity that he considers
+essential for the food security in the country for the purposes of
+national food security.
+40.
+Duty to ensure food security at household level
+(1)
+In order to guarantee food security at household
+level, any person in charge of a household shall
+ensure food security within his household.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+20
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+(2)
+The local government authority may, in
+consultation with the Minister, make by-laws to
+facilitate effective enforcement of subsection (1).
+41.
+Offence and penalty
+Any person who—
+(a)
+refuses or fails to furnish any requested information
+under this Act or furnishes false information;
+(b)
+obstructs or prevents any ofﬁcer from exercising his
+powers under this Act;
+(c)
+tampers with any information or goods that may
+be required by any ofﬁcer for the purposes of
+enforcement this Act;
+fails to cooperate with any ofﬁcer in enforcement of this Act, or
+(d)
+fail to comply with any provision of this Act,
+commits an offence and on conviction shall be
+liable to a ﬁne of not less than two million shillings
+but not exceeding ﬁve million shillings or to
+imprisonment for a term of not less than six months
+but not exceeding three years or to both.
+42.
+Protection of members
+No act or thing done or omitted to be done by any member
+of the Authority or committee, staff, servant or agent of the
+Authority shall, if the act or thing was done in good faith for
+the purpose of carrying out the provisions of this Act or of any
+order or regulations made there under, render such person to
+any action, liability, claim or demand whatsoever.
+43.
+Forfeiture
+(1)
+Where any court convicts any person of an offence
+under this Act or under any subsidiary legislation
+made under it, may order in addition to any penalty
+imposed, the forfeiture by the Government of the
+property in respect of which the offence has been
+committed.
+(2)
+Any property forfeited under this section shall be
+delivered to the Government and shall vest in the
+Authority free of any mortgage, charge, lien or other
+encumbrance.
+(3)
+The Minister shall have the power to determine the
+procedures for disposal of anything forfeited to the
+Government under sub-section (2).
+44.
+General offence and penalty
+(1)
+Any person who contravenes a provision of this
+Act, commits an offence and except otherwise
+provided in the provision be liable on conviction
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+21
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+to a ﬁne of not less than ﬁve million shillings or to
+imprisonment for a term of not less than one year
+but no more than three years or to both.
+(2)
+Where an offence under this Act is committed by
+a body corporate, that body corporate shall on
+conviction be liable to a ﬁne of not less than ten
+million shillings.
+45.
+Offences by body corporate
+Where any offence under this Act or subsidiary legislation
+made under this Act is committed by a body corporate, any
+person who, at the time of the commission of the offence was
+concerned, as a director or an ofﬁcer, with the management
+of the affairs of the body corporate, commits an offence and
+is liable to be proceeded against and punished accordingly
+unless he proves to the satisfaction of the court that he had no
+knowledge and could not by the exercise of reasonable diligence
+have had knowledge of the commission of the offence.
+46.
+Offences by agents
+Where an offence under this Act or any subsidiary legislation
+made under this Act it is committed by a person as an agent or
+employee of the principal then, such agent or employee, the
+principal or employer commits on offence and is liable to be
+proceeded against and punished accordingly unless he proves
+to the satisfaction of the court that he had no knowledge and
+could not by the exercise of reasonable diligence have had
+knowledge of the commission of the offence.
+47.
+Notiﬁcation of orders and directions
+Where any order or direction made or given by the Minister or
+the Authority under this Act is not required to be published
+in the Gazette, the order or direction shall be brought to the
+notice of persons affected or likely to be affected thereby in a
+manner determined by the Minister, or as the case may be. the
+Authority.
+48.
+Burden of proof
+In any proceedings -for an offence under this Act the burden
+to prove that the order, direction or requirements, the
+contravention of which constitutes the offence with which the
+accused is charged, shall not lie on the accused.
+49.
+Power to make regulations
+(1)
+The Minister may make Regulations for effective
+implementation of the provisions of this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+22
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+(2)
+Without prejudice to the generality of the power
+conferred by subsection (1), of this section the
+Regulations shall—
+(a)
+prescribe for the better performance of
+the duties of the Authority;
+(b)
+direct or prohibit the movement of
+cereals or other produce within or
+outside the country, either generally or
+in speciﬁed circumstances and subject to
+any conditions which may be speciﬁed;
+(c)
+prescribe for the manner in which data
+shall be collected and maintained by the
+Authority;
+(d)
+prescribe for the procedures for making
+any application and registration of
+farmers or dealers of cereal and other
+agricultural produce;
+(e)
+prescribe for fees to be charged under
+this Act;
+(f)
+prescribe for the establishment and
+functions of any sub committees, zones
+or centers;
+(g)
+prescribe for the standards of conduct of
+every dealer in relation to the trade in
+any cereals and other produce;
+(h)
+prescribe for the necessary conditions
+for ensuring food security and the
+household level; and
+(i)
+prescribe for any other matter or thing
+which is required or necessary to be
+prescribed or provided for under this
+Act”
+(f)
+by "redesignating Part IV as Part VIII and renumbering Sections 14 to 17 as sections 50 to 53
+respectively”
+(g)
+by introducing the following Schedule.
+" Schedule (Made under section 5(3))
+Subheading - Provisions relating to the cereals
+and other produces regulatory authority
+1.
+Tenure of ofﬁce of members
+A member of the Board of Directors appointed in terms of this
+Act, shall hold ofﬁce for a term of three years from the date of
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+23
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+his appointment and may be eligible for re-appointment for a
+further term of three years.
+2.
+Resignation
+(1)
+Notwithstanding paragraph 1, any member of the
+Board may at any time resign from the Board by
+giving notice in writing to the Minister and from
+the date speciﬁed in the notice or, if no date is so
+speciﬁed, from the date of receipt of the notice by
+the Minister, he shall cease to be a member.
+(2)
+Where a person ceases to be a Board member for
+any reason before the expiration of his term of
+ofﬁce, the Minister shall appoint another person
+in his place and the person so appointed shall hold
+ofﬁce for the remainder of the term of ofﬁce of his
+predecessor.
+3.
+Number of meetings
+The Board shall meet four times a year for ordinary business
+and convene extra ordinary meetings at any time as it may
+deem necessary for discharging its functions under the Act.
+4.
+Vice-chairman
+The Board shall appoint one of their members to be a Vice-
+Chairman.
+5.
+Proceedings of the meetings
+(1)
+All meetings of the Board shall be convened by the
+Chairman or in the absence by the Vice-Chairman
+and in the absence of both the Chairman and the
+Vice-Chairman from the meeting, the members
+present shall elect one of their members to be an
+interim chairman of that meeting.
+(2)
+The Chairman, or in the absence, the Vice
+Chairman, shall convene a special meeting of the
+Board upon a request in writing signed by not less
+than four members of Board and shall cause such
+a meeting to be held within twenty one days of
+receiving such request.
+6.
+Co-opted members
+The Board may co opt any person to attend any deliberations
+of the meeting of the Board as an expert but such person so co-
+opted shall not have the right to vote.
+7.
+Decision of the Board
+(1)
+The Board shall make its decision by voting during
+the meeting and in case of any equality in the votes
+the Chairman or any other person presiding at
+meeting shall have a casting vote.
+(2)
+Notwithstanding subparagraph (1) decisions may
+be made by the Board by circulation of papers to
+the members whereby each member shall express
+his views in writing provided that any member
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+24
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+may require that any such decision be deferred for
+discussion at a full meeting of the Board.
+(3)
+A circular resolution in writing signed by all the
+Members for the time being in Tanzania shall be as
+effectual as a decision made at a meeting provided
+that a member may require that notwithstanding
+the directors’ signature the matter be brought at the
+following Board.
+8.
+Quorum
+Half of the members of the Board shall constitute a quorum at
+any meeting and all acts, matters and things to be done by the
+Board shall be decided by a simple majority of the members
+present at the meeting.
+9.
+Vacancies
+Subject to the provision of this Schedule relating to quorum,
+the Board may act notwithstanding any vacancy in the
+members thereof and no act or proceedings of the Board shall
+be invalid by reason only of some defect in the appointment of
+a person who purports to be a member thereof.
+10.
+A member to declare interest
+A member who is in any way directly or indirectly interested in
+a contract or proposed contract or any matter being deliberated
+by the Board shall declare the nature of his interest to the other
+directors.
+11.
+Minutes
+Minutes in proper form of each meeting at the Board shall be
+kept and shall be conﬁrmed by the Board at its next meeting
+and signed by the Chairman of the meeting.
+12.
+Seal of the Board
+(1)
+There shall be a common seal of the Board which
+shall be of such shape, size and form as the Board
+may determine.
+(2)
+The Seal of the Board shall not be afﬁxed to any
+deed, instrument, contracts or agreement to which
+the Board is a party except in the presence of
+the Chairman of the Board or any other member
+authorised by him, Chief executive Ofﬁcer or a
+person authorised by him.
+13.
+Power to regulate its procedures
+Subject to the provisions of this Act the Board shall have power
+to regulate its own procedures in respect of the meetings and
+the proper conduct of its business.”
+[Cap. 249]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+25
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+Schedule (Made under section 5(3))
+Provisions relating to the Board
+1.
+Tenure of ofﬁce of members
+A member of the Board shall hold ofﬁce for a term of three years from the date of appointment and may be
+eligible for re-appointment for a further term of three years.
+2.
+Resignation
+(1)
+Notwithstanding paragraph 1, any member of the Board may at any time resign from the Board by
+giving notice in writing to the Minister and from the date speciﬁed in the notice or, if no date is so
+speciﬁed, from the date of receipt of the notice by the Minister, he shall cease to be a member.
+(2)
+Where a person ceases to be a Board member for any reason before the expiration of his term of
+ofﬁce, the Minister shall appoint another person in his place and the person so appointed shall hold
+ofﬁce for the remainder of the term of ofﬁce of his predecessor.
+3.
+Number of meetings
+The Board shall meet four times a year for ordinary business and may convene extra ordinary meetings as
+may be deemed necessary for discharging of its functions under the Act.
+4.
+Vice-chairman
+The Board shall appoint one of their members to be a Vice-Chairman.
+5.
+Proceedings of the meetings
+(1)
+All meetings of the Board shall be convened by the Chairman or in the absence by the Vice-
+Chairman and in the absence of both the Chairman and the Vice-Chairman from the meeting, the
+members present shall elect one of their members to be an interim chairman of that meeting.
+(2)
+The Chairman, or in the absence, the Vice Chairman, shall convene a special meeting of the Board
+upon a request in writing signed by not less than four members of Board and shall cause such a
+meeting to be held within twenty one days of receiving such request.
+6.
+Co-opted members
+The Board may co-opt any person to attend any deliberations of the meeting of the Board as an expert but
+such person so co-opted shall not have the right to vote.
+7.
+Decision of the Board
+(1)
+The Board shall make its decision by voting during the meeting and in case of any equality in the
+votes the Chairman or any other person presiding at meeting shall have a casting vote.
+(2)
+Notwithstanding subparagraph (1) decisions may be made by the Board by circulation of papers to
+the members whereby each member shall express his views in writing provided that any member
+may require that any such decision be deferred for discussion at a full meeting of the Board of
+Directors.
+(3)
+A circular resolution in writing signed by all the Members for the time being in Tanzania shall be as
+effectual as a decision made at a meeting provided that a member may require that notwithstanding
+the directors’ signature the matter be brought at the following Board.
+8.
+Quorum
+(1)
+Half of the members of the Board shall constitute a quorum at any meeting and all acts, matters and
+things to be done by the Board shall be decided by a simple majority of the members present at the
+meeting.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+26
+Cereals and Other Produce Act, 2009 (Act 19 of 2009) 
+ Tanzania
+9.
+Vacancies
+Subject to the provision of this Schedule relating to quorum, the Board may act notwithstanding any
+vacancy in the members thereof and no act or proceedings of the Board shall be invalid by reason only of
+some defect in the appointment of a person who put Minutes in proper form of each meeting of the Board
+shall be kept and shall be conﬁrmed by the Board at its next meeting and signed by the Chairman of the
+meeting.
+10.
+A member to declare interest
+A member who is in any way directly or indirectly interested in a contract or proposed contract or any
+matter being deliberated by the Board shall declare the nature of his interest to the other directors.
+11.
+Minutes
+Minutes in proper form of each meeting of the Board shall be kept and shall be conﬁrmed by the Board at
+its next meeting and signed by the Chairman of the meeting.
+12.
+Seal of the Board
+There shall be a common seal of the Board which shall be of such shape, size and form as the Board may
+determine.
+(2)
+The Seal of the Board shall not be afﬁxed to any deed, instrument, contracts or agreement to which
+the Board is a party except in the presence of the Chief Executive Ofﬁcer or a person authorised by
+him.
+[Please note: numbering as in original]
+13.
+Power to regulate its procedures
+Subject to the provisions of this Act, the Board shall have power to regulate its own procedures in respect
+of the meetings and the proper conduct of its business.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+27

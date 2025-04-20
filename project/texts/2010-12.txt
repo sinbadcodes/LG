@@ -1,0 +1,635 @@
+Tanzania
+Livestock Identiﬁcation, Registration and Traceability Act, 2010
+Act 12 of 2010
+Legislation as at 28 May 2010
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:14.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2010/12/eng@2010-05-28
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Livestock Identiﬁcation, Registration and Traceability Act, 2010 (Act 12 of 2010)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title and commencement .......................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 1
+Part II – National Livestock Identiﬁcation, Registration and Traceability System ....................................................................... 3
+4. Establishment of National Livestock Identiﬁcation, Registration and Traceability System ........................................... 3
+5. Declaration of compulsory livestock identiﬁcation and registration areas ......................................................................... 4
+6. Registration of livestock and premises for traceability .............................................................................................................  4
+7. Speciﬁcation, application and age limit for livestock ................................................................................................................. 5
+8. Livestock identiﬁcation numbering system .................................................................................................................................... 5
+9. Acquisitions and application of livestock identiﬁcation devices ............................................................................................ 5
+10. Functions of the Director ...................................................................................................................................................................  5
+11. Powers of the Director ........................................................................................................................................................................  6
+12. Livestock identiﬁcation and traceability ofﬁcer ......................................................................................................................... 6
+13. Delegation of powers ........................................................................................................................................................................... 7
+Part III – Livestock registration and recording system .........................................................................................................................  7
+14. Retention of livestock records .......................................................................................................................................................... 7
+15. Establishment of National Livestock Identiﬁcation, Registration and Traceability Registry ....................................... 8
+16. Records for traceability .......................................................................................................................................................................  8
+17. Veterinary laboratory traceability ..................................................................................................................................................... 8
+18. Conﬁdentiality and accessibility ....................................................................................................................................................... 8
+Part IV – Livestock traceability ...................................................................................................................................................................... 9
+19. Livestock traceability enforcement ................................................................................................................................................. 9
+20. Livestock for market or slaughter ................................................................................................................................................... 9
+21. Traceability of imports and exports of livestock ....................................................................................................................... 9
+22. Livestock identiﬁcation parades ......................................................................................................................................................  9
+23. Obliterations, tampering or removal of ofﬁcial livestock identiﬁcation devices ............................................................ 9
+Part V – General provisions .......................................................................................................................................................................... 10
+24. Development, establishment and operational costs .............................................................................................................. 10
+25. Transitional provisions ......................................................................................................................................................................  10
+26. Offences and penalties ..................................................................................................................................................................... 10
+27. Regulations ............................................................................................................................................................................................. 10
+ii
+Livestock Identiﬁcation, Registration and Traceability Act, 2010 (Act 12 of 2010) 
+ Tanzania
+Tanzania
+Livestock Identiﬁcation, Registration
+and Traceability Act, 2010
+Act 12 of 2010
+Published in Tanzania Government Gazette 22 on 28 May 2010
+Assented to on 20 May 2010
+Commenced on 1 December 2010 by  Livestock Identiﬁcation,
+Registration and Traceability Act, (Commencement Date) Notice, 2010
+[This is the version of this document from 28 May 2010.]
+An Act to provide for the establishment of the National Livestock Identiﬁcation, Registration and
+Traceability System for purposes of controlling animal diseases and livestock theft, enhancing food
+safety assurance; to regulate movement of livestock, improve livestock products and production of
+animal genetic resources; to promote access to market and to provide for other related matters.
+ENACTED by Parliament of the United Republic of Tanzania.
+Part I – Preliminary provisions
+1.
+Short title and commencement
+This Act may be cited as the Livestock Identiﬁcation, Registration and Traceability Act, 2010 and shall
+come into operation on such a date as the Minister may, by notice published in the Gazette, appoint.
+2.
+Application
+This Act shall apply to Mainland Tanzania.
+3.
+Interpretation
+In this Act, unless the context otherwise requires—
+"animal" means all vertebrate and invertebrate animals other than human beings;
+"authorized agent" means a public or private person authorised to perform the functions under this Act;
+"abattoir" means a slaughter house where animals are slaughtered and has facilities for registration,
+emergence slaughter area, detention room, condemnation room and by-products processing;
+"accredited abattoir" means an abattoir meeting international standards for slaughter export purposes
+and is accredited by the Director of Veterinary Services under the Animal Diseases Act.
+"basic national livestock identiﬁcation system" means the livestock identiﬁcation system adopted as a
+baseline and common for speciﬁed livestock species applicable within the geographical area of Mainland
+Tanzania;
+"brand mark" means any letter, character, sign or symbol or any combination thereof used or intended to
+be used for marking of livestock;
+"brand" means a burn, cut, imprint or mark onto livestock;
+“competent authority” means the Director or any person authorised by him to perform the functions of
+the Director;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Livestock Identiﬁcation, Registration and Traceability Act, 2010 (Act 12 of 2010) 
+ Tanzania
+"compulsory livestock identiﬁcation and registration" means a mandatory identiﬁcation and
+registration of livestock under the National Livestock Identiﬁcation and Registration System;
+"complimentary identiﬁcation system" means the use of other livestock identiﬁcation systems other
+than the National Livestock Identiﬁcation and Registration System speciﬁc purposes;
+"compulsory livestock identiﬁcation area" means an area in which compulsory identiﬁcation and
+registration is mandatory:
+"Director" means the Director responsible for livestock identiﬁcation, registration and traceability;
+"epidemiological unit" means a group of animals, a herd, village herd with a deﬁned epidemiological
+relations that share approximately the same likelihood of exposure to a pathogen;
+“establishment” means premises where livestock are reared, gathered, assembled or processed and
+includes a livestock farm, livestock market, show ground and abattoir;
+"food chain" means a pathway of relationship of actors, processes and the food involved;
+“ﬂock” means a group of poultry or sheep kept together under the control of a person;
+"ghost animal" means a non existing farm animal the particulars of which is maintained in the Livestock
+Registry Database;
+"herd" means a group of cattle, goats, camels, donkeys or horses kept together under the control of a
+person;
+"livestock" means a farm animal kept and reared for any socio-economic value;
+"livestock identiﬁcation application agent" means a person from the public service or private sector
+approved by a local government authority to apply livestock identiﬁcation devices onto livestock in
+designated areas of the local government authority;
+"livestock identiﬁcation device" means a device used to identify livestock;
+“livestock identiﬁcation” means the combination of the identiﬁcation and registration of an animal
+individually with a unique identiﬁer or collectively by its epidemiological unit or group with a unique
+group identiﬁer;
+“livestock identiﬁcation parade” means an act of pooling or gathering livestock with a view to
+ascertaining their deﬁnitive identity;
+"livestock identiﬁcation system" means a system where by components such as identiﬁcation of owners,
+a person responsible for the animal, movements and other records with animal identiﬁcation are linked;
+“livestock identiﬁcation and traceability ofﬁcer” means an ofﬁcer appointed by the local government
+authority to perform the functions of livestock identiﬁcation, registration and traceability in the local
+government area;
+“livestock owner or keeper” means a person in charge of livestock and includes every person having
+or claiming jointly or severally any right, title or interest to or in any livestock or land, the authorized
+agent of the owner, including a market owner and an auctioneer and in the case of a body corporate
+or unincorporated, means the chief executive ofﬁcer or other controlling ofﬁcer of the body, the
+superintendent or overseer of any livestock, the occupier, superintendent or overseer of any land upon
+which livestock are kept and all persons in charge of travelling livestock in an aircraft, railway, vehicle or
+vessel;
+“livestock products” means products derived from livestock and includes the carcass or the portion
+of carcass of any livestock, the meat, blood, hide, skin, wool, hair, horns, feathers, antlers, feet or offal
+of livestock, the fat, milk, whey, cream, butter, cheese, eggs or other food or foodstuffs derived from
+livestock, semen, ova or embryos of livestock and or the secretions, excretions, manure and other wastes
+of livestock;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Livestock Identiﬁcation, Registration and Traceability Act, 2010 (Act 12 of 2010) 
+ Tanzania
+“livestock recording system” means the collection, collation and storage of data or information on
+livestock;
+"livestock register" means a register for maintaining a list of premises or farm animals;
+"livestock registration" means the action by which information on animals such as identiﬁcation,
+animal health, movement, certiﬁcation, epidemiology, is collected, recorded, securely stored and made
+appropriately accessible and able to be utilized by the competent authority;
+“livestock traceability” means a system of following the movement livestock or their products along the
+food chain;
+“local government authority” means a local government authority established under the Local
+Government (District Authorities) Act and the Local Government (Urban Authorities) Act;
+[Cap 287]
+[Cap 288]
+"Minister" means the Minister responsible for livestock;
+“movement” means the introduction into or departure from an establishment of a farm animal that
+include births, slaughter, deaths, losses of the animal and livestock products that has to be recorded and
+reported;
+“national livestock registry” means a register or computer based database information repository to
+which premises and identiﬁed livestock are recorded regardless of their elite females or males status;
+“premises” means a holding or a village where livestock are born, held, managed, marketed, processed or
+exhibited;
+“premises identiﬁcation” means registration of premises for the purpose of this Act;
+"registration" means the action by which information on animals regarding identiﬁcation, health,
+movement, certiﬁcation, epidemiology, is collected, recorded, securely stored and made appropriately
+accessible and able to be utilized by the competent authority;
+“Registry” means the National Livestock Identiﬁcation, Registration and Traceability Registry established
+under section 15;
+“traditional or owners livestock identiﬁcation system” means other livestock identiﬁcation system
+used by livestock farmer or owner.
+“veterinary para-professional” has the meaning ascribed to it under the Veterinary Act.
+Part II – National Livestock Identiﬁcation, Registration and Traceability System
+4.
+Establishment of National Livestock Identiﬁcation, Registration and Traceability
+System
+(1)
+There is hereby established a system to be known as the National Livestock Identiﬁcation,
+Registration and Traceability System.
+(2)
+The National Livestock Identiﬁcation, Registration and Traceability System shall have the following
+basic components—
+(a)
+the national livestock identiﬁcation;
+(b)
+the national livestock registration; and
+(c)
+the national livestock recording and movement control.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Livestock Identiﬁcation, Registration and Traceability Act, 2010 (Act 12 of 2010) 
+ Tanzania
+5.
+Declaration of compulsory livestock identiﬁcation and registration areas
+(1)
+The Minister may, by order published in the Gazette, declare a compulsory national livestock
+identiﬁcation and registration area in relation to which the Minister shall prescribe the national
+livestock identiﬁcation technologies.
+(2)
+The livestock identiﬁcation or registration of premises and livestock establishments in which
+livestock are kept shall be mandatory within the areas declared by the Minister.
+(3)
+The owner of the livestock shall identify his livestock in the compulsory livestock identiﬁcation
+area with an approved national livestock identiﬁcation technology.
+(4)
+The local government authority shall cause livestock species and types in its area of jurisdiction to
+be identiﬁed and registered by using the national livestock identiﬁcation and registration system.
+(5)
+The Director shall identify or cause to be identiﬁed all livestock entering Mainland Tanzania and
+the record shall be retained in the register for the speciﬁed period of time.
+(6)
+The livestock or livestock products owner may opt to use complimentary identiﬁcation system and
+devices in identifying livestock or livestock products.
+(7)
+The complimentary system or device shall not replace or compromise the adopted national
+livestock identiﬁcation system or device.
+(8)
+The livestock identiﬁcation systems and technologies declared under subsection (1) shall not
+compromise the quality of hides and skins as provided for under the Hides, Skin and Leather Trade
+Act and the minimum requirements stipulated for under the Animal Welfare Act.
+[Cap. 120]
+[Cap. 154]
+(9)
+Each local government authority shall, in cooperation with the private sector oversee the
+implementation of this Act in its respective area of jurisdiction.
+6.
+Registration of livestock and premises for traceability
+(1)
+Without prejudice to any other written law regarding registration of livestock premises or
+establishment, a person who owns or operates the premises or establishment for keeping,
+rearing, processing or marketing of livestock or livestock products shall register his premises or
+establishment.
+(2)
+The owner of a livestock farm in a compulsory livestock identiﬁcation and registration area shall
+register and keep records of his livestock.
+(3)
+The owner of a livestock shall register or cause to be registered such livestock by the Village Council
+having jurisdiction in the area in which the livestock is found or kept.
+(4)
+Any person who, by lawful means, acquires a livestock shall register or cause such livestock to be
+registered within thirty days from the date he acquired the livestock unless he intends to slaughter
+it or the livestock dies.
+(5)
+The owner of a livestock may apply to the Director for the transfer of registration of a livestock
+identiﬁcation mark registered in the name of another person from the name of such other person
+to his name and the application shall be accompanied by a written consent of the owner of the
+livestock identiﬁcation mark requested to be transferred.
+(6)
+The Director shall, where he is satisﬁed that the application made under subsection (5) is in order,
+transfer the registration of the livestock identiﬁcation mark into the name of the applicant and
+issue a certiﬁcate of registration.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Livestock Identiﬁcation, Registration and Traceability Act, 2010 (Act 12 of 2010) 
+ Tanzania
+(7)
+A person who acquires ownership of a livestock from the estate of the deceased person which
+identiﬁcation mark has been registered in the name of the deceased person shall apply to the
+Director for the transfer of the registered mark, and the Director shall, after being satisﬁed that
+there is no application made in respect of such mark, transfer the registered mark to the applicant.
+(8)
+The owner of a registered livestock identiﬁcation mark may, in writing, apply to the Director for
+cancellation of registration of the livestock identiﬁcation mark and the Director shall, upon receipt
+of such application, cancel the registration.
+(9)
+The registration of the establishments or premises referred to under subsection (1) may be renewed
+at the prescribed intervals, along with information on the number of livestock of each species on
+the establishment or premises, premises owner, livestock owners and the livestock manager or
+keeper.
+7.
+Speciﬁcation, application and age limit for livestock
+(1)
+The Minister shall prescribe speciﬁcations and standards for the livestock identiﬁcation devices and
+shall, in relation to such devices, prescribe proper methods of applying the livestock identiﬁcation
+devices.
+(2)
+There shall be prescribed an age limit of the livestock for which the owner shall apply for the
+livestock identiﬁcation devices.
+8.
+Livestock identiﬁcation numbering system
+(1)
+The Minister may prescribe numbering system to be afﬁxed to the livestock identiﬁcation devices to
+ensure unique individual or group livestock identiﬁcation.
+(2)
+Without prejudice to the generality of sub-section (1), the key elements of the numbering system
+shall conform to the national, regional and international minimum standards.
+9.
+Acquisitions and application of livestock identiﬁcation devices
+(1)
+The livestock owner shall acquire approved livestock identiﬁcation devices from the livestock
+identiﬁcation and traceability ofﬁcer within the local government authority where he keeps his
+livestock.
+(2)
+The livestock owner shall, with the assistance of the livestock identiﬁcation and traceability
+agent and under the supervision of the registered veterinary professional or enlisted or enrolled
+veterinary para-professional under the Veterinary Act, afﬁx the livestock identiﬁcation devices on
+the animal.
+[Cap 319]
+(3)
+The owner or the livestock keeper in a compulsory livestock identiﬁcation area who dispatches,
+offers for sale, sells, transports, slaughters or disposes off livestock or carcass of livestock that
+is not identiﬁed or accompanied by the prescribed documentation commits an offence and on
+conviction shall be liable to a ﬁne not exceeding shillings two million or to imprisonment for a term
+not exceeding one year or to both.
+10.
+Functions of the Director
+(1)
+The Director appointed in accordance with the Ministerial organisation structure shall be
+responsible for the day to day administration of the National Livestock Identiﬁcation. Registration
+and Traceability system.
+(2)
+The functions of the Director shall be to—
+(a)
+manage and guide the development of the National Livestock Identiﬁcation, Registration and
+Traceability System;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Livestock Identiﬁcation, Registration and Traceability Act, 2010 (Act 12 of 2010) 
+ Tanzania
+(b)
+develop policy, strategies, activities and implementation plan for the establishment and
+operationalization of the National Livestock Identiﬁcation Registration and Traceability
+System;
+(c)
+liaise and collaborate with regional and international organizations on matters relating to
+livestock identiﬁcation, registration and traceability;
+(d)
+link with local and international organizations on livestock recording systems;
+(e)
+provide backstopping and capacity building to local government authorities in coordinating
+and supervising the implementation of the provisions of the Act;
+(f)
+manage the national livestock registry, database and authorize accessibility of information;
+(g)
+issue operational guidelines and standards of operating procedures of the livestock
+identiﬁcation and traceability agents, livestock owners and livestock products processors and
+traders; and
+(h)
+carry out any other functions as may be assigned by the Minister.
+11.
+Powers of the Director
+The Director shall have powers to enter into any premises, establishment or livestock market and carry out
+inspection to ensure compliance with the provisions of this Act.
+12.
+Livestock identiﬁcation and traceability ofﬁcer
+(1)
+A local government authority shall, within its organisational structure, designate one of its ofﬁcers
+to be a livestock identiﬁcation, registration and traceability ofﬁcer.
+(2)
+The livestock identiﬁcation, registration and traceability ofﬁcer shall perform the functions and
+exercise the powers engaged under sub-section (3) and he shall have the powers to—
+(a)
+supervise livestock identiﬁcation registration and traceability in compulsory identiﬁcation
+areas, establishment or premises;
+(b)
+register premises where livestock are kept;
+(c)
+collect or store livestock records;
+(d)
+supervise the application or use of premises identiﬁcation codes or livestock identiﬁcation
+numbers and devices;
+(e)
+keep national identiﬁcation devices in his area;
+(f)
+register and maintain a register or computerized database of premises and identiﬁed
+livestock and livestock products for the purpose of monitoring livestock movement, trade,
+slaughter or death; and
+(g)
+remit records to the central data base.
+(3)
+The livestock identiﬁcation, registration and traceability ofﬁcer shall have powers to enter into and
+inspect livestock in the premises to ensure that the provisions of this Act are complied with.
+(4)
+A local government authority shall, within its area of jurisdiction, appoint from among its
+employees or private livestock extension ofﬁcers as livestock identiﬁcation, registration and
+traceability agent.
+(5)
+The functions of the livestock identiﬁcation, registration and traceability agent shall be to—
+(a)
+obtain and keep custody of livestock identiﬁcation devices in the area;
+(b)
+apply livestock identiﬁcation devices on the livestock with the National Livestock
+Identiﬁcation System in cooperation with the livestock owner;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Livestock Identiﬁcation, Registration and Traceability Act, 2010 (Act 12 of 2010) 
+ Tanzania
+(c)
+register and take records of identiﬁed livestock and owners contact particulars;
+(d)
+remit records of identiﬁcation and registration to the livestock identiﬁcation and traceability
+agent;
+(e)
+collect and remit recyclable livestock identiﬁcation devices to the livestock identiﬁcation and
+traceability agent; and
+(f)
+recover operational costs from the livestock owners at rates as shall be determined and
+announced by the local government authority and the Director.
+13.
+Delegation of powers
+The Minister may, by notice published in the Gazette, delegate his powers to the local government
+authorities and any other body established by, or incorporated under any written law for the purpose of
+implementing the provisions of this Act.
+Part III – Livestock registration and recording system
+14.
+Retention of livestock records
+(1)
+A person who deals in the declared livestock species as a livestock producer, processor, trader,
+tag manufacturer, auctioneer, market operator, abattoir, processing plant, transporter, hatchery,
+artiﬁcial breeding centre or veterinarian, shall take, keep and maintain the record of livestock or
+livestock products for purposes of livestock traceability.
+(2)
+Subject to the provisions of subsection (1), the records taken shall include the livestock—
+(a)
+species;
+(b)
+identiﬁcation number;
+(c)
+sex;
+(d)
+colour;
+(e)
+brand;
+(f)
+breed;
+(g)
+age;
+(h)
+marking;
+(i)
+tag number;
+(j)
+sire and dam identiﬁcation particulars; and
+(k)
+any other information as deemed necessary for livestock identiﬁcation.
+(3)
+The records referred to under subsection (2) shall be taken when the animal—
+(a)
+is born;
+(b)
+is inseminated;
+(c)
+is tagged or retagged;
+(d)
+loses tag;
+(e)
+dies;
+(f)
+is dispatched;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Livestock Identiﬁcation, Registration and Traceability Act, 2010 (Act 12 of 2010) 
+ Tanzania
+(g)
+is introduced; and
+(h)
+product is dispatched or arrives in the dispatching or receiving centre.
+(4)
+A person responsible for the dispatch or receiving livestock shall—
+(a)
+retain the records;
+(b)
+give a copy to the person dispatching or taking possession of the livestock;
+(c)
+provide a copy either electronically or in paper form to the Registry within a period to be
+speciﬁed in the Regulations.
+(5)
+A person who tests samples of an animal shall record the identiﬁcation particulars found on the
+sampled animal and make reference to such identiﬁers in the proceeding events or reports.
+15.
+Establishment of National Livestock Identiﬁcation, Registration and Traceability
+Registry
+(1)
+There shall be a Registry to be known as the National Livestock Identiﬁcation, Registration and
+Traceability Registry.
+(2)
+The Registry shall be a central repository of livestock identiﬁcation and registration data.
+(3)
+The Registry shall, for the purposes of removing ghost animals in the data base, be managed by the
+Director or any other person authorised by him and may be computerized and web-based for online
+accessibility to authorized persons or institutions.
+(4)
+The movements of the prescribed livestock and livestock product shall, on departure and arrival be
+recorded.
+(5)
+Any person operating a livestock market, abattoir or a livestock establishment shall notify the
+Director managing the Registry regarding the sold or slaughtered livestock within the time limit in
+a manner prescribed in the Regulations.
+16.
+Records for traceability
+(1)
+A person who owns or operates an abattoir, meat processing plant, livestock market and quarantine
+facility or holding ground shall take and keep records of animal identiﬁcation particulars and
+establish the source from which the animals were dispatched and submit such records to the
+Director or the local government authority in his area of jurisdiction within seventy two hours.
+(2)
+A person operating a designated abattoir or meat processing plant shall, put in place and operate an
+internal livestock traceability system to ensure that livestock identiﬁers are collected and disposed
+off or handle reusable identiﬁers to an ofﬁcial identiﬁcation agent of the area in accordance with
+the procedures prescribed in the regulations.
+(3)
+Any person who contravenes the provisions of this section commits an offence and on conviction
+shall be liable to a ﬁne not exceeding shillings one million or to imprisonment for a term not
+exceeding twelve months or to both.
+17.
+Veterinary laboratory traceability
+A person operating a veterinary laboratory shall be required to take and keep records of ascribed national
+livestock identiﬁcation particulars on the livestock or the sample collected for diagnosis and analysis for a
+period of not less than ﬁve years.
+18.
+Conﬁdentiality and accessibility
+(1)
+Any information or data in the Registry shall only be accessible by the authorized persons for the
+purposes intended for under this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Livestock Identiﬁcation, Registration and Traceability Act, 2010 (Act 12 of 2010) 
+ Tanzania
+(2)
+The Director or a person authorised by him shall put in place proper safeguards to ensure
+conﬁdentiality, management and control of accessibility to the Registry through allocation of user
+identities, up-loading own passwords and prescribing user rights in a scalable manner.
+Part IV – Livestock traceability
+19.
+Livestock traceability enforcement
+(1)
+The Minister shall, collaborate with the Ministers responsible for trade, home affairs and health
+for the purposes of controlling livestock diseases, livestock products traceability, and prevention of
+livestock theft.
+(2)
+For the purposes of livestock traceability, the Director shall coordinate public and private
+institutions or authorities for the enforcement of this Part.
+20.
+Livestock for market or slaughter
+A person shall not cause livestock to be marketed or slaughtered in an accredited abattoir for trade or
+export unless the livestock is accompanied by the prescribed documentation.
+21.
+Traceability of imports and exports of livestock
+(1)
+Livestock brought into or exported outside Mainland Tanzania shall be registered and its particulars
+be submitted to the Director.
+(2)
+For the purpose of import or export of livestock the provisions of the Animal Disease Act shall
+apply.
+[Cap 156]
+22.
+Livestock identiﬁcation parades
+(1)
+The Director, an authorized agent or a police ofﬁcer may order any person who is in possession of a
+livestock whose ownership is in dispute to present such livestock to the identiﬁcation parade.
+(2)
+Any person who is in possession of the livestock ordered to attend a livestock identiﬁcation parade
+shall present the livestock to the Director, authorized agent or a police ofﬁcer at a time, place and in
+a manner speciﬁed in the order.
+(3)
+Any person who contravenes the provisions of this section commits an offence and on conviction
+shall be liable to a ﬁne not exceeding shillings two million or to imprisonment for a term not
+exceeding one year or to both.
+23.
+Obliterations, tampering or removal of ofﬁcial livestock identiﬁcation devices
+(1)
+A person other than the owner shall not, without lawful cause, or excuse present the livestock for
+identiﬁcation and registration under the National Identiﬁcation and Registration System.
+(2)
+Any person who removes or obliterates livestock identiﬁcation devices or mutilates any part of the
+body of a livestock prescribed for application of livestock identiﬁcation devices commits an offence
+and on conviction shall be liable to a ﬁne not exceeding shillings two million or to imprisonment for
+a term not exceeding one year or to both.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Livestock Identiﬁcation, Registration and Traceability Act, 2010 (Act 12 of 2010) 
+ Tanzania
+Part V – General provisions
+24.
+Development, establishment and operational costs
+(1)
+The costs of system development and establishment of the National Livestock Identiﬁcation,
+Registration and Traceability System shall be borne by the Government.
+(2)
+Notwithstanding the provisions of subsection (1), the operational costs for the implementation of
+the National Livestock Identiﬁcation, Registration and Traceability System may be borne by the
+Government, stakeholders and beneﬁciaries under direct or indirect shared arrangement during
+identiﬁcation or registration of a livestock as the Minister may prescribe.
+25.
+Transitional provisions
+For purpose of giving room for preparation for the implementation of the requirement for registration of
+livestock, the provisions relating to registration of livestock shall not be enforced during the initial three
+years of the coming into operation of this Act.
+26.
+Offences and penalties
+A person who commits an offence under this Act to which no speciﬁc penalty is provided for shall be liable
+to a ﬁne not exceeding shillings two million or to imprisonment for a period not exceeding one year or to
+both.
+27.
+Regulations
+The Minister may make regulations prescribing—
+(a)
+the National Livestock Identiﬁcation, Registration and Traceability System;
+(b)
+types of livestock identiﬁcation devices;
+(c)
+the compulsory livestock identiﬁcation and registration areas;
+(d)
+species, breeds, sex and age of animals to be identiﬁed and registered with the prescribed system;
+(e)
+method and site of applying livestock identiﬁcation devices;
+(f)
+brand and branding system as to the size, design, application sites, pattern of the brand and
+branding equipment;
+(g)
+record keeping systems;
+(h)
+procedures for the importation or manufacture of livestock identiﬁcation devices;
+(i)
+conditions and procedures for conducting traceability on demand;
+(j)
+procedures for conducting livestock identiﬁcation parade;
+(k)
+basic livestock identiﬁcation;
+(l)
+unique livestock identiﬁcation;
+(m)
+traceability depth and breadth;
+(n)
+the use of traditional or owners livestock identiﬁcation; and
+(o)
+anything which in this Act is required or authorised to be prescribed.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10

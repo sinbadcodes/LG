@@ -1,0 +1,481 @@
+Tanzania
+Deeds of Arrangement Act
+Chapter 26
+Legislation as at 31 July 2002
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:26.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1930/10/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Deeds of Arrangement Act (Chapter 26)
+Contents
+Part I – Preliminary provisions (ss. 1-3) .....................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+3. Deeds of arrangement to which the Act applies ......................................................................................................................... 1
+Part II – Avoidance of deeds of arrangement where statutory conditions not complied with (ss.4-5) ................................. 2
+4. Avoidance of unregistered deeds of arrangement ....................................................................................................................... 2
+5. Avoidance of deeds of arrangement unless assented to by a majority of the creditors ................................................. 2
+Part III – Registration of deeds of arrangement (ss. 6-11) .................................................................................................................. 3
+6. Appointment of registrar ....................................................................................................................................................................... 3
+7. Mode of registration ................................................................................................................................................................................ 3
+8. Form of register ........................................................................................................................................................................................ 3
+9. Rectiﬁcation of register .......................................................................................................................................................................... 3
+10. Time for registration ............................................................................................................................................................................ 4
+11. Inspection of register and registered deeds ................................................................................................................................ 4
+Part IV – Provisions as to trustees (ss. 12-23) .........................................................................................................................................  4
+12. Security by trustee ................................................................................................................................................................................ 4
+13. Penalty on trustee acting when deed of arrangement becomes void ................................................................................ 5
+14. Transmission of accounts to ofﬁcial receiver .............................................................................................................................. 5
+15. Transmission of accounts to creditors ...........................................................................................................................................  5
+16. Audit of accounts ................................................................................................................................................................................... 6
+17. Payment of undistributed moneys into court .............................................................................................................................. 6
+18. Preferential payment to creditor an offence ............................................................................................................................... 6
+19. Power of High Court to appoint new trustee .............................................................................................................................  6
+20. Provisions for the protection of trustees under void deeds ..................................................................................................  6
+21. Notice to creditors of avoidance of deed ..................................................................................................................................... 7
+22. Payment of expenses incurred by trustees .................................................................................................................................. 7
+23. Application of Part IV ..........................................................................................................................................................................  7
+Part V – General provisions (ss. 24-28) ......................................................................................................................................................  7
+24. Courts in which applications for enforcement of trusts to be made .................................................................................. 7
+25. Relation to bankruptcy law ...............................................................................................................................................................  7
+26. Ofﬁce copies ............................................................................................................................................................................................ 8
+27. Fees .............................................................................................................................................................................................................  8
+28. Rules ........................................................................................................................................................................................................... 8
+ii
+Deeds of Arrangement Act (Chapter 26) 
+ Tanzania
+Tanzania
+Deeds of Arrangement Act
+Chapter 26
+Published in Tanzania Government Gazette
+Commenced on 25 February 1930
+[This is the version of this document at 31 July 2002.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Ords. Nos. 10 of 1930; 13 of 1954; 41 of 19581; G.N. No. 478 of 1962; R.L. Cap. 26]
+An Act to regulate deeds of arrangement.
+Part I – Preliminary provisions (ss. 1-3)
+1.
+Short title
+This Act may be cited as the Deeds of Arrangement Act.
+2.
+Interpretation
+(1)
+In this act, unless the context requires otherwise—
+"creditors generally" includes all creditors who may assent to, or take the beneﬁt of, a deed of
+arrangement;
+"prescribed" means prescribed by rules made under this Act;
+"property" has the same meaning as in the Bankruptcy Act2;
+"registrar" means the registrar appointed under the provisions of section 6 and includes an
+assistant registrar
+(2)
+For the purpose of determining the number of creditors for whose beneﬁt a deed is made, any two
+or more joint creditors shall be treated as a single creditor.
+3.
+Deeds of arrangement to which the Act applies
+(1)
+A deed of arrangement to which this Act applies shall include any instrument of the classes
+hereinafter mentioned whether under seal or not—
+(a)
+made by, for or in respect of the affairs of a debtor for the beneﬁt of his creditors generally;
+1
+Note: Ord. No. 41 of 1958 had not come into operation on 31st December, 1958.
+2
+Cap. 25
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Deeds of Arrangement Act (Chapter 26) 
+ Tanzania
+(b)
+made by, for or in respect of the affairs of a debtor who was insolvent at the date of the
+execution of the instrument for the beneﬁt of any three or more of his creditors,
+otherwise than in pursuance of the law for the time being in force relating to bankruptcy.
+(2)
+The classes of instrument hereinbefore referred to are—
+(a)
+an assignment of property;
+(b)
+a deed of or agreement for a composition,
+and in cases where creditors of the debtor obtain any control over his property or business—
+(i)
+a deed of inspectorship entered into for the purpose of carrying on or winding up a business;
+(ii)
+a letter of licence authorising the debtor or any other person to manage, carry on, realise or
+dispose of a business with a view to the payment of debts; and
+(iii)
+any agreement or instrument entered into for the purpose of carrying on or winding up the
+debtor's business, or authorising the debtor or any other person to manage, carry on, realise
+or dispose of the debtor's business with a view to the payment of his debts.
+Part II – Avoidance of deeds of arrangement where
+statutory conditions not complied with (ss.4-5)
+4.
+Avoidance of unregistered deeds of arrangement
+A deed of arrangement shall be void unless it is registered with the registrar under this Act within seven
+clear days after the ﬁrst execution thereof by the debtor or any creditor, or if it is ﬁrst executed in any
+place out of the municipality of Dar es Salaam, then within seven days after the time at which it would,
+in the ordinary course of post, arrive in Dar es Salaam, if posted within one week after the ﬁrst execution
+thereof, and unless it bears such ordinary and ad valorem stamp as is provided by this Act.
+5.
+Avoidance of deeds of arrangement unless assented to by a majority of the creditors
+(1)
+A deed of arrangement, which either is expressed to be or is in fact for the beneﬁt of a debtor's
+creditors generally, shall be void unless, before or within twenty-one days after the registration
+thereof, or within such extended time as the High Court or the court having jurisdiction in
+bankruptcy in the district in which the debtor resided or carried on business at the date of the
+execution of the deed may allow, it has received the assent of a majority in number and value of the
+creditors of the debtor.
+(2)
+The list of creditors annexed to the afﬁdavit of the debtor ﬁled on the registration of the deed of
+arrangement shall be prima facie evidence of the names of the creditors and the amounts of their
+claims.
+(3)
+The assent of a creditor for the purposes of subsection (1) of this section shall be established by
+his executing the deed of arrangement or sending to the trustee his assent in writing attested by a
+witness, but not otherwise.
+(4)
+The trustee shall ﬁle with the registrar at the time of the registration of a deed of arrangement,
+or, in the case of a deed of arrangement assented to after registration, within twenty-eight days
+after registration or within such extended time as the High Court or the court having jurisdiction
+in bankruptcy in the district in which the debtor resided or carried on business at the date of the
+execution of the deed may allow, a statutory declaration by the trustee that the requisite majority
+of the creditors of the debtor have assented to the deed of arrangement, which declaration shall, in
+favour of a purchaser for value, be conclusive evidence, and, in other cases, be prima facie evidence,
+of the fact declared.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Deeds of Arrangement Act (Chapter 26) 
+ Tanzania
+(5)
+In calculating a majority of creditors for the purpose of this section, a creditor holding security
+upon the property of the debtor shall be reckoned as a creditor only in respect of the balance (if
+any) due to him after deducting the value of such security, and creditors whose debts amount to
+sums not exceeding two hundred shillings shall be reckoned in the majority in value but not in the
+majority in number.
+Part III – Registration of deeds of arrangement (ss. 6-11)
+6.
+Appointment of registrar
+The Minister responsible for legal affairs shall appoint a registrar to perform the duties and exercise the
+powers imposed and conferred by this Act, and may appoint any number of assistant registrars, who shall
+be subject to the directions of the registrar.
+7.
+Mode of registration
+(1)
+The registration of a deed of arrangement under this Act shall be effected in the following manner:
+A true copy of the deed, and of every Schedule or inventory thereto annexed, or therein referred to,
+shall be presented to and ﬁled with the registrar within the time laid down in section 4, together
+with an afﬁdavit verifying the time of execution, and containing a description of the residence
+and occupation of the debtor, and of the place or places where his business is carried on, and an
+afﬁdavit by the debtor stating the total estimated amount of property and liabilities included under
+the deed, the total amount of the composition (if any) payable thereunder, and the names and
+addresses of his creditors.
+(2)
+No deed shall be registered under this Act unless the original of the deed, duly stamped with the
+proper stamp duty, and in addition to such duty a stamp denoting a duty computed at the rate of
+one shilling for every two thousand shillings or fraction of two thousand shilling of the amount of
+composition payable under the deed, is produced to the registrar at the time of such registration.
+8.
+Form of register
+The registrar shall keep a register wherein shall be entered, as soon as conveniently may be after the
+presentation of a deed for registration, an abstract of the contents of every deed of arrangement registered
+under this Act containing the following and any other prescribed particulars—
+(a)
+the date of the deed;
+(b)
+the name, address and description of the debtor, and the place or places where his business was
+carried on at the date of the execution of the deed, and the title of the ﬁrm or ﬁrms under which the
+debtor carried on business, and the name and address of the trustee (if any) under the deed;
+(c)
+a short statement of the nature and effect of the deed, and of the composition in the pound payable
+thereunder;
+(d)
+the date of registration;
+(e)
+the amount of property and liabilities included under the deed, estimated by the debtor.
+9.
+Rectiﬁcation of register
+The High Court upon being satisﬁed that the omission to register a deed of arrangement within the time
+required by this Act or that the omission or misstatement of the name, residence or description of any
+person was accidental or due to inadvertence, or to some cause beyond the control of the debtor and not
+imputable to any negligence on his part, may, on the application of any party interested, and on such
+terms and conditions as are just and expedient, extend the time for registration, or order the omission
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Deeds of Arrangement Act (Chapter 26) 
+ Tanzania
+or misstatement to be supplied or rectiﬁed by the insertion in the register of the true name, residence or
+description.
+10.
+Time for registration
+Where the time for registering a deed of arrangement expires on a Sunday, or other day on which the
+registration ofﬁce is closed, the registration shall be valid if made on the next following day on which the
+ofﬁce is open.
+11.
+Inspection of register and registered deeds
+Any person shall be entitled, at all reasonable times, to search the register on payment of one shilling,
+or such other fee as may be prescribed, and, subject to such regulations as may be prescribed, shall
+be entitled, at all reasonable times, to inspect, examine and make extracts from any registered deed
+of arrangement, without being required to make a written application or to specify any particulars in
+reference thereto, upon payment on one shilling, or such other fee as may be prescribed, for each deed of
+arrangement inspected:
+Provided that the extracts shall be limited to the dates of execution and of registration, the names, addresses and
+descriptions of the debtor and of the parties to the deed, a short statement of the nature and effect of the deed,
+and any other prescribed particulars.
+Part IV – Provisions as to trustees (ss. 12-23)
+12.
+Security by trustee
+(1)
+The trustee under a deed of arrangement shall, within fourteen days from the date on which the
+statutory declaration certifying the assent of the creditors is ﬁled, give security in the prescribed
+manner to the judge or registrar of the court having jurisdiction in bankruptcy in the district in
+which the debtor resided or carried on business at the date of the execution of the deed, in a sum
+equal to the estimated assets available for distribution amongst the unsecured creditors as shown
+by the afﬁdavit ﬁled on registration to administer the deed properly and account fully for the assets
+which come to his hands, unless a majority in number and value of the debtor's creditors, either by
+resolution passed at a meeting convened by notice to all the creditors, or by writing addressed to
+the trustee, dispense with his giving such security:
+Provided that, when such a dispensation has been so given, the trustee shall forthwith make and
+ﬁle with the registrar a statutory declaration to that effect, which declaration shall, in favour of a
+purchaser for value, be conclusive evidence, and, in other cases, be prima facie evidence, of the facts
+declared.
+(2)
+If a trustee under a deed of arrangement fails to comply with the requirements of this section,
+the court having jurisdiction in bankruptcy in the district in which the debtor resided or carried
+on business at the date of the execution of the deed, on the application of any creditor and after
+hearing such persons as it may think ﬁt, may declare the deed of arrangement to be void or may
+make an order appointing another trustee in the place of the trustee appointed by the deed of
+arrangement.
+(3)
+A certiﬁcate that the security required by this section has been given by a trustee, signed by
+the judge or the registrar of the court to whom it was given and ﬁled with the registrar, shall be
+conclusive evidence of the fact.
+(4)
+All moneys received by a trustee under a deed of arrangement shall be banked by him to an account
+to be opened in the name of the debtor's estate.
+(5)
+In calculating a majority of creditors for the purposes of this section, a creditor holding security
+upon the property of the debtor shall be reckoned as a creditor only in respect of the balance (if
+any) due to him after deducting the value of such security, and creditors whose debts amount to
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Deeds of Arrangement Act (Chapter 26) 
+ Tanzania
+sums not exceeding two hundred shillings shall be reckoned in the majority in value but not in the
+majority in number.
+13.
+Penalty on trustee acting when deed of arrangement becomes void
+If a trustee acts under a deed of arrangement—
+(a)
+after it has to his knowledge become void by reason of non-compliance with any of the
+requirements of this Act or any enactment repealed by this Act;
+(b)
+after he has failed to give security within the time and in the manner provided for by this Act or any
+enactment repealed by this Act,
+he shall be liable on conviction to a ﬁne not exceeding one hundred shillings for every day between the
+date on which the deed became void or the expiration of the time within which security should have
+been given, as the case may be, and the last day on which he is proved to have acted as trustee, unless he
+satisﬁes the court before which he is accused that his contravention of the law was due to inadvertence, or
+that his action has been conﬁned to taking such steps as were necessary for the protection of the estate.
+14.
+Transmission of accounts to ofﬁcial receiver
+(1)
+Every trustee under a deed of arrangement shall, at such times as may be prescribed, transmit
+to the ofﬁcial receiver in bankruptcy for Tanzania or as he directs, an account of his receipts and
+payments as trustee, in the prescribed form and veriﬁed in the prescribed manner.
+(2)
+If any trustee fails to transmit such account he shall be liable on conviction by a competent court
+to a ﬁne not exceeding one hundred shillings for each day during which the default continues,
+and the High Court for the purpose of enforcing the provisions of the last preceding subsection,
+shall exercise, on the application of the ofﬁcial receiver, all the powers conferred on the court by
+subsection (2) of section 100 of the Bankruptcy Act3 in cases of bankruptcy.
+(3)
+The accounts transmitted to the ofﬁcial receiver in pursuance of this section shall be open to
+inspection by the debtor or any creditor or other person interested on payment of the prescribed
+fee, and copies of or extracts from the accounts shall, on payment of the prescribed fee, be
+furnished to the debtor, the creditors or any other persons interested.
+(4)
+In this section the expression "trustee" shall include any person appointed to distribute a
+composition or to act in any ﬁduciary capacity under any deed of arrangement, and the expression
+"prescribed" means prescribed by rules under the Bankruptcy Act4.
+15.
+Transmission of accounts to creditors
+Every trustee under a deed of arrangement shall, at the expiration of six months from the date of the
+registration of the deed, and thereafter at the expiration of every subsequent period of six months until
+the estate has been ﬁnally wound up, send to each creditor who has assented to the deed a statement in
+the prescribed form of the trustee's accounts and of the proceedings under the deed down to the date of
+the statement, and shall, in his afﬁdavit verifying his accounts transmitted to the ofﬁcial receiver, state
+whether or not he has duly sent such statements, and the dates on which the statements were sent; and, if
+a trustee fails to comply with any of the provisions of this section, the High Court may, for the purpose of
+enforcing those provisions, exercise on the application of the ofﬁcial receiver, all the powers conferred on
+the court by subsection (2) of section 100 of the Bankruptcy Act5 in cases of bankruptcy.
+3
+Cap. 25
+4
+Cap. 25
+5
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Deeds of Arrangement Act (Chapter 26) 
+ Tanzania
+16.
+Audit of accounts
+(1)
+Where, in the course of administration of the estate of a debtor who has executed a deed of
+arrangement, or within twelve months from the date when the ﬁnal accounts of the estate were
+rendered to the ofﬁcial receiver, an application in writing is made to the ofﬁcial receiver by a
+majority in number and value of the creditors who have assented to the deed for an ofﬁcial audit of
+the trustee's accounts, the ofﬁcial receiver may cause the trustee's accounts to be audited, and in
+such case all the provisions of the Bankruptcy Act6 relating to the institution and enforcement of
+an audit of the accounts of a trustee in bankruptcy (including the provisions as to fees) shall, with
+necessary modiﬁcations, apply to the audit of the trustee's accounts, and the ofﬁcial receiver shall
+have power on the audit to require production of a certiﬁcate for the taxed costs of any advocate
+whose costs have been paid or charged by the trustee, and to disallow the whole of any part of any
+costs in respect of which no certiﬁcate is produced.
+(2)
+The ofﬁcial receiver may determine how and by what parties the costs, charges and expenses of
+and incidental to the audit (including any prescribed fees chargeable in respect thereof) are to be
+borne, whether by the applicants or by the trustee or out of the estate, and may, before granting
+application for an audit, require the applicants to give security for the costs of the audit.
+17.
+Payment of undistributed moneys into court
+At any time after the expiration of two years from the date of the registration of a deed of arrangement,
+the court having jurisdiction in bankruptcy in the district in which the debtor resided or carried on
+business at the date of the execution of the deed may, on the application of the trustee or creditor, or on
+the application of the debtor, order that all moneys representing unclaimed dividends and undistributed
+funds then in the hands of the trustee or under his control be paid into court or to the ofﬁcial receiver for
+the credit of the Bankruptcy Estates Accounts as the court shall deem ﬁt.
+18.
+Preferential payment to creditor an offence
+If a trustee under a deed of arrangement pays to any creditor out of the debtor's property a sum larger in
+proportion to the creditor's claim than that paid to other creditors entitled to the beneﬁt of the deed then,
+the deed authorises him to do so, or unless such payments are either made to a creditor entitled to enforce
+his claim by distress or are such as would be lawful in a bankruptcy, he commits an offence.
+19.
+Power of High Court to appoint new trustee
+(1)
+The High Court may, whenever it is expedient to appoint a new trustee under a deed of arrangement
+and it is found inexpedient, difﬁcult or impracticable so to do without the assistance of the court,
+make an order for the appointment of such new trustee. In particular and without prejudice to the
+generality of the the foregoing provision, the court may make an order for the appointment of a
+new trustee in substitution for a trustee who is convicted of an offence or is a bankrupt.
+(2)
+An order under this section, and any consequential vesting order or conveyance, shall not operate
+further or otherwise as a discharge to any former trustee than an appointment of a new trustee
+under any power for that purpose contained in any deed of arrangement would have operated.
+20.
+Provisions for the protection of trustees under void deeds
+(1)
+Where a deed of arrangement is void by reason that the requisite majority of creditors have not
+assented thereto, or, in the case of a deed for the beneﬁt of three or more creditors, by reason
+that the debtor was insolvent at the time of the execution of the deed and that the deed was not
+Cap. 25
+6
+Cap. 25
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Deeds of Arrangement Act (Chapter 26) 
+ Tanzania
+registered as required by this Act but is not void for any other reason, and a receiving order is made
+against the debtor upon a petition presented after the lapse of three months from the execution of
+the deed, the trustee under the deed shall not be liable to account to the trustee in the bankruptcy
+for any dealings with or payments made out of the debtor's property which would have been proper
+if the deed had been valid if he proves that at the time of such dealings or payments he did not
+know, and had no reason to suspect, that the deed was void.
+(2)
+Where a receiving order is made against a debtor under section 102 of the Bankruptcy Act7 this
+section shall apply if the receiving order was made after the lapse of three months from the
+execution of the deed.
+21.
+Notice to creditors of avoidance of deed
+When a deed of arrangement is avoid by virtue of this Act for any reason other than that, being for the
+beneﬁt of creditors generally, it has not been registered within the time allowed for the purpose by this
+Act the trustee shall, as soon as practicable after he has become aware that the deed is void, give notice
+in writing thereof to each creditor whose name and address he knows, and ﬁle a copy of the notice with
+the registrar, and, if he fails so to do, he shall be liable on conviction by a competent court to a ﬁne not
+exceeding four hundred shillings.
+22.
+Payment of expenses incurred by trustees
+Where a deed of arrangement is avoided by reason of the bankruptcy of the debtor any expenses properly
+incurred by the trustees under the deed in the performance of any of the duties imposed on him by this Act
+shall be allowed or paid to him by the trustee in the bankruptcy as a ﬁrst charge on the estate.
+23.
+Application of Part IV
+The provisions of this Part of this Act, except such of those provisions—
+(a)
+as related to the transmission of accounts to the ofﬁcial receiver of the debtor's estate for the
+United Republic;
+(b)
+as provide for the protection of trustees under void deeds;
+(c)
+as require a notice to be given to creditors of avoidance of deeds;
+(d)
+as provide for the payment of expenses incurred by trustees, shall not apply to a deed of
+arrangement made for the beneﬁt of any three or more of the debtor's creditors unless it is in fact
+for the beneﬁt of the debtor's creditors generally.
+Part V – General provisions (ss. 24-28)
+24.
+Courts in which applications for enforcement of trusts to be made
+Any application by the trustee under a deed of arrangement, which either is expressed to be or is in fact for
+the beneﬁt of the debtor's creditors generally, or by the debtor or by any creditor entitled to the beneﬁt of
+such a deed of arrangement, or the enforcement of the trusts or the determination of questions under it,
+shall be made to the High Court.
+25.
+Relation to bankruptcy law
+(1)
+If the trustee under a deed of arrangement, which either is expressed to be or is in fact for the
+beneﬁt of the debtor's creditors generally, serves in the prescribed manner on any creditor of the
+debtor notice in writing of the execution of the deed and of the ﬁling of the statutory declaration
+7
+Cap. 25
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Deeds of Arrangement Act (Chapter 26) 
+ Tanzania
+certifying the creditors' assents with an intimation that the creditor will not after the expiration of
+one month from the service of the notice be entitled to present a bankruptcy petition against the
+debtor founded on the execution of the deed or on any other act committed by him in the course or
+for the purpose of the proceedings preliminary to the execution of the deed as an act of bankruptcy,
+that creditor shall not, after the expiration of that period unless the deed becomes void, be entitled
+to present a bankruptcy petition against the debtor founded on the execution of the deed or any act
+so committed by him as an act of bankruptcy.
+(2)
+Where such a deed of arrangement as aforesaid has become void by virtue of this Act or any
+enactment repealed by this Act the fact that a creditor has assented to the deed shall not disentitle
+him to present a bankruptcy petition founded on the execution of the deed of arrangement as an act
+of bankruptcy.
+(3)
+Save as otherwise expressly provided by this Act, nothing in this Act shall be construed as repealing
+or shall affect any provision of the law for the time being in force in relation to bankruptcy or shall
+give validity to any deed or instrument which by law is an act of bankruptcy or void or voidable.
+26.
+Ofﬁce copies
+Subject to the provisions of this Act, and to any rules made thereunder, any person shall be entitled to
+have an ofﬁce copy of, or extract from, any deed registered under this Act upon paying the prescribed fees
+and any such copy or extract shall, in all courts and before all arbitrators or other persons, be admitted as
+prima facie evidence thereof, and of the fact and date of registration as shown thereon.
+27.
+Fees
+There shall be taken, in respect of the registration of deeds of arrangement, and in respect of any copies or
+extracts, or ofﬁcial searches made by the registrar, such fees as may be from time to time prescribed; and
+nothing in this Act contained shall make it obligatory on the registrar to do, or permit to be done, any act
+in respect of which any fee is speciﬁed or prescribed, except on payment of such fee.
+28.
+Rules
+The Chief Justice with the concurrence of the Minister responsible for legal affairs may make general rules
+for carrying into effect the objects of this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8

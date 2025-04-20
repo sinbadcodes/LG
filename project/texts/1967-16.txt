@@ -1,0 +1,437 @@
+Tanzania
+Government Proceedings Act
+Chapter 5
+Legislation as at 30 November 2019
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 1 of 2020, Act 4 of 2021.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:01.
+Collection last checked for updates: 30 November 2019.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1967/16/eng@2019-11-30
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Government Proceedings Act (Chapter 5)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – Substantive law .................................................................................................................................................................................. 2
+3. Liability of Government in civil proceedings ................................................................................................................................  2
+4. Application of law as to indemnity and contribution ................................................................................................................  2
+5. Saving in respect of acts done under statutory powers ............................................................................................................ 2
+Part III – Jurisdiction and procedure ............................................................................................................................................................ 2
+6. Civil proceedings against Government, etc. ................................................................................................................................... 2
+6A. Power of Attorney General to intervene suits ............................................................................................................................ 3
+7. Civil proceedings against Government to be instituted only in High Court ....................................................................... 3
+8. Application of general law of procedure ........................................................................................................................................ 3
+9. Inter-pleader ..............................................................................................................................................................................................  3
+10. Attorney-General or other designated ofﬁcers to be parties to proceedings ..................................................................  4
+11. Transfer of proceedings where set-off or counter claim is made ........................................................................................ 4
+12. Nature of relief ....................................................................................................................................................................................... 4
+13. Costs in civil proceedings to which government is a party ................................................................................................... 4
+14. Appeals and stay of execution ......................................................................................................................................................... 5
+Part IV – Judgements and execution ...........................................................................................................................................................  5
+15. Interest ....................................................................................................................................................................................................... 5
+16. Satisfaction of orders against Government .................................................................................................................................  5
+17. Transitional provisions. execution by government .................................................................................................................... 5
+Part V – Other provisions ................................................................................................................................................................................. 6
+18. Discovery ................................................................................................................................................................................................... 6
+19. Right of Government to rely on existing laws ........................................................................................................................... 6
+20. Limitation of actions ............................................................................................................................................................................ 6
+21. Rules ........................................................................................................................................................................................................... 6
+22. Pending proceedings ............................................................................................................................................................................ 7
+23. Repeal of R.L ........................................................................................................................................................................................... 7
+24. Savings ....................................................................................................................................................................................................... 7
+ii
+Government Proceedings Act (Chapter 5) 
+ Tanzania
+Tanzania
+Government Proceedings Act
+Chapter 5
+Commenced on 1 January 1975
+[This is the version of this document as it was at 30 November 2019 to 20 February 2020.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 4) Act, 2019 (Act 11 of 2019) on 20 September 2019]
+An Act to provide for the rights and liabilities of the Government in civil matters, for the procedure in
+civil proceedings by or against the Government and for related matters.
+[G.N. No. 308 of 1974; Acts Nos.16 of 1967; 40 of 1974; 30 of 1994; 11 of 2019]
+Part I – Preliminary provisions
+1.
+Short title
+This Act may be cited as the Government Proceedings Act.
+2.
+Interpretation
+(1)
+In this Act, unless the context otherwise requires—
+"agent" when used in relation to the Government, includes an independent contractor employed by
+the Government;
+"civil proceedings" include proceedings in the High Court or a magistrate's court for the recovery of
+ﬁnes or penalties;
+"Minister" means the Minister for the time being responsible for legal affairs;
+"ofﬁcer" in relation to the Government includes the President, a Minister and any servant of the
+Government;
+"proceedings against the Government" include a claim by way of set-off or counterclaim raised in
+proceedings initiated by the Government;
+"statutory duty" means any duty imposed by or under any written law.
+(2)
+Any reference in Part IV or Part V to civil proceedings by or against the Government, or to civil
+proceedings to which the Government is a party, shall be construed as including a reference to civil
+proceedings to which the Attorney-General, or any ofﬁcer of the Government as such, is a party:
+Provided that, the Government shall not, for the purposes of Part IV or Part V, be deemed to be a
+party to any proceedings by reason only that they are brought by the Attorney-General upon the
+relation of some other person.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Government Proceedings Act (Chapter 5) 
+ Tanzania
+Part II – Substantive law
+3.
+Liability of Government in civil proceedings
+(1)
+Subject to the provisions of this Act and any other written law, the Government shall be subject to
+all those liabilities in contract, quasi-contract, detinue, tort and in other respects to which it would
+be subject if it were a private person of full age and capacity and, subject as aforesaid, any claim
+arising therefrom may be enforced against the Government in accordance with the provisions of
+this Act.
+(2)
+No proceedings shall lie against the Government in tort in respect of any act or omission of a
+servant or agent of the Government unless the act or omission would, apart from the provisions of
+this Act, have given rise to a cause of action in tort against that servant or agent or his estate.
+(3)
+Where the Government is bound by a statutory duty which is binding also upon persons other than
+the Government and its ofﬁcers, then the Government shall, subject to the provisions of this Act,
+in respect of a failure to comply with that duty, be subject to all those liabilities in tort (if any) to
+which it would be so subject if it were a private person of full age and capacity.
+(4)
+Where any functions are conferred or imposed upon an ofﬁcer of the Government as such either by
+any rule of the common law or by any written law and that ofﬁcer commits a tort while performing
+or purporting to perform those functions, the liability of Government in respect of the tort shall
+be such as it would have been if those functions had been conferred or imposed solely by virtue of
+instructions lawfully given by the Government.
+(5)
+No proceedings shall lie against the Government by virtue of this section in respect of anything
+done or omitted to be done by any person while discharging or purporting to discharge any
+responsibilities of a judicial nature vested in him or any responsibilities which he has in connection
+with the execution of judicial process.
+4.
+Application of law as to indemnity and contribution
+Where the Government is subject to any liability by virtue of this Part, the law relating to indemnity and
+contribution shall be enforceable by or against the Government in respect of the liability to which it is so
+subject as if the Government were a private person of full age and capacity.
+5.
+Saving in respect of acts done under statutory powers
+Nothing in this Part shall extinguish or abridge any powers or authorities which, but for this Act, would
+have been exercised by virtue of any powers or authorities conferred on the Government by any written
+law.
+Part III – Jurisdiction and procedure
+6.
+Civil proceedings against Government, etc.
+(1)
+Notwithstanding any other provision of this Act, civil proceedings may be instituted against the
+Government subject to the provisions of this section.
+[Acts Nos. 40 of 1974 s. 2; 30 of 1994 s. 2 11 of 2019 s. 21]
+(2)
+No suit against the Government shall be instituted, and heard unless the claimant previously
+submits to the Government Minister, Department or ofﬁcer concerned a notice of not less than
+ninety days of his intention to sue the Government, specifying the basis of his claim against
+the Government, and he shall send a copy of his claim to the Attorney-General and the Solicitor
+General.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Government Proceedings Act (Chapter 5) 
+ Tanzania
+(3)
+All suits against the Government shall, after the expiry of the notice be brought against the
+Attorney-General, and a copy of the plaint shall be served upon the Solicitor General, Government
+Ministry, Department or Ofﬁcer that is alleged to have committed the civil wrong on which the civil
+suit is based.
+(4)
+All suits against the Government shall be instituted in the High Court by delivering a claim in the
+Registry of the High Court within the area where the claim arose.
+(5)
+Notwithstanding the provisions of subsection (3), the Attorney General may, unless another person
+ought to be sued, be sued or be joined as a co-defendant, in proceedings against the Government.
+[Cap. 76]
+(6)
+The Attorney General may, where necessary, give instructions to the Solicitor General to proceed or
+terminate any proceedings instituted by the Government and which is pending in court of law, and
+shall state the reasons thereof
+(7)
+The provisions of the Public Ofﬁcers (Recovery of Debts) Act, shall apply to any ofﬁcer who
+occasions the Government to incur loss, costs or damages as a result of his failure to obtain legal
+representation in the suit.
+6A.
+Power of Attorney General to intervene suits
+(1)
+The Attorney General shall, through the Solicitor General, have the right to intervene in any
+suit or matter instituted by or against the ministries, local government authorities, independent
+departments and other government institutions.
+[Act No. 11 of 2019 s.22]
+[Cap. 4 s.8]
+(2)
+Where the Attorney General intervenes in any matter in pursuance of subsection (1), the provisions
+of this Act, shall apply in relation to the proceedings of that suit or matter as if it had been
+instituted by or against the ministries, local government authorities, independent departments and
+other government institutions: Provided that, the requirement of ninety days notice of intention
+to sue the Government as stipulated under this Act shall not apply where the Attorney General
+intervenes under this section.
+(3)
+Notwithstanding the provisions of any written law, a ministry, local government authority,
+independent department or other government institution shall have a duty to notify the Attorney
+General of any impending suit or intention to institute a suit or matter against the Authority.
+7.
+Civil proceedings against Government to be instituted only in High Court
+Notwithstanding any other written law, no civil proceedings against the Government may be instituted in
+any court other than the High Court.
+[Act No. 40 of 1974 s.3]
+8.
+Application of general law of procedure
+Subject to the provisions of this Act, all civil proceedings by or against the Government shall be instituted
+and proceeded with in accordance with the procedure applicable in like proceedings between private
+persons.
+9.
+Inter-pleader
+The Government may institute or be made a party to inter-pleader proceedings in the same manner in
+which a private person may institute such proceedings or be made a party thereto and may be made a
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Government Proceedings Act (Chapter 5) 
+ Tanzania
+party to such proceedings notwithstanding that the proceedings have been instituted by a court broker or
+other like ofﬁcer.
+[s. 8]
+10.
+Attorney-General or other designated ofﬁcers to be parties to proceedings
+Subject to the provisions of any other written law, civil proceedings by or against the Government shall be
+instituted by or against the Attorney-General: Provided that, the Minister may, by order published in the
+Gazette, direct that any particular civil proceedings or class of civil proceedings be instituted by any ofﬁcer
+designated in the order instead of by the Attorney-General.
+[s. 9]
+11.
+Transfer of proceedings where set-off or counter claim is made
+If in any case proceedings have been instituted by the Government in a magistrate's court and the
+defendant satisﬁes the court that—
+(a)
+he has a claim against the Government;
+(b)
+he has obtained consent under section 6 for pursuing his claim against the Government; and
+(c)
+the claim against the Government may conveniently be pursued by way of set-off or counter-
+claim in the proceedings instituted by the Government, the magistrate's court shall transfer the
+proceedings to the High Court for trial.
+[Act No. 40 of 1974 s. 4 [s. 10]]
+12.
+Nature of relief
+In any civil proceedings by or against the Government the court shall, subject to the provisions of this Act,
+have power to make all such orders as it has power to make in proceedings between private persons and
+otherwise to give such appropriate relief as the case may require.
+[Act No. 30 of 1994 s. 3]
+13.
+Costs in civil proceedings to which government is a party
+In any civil proceedings to which the Government is a party, the costs of and incidental to the proceedings
+shall be awarded in the same manner and on the same principles as in cases between private persons and
+the court shall have power to make an order for the payment of costs by or to the Government accordingly:
+Provided that—
+(a)
+in the case of proceedings to which by reason of any law or otherwise the Attorney-General, a
+Government department or any ofﬁcer of the Government as such is authorised to be made a party,
+the court shall have regard to the nature of the proceedings and the character and circumstances
+in which the Attorney-General, the department or the ofﬁcer of the Government appears, and may
+in the exercise of its discretion order any other party to the proceedings to pay the costs of the
+Attorney-General, department or ofﬁcer, whatever may be the result of the proceedings; and
+(b)
+nothing in this section shall affect the power of the court to order or any law providing for,
+the payment of costs out of any particular fund or property, or any law expressly relieving any
+department or ofﬁcer of the Government of the liability to pay costs.
+[s. 12]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Government Proceedings Act (Chapter 5) 
+ Tanzania
+14.
+Appeals and stay of execution
+Subject to the provisions of this Act, any written law relating to appeals and stay of execution shall,
+with necessary modiﬁcations, apply to civil proceedings by or against the Government as it applies to
+proceedings between private persons.
+[s. 13]
+Part IV – Judgements and execution
+15.
+Interest
+(1)
+The provisions of any written law relating to the payment of interest where a decree is for the
+payment of money and to the payment of interest on costs shall apply in the case of Government as
+they do in the case of a private person.
+(2)
+Transitional provisions.
+[s. 14]
+16.
+Satisfaction of orders against Government
+(1)
+Where in any civil proceedings by or against the Government, any order, including an order as to
+costs, is made by a court in favour of a person against the Government or against an ofﬁcer of the
+Government as such, the proper ofﬁcer of the court shall, on an application in that behalf made by
+or on behalf of that person, issue to that person a certiﬁcate containing particulars of the order:
+Provided that, if the court so directs, a separate certiﬁcate shall be issued with respect to the costs
+ordered to be paid to the applicant.
+If the order provides for the payment of money by way of damages or other relief, or of costs, the
+certiﬁcate shall state the amount so payable and the Permanent Secretary to the Treasury or such
+other Government accounting ofﬁcer as may be appropriate shall, subject as hereinafter provided,
+pay to the person entitled or to his advocate the amount appearing by the certiﬁcate to be due to
+him together with any interest, lawfully due thereon:
+Provided that, the court by which any such order as is mentioned in this section is made or any
+court to which an appeal against the order lies may, if it considers it reasonable to do so direct
+that, pending an appeal or other legal proceedings, payment of the whole or part of any amount so
+payable shall be suspended and if the certiﬁcate has not been issued may order any such directions
+to be inserted therein.
+Save as is provided in this section, no execution, attachment or similar process shall be issued out
+of any court for enforcing payment by the Government of any money or costs referred to in this
+section; and no person shall be individually liable under any order for payment by the Government
+or any Government department or any ofﬁcer of the Government as such of the money or costs.
+17.
+Transitional provisions. execution by government
+Subject to the provisions of this Act, any order made in favour of the Government against any person in
+any civil proceedings to which the Government is a party may only be enforced in the same manner as an
+order made in an action between private persons.
+[s. 16]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Government Proceedings Act (Chapter 5) 
+ Tanzania
+Part V – Other provisions
+18.
+Discovery
+(1)
+Subject to and in accordance with any written law—
+(a)
+in any civil proceedings in the High Court or a magistrate's court to which the Government is
+a party, the Government may be required by the court to make discovery of documents and
+produce documents for inspection; and
+(b)
+in any such proceedings as are mentioned in paragraph (a) of this subsection, the
+Government may be required by the court to answer interrogatories:
+Provided that, this section shall be without prejudice to any law or rule of law which
+authorises or requires the withholding of any document or the refusal to answer any
+question on the ground that the disclosure of the document or the answering of the question
+would be injurious to the public interest.
+(2)
+Any order of the court made under the powers conferred by paragraph (b) of subsection (1) shall
+direct by what ofﬁcer of the Government the interrogatories are to be answered.
+(3)
+Without prejudice to the proviso to subsection (1) any rules of court made for the purposes of this
+section shall be such as to secure that the existence of a document is not disclosed if, in the opinion
+of a Minister, it would be injurious to the public interest to disclose the existence thereof.
+19.
+Right of Government to rely on existing laws
+This Act shall not prejudice the right of the Government to rely on the provisions of any law and in any
+civil proceedings against the Government the provisions of any law which could, if the proceedings
+were between private persons, be relied upon by the defendant as a defence to the proceedings, whether
+in whole or in part may, subject to any express provision to the contrary, be so relied upon by the
+Government.
+[s. 18]
+20.
+Limitation of actions
+Nothing in this Act shall prejudice the right of the Government to rely upon any written law relating to the
+limitation of time for bringing proceedings.
+[s. 19]
+21.
+Rules
+(1)
+The Chief Justice may make rules for the purpose of giving effect to the provisions of this Act, and
+such rules may contain provisions to have effect in relation to any proceedings by or against the
+Government in substitution for or by way of addition to any of the provisions regulating procedure
+in proceedings between private persons.
+Provisions shall be made in rules made under subsection (1) with respect to the following matters—
+(a)
+securing that where civil proceedings are brought against the Government in accordance
+with the provisions of this Act, the plaintiff shall, before the Government is required to
+take any step in the proceedings, provide the Government with such information as the
+Government may reasonably require as to the circumstances in which it is alleged that
+the liability of the Government has arisen and as to the departments and ofﬁcers of the
+Government concerned;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Government Proceedings Act (Chapter 5) 
+ Tanzania
+(b)
+providing that in the case of proceedings against the Government the plaintiff shall not
+enter judgement against the Government in default of appearance or pleading without the
+leave of the court to be obtained on an application of which notice has been given to the
+Government;
+(c)
+excluding proceedings brought against the Government from the operation of any rule of
+court providing for summary judgement without trial, and enabling any such proceedings to
+be entered, where appropriate, into any special list which may be kept for the trial of short
+causes in which leave to defend is given under any such rule of court as is referred to in this
+paragraph; and
+(d)
+providing that a person shall not be entitled to avail himself of any set-off or counter-claim
+in any proceedings by the Government for the recovery of taxes, duties or penalties, or to
+avail himself in proceedings of any other nature by the Government of any set-off or counter-
+claim arising out of a right or claim to repayment in respect of any taxes, duties or penalties.
+(3)
+Rules (including the Government Proceedings (Procedure) Rules) made under subsection (1) in
+relation to the Civil Procedure Rules shall be read and construed as one with the Civil Procedure
+Rules and shall have the same effect as rules made under the Civil Procedure Code.
+[s. 20]
+[Cap.33]
+[please note: numbering as in original]
+22.
+Pending proceedings
+Except as is otherwise in this Act expressly provided, the provisions of this Act shall not affect proceedings
+which have been instituted before the commencement of this Act.
+[s. 21]
+23.
+Repeal of R.L
+Repeals Act No. 16 of 1967.
+[Cap. 5]
+[s. 22.]
+24.
+Savings
+(1)
+Except as otherwise expressly provided in this Act, nothing in this Act shall—
+(a)
+subject the Government to any greater liability in respect of the acts or omissions of any
+independent contractor employed by the Government than that to which the Government
+would be subject in respect of such acts or omissions if it were a private person;
+(b)
+affect any written law, rule of evidence or presumption relating to the extent to which the
+Government is bound by any law; or
+(c)
+affect any liability imposed on the Administrator-General under the Administrator General
+(Powers and Functions) Act or the Public Trustee under the Public Trustee Act.
+[Cap. 27]
+[Cap. 31]
+(2)
+Where any property vests in the Government by virtue of any enactment or rule of law which
+operates independently of the acts or the intention of the Government, the Government shall
+not by virtue of this Act be subject to any liability in tort by reason only of the property being
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Government Proceedings Act (Chapter 5) 
+ Tanzania
+so vested; but the provisions of this subsection shall be without prejudice to the liability of the
+Government under this Act in respect of any period after the Government or any person acting
+for the Government has in fact taken possession or control of any such property or entered into
+occupation thereof.
+(3)
+This Act shall not operate to limit the discretion of the court to grant relief by way of mandamus
+in cases in which such relief might have been granted before the commencement of this Act,
+notwithstanding that by reason of the provisions of this Act some other and further remedy is
+available.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8

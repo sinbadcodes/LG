@@ -1,0 +1,402 @@
+Tanzania
+Government Loans, Guarantees and Grants Act
+Chapter 134
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 9 of 2003, Act 19 of 2004, Act 2 of 2017, Act 14 of 2019, Act 3 of 2021, Act 5 of 2022.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 12:33.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1974/30/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Government Loans, Guarantees and Grants Act (Chapter 134)
+Contents
+Part I – Preliminary provisions (ss 1-2) ......................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – Foreign loans (ss 3-5) ...................................................................................................................................................................... 2
+3. Authority to raise foreign loans ......................................................................................................................................................... 2
+4. Payment due in respect of foreign assets ...................................................................................................................................... 2
+5. Moneys borrowed to be paid into Consolidated Fund ............................................................................................................... 3
+Part III – Local loans (ss 6-12) ....................................................................................................................................................................... 3
+6. Authority to raise local loans .............................................................................................................................................................. 3
+7. Local loans may be raised by issue of bills, etc. .......................................................................................................................... 3
+8. Provisions regulating bills, etc. ........................................................................................................................................................... 3
+9. Exemption from stamp duty ................................................................................................................................................................ 4
+10. Conditions for issue of securities .................................................................................................................................................... 4
+11. Exemption from laws relating to lotteries ..................................................................................................................................  4
+12. Interest subject to withholding tax ................................................................................................................................................ 5
+Part IV – Guarantees (ss 13-14) ..................................................................................................................................................................... 5
+13. Authority to guarantee loans to parastatal organisations, etc. ............................................................................................ 5
+14. Parastatal organisation bound to reimburse Government all disbursements .................................................................  5
+Part V – Grants (s 15) ........................................................................................................................................................................................ 5
+15. Authority to receive grants ................................................................................................................................................................ 5
+Part VI – Miscellaneous provisions (ss 16-23) .........................................................................................................................................  5
+16. Amounts due on loan or under guarantee charged on Consolidated Fund .....................................................................  5
+17. Lender not bound to enquire whether prescribed conditions complied with .................................................................. 6
+18. National Assembly may vary ceilings of loans ........................................................................................................................... 6
+19. Minister to specify certain particulars in annual estimates ..................................................................................................  6
+20. Delegation by Minister ........................................................................................................................................................................ 6
+21. Regulations ............................................................................................................................................................................................... 6
+22. Repeal of R.L. Caps. 397 and 476 ................................................................................................................................................... 7
+23. Transitional and savings provisions ................................................................................................................................................ 7
+ii
+Government Loans, Guarantees and Grants Act (Chapter 134) 
+ Tanzania
+Tanzania
+Government Loans, Guarantees and Grants Act
+Chapter 134
+Published in Tanzania Government Gazette
+Commenced on 23 August 1974
+[This is the version of this document as it was at 31 July 2002 to 30 June 2003.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[D.P.G. Act No. 30 of 1974]
+An Act to make provision for the Government to raise, revise and consolidate the written loans raised
+and guarantees given by the Government and for the acceptance of grants made to the Government and
+for related matters.
+Part I – Preliminary provisions (ss 1-2)
+1.
+Short title
+This Act may be cited as the Government Loans, Guarantees and Grants Act.
+2.
+Interpretation
+In this Act, unless the context otherwise requires—
+"annual foreign exchange revenue", in relation to any ﬁnancial year, such revenue as computed for the
+purpose of the balance of payments statistics prepared and published by the Bank of Tanzania;
+"bill" means a Treasury bill issued under and in accordance with the provisions of this Act;
+"bond" means a bond issued under section 7;
+"ﬁnancial year" shall have the meaning assigned to that expression by the Public Finance Act1;
+"foreign loan" means any loan raised by the Government from outside Tanzania;
+"local loan" means any loan raised by the Government from within Tanzania;
+"Minister" means the Minister responsible for ﬁnance;
+"parastatal organisation" means—
+(a)
+a local authority;
+(b)
+a body corporate established by or under any written law other than the Companies Act2;
+1
+Cap. 348
+2
+Cap. 212
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Government Loans, Guarantees and Grants Act (Chapter 134) 
+ Tanzania
+(c)
+a trade union registered under the Trade Unions Act3;
+(d)
+any company registered under the Companies Act4 not less than ﬁfty per centum of the issued
+share capital of which is owned by the Government or a parastatal organisation or, where the
+company is limited by guarantee, a company in respect of which the amount that the Government
+or the parastatal organisation which is a member of such company has undertaken to contribute
+in the event of the company being wound up is not less than ﬁfty per centum of the aggregate
+amount which all the members have undertaken to contribute; and references in this paragraph to a
+parastatal organisation include references to any such company;
+"recurrent revenue", in relation to any year, means such revenue as computed for the purposes of the
+annual accounts under the Public Finance Act;
+"security" means any document issued under the authority of the Minister as evidence of a local loan
+raised under the provisions of this Act;
+"service cost" in respect of any ﬁnancial year in relation to any loan means the aggregate of payments
+required to be made in respect of the loan during the ﬁnancial year, whether such payment is of interest or
+in or towards the repayment of the loan;
+"stock" means stock issued under and in accordance with the provisions of this Act.
+Part II – Foreign loans (ss 3-5)
+3.
+Authority to raise foreign loans
+Subject to the provisions of this Act the Minister may, for and on behalf of the Government, from time to
+time, raise from outside Tanzania, upon such terms and conditions as to interest, repayment or otherwise
+as may be negotiated by the Minister, loans of such sums as in the opinion of the Minister are necessary to
+defray expenditure which may lawfully be defrayed:
+Provided that the authority conferred upon the Minister by this section shall be so exercised that in no
+ﬁnancial year shall—
+(a)
+the aggregate of the service cost becoming due and payable in respect of all outstanding foreign
+loans during that ﬁnancial year and the four succeeding ﬁnancial years exceed ﬁfteen per centum
+of the average annual foreign exchange earnings computed on the basis of the annual foreign
+exchange earnings of the preceding three ﬁnancial years;
+(b)
+the aggregate of the service cost becoming due and payable in respect of all outstanding loans
+(both foreign loans raised under this section and local loans raised under Part III) during that
+ﬁnancial year and the four succeeding ﬁnancial years exceed thirty per centum of the average annual
+recurrent revenue computed on the basis of the three preceding ﬁnancial years.
+4.
+Payment due in respect of foreign assets
+Where the Government, with the approval of the Minister, acquires any asset under an agreement which
+provides for payment for such asset to be made outside Tanzania subsequent to the date of the acquisition
+of the asset, the sum of money payable under such agreement shall, for the purposes of this section, be
+deemed to be a loan raised by the Minister outside Tanzania.
+3
+Cap. 244
+4
+Cap. 212
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Government Loans, Guarantees and Grants Act (Chapter 134) 
+ Tanzania
+5.
+Moneys borrowed to be paid into Consolidated Fund
+All moneys raised by foreign loans under the provisions of section 3 shall be paid into the Consolidated
+Fund and shall form part of the Consolidated Fund and be available in any manner in which such Fund is
+available:
+Provided that—
+(a)
+this subsection shall not apply to any sum of money deemed by section 4 to have been borrowed
+under section 3;
+(b)
+where any foreign loan has been raised for any development project for which a special fund has
+been established by or under the Production Development Funds Act5, the Minister may, by order
+under his hand, direct that the whole or such part of the amount of the loan as the Minister may
+specify shall be paid into and form part of such fund;
+(c)
+where any foreign loan has been raised for the purposes of a parastatal organisation the Minister
+may, by order under his hand, direct that the whole or such part of the amount of the loan as the
+Minister may specify, shall be paid into a special fund established for the purpose of giving effect
+to the agreement under which such loan has been raised, and every fund so established shall be
+deemed to be a fund established under section 12 of the Public Finance Act6 and shall be regulated
+in accordance with the provisions of that Act.
+Part III – Local loans (ss 6-12)
+6.
+Authority to raise local loans
+Subject to the provisions of this Part, the Minister may, for and on behalf of the Government, from time
+to time raise, in the manner provided for in this Part, loans from within Tanzania of such sums as in the
+opinion of the Minister are necessary to defray expenditure which may be lawfully defrayed:
+Provided that the authority conferred upon the Minister by this section shall be so exercised that in no
+ﬁnancial year the aggregate of the service cost becoming due and payable in respect of all outstanding
+loans (local loans as well as foreign loans) during that ﬁnancial year and the four succeeding ﬁnancial
+years shall exceed thirty per centum of the average annual recurrent revenue computed on the basis of the
+three preceding ﬁnancial years.
+7.
+Local loans may be raised by issue of bills, etc.
+A local loan may be raised by—
+(a)
+the issue by the Minister of Government bills, bonds or stock; or
+(b)
+such other method as the Minister may deem expedient.
+8.
+Provisions regulating bills, etc.
+Where a local loan is raised by the issue of any bill, bond or stock the following provisions shall apply:—
+(a)
+bills and bonds shall be issued upon the best and most favourable terms and conditions that can, in
+the opinion of the Minister be obtained:
+5
+Cap. 125
+6
+Cap. 348
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Government Loans, Guarantees and Grants Act (Chapter 134) 
+ Tanzania
+Provided that no bill issued may provide for maturity at a date later than one year after the date of
+issue;
+(b)
+stock shall be issued as registered stock upon the best and most favourable terms and conditions
+that can, in the opinion of the Minister, be obtained and shall be transferable by written instrument
+of transfer;
+(c)
+every stock certiﬁcate lawfully issued shall be prima facie evidence of the title of the person named
+therein to the stock therein speciﬁed;
+(d)
+stock shall be redeemable at par on a date to be named when issuing it, such date not being later
+than forty years from the date of issue:
+Provided that the Minister may reserve the option to redeem the stock in whole or in part, by
+drawings or otherwise, at any time prior to such date, on such conditions as may be declared at the
+time of issue;
+(e)
+on the date appointed for the redemption of the stock or any part of it all the interest on the
+principal moneys represented thereby shall cease to accrue whether payment of the principal shall
+have been demanded or not;
+(f)
+interest on stock, and on bonds if interest is payable thereon, shall be payable half-yearly or at such
+longer intervals as the Minister may direct.
+9.
+Exemption from stamp duty
+No stamp duty shall be payable in respect of any interest, certiﬁcate or transfer of stock.
+10.
+Conditions for issue of securities
+The Minister may at the time of issue of any bills, bonds or stock impose conditions, not inconsistent with
+this Act, as to all or any of the following matters—
+(a)
+the price of issue of the security;
+(b)
+the denominations in which the security will be issued and transferred;
+(c)
+the rate of interest;
+(d)
+in the case of bonds, the rates of capital appreciation which may accrue to the principal moneys;
+(e)
+the times and places of the repayment of principal and payment of interest;
+(f)
+in the case of bonds in respect of which payments of premiums or prizes are provided for in lieu
+of, or in addition to, interest, the manner in which bonds shall be selected for the payment of the
+premiums or prizes and the manner of payment of such premiums or prizes;
+(g)
+the exchange of stock into certiﬁcates to bearer and the exchange again, as occasion may require, of
+such certiﬁcates into stock;
+(h)
+the exchange of bonds, during the currency thereof, into stock,
+together with such other conditions, not inconsistent with this Act, as he may deem expedient.
+11.
+Exemption from laws relating to lotteries
+Nothing in any written law relating to lotteries shall apply in relation to bonds issued under this Act by
+reason of any use or proposed use of chance to select particular bonds for special beneﬁts if the terms of
+the issue provide for the repayment in full of the amount subscribed for every such bond.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Government Loans, Guarantees and Grants Act (Chapter 134) 
+ Tanzania
+12.
+Interest subject to withholding tax
+For the avoidance of doubt it is hereby declared that any interest on bills, bonds and stock shall be
+deemed to be interest for the purposes of the Income Tax Act7, and the provisions of that Act relating
+to withholding tax shall apply to such interest accordingly, unless such interest is exempted from
+withholding tax by any order made under that Act.
+Part IV – Guarantees (ss 13-14)
+13.
+Authority to guarantee loans to parastatal organisations, etc.
+Where the Minister is satisﬁed that it is in the public interest for the Government so to do, the Minister
+may for and on behalf of the Government guarantee, in such manner and on such conditions as he may
+think ﬁt, the repayment of the principal money and the payment of the interest and other charges on any
+loan raised either within or outside Tanzania by a parastatal organisation or any other body corporate.
+14.
+Parastatal organisation bound to reimburse Government all disbursements
+(1)
+Where any guarantee is given under section 13, the parastatal organisation or other body corporate
+for whose beneﬁt such guarantee is given shall reimburse the Government, in such manner as the
+Minister may direct, all sums of moneys which the Government has paid to fulﬁl the guarantee
+and all the expenses which the Government may have incurred in relation to the guarantee and in
+addition thereto shall pay the Government such interest or service charge in relation to any such
+sum of money paid by the Government or expense incurred by the Government, as the Minister may
+direct.
+(2)
+All moneys received under subsection (1) shall be paid into the Consolidated Fund.
+Part V – Grants (s 15)
+15.
+Authority to receive grants
+(1)
+The Minister shall have the authority to receive for and on behalf of the Government any grant
+made to the Government by any foreign Government or other person.
+(2)
+The provisions of section 5 shall apply mutatis mutandis in relation to any sum of money received by
+the Government by way of grant.
+Part VI – Miscellaneous provisions (ss 16-23)
+16.
+Amounts due on loan or under guarantee charged on Consolidated Fund
+Any sum of money due from the Government—
+(a)
+in respect of any foreign loan or local loan either by way of repayment or payment of interest;
+(b)
+by way of interest on or otherwise in respect of any bond or stock issued under and in accordance
+with the provisions of this Act; or
+(c)
+in respect of any guarantee given under section 13,
+shall be charged on and be paid out of the Consolidated Fund without further appropriation.
+7
+Cap. 332
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Government Loans, Guarantees and Grants Act (Chapter 134) 
+ Tanzania
+17.
+Lender not bound to enquire whether prescribed conditions complied with
+No person lending any sum of money to the Government shall be bound to enquire whether all the
+conditions for raising a loan provided for in section 3 and section 6 have been complied with, and for the
+avoidance of doubt it is hereby declared that where a loan, whether a foreign loan or a local loan, has
+been raised by the Minister for and on behalf of the Government, the Government shall be bound by the
+transaction and section 16 shall apply in relation to the loan notwithstanding that any provision of the
+proviso to section 3 or of the proviso to section 6 has been contravened.
+18.
+National Assembly may vary ceilings of loans
+The National Assembly may by resolution, amend, vary or replace the provisions of the proviso to section
+3 or to section 6 in relation to any loan speciﬁed in the resolution, or generally in relation to loans raised
+in any ﬁnancial year speciﬁed in the resolution or otherwise.
+19.
+Minister to specify certain particulars in annual estimates
+The Minister shall, in the annual estimates of public revenue and expenditure submitted to the National
+Assembly, specify the amount required to meet the service cost on all outstanding loans during the
+ﬁnancial year to which such estimates relate.
+20.
+Delegation by Minister
+The Minister may, by order under his hand, delegate to any public ofﬁcer speciﬁed in the order—
+(a)
+his functions under this Act relating to negotiating a loan;
+(b)
+the authority to execute on behalf of the Government any agreement or other instrument relating
+to a loan or guarantee raised or given under this Act.
+21.
+Regulations
+The Minister may make regulations for the better carrying into effect of the purposes and provisions of
+this Act and without prejudice to the generality of the foregoing, may by such regulations provide for—
+(a)
+the registration of stock issued under this Act;
+(b)
+the issue, transfer, conversion and replacement of bills, bonds and stock issued under this Act;
+(c)
+the method by which any payment in respect of bills, bonds or stock may be made;
+(d)
+in the case of bonds in respect of which payments of premiums or prizes are provided for in lieu of,
+or in addition to, interest—
+(i)
+the manner in which such bonds may be issued;
+(ii)
+the appointment of ofﬁcers for the administration of the bonds and for the purposes of
+managing and promoting sales of the bonds;
+(iii)
+authorising any ofﬁcer appointed by him in that behalf to prescribe the manner in which
+bonds shall be selected for the payment of premiums or prizes;
+(iv)
+the manner in which, the conditions subject to which and the persons by whom the
+premiums or prizes may be claimed;
+(v)
+the remuneration of persons appointed to sell bonds;
+(e)
+the registration, payment of interest, repayment of principal and transfer of stock in the case of
+persons under legal disability;
+(f)
+the replacement of lost certiﬁcates of stock;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Government Loans, Guarantees and Grants Act (Chapter 134) 
+ Tanzania
+(g)
+fees and charges for any services provided under in this Act; and
+(h)
+generally for the better carrying out of the provisions of this Act.
+22.
+Repeal of R.L. Caps. 397 and 476
+[Repeals the Local Loans Ordinance and the Loans and Guarantees Act]
+23.
+Transitional and savings provisions
+Notwithstanding the repeal of the Local Loans Ordinance and the Loans and Guarantees Act—
+(a)
+any loan raised by the Government under any of those enactments and in respect of which
+any liability is subsisting immediately before the commencement of this Act, shall be
+deemed to be a loan raised under this Act notwithstanding that the amount of the loan or
+any obligation undertaken by the Government in respect of the loan exceeds any limitation
+imposed by this Act or any of the said enactments repealed by this Act;
+(b)
+all bills, bonds and other securities issued under the Local Loans Ordinance and subsisting
+immediately before the commencement of this Act, shall continue in effect and be binding in
+the same manner and to the same extent as if they were issued under this Act;
+(c)
+regulations made under the Local Loans Ordinance shall continue in effect as regulations
+made under this Act and may be amended, varied or revoked.
+(2)
+[Omitted: Transitional provision.]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7

@@ -1,0 +1,3178 @@
+Tanzania
+Local Government (Urban Authorities) Act, 1982
+Chapter 288
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 15 of 2003, Act 13 of 2006, Act 17 of 2009, Act 7 of 2010, Act 17 of 2010, Act 3 of 2011, Act 4 of
+2019, Act 1 of 2020, Act 4 of 2021, Act 5 of 2022.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 11:57.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1982/8/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Local Government (Urban Authorities) Act, 1982 (Chapter 288)
+Contents
+Part I – Preliminary provisions (ss. 1-4) .....................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 1
+4. Minister to work for development of meaningful democratic local government in urban area .................................. 4
+Part II – Urban authority areas, establishment and variation of areas of urban authorities (ss. 5-23) ................................. 5
+A – Establishment (ss. 5-15) .................................................................................................................................................................... 5
+5. Power to establish urban authority ............................................................................................................................................ 5
+6. Content of establishment order ................................................................................................................................................... 5
+7. Procedure for establishment of urban authority .................................................................................................................... 6
+8. Procedure for establishing a city council in urban authority ............................................................................................ 6
+9. Certiﬁcate of establishment .......................................................................................................................................................... 6
+10. Contents and effect of certiﬁcate ............................................................................................................................................. 7
+11. Variation of area of urban authority .......................................................................................................................................  7
+12. Disestablishment of villages ...................................................................................................................................................... 8
+13. Consequences of variation of area ........................................................................................................................................... 8
+14. Urban authority to be body corporate and to be graded ................................................................................................  9
+15. Existing urban authorities ........................................................................................................................................................... 9
+B – Urban wards (ss. 16-23) ....................................................................................................................................................................  9
+16. Division of area of urban authorities into wards ...............................................................................................................  9
+17. Mitaa committees ......................................................................................................................................................................... 10
+18. Division of village area into vitongoji .................................................................................................................................  10
+19. Village Councils ............................................................................................................................................................................ 10
+20. Establishment of ward committees ....................................................................................................................................... 11
+21. Functions of ward committees ...............................................................................................................................................  11
+22. Procedure for implementation of development projects ............................................................................................... 12
+23. Ward committee rules ................................................................................................................................................................ 12
+Part III – Composition of urban authorities (ss. 24-33) ...................................................................................................................... 12
+24. Membership of urban authorities .................................................................................................................................................  12
+25. Chairmen, Mayors, Vice-Chairmen, and Deputy-Mayors ....................................................................................................... 14
+26. *** ..............................................................................................................................................................................................................  15
+27. Election of elected members .......................................................................................................................................................... 15
+28. Tenure of ofﬁce of elected members ........................................................................................................................................... 15
+29. Cessation of membership for dis-qualiﬁcation ........................................................................................................................  15
+ii
+30. Resignation and absence members .............................................................................................................................................. 15
+31. Casual vacancies .................................................................................................................................................................................  16
+32. Decision of questions as to membership of council .............................................................................................................. 16
+33. Freemen .................................................................................................................................................................................................. 17
+Part IV – Meetings and committees (ss. 34-58) .................................................................................................................................... 17
+A – Meetings of urban authorities (ss. 34-46) ................................................................................................................................ 17
+34. Frequency, place and time of meetings ..............................................................................................................................  17
+35. Notice of meetings ...................................................................................................................................................................... 18
+36. Quorum at meetings ................................................................................................................................................................... 18
+37. Presiding in Council ..................................................................................................................................................................... 18
+38. Decisions of urban councils ..................................................................................................................................................... 18
+39. Meetings to be held in public ................................................................................................................................................  18
+40. Minutes of meetings ................................................................................................................................................................... 18
+41. Minutes to be open for inspection ........................................................................................................................................ 19
+42. Standing orders of urban authorities ................................................................................................................................... 19
+43. Disability for voting on account of interest in contracts ............................................................................................... 19
+44. Validity of acts and proceedings of district council and ofﬁcers ................................................................................ 20
+45. Invitation to non-members to attend meetings ............................................................................................................... 20
+46. Adjournment of meetings ......................................................................................................................................................... 21
+B – Committees of urban authorities (ss. 47-58) ........................................................................................................................... 21
+47. Standing committees ................................................................................................................................................................... 21
+48. Functions of standing committees ........................................................................................................................................ 21
+49. Power to appoint occasional committees ........................................................................................................................... 21
+50. Co-option of non-members to committees ........................................................................................................................  22
+51. Effect of vacancies on committees .......................................................................................................................................  22
+52. Sub-committees ............................................................................................................................................................................  22
+53. Joint committees ..........................................................................................................................................................................  22
+54. Delegation of powers to committee ..................................................................................................................................... 23
+55. Proceedings of committees and sub-committees ............................................................................................................. 23
+56. Admission of public to meetings of committees .............................................................................................................. 23
+57. Reports by committee ................................................................................................................................................................. 24
+58. Establishment of Service Board .............................................................................................................................................. 24
+Part V – Functions of urban authorities (ss. 59-87) ............................................................................................................................  24
+A – Functions (ss. 59-65) ........................................................................................................................................................................ 24
+59. Duty to discharge functions ..................................................................................................................................................... 24
+iii
+60. Objectives and functions of the local government authorities ................................................................................... 24
+61. Relations with central government ....................................................................................................................................... 25
+62. Duties of urban authorities ...................................................................................................................................................... 26
+63. Regulations conferring speciﬁc functions ........................................................................................................................... 27
+64. Functions and duties under other written laws ............................................................................................................... 27
+65. Liability of members ................................................................................................................................................................... 28
+B – Powers in relation to functions (ss. 66-76) .............................................................................................................................. 28
+66. Powers of urban authorities ..................................................................................................................................................... 28
+67. Power to acquire land ................................................................................................................................................................  29
+68. Power to let and mortgage land and charge rents ......................................................................................................... 30
+69. Power to accept gifts .................................................................................................................................................................. 30
+70. Power to contract ......................................................................................................................................................................... 30
+71. Power to insure ............................................................................................................................................................................. 31
+72. Power to write off arrears of revenue, cash and stores ................................................................................................. 31
+73. Power to charge fees .................................................................................................................................................................. 31
+74. Duties of Director in respect of offences ............................................................................................................................ 32
+75. Duty of persons to appear before Director ........................................................................................................................  32
+76. The Courts ......................................................................................................................................................................................  32
+C – Functions of the city council established subject to section 8 (s. 77) ...........................................................................  33
+77. Functions of the city council ...................................................................................................................................................  33
+D – Powers of Minister (ss. 78-87) ...................................................................................................................................................... 33
+78. Discharge of duty of Minister under section 4 ................................................................................................................. 33
+79. Power to enforce performance of functions ......................................................................................................................  33
+80. Inquiries relating performance of functions ......................................................................................................................  34
+81. Power to transfer functions .....................................................................................................................................................  34
+82. Expenses in respect of transferred functions .................................................................................................................... 34
+83. Power to dissolve authority prematurely ............................................................................................................................ 34
+84. Power to dissolve councils in default .................................................................................................................................. 35
+85. Delegation of powers of Minister .......................................................................................................................................... 35
+86. Supply of information ................................................................................................................................................................  36
+87. Powers of Regional and District Commissioner ................................................................................................................  36
+Part VI – Legislative powers (ss. 88-97) ................................................................................................................................................... 36
+88. Delegation of legislative authority ............................................................................................................................................... 36
+89. Power of urban authorities to make by-laws ........................................................................................................................... 36
+90. Procedure where urban authority makes by-laws ..................................................................................................................  37
+iv
+91. Power of Minister to make uniform by-laws ............................................................................................................................  37
+92. Procedure where Minister makes uniform by-laws ................................................................................................................ 37
+93. By-laws may impose special conditions ..................................................................................................................................... 38
+94. By-laws regulating building in urban authorities ................................................................................................................... 38
+95. Evidence of by-laws made by urban authorities ..................................................................................................................... 40
+96. Copy of by-laws to be deposited at ofﬁces of urban authorities ......................................................................................  40
+97. Penalties for breach of by-laws ..................................................................................................................................................... 40
+Part VII – Provisions relating to legal proceedings (ss. 98-119) ..................................................................................................... 41
+98. Offences .................................................................................................................................................................................................. 41
+99. Powers of entry .................................................................................................................................................................................... 41
+100. Powers of arrest ................................................................................................................................................................................ 41
+101. Offence to obstruct .......................................................................................................................................................................... 42
+102. Penalty for unqualiﬁed person sitting or voting ..................................................................................................................  42
+103. General penalty ................................................................................................................................................................................. 42
+104. Books to be prima facie evidence of sums due .................................................................................................................... 43
+105. Contravention by company or partnership .............................................................................................................................  43
+106. Notice of suits ...................................................................................................................................................................................  43
+107. Limitation of suits against authorities ...................................................................................................................................... 43
+108. Mode of service on authority ....................................................................................................................................................... 43
+109. Appearance of authority in legal proceedings ....................................................................................................................... 43
+110. Trial of persons .................................................................................................................................................................................  44
+111. Preservation of jurisdiction of courts ........................................................................................................................................ 44
+112. Appeals ................................................................................................................................................................................................. 44
+113. Description of property .................................................................................................................................................................. 44
+114. Burden of proof as to who the occupier is ............................................................................................................................. 44
+115. Name of authority need not be proved ................................................................................................................................... 44
+116. Service of notice by authority .....................................................................................................................................................  45
+117. Authentication and execution of documents .......................................................................................................................... 45
+118. Publication of notices ..................................................................................................................................................................... 46
+119. Code of conduct ................................................................................................................................................................................ 46
+Part VIII – Miscellaneous provisions (ss. 120-121) ..............................................................................................................................  46
+120. Repeal of laws ................................................................................................................................................................................... 46
+121. Savings .................................................................................................................................................................................................. 47
+Schedule (Section 62(2)) ................................................................................................................................................................................. 47
+v
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+Tanzania
+Local Government (Urban Authorities) Act, 1982
+Chapter 288
+Published in Government Gazette
+Commenced on 14 March 1983
+[This is the version of this document as it was at 31 July 2002 to 30 June 2003.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[G.N. No. 35 of 1983; Acts Nos. 8 of 1982; 4 of 1985; 8 of 1985; 3 of 1986; 4 of 1987; 8 of 1992; 4 and 5 of 1993; 11 and
+15 of 1994; 18 of 1997; 6 and 14 of 1999; 4 of 2000]
+An Act to establish urban authorities for the purposes of local government, to provide for the functions
+of those authorities and for related matters.
+Part I – Preliminary provisions (ss. 1-4)
+1.
+Short title
+This Act may be cited as the Local Government (Urban Authorities) Act.
+2.
+Application
+This Act shall apply to every urban authority established or deemed to have been established under this
+Act.
+3.
+Interpretation
+(1)
+In this Act, unless the context otherwise requires—
+"appropriate authority" when used in relation to any act, appointment, dismissal, licence, permit,
+matter or other thing, means the person, committee or other body of persons permitted, required or
+in any other way made responsible by this Act for doing the act, making the appointment or issuing
+the dismissal, licence or the permit or doing that matter or thing;
+"area" when used in relation to any urban authority, means the area in which the authority is
+established, or empowered by or under this Act or any other written law to exercise jurisdiction in
+accordance with this Act;
+"Assembly" means the National Assembly of the United Republic established by the Constitution 1;
+"auditor" means the person or body of persons appointed by the appropriate authority pursuant
+to Head B of Part IV of the Local Government Finances Act 2, to audit the accounts of an urban
+authority, and includes a person duly authorised in that behalf by the auditor for the purposes of
+that Part of that Act;
+1
+Cap. 2
+2
+Cap. 290
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+"authority" means an urban authority;
+"Chairman"—
+(a)
+when used in relation to an urban authority, means the Chairman of that authority, and in
+the case of a city or a municipality, the Mayor of the city or the municipality, as the case may
+be;
+(b)
+when used in relation to any committee or other body of persons, means the Chairman
+of that committee or that other body of persons, and includes the Vice-Chairman or the
+Deputy-Mayor of the urban authority, the committee or of the other body of persons, or any
+other person acting in the absence of the Chairman and the Vice-Chairman or the Deputy-
+Mayor, when he exercises the functions or discharges the duties of the ofﬁce of Chairman or
+Mayor, as Chairman or Mayor, as the case may be, pursuant to this Act;
+"city council" means a council established or deemed to have been established under this Act
+within the area of a city and includes a city council established under section 5 subject to section 8
+of this Act;
+"Commission" means the Public Service Commission established by section 9 of the Public Service
+Act 3;
+"committee"—
+(a)
+when used in relation to an urban authority, means a committee established or appointed by
+that urban authority under this Act;
+(b)
+when used in relation to a ward committee, means that committee;
+(c)
+when used in relation to a sub-committee means a sub-committee appointed by a
+committee;
+(d)
+when used in relation to any other committee, means that other committee;
+"Council"—
+(a)
+when used in relation to a town, means the town council for that town;
+(b)
+when used in relation to a municipality, means the municipal council for that municipality;
+(c)
+when used in relation to a city, means the city council for that city and includes the City
+Council established under section 5 subject to section 8 of this Act;
+"court" means any court of competent jurisdiction which has jurisdiction over any part within the
+area of the authority and includes a ward tribunal established under the Ward Tribunal Act 4;
+"director" means—
+(a)
+in relation to a town, the Town Director appointed for that town;
+(b)
+in relation to a municipality, the Municipal Director appointed for that municipality;
+(c)
+in relation to a city, the City Director appointed for that city;
+"District Authorities Act" means the Local Government (District Authorities) Act 5;
+3
+Cap. 298
+4
+Cap. 206
+5
+Cap. 287
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+"district authority" means a district council, a township authority or a village council;
+"District Commissioner"—
+(a)
+when used in relation to a district, means the District commissioner for the district
+concerned;
+(b)
+when used in relation to any urban authority, means the District Commissioner for the
+district in which that urban authority is established;
+"former Act" means the Urban Councils (Interim Provisions) Act 6;
+"functions" includes powers and duties;
+"improvements" in relation to land means all work, other than building or work in connection with
+buildings, done on, in or under the land, and materials used on that work, by the expenditure of
+capital or labour in so far as the effect of that work or materials used is to increase the value of the
+land; but does not include machinery (whether ﬁxed to the soil or not) or work, or materials used on
+it, done by the Government or by an urban authority or other public body unless the work has been
+paid for wholly or in part by the owner or occupier of the land, and effected by that payment; save
+that the payment of rates and taxes shall not be deemed to be a payment for the purposes of this
+deﬁnition;
+"interest in land" includes interest in any building erected on the land;
+"joint committee" means a committee appointed jointly by two or more urban authorities or
+between an urban authority and a district authority pursuant to section 53;
+"land" includes any interest in land and any easement or right in, to or over land;
+"local government authority" means a district authority or an urban authority;
+"member" means all members of the Local Government Authority as speciﬁed under section 24 of
+this Act;
+"Minister" means the Minister responsible for local government;
+"Mtaa" means a part or a division of a ward and includes a part or a division of a township situated
+within an area under the jurisdiction of an urban authority;
+"municipality" means an area over which a municipal council is established or deemed to have
+been established under this Act;
+"occupier" means any person—
+(a)
+in actual occupation of land or buildings; or
+(b)
+entitled to occupy land or buildings by virtue of a grant by their owner, and where the same
+land or buildings are occupied by several members of one family, means the person reputed
+to be head of that family;
+"political party" means a political party registered under any written law relating to the
+registration of political parties;
+"Regional Commissioner" means—
+(a)
+in relation to a region, the Regional Commissioner for the region concerned;
+(b)
+in relation to any urban authority, the Regional Commissioner for the region within which
+the urban authority is situated;
+6
+Act No. 11 of 1978
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+"Scheme" means the Public Service Scheme formulated pursuant to section 7 of the Public Service
+Act 7;
+"Service" means the uniﬁed service of all employing authorities, otherwise known as the Public
+Service, the establishment of which is provided for by the Scheme;
+"service board" means the service board established under section 58;
+"town" means an area over which a town council is established or deemed to have been established
+under this Act;
+"urban authority" means a town council, a municipal council or a city council;
+"waterworks" includes streams, springs, weirs, wells, boreholes, dams, pumping stations,
+reservoirs, tanks, sluices, machinery, buildings, land and all other works and things necessary for
+taking, impounding, discharging, storing, treating and ﬁltering water.
+(2)
+Where it is provided in this Act that any power may be exercised subject to the provisions of this
+Act, the provisions shall be read and construed as providing, in relation to any urban authority,
+or to all authorities, that the power may be exercised subject to those provisions of this Act which
+apply to that authority, or to all the urban authorities.
+4.
+Minister to work for development of meaningful democratic local government in
+urban area
+(1)
+It shall be the duty of the Minister in relation to areas of urban authorities, subject to this Act, to
+work towards—
+(a)
+the promotion of local government;
+(b)
+the evolution, progressive development and perpetuation of local government institutions
+geared and devoted to the pursuance of meaningful involvement of and participation, by the
+people, in the making and implementation of decisions on matters affecting or connected
+with their livelihood and well-being at all local levels within urban authorities;
+(c)
+securing the effective execution by urban authorities, subject to his guidance, control and
+direction, of the national policy on local government.
+(2)
+In discharging the duty imposed on him by this section, the Minister shall be guided, subject to this
+Act, by the need to evolve, and to foster, sound principles of, participatory democracy as enshrined
+in the Constitution 8 and elaborated upon by or in other written laws of the United Republic.
+(3)
+The Minister shall—
+(a)
+ensure the availability and adequate supply of personnel trained, skilled or qualiﬁed for
+work in various sections or aspects of local government so as to secure the growth and
+development of an effective and efﬁcient system of the local government;
+(b)
+endeavour to ensure that the local government authorities are, strong and effective
+institutions that are more and more autonomous in managing their own affairs and that they
+operate in a more transparent and democratic manner;
+(c)
+ensure that local government authorities are accountable to the people and are generally
+so facilitated to improve their capacities towards being stronger and effective in delivering
+services to the people;
+7
+Cap. 298
+8
+Cap. 2
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(d)
+endeavour to ensure that there is available adequate ﬁnancial and other resources for various
+sectors or aspects of local government so as to ensure the effective and efﬁcient development
+of the local government system.
+(4)
+The Minister shall, in exercising the powers and discharging the functions under this Act, be
+guided and bound by the need to promote decentralisation and devolution of functions, powers
+and services from the central government to the local government system and within the local
+government system from higher levels to lower levels of urban authorities.
+Part II – Urban authority areas, establishment and
+variation of areas of urban authorities (ss. 5-23)
+A – Establishment (ss. 5-15)
+5.
+Power to establish urban authority
+(1)
+Subject to sections 7 and 8 and to other provisions of this part, the Minister may, by Order
+published in the Gazette, establish in any area of Mainland Tanzania an appropriate urban authority
+or authorities.
+(2)
+In exercising the power conferred by subsection (1) the Minister shall comply with the national
+policy on the development of urban areas and may, subject to this Act, establish such number and
+types of urban authorities in such area or areas as he may deem necessary, expedient or desirable
+for the purposes of establishing, promoting, developing and maintaining an effective and efﬁcient
+system of local government.
+(3)
+Where the purpose sought to be achieved by the order under subsection (1) is only to confer on an
+existing municipality the status of a city, that order shall be made by the President; and where, in
+respect of an existing town, the purpose is to confer upon it the status of a municipality, the order
+to be made under subsection (1) shall confer on the existing urban area and its authority the new
+status, and shall determine the name by which that urban area and authority shall be known, and
+the order shall be deemed to have established the new urban authority.
+(4)
+The urban area of—
+(a)
+a town council shall be known as a town;
+(b)
+a municipal council shall be known as a municipality;
+(c)
+A city council shall be known as the city and shall be of such characteristics as to size, area,
+jurisdiction, functions or other description as may be speciﬁed in the Order establishing it.
+6.
+Content of establishment order
+Every order made under section 5 shall—
+(a)
+specify the name or names of the urban area or areas in which and the date or dates on which an
+urban authority or authorities shall be established;
+(b)
+deﬁne the area in which the urban authority shall be established and over which it shall exercise
+jurisdiction;
+(c)
+prescribe the device and ofﬁcial seal of the urban authority, and may, in any appropriate case,
+include any ancillary matters such as the apportionment of assets, the continuance of by-laws
+and the effect on existing urban authorities of the establishment of the new urban authority or
+authorities.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+7.
+Procedure for establishment of urban authority
+(1)
+No urban authority shall be established except in accordance with the procedure prescribed by this
+Act.
+(2)
+Where it is intended to establish an urban authority in respect of any area or areas, the Minister
+shall, at least two months before making an establishment order under section 5, by notice
+published in the Gazette, and in any national newspaper or, as the case may be, any newspaper
+circulating in the area or areas in which it is intended to establish the urban authority, give notice
+of the intention, indicating the general direction of the boundaries, and such other matters as he
+deems necessary, and call upon all interested authorities or persons affected, to lodge with him in
+writing any objections or other representations in such manner and within such time as may be
+prescribed.
+(3)
+If, upon the expiration of the notice, no objection or other representations are received from any
+authority or person, the Minister shall proceed to make and publish in the Gazette the order under
+section 5.
+(4)
+Where any objections or other representations are lodged in writing with the Minister pursuant to
+the notice given under subsection (2), the Minister shall cause to be delivered an acknowledgement
+to the authority or person lodging the objection or other representations concerned, and shall take
+into account the objections or representations in determining whether or not to establish the urban
+authority or determining the area of the urban authority to be established.
+(5)
+As soon as possible after making the order under section 5, the Minister shall lay before the
+National Assembly a copy of the notice issued under subsection (2), together with a copy of the
+order subsequently made under section 5.
+8.
+Procedure for establishing a city council in urban authority
+(1)
+Where it is intended to establish a city council in respect of an area or areas of urban authority
+or authorities, the Minister shall, by a two months notices published in the Gazette give notice of
+intent on indicating its composition and jurisdiction and such other matters as the Minister may
+deem necessary and call upon interested persons to lodge with him in writing any objections within
+such time as may be prescribed in the notice.
+(2)
+Where upon the expiration of the notice, no objections are received from any person the Minister
+shall proceed to make and publish in the Gazette the establishment Order under section 5.
+(3)
+Where objections are lodged with the Minister pursuant to the notice given under subsection (1),
+the Minister may take into account the objections and may after consultation with the President
+determine whether or not to establish a city council.
+(4)
+The Minister shall, as soon as practicable after making the order under section 5, lay before the
+National Assembly a copy of the notice issued under subsection (1) together with a copy of the
+Order subsequently made under section 5.
+[s. 7A]
+9.
+Certiﬁcate of establishment
+(1)
+As soon as possible after the order made under section 6 and the notice issued under section 7 and
+8 in respect of any urban authority have been tabled before the Assembly, and in any case not later
+than the date speciﬁed in the establishment order as its date of commencement, the Clerk of the
+Assembly shall furnish to the urban council or councils established or to be established, or whose
+boundaries are varied or are to be varied, as the case may be, a certiﬁcate under his hand containing
+the particulars prescribed by section 10.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(2)
+Every certiﬁcate of establishment shall be in quintuplicate, and the Clerk of the Assembly shall
+retain a copy and send the three remaining copies one each to the Minister, the Permanent
+Secretary to the Treasury and the Regional Commissioner responsible for the region in which the
+urban authority in question is established.
+[s. 8]
+10.
+Contents and effect of certiﬁcate
+(1)
+A certiﬁcate of establishment furnished under section 9 shall specify—
+(a)
+the name of the urban authority being established;
+(b)
+the total number of members;
+(c)
+the number of elected members and appointed members;
+(d)
+the place where the principal ofﬁce of the authority shall be situated;
+(e)
+such other particulars as the Minister may determine.
+(2)
+A certiﬁcate of establishment furnished under section 9 shall provide ﬁnal authority for the
+establishment or the variation of the boundaries of an urban authority, shall be the statutory
+instrument signifying the delegation by the Assembly of legislative power to the urban authority
+in respect of its area of jurisdiction, and be conclusive evidence, in any proceeding, of the
+establishment of the urban authority concerned.
+(3)
+Upon the issue of a certiﬁcate of establishment and the commencement of an order made under
+section 5 in respect of any area, whether or not the order is in respect of an existing urban
+authority, any reference in any written law, contract or other instrument or document to the
+local government authority in whose area an urban authority is established by the order shall be
+construed as a reference to the name of the urban authority as established by the order.
+(4)
+Upon the issue of a certiﬁcate of establishment under section 9, where the area of the new authority
+was the area of a district authority, the district authority shall cease to exist and the affairs and
+operations of all persons and bodies of persons within that area shall be under the jurisdiction of
+the new authority, whose composition and operations shall be governed by this Act.
+[s. 9]
+11.
+Variation of area of urban authority
+(1)
+The Minister may, where he deems it necessary or expedient for the promotion of efﬁcient and
+effective local government in urban areas, and after consultation with the urban authority and other
+local government authorities concerned, by order published in the Gazette, vary the boundaries of
+the area of any urban authority.
+(2)
+The area of an urban authority may be varied under this section where—
+(a)
+a new local government authority is to be established in the area or part of the area of an
+existing urban authority;
+(b)
+an area of the urban authority is to be transferred from the jurisdiction of one urban
+authority to that of another;
+(c)
+it is intended to amalgamate or regroup an urban authority and any other local government
+authority.
+(3)
+No order shall be made under this section to vary the area of an urban authority except in
+accordance with the procedure prescribed by section 7.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(4)
+Where in the exercise of the powers conferred on the Minister under subsection (1) the Minister
+varies the boundaries of an urban area so as to include an area which is a village or an Ujamaa
+Village registered under the Villages and Ujamaa Village (Registration Designation and
+Administration) Act 9 or under the Local Government (District Authorities) Act 10, that village
+or Ujamaa Village, as the case may be, shall continue to exist until the Minister cancels its
+registration.
+[s. 10]
+12.
+Disestablishment of villages
+(1)
+The Minister may, by order published in the Gazette, and subject to this section, cancel the
+registration of any village or ujamaa village established or deemed to have been established within
+the area of an urban authority.
+(2)
+The power conferred by subsection (1) may be exercised by the Minister where—
+(a)
+he is directed so to do by the President;
+(b)
+he receives a resolution of the urban authority concerned, supported by Regional
+Development Committee, petitioning him so to do;
+(c)
+in his opinion, the public interest demands so to do.
+(3)
+Where an urban authority or a Regional Development Committee proposes to petition the Minister
+to exercise the power conferred by subsection (1), it shall ﬁrst cause a notice of its intention to be
+appropriately published for notiﬁcation of the residents of the village concerned, allowing them one
+full month to make any representations to it on the subject and the decision of the urban authority
+and the Committee shall be lodged with the Assistant Registrar of villages who shall forward them
+to the Registrar for appropriate consideration and decision by the Minister.
+[s. 10A]
+13.
+Consequences of variation of area
+Where the boundaries of an urban authority area varied in consequence of an order made under section
+11, the Minister shall, in the order providing for the variation or in a subsequent order, to which the
+provisions of section 7 shall apply, make provision for—
+(a)
+the apportionment of the franchise, property, incomes, debts and expenses and of all rights,
+interests, obligations and liabilities arising under contract in relation to the area or areas
+transferred as between the urban authority from which the area or areas are transferred and that to
+which it or they are transferred as a result of the variation in the boundaries;
+(b)
+the preservation, continuation or modiﬁcation of rights of persons in the area or areas transferred
+arising from the operation in relation to them of the by-laws subsisting in the jurisdiction of the
+urban or district authority from which the area or areas are transferred;
+(c)
+the application of by-laws of the former urban or district authority or authorities to the new
+authority established through the amalgamation of two or more authorities.
+[s. 11]
+9
+Act No. 21 of 1975
+10
+Cap. 287
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+14.
+Urban authority to be body corporate and to be graded
+(1)
+Every urban authority established or deemed to have been established under this Part, and in
+respect of which there is in existence a certiﬁcate of establishment furnished under section 9, shall,
+with effect from the date of commencement of the establishment order, be a body corporate, and
+shall—
+(a)
+have perpetual succession and an ofﬁcial seal;
+(b)
+in its corporate name be capable of suing or being sued;
+(c)
+subject to this Act, be capable of holding and purchasing, or acquiring in any other way, and
+disposing of any movable or immovable property.
+(2)
+The Minister shall, for the purposes of the proper administration of the affairs of local government,
+categorise urban authorities into grades based on the size of the area, the population and the level
+of social and economic development within the urban authority in question.
+(3)
+Where the Minister grades an urban authority he shall cause a notice to that effect to be published
+in the Gazette; but the Minister may, in the order made under section 5 establishing the authority,
+in addition to the particulars required to be incorporated in the order, designate the grade of the
+urban authority being established.
+(4)
+The grading of any urban authority shall not affect its status as a body corporate, and it shall
+discharge its functions and exercise its powers under this Act notwithstanding its grade.
+[s. 12]
+15.
+Existing urban authorities
+(1)
+Every urban council which was established or deemed to have been established under the former
+Act, and which is in existence immediately before the commencement of this Act, shall continue to
+be established, but shall be known as, and be deemed to be, an urban authority established under
+this Act.
+(2)
+Where, in establishing any urban or other local government authority, the boundaries of an existing
+urban council, which is deemed to be an urban authority, are affected, the provisions of section 11
+shall be invoked by the Minister only for the purposes of varying the area of that authority, and it
+shall not be necessary for the Minister to comply with section 7.
+[s. 13]
+B – Urban wards (ss. 16-23)
+16.
+Division of area of urban authorities into wards
+(1)
+The Minister may, after consultation with the President, by notice published in the Gazette, divide
+the area of jurisdiction of an urban authority into such number of wards, for the purposes of this
+Act, as may be deemed necessary or desirable.
+(2)
+The Minister may, after consultation with the urban authority concerned, vary the boundaries of
+any ward or increase or reduce the number of wards within the area of the authority.
+(3)
+The area of the ward shall be divided into Mitaa or village consisting of a number of households
+which the urban authority may determine.
+(4)
+Every Mtaa or village shall have a chairman to be elected by an electoral meeting of all the OM
+members of die Must or village as the can may be in accordance with such procedure as may be
+prescribed by the Minister and my be removed from ofﬁce by-the decision of a simple majority of
+such members subject to the procedure prescribed by the Minister for am purpose.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+Provided that a Chairman of Mtaa or Village who has been so removed may appeal to the District
+Commissioner only on issues of procedure relating to such removal and may, where he is aggrieved
+by On decision of the District Commissioner appeal to the Minister.
+(5)
+The Minister may by order published in the Gazette, postpone the election of the Chairman of a
+Mtaa under subsection (4).
+(6)
+Every Mtaa shall hold meeting at least once in every two months and shall after the meeting submit
+the minutes of the meeting to the Ward Development Committee.
+[s. 14]
+17.
+Mitaa committees
+(1)
+There shall be established a Mtaa committee in each Mtaa, which shall be composed of not more
+than six members elected from amongst residents of the Mtaa in accordance with such procedures
+as may be prescribed by the Minister.
+(2)
+The functions of the Mtaa committee established under subsection (1) shall be—
+(a)
+to implement councils' policies;
+(b)
+to advise the Council on matters relating to development plans and activities of the Mtaa;
+(c)
+to advise the Ward Development Committee on matters relating to peace and security in the
+Mtaa.
+(d)
+to keep proper record of residents of the Mtaa;
+(e)
+and to do such other things as may be conferred upon it by the Ward Development
+Committee.
+[s. 14A]
+18.
+Division of village area into vitongoji
+(1)
+The area of the village established in the urban area shall be divided into not more than ﬁve
+vitongoji consisting not more than ﬁve vitongoji consisting of such number of households or of
+such geographical area as may be determined by the village council and approved by the Urban
+Authority.
+(2)
+Every Kitongoji established under subsection (1) shall have a chairman who shall be elected by a
+Kitongoji electoral meeting consisting of all the adult members of the Kitongoji in accordance with
+such procedures as may be prescribed and may be removed from ofﬁce by the decision of a simple
+majority of such members subject to the procedure prescribed by the Minister for that purpose.
+Provided that a chairman who has been so removed may appeal to the District Commissioner only
+on issues of procedure relating to such removal and may, where he is aggrieved by the decision of
+the District commissioner appeal to the Minister.
+(3)
+A Chairman of Kitongoji elected under subsection (2) shall hold ofﬁce for a term of ﬁve years from
+the date of his election.
+[s. 14B]
+19.
+Village Councils
+(1)
+There shall be established a village council for every village in the urban area.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(2)
+Every village council established under subsection (1) shall consist of not less than ﬁfteen but not
+more than twenty ﬁve members elected as follows:
+(a)
+a Chairman to be elected by the village assembly;
+(b)
+the Chairman of all the vitongoji within the village;
+(c)
+such other members to be elected by the village assembly of whom not less than one quarter
+of the total number of all the members of the village council shall be women; and
+(d)
+the village executive ofﬁcer who shall be the Secretary to the village council.
+(3)
+The election of the Village Council shall be conducted according to such procedures as may be
+prescribed by the Minister.
+(4)
+After the expiry of ﬁve years from the date when the village council was elected under subsection
+(2), the director of an urban council in which the village is situated, or any other person appointed
+by the director to be the assistant returning ofﬁcer, shall, in the manner prescribed by the Minister
+in the regulations, convene a meeting of the village assembly for election of new members of the
+Council.
+(5)
+At the meeting convened under subsection (4) a temporary chairman elected by the village
+assembly shall preside.
+[s. 14C]
+20.
+Establishment of ward committees
+(1)
+There shall be established in respect of each ward within an urban authority a ward committee.
+(2)
+Every ward committee shall consist of—
+(a)
+a Chairman who shall be a member representing the ward in the urban authority and in his
+absence members shall elect a presiding chairman from amongst Chairmen of the Mitaa;
+(b)
+Chairmen of the Mitaa within the ward;
+(c)
+councillors of urban authorities who are resident in the ward;
+(d)
+Chairmen of village councils within the ward;
+(e)
+a person who is a member of urban authority by virtue of section 24(1)(c), (2)(c) and (3)(c) of
+this Act, and who is ordinarily resident in the ward; and
+(f)
+other invited persons as may be determined by the committee but shall have no right to vote.
+(3)
+There shall be a Chairman and a Vice-Chairman, both of whom shall be elected by the members
+from amongst themselves.
+(4)
+There shall be a ward executive ofﬁcer who shall be the Secretary to the ward committee.
+[s. 15]
+21.
+Functions of ward committees
+(1)
+Every ward committee shall have such functions as are conferred upon it by this Act or any other
+written law, and, in addition, it shall be the function of a ward committee—
+(a)
+to do all such lawful acts and things as are necessary or expedient for the implementation of
+decisions and policies of the urban authority, or for the economic and social development of
+the ward;
+(b)
+to promote the establishment and development of co-operative enterprises and activities
+within the ward;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(c)
+to initiate or formulate and undertake any task, venture or enterprise designed to ensure the
+welfare and well being of the residents of the ward;
+(d)
+to plan and co-ordinate the activities of, and render assistance and advice to the residents of
+the ward engaged in any activity or industry of any kind;
+(e)
+to formulate, and submit to the urban authority, proposals for the making of by-laws in
+relation to affairs of the ward.
+(f)
+to monitor and co-ordinate the activities of "Mitaa" within the ward.
+(2)
+A ward committee may do all such acts and things as may appear to it to be necessary, convenient
+or desirable for or in connection with the carrying out of its functions or incidental or conducive to
+their proper performance.
+(3)
+A ward committee may establish subcommittees and delegate to such committees any of its
+functions.
+(4)
+The council may for the purpose of co-ordinating the functions or projects amongst different wards,
+establish joint ward committees.
+(5)
+The joint ward committees established under subsection (4) shall each consist of such members as
+may be determined by the council.
+(6)
+Funds and resources of ward committees shall consist of any sum as may be determined and
+appropriated by the council for the purposes of ward committees.
+[s. 16]
+22.
+Procedure for implementation of development projects
+Subject to this Act and to any general or speciﬁc directions of the urban authority in that behalf, a ward
+committee may, in enforcing the implementation of any development project within the ward, adopt such
+procedure or procedures as will appear to it to be best suited for or conducive to the speedy and correct
+realisation of the purposes sought to be achieved by the project.
+[s. 17]
+23.
+Ward committee rules
+(1)
+The proceedings of a ward committee shall, subject to this Act, be regulated in accordance with any
+directions given in that behalf by the urban authority concerned, subject to the provisions of this
+Act.
+(2)
+The validity of any act or decision taken at any meeting of a ward committee shall not be affected
+by any vacancy in its membership or any defect in the appointment of any of the persons attending
+the meeting.
+[s. 18]
+Part III – Composition of urban authorities (ss. 24-33)
+24.
+Membership of urban authorities
+(1)
+Every town council shall consist of—
+(a)
+one member elected from each of the wards within the town;
+(b)
+the Member of Parliament representing the constituency within which the town is situated;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(c)
+women members who are qualiﬁed to be elected to the Council, being not less than one third
+of all the members referred to in paragraphs (a), (b) and (c) to be proposed by the political
+Parties represented in the Council in such numbers of those parties elected to the Council
+and who the electoral authority shall declare to have been elected into the Council;
+(d)
+not more than three other members appointed by the Minister from among the residents of
+the town.
+(2)
+Every municipal council shall consist of—
+(a)
+one member elected from each of the wards within the municipality;
+(b)
+the Member of Parliament representing the constituency within which the municipality is
+situated;
+(c)
+women members who are qualiﬁed to be elected to the Council, being not less than one third
+of all the members referred to in paragraphs (a), (b) and (c) to be proposed by the political
+parties represented in the Council in such numbers as shall be proportional to the number
+of those parties elected to the Council and who the electoral authority shall declare to have
+been elected into the Council;
+(d)
+not more than three other members appointed by the Minister from among the residents of
+the municipality.
+(3)
+Every city council shall consist of—
+(a)
+members elected one each from the wards within the city;
+(b)
+the Member of Parliament representing the constituency within which the city is situated, or
+Members of Parliament representing constituencies within the area of the city council;
+(c)
+women members who are qualiﬁed to be elected to the Council, being not less than one third
+of all the members referred to in paragraphs (a), (b) and (c) to be proposed by the political
+parties represented in the Council in such numbers as shall be proportional to the number
+of the members of those parties elected to the Council and who the electoral authority shall
+declare to have been elected into the Council;
+(d)
+not more than three other members appointed by the Minister from among the residents of
+the town.
+(4)
+A city council established subject to section 8 shall consist of the following members:
+(a)
+a mayor elected by councillors of the urban authorities within the area of the city council
+from amongst elected councillors;
+(b)
+a deputy mayor elected by the councillors of the city council from amongst elected
+councillors except that where the mayor is from one urban authority, the deputy mayor shall
+be from a different urban authority;
+(c)
+all constituency members of Parliament, and at least two women members elected from
+amongst women members of Parliament from and resident in the city;
+(d)
+three councillors from each of the urban authorities and at least one of whom shall be a
+woman;
+(e)
+the mayor of each urban authority within the city council.
+(5)
+The mayor elected under subsection (4) shall hold ofﬁce for a period of ﬁve years and may be
+eligible for re-election.
+(6)
+A deputy mayor shall hold ofﬁce for a period of on year and may be eligible for re-election to that
+ofﬁce.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(7)
+The city director shall be the secretary at all meetings of the city council but shall have no right to
+vote.
+(8)
+The Director of each urban authority but shall be the secretary to that authority, not vote at any
+meeting.
+(9)
+Subject to the provisions of any other law, the Electoral Commission may provide the procedure
+to be followed by political parties in the nomination and election of names of members under
+subsections (1)(c), (2)(c) and (3)(c).
+(10)
+A city council established subject to section 8 shall consist of the following members:
+(a)
+a mayor elected by councillors of the urban authorities within the area of the city council
+from amongst elected councillors;
+(b)
+a deputy mayor elected by councillors of the city council from amongst elected councillors
+except that where the mayor is from one urban authority, the deputy mayor shall be from a
+different urban authority;
+(c)
+ﬁve members of parliament at least one from each urban authority, and at least one of whom
+shall be a woman, each elected from amongst themselves by members of parliament from
+and resident in the city.
+(d)
+three councillors from each of the urban authorities and at least one of whom shall be a
+woman;
+(e)
+the mayor of each urban authority within the city council.
+(11)
+The mayor elected under subsection (4) shall hold ofﬁce for a period of ﬁve years and may be
+eligible for re-election.
+(12)
+Deputy Mayor shall hold ofﬁce for a period of one year and may be eligible for re-election to that
+ofﬁce.
+(13)
+The city director shall be the Secretary at all meetings of the city council but shall have no right to
+vote.
+[s. 19]
+25.
+Chairmen, Mayors, Vice-Chairmen, and Deputy-Mayors
+(1)
+There shall be a Chairman and a Vice-Chairman for each town council.
+(2)
+There shall be a Mayor and a Deputy-Mayor for each municipal council and each city council.
+(3)
+The Chairman and the Vice-Chairman of a Town Council, the Mayor and the Deputy Mayor of
+the Municipal Council or City Council as the case may be, shall each be elected by members from
+amongst the members of each of the respective Urban Authorities.
+(4)
+The Chairman and the Mayor shall each, when elected, unless he sooner resigns or ceased to hold
+ofﬁce in any other way, hold ofﬁce for a term of ﬁve years and at the expiration of that term shall,
+if elected a member, be eligible for re-election to that ofﬁce. The Deputy Mayor and the Vice-
+Chairman shall hold ofﬁce for one year, but may be re-elected to that ofﬁce as long as he remains a
+member.
+(5)
+Notwithstanding the provisions of subsection (4) the Council may, by resolution supported by two
+thirds of the members, remove the Chairman or Mayor from ofﬁce:
+Provided that a Chairman or a Mayor who has been so removed may appeal to the Minister only on
+issues of procedure relating to such removal.
+[s. 20]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+26.
+***
+[Repealed by Act No. 8 of 1992.]
+[s. 21]
+27.
+Election of elected members
+(1)
+All elected members of an urban authority shall be elected at elections conducted for that
+purpose in accordance with the provisions of the law relating to the election of members of local
+government authorities.
+(2)
+Ordinary elections of elected members shall be held prior to the date of retirement of incumbent
+members, and elected members shall not assume their ofﬁces until after the incumbent members
+have retired.
+[s. 22]
+28.
+Tenure of ofﬁce of elected members
+(1)
+The term of ofﬁce of a member of an urban authority shall be ﬁve years, and all members shall retire
+on the ﬁfth anniversary of the date on which they assumed their ofﬁces; and if not re-elected, their
+places shall be ﬁlled by newly elected members shall who shall come in on that day.
+(2)
+Where a member is elected in a by-election he shall hold ofﬁce only for the remainder of the term of
+ofﬁce of his predecessor, but shall be eligible for re-election.
+[s. 23]
+29.
+Cessation of membership for dis-qualiﬁcation
+Where a person is elected a member of an urban authority and, subsequently circumstances occur in
+relation to him such that if he were not yet elected he would have been disqualiﬁed from standing as a
+candidate for election as a member, he shall be disqualiﬁed and the electoral authority shall declare his
+seat on the district council to be vacant, and thence cause elections to be held to ﬁll the vacancy.
+[s. 24]
+30.
+Resignation and absence members
+(1)
+Any elected member may resign his seat on the authority by giving written of notice of his
+resignation to the Chairman.
+(2)
+An urban authority may grant leave of absence from its meetings, not exceeding ten months, to any
+member who desires to proceed to a destination outside the United Republic; and during the period
+of absence of that member the urban authority may co-opt a person to discharge the duties of the
+absent member, subject to subsection (3).
+(3)
+Where an elected member is for any reason absent from the United Republic for a period exceeding
+ten months his seat on the urban authority shall be deemed to be vacant.
+(4)
+A person co-opted to discharge the functions of the ofﬁce of a member shall, during the period for
+which he is co-opted, have and exercise the same rights and powers in all respects as the member of
+whose ofﬁce he is discharging its functions.
+(5)
+Where any member of an urban authority—
+(a)
+without leave of absence or the prior written consent of the Chairman, absents himself from
+three consecutive ordinary meetings of an urban authority; or
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(b)
+without leave of absence or the prior written approval of the Chairman of a committee
+absents himself from three consecutive meetings of any committee to which he has been
+appointed by the urban authority,
+he shall be liable to be discontinued in his ofﬁce as a member of the urban authority.
+[s. 25]
+31.
+Casual vacancies
+(1)
+The Minister shall, declare the seat of any member of an urban authority to be vacant whether it is
+informed in writing by the Chairman of the urban authority that—
+(a)
+the member has died or resigned; or
+(b)
+the member is, by virtue of the terms of or under this Act or any other written law,
+disqualiﬁed from or should be declared to be incapable of becoming or continuing to be a
+member; or
+(c)
+the election of that member has been declared void, or
+(d)
+the seat of that member is deemed to be vacant under this Act; or
+(e)
+the member has ceased to be a member of the political party which had proposed the
+member as a candidate.
+(2)
+Any vacancy which is declared pursuant to subsection (1) shall be deemed to be a casual vacancy for
+the purposes of this Part.
+(3)
+Subject to subsection (4), a casual vacancy shall be ﬁlled within ninety days of its occurrence or
+such further period as the Electoral Authority after consultation with the Minister may in any
+particular case allow, by nomination or, if the member whose place becomes vacant was elected,
+by election in the manner prescribed by law for the ﬁlling the vacancy and shall hold ofﬁce for the
+unexpired portion of the term of the ofﬁce of the member whose place has become vacant.
+(4)
+Where a casual vacancy occurs within six months immediately preceding the ordinary date of the
+retirement of the member in respect of whom the vacancy occurs, a nomination or election under
+this section shall not be made or held to ﬁll the vacancy, but the vacancy shall be ﬁlled at the next
+ordinary nomination or election.
+[s. 26]
+32.
+Decision of questions as to membership of council
+(1)
+All questions arising as to whether a person has been lawfully elected a member or not, or the right
+of any person to be or remain a member of an urban authority, shall be determined by a court of a
+Resident Magistrate upon the application of or election petition presented by any one or more of
+the following persons, namely—
+(a)
+a person who lawfully voted or had right to vote at the election to which the application or
+election petition relates;
+(b)
+a person claiming to have had a right to be nominated or elected at an election;
+(c)
+a person claiming to have been a candidate at the election;
+(d)
+a person claiming to have a right to be or remain a member of an urban authority;
+(e)
+the Attorney-General.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(2)
+The presentation and trial of petitions and applications in pursuance of this section shall be
+governed by the provisions of the law relating to the trial of petitions and applications arising from
+elections in local government authorities.
+[s. 27]
+33.
+Freemen
+(1)
+Subject to this section, an urban authority may—
+(a)
+admit to the status of honorary freeman of the authority persons of distinction, and persons
+who have rendered eminent services to the urban authority or to the United Republic;
+(b)
+if it considers that a person admitted to the status of honorary freeman of the authority has
+subsequently ceased to be worthy of the status, annul the admission of the person to that
+status.
+(2)
+The power of admitting or annulling the admission of a person to the status of honorary freeman of
+an urban authority shall not be exercised except by resolution of the urban authority supported by
+the votes of not less than two-thirds of the members present and voting, and the power of annulling
+the admission of a person to the status of honorary freeman of an urban authority shall not be
+exercised unless the authority has afforded to that person an opportunity to be heard or to make
+written representations on his behalf.
+(3)
+The Director shall keep a list to be styled as the honorary freemen's roll, in which shall be inscribed
+the names of all persons admitted to the status of honorary freeman of the authority and from
+which shall be removed the name of any person whose admission to that status is annulled.
+(4)
+Every person who, before the commencement of this Act, was an honorary freeman of an urban
+council established or deemed to have been established under the former Act, and deemed to be an
+urban authority established under this Act, shall be deemed to have been admitted to the status of
+freeman of that authority under this Act.
+[s. 28]
+Part IV – Meetings and committees (ss. 34-58)
+A – Meetings of urban authorities (ss. 34-46)
+34.
+Frequency, place and time of meetings
+(1)
+Subject to subsections (2) and (3), an urban authority shall hold an ordinary meeting for the
+transaction of its business at least once in every three months at places, dates and at such times as
+it may decide.
+(2)
+The ﬁrst ordinary meeting of an urban authority newly established, or deemed to have been
+established, under this Act shall be held at a place, on a day and time as the Director may appoint.
+(3)
+The Chairman may convene a special meeting within twenty-one days, or such lesser period as may
+be prescribed by the standing orders of the urban authority, after he receives a written request to
+that effect signed by not less than one-third of all the members and stating clearly the purposes for
+which the special meeting is requested to be convened.
+[s. 29]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+35.
+Notice of meetings
+(1)
+The Director shall, not less than twenty-four hours before the time appointed for the holding of a
+meeting of an authority, notify every member in writing of the place, day and time of the meeting
+and of the business proposed to be transacted at the meeting.
+(2)
+No business shall be transacted at a special meeting of an authority other than speciﬁed in the
+notice relating to it.
+[s. 30]
+36.
+Quorum at meetings
+One-half of all the members shall constitute a quorum at any ordinary meeting of an authority; and the
+quorum at a special meeting of an authority shall be two-thirds of all the members.
+[s. 31]
+37.
+Presiding in Council
+The meeting of an authority shall be presided over by—
+(a)
+the Chairman or the Mayor, as the case may be; or
+(b)
+in the absence of the Chairman or the Mayor, the Vice Chairman or the Deputy-Mayor, as the case
+may be; or
+(c)
+in the absence of both the Chairman or the Mayor and the Vice-Chairman or the Deputy Mayor, or
+in the case of inability of both to preside, those present may elect one member from amongst their
+number to preside for the purpose of that meeting.
+[s. 32]
+38.
+Decisions of urban councils
+All questions proposed for decision at any meeting of an urban authority shall be decided by a majority
+of the votes of the members present and voting and in the event of an equality of votes the Chairman or
+other member presiding shall have a casting vote in addition to his deliberative vote.
+[s. 33]
+39.
+Meetings to be held in public
+(1)
+Subject to subsection (2), every meeting of an urban authority shall be open to the public and the
+press.
+(2)
+The provisions of subsection (1) shall not apply to any committee, sub-committee or joint
+committee, or to a committee of the whole urban authority.
+[s. 34]
+40.
+Minutes of meetings
+(1)
+The Secretary shall record and keep details of all business conducted or transacted at all meetings
+of an urban authority in books kept and maintained for that purpose, and the minutes of each
+meeting of the authority shall be read and conﬁrmed, or be read, amended and conﬁrmed, at the
+next meeting of the authority and signed by the person presiding at that meeting.
+(2)
+The names of all members of an urban authority present, and those of non-members invited to
+attend, at every meeting of the authority shall be recorded in the minutes.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+18
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(3)
+Any minutes purporting to be signed by the person presiding at a meeting of any urban authority
+shall, in the absence of proof of error, be deemed to be a correct record of the meeting whose
+minutes they purport to be, the meeting shall be deemed to have been duly convened and held, and
+all persons present at the meeting shall be deemed to have been qualiﬁed to attend.
+[s. 35]
+41.
+Minutes to be open for inspection
+The minutes of the proceedings of an urban authority shall be open for inspection by members at
+reasonable times, and by any member of the public at times and under arrangements as may be permitted
+by the Chairman, and any person may obtain an extract from the minutes upon payment of fee as may be
+speciﬁed by the authority.
+[s. 36]
+42.
+Standing orders of urban authorities
+(1)
+Subject to this Act, an urban authority may, with the prior approval of the Minister, make standing
+orders for the regulation of its proceedings and business, and in respect of matters to be referred
+and functions to be delegated to any committee of the authority, and subject to such approval, may
+vary, revoke, add to or amend those standing orders.
+(2)
+Provision may be made in standing orders made under this section for the payment of transport,
+attendance, responsibility and other allowances to members of any urban authority.
+[s. 37]
+43.
+Disability for voting on account of interest in contracts
+(1)
+If a member or ofﬁcer of an urban authority has any pecuniary interest, direct or indirect, in any
+contract, proposed contract or other matter, and is present at a meeting of the authority or its
+committee at which the contract, proposed contract or other matter is the subject of consideration
+he shall, as soon as practicable after the commencement of that meeting, disclose that fact and
+shall not take part in or be present at the consideration or discussion of, or vote on any question
+with respect to, the contract, proposed contract or that other matter subject to subsection (2).
+(2)
+This section shall not apply to an interest in a contract or other matter which a member of an urban
+authority may have as a rate payer or inhabitant of the area of jurisdiction of the authority, or to
+an interest in any matter relating to the terms on which the right to participate in any service,
+including the supply of goods is offered to members of the public.
+(3)
+Subject to this subsection and subsection (4), for the purposes of this section a member shall be
+treated as having an indirect pecuniary interest in a contract or other matter, if—
+(a)
+he or his nominee is a member of a company or other body, or the holder of debentures in
+a company, with which the contract is made or proposed to be made or which has a direct
+pecuniary interest in the other matter under consideration; or
+(b)
+if he is a partner or in the employment of a person with whom the contract is made or
+proposed to be under or who has a direct pecuniary interest in the other matter under
+consideration.
+(4)
+Subsection (3) shall not apply to membership of, or employment under, any other urban authority
+or any association of persons who provide any public utility as a public body and not for their own
+proﬁt; and a member of a company or other body shall not by reason only of his membership, and
+a person holding debentures shall not by reason only of his holding debentures, be treated as being
+so interested if he has no beneﬁcial interest in any shares or stock of that company or other body or
+in those debentures.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+19
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(5)
+In this section a direct or indirect interest of a spouse or any member of the family of a member of
+the urban authority shall, if known to that member of urban authority, be deemed to be a direct or
+indirect interest.
+(6)
+A general notice given in writing to the Director by a member of the authority to the effect that
+he, his spouse, or a member of his family has a direct or indirect interest in a contract, proposed
+contract or other matter and specifying the nature of the interest, shall, unless and until it is
+withdrawn, be deemed to be a sufﬁcient disclosure of his interest in any matter relating to it which
+may be the subject of consideration after the date of the notice.
+(7)
+The Director shall cause to be recorded, in a book to be kept for that purpose, particulars of any
+disclosure made under subsection (1) and of any notice given under subsection (6); and that book
+shall be open to inspection at all reasonable times by any member.
+(8)
+Any person who refuses or fails to comply with subsection (1) commits an offence and is liable
+on conviction to a ﬁne not exceeding two thousand shillings or to imprisonment for a term
+not exceeding six months or to both and shall, by virtue of the conviction and punishment, be
+disqualiﬁed from continuing to be a member of the authority, and shall be liable to account to
+the authority for any proﬁt which may accrue to him from any such contract or matter; but no
+prosecution for an offence under this section shall be instituted except with the prior consent of the
+Director of Public Prosecutions.
+(9)
+The Minister may, subject to such conditions as he may think ﬁt to impose, remove any disability
+incurred under this section in any case where the number of members of urban authority so
+disabled at any one time would be so great a proportion of the whole as to impede the transaction
+of the business of the authority, or in any other case in which it appears to him it is in the interests
+of the inhabitants of the area of jurisdiction of the authority that the disability should be so
+removed.
+(10)
+In this section—
+(a)
+a member of the family of a member of an urban authority shall be deemed to include the
+father, mother, child, brother or sister and any person married to his father, mother, child,
+brother, or sister;
+(b)
+the term "Director" includes a person who is acting in that ofﬁce.
+[s. 38]
+44.
+Validity of acts and proceedings of district council and ofﬁcers
+The validity of any act or proceeding of an urban authority, its members or of any of its ofﬁcers shall
+not be affected by any vacancy among the members of the council or by any defect in their election or
+appointment, or that of its ofﬁcers.
+[s. 39]
+45.
+Invitation to non-members to attend meetings
+(1)
+The Chairman of an urban authority may, after consultation with the members, invite any person to
+attend and speak on any matter, or participate in any other way, at any meeting of the council, but
+any person so invited shall not be entitled to vote at that meeting.
+(2)
+All heads of departments of an urban authority may, when so required by the Director, attend all or
+any of the meetings of the authority, but no head of department shall be entitled to vote at any of
+those meetings.
+[s. 40]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+20
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+46.
+Adjournment of meetings
+(1)
+An urban authority may adjourn any of its meetings.
+(2)
+If at any meeting of an authority a quorum is not present, the members present or, if there are no
+members present or, the Director shall adjourn the meeting and may appoint for the adjourned
+meeting such place, day and time as may be considered suitable.
+[s. 41]
+B – Committees of urban authorities (ss. 47-58)
+47.
+Standing committees
+(1)
+Any urban authority other than a city Council shall establish a standing committees for—
+(a)
+ﬁnance and administration;
+(b)
+economic affairs, health, and education,
+(c)
+urban planning and environment.
+(2)
+Notwithstanding subsection (1) the council may establish such other standing committees not
+exceeding three as may be necessary for the proper discharge of the functions of the council to local
+needs and priorities.
+(3)
+A city Council established under section 8 shall establish such committees as may be determined by
+the Minister in the order establishing it.
+(4)
+Each standing committee except the standing committee for ﬁnance and administration shall
+consist of not more than one third of the members of the urban council.
+(5)
+The Minister may, by regulations published in the Gazette prescribe the limit of the number of
+committees that may be established by an urban council and the annual cost of meetings of council,
+its committees and subcommittees.
+(6)
+Any committee established under this section may invite other persons who are not members of the
+council to provide expertise and other assistance but such invited persons shall not have the right
+to vote.
+[s. 42]
+48.
+Functions of standing committees
+Subject to section 47, provision shall be made in standing orders of an urban authority for the composition
+and functions of each standing committee established under section 47.
+[s. 43]
+49.
+Power to appoint occasional committees
+(1)
+An urban authority may establish such other standing or occasional committees as it may
+determine for the purposes of examining and reporting on any matter or of discharging any
+functions of the authority delegated to them under this Act, or generally, as it may deem necessary
+or desirable for the better performance of the functions and efﬁcient management of the affairs and
+business of the authority.
+(2)
+Any committee appointed under this section may include persons who are not members of
+the urban authority appointed by the authority or co-opted by the committee, and all persons
+appointed or co-opted by the authority shall, when performing the functions of a committee as
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+21
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+members of that committee, have and exercise rights and powers in all respects in relation to the
+business of the committee as those exercised by members of the authority who are members of the
+committee in question.
+[s. 44]
+50.
+Co-option of non-members to committees
+(1)
+Any committee of an urban authority may, subject to the prior approval of the authority, co-opt as
+members of the committee such number of persons who are not members of the authority as it may
+deem necessary for the efﬁcient execution of any task undertaken by the committee.
+(2)
+Persons co-opted by any committee under this section shall have and exercise the same rights and
+powers in relation to the business of the committee as are conferred by this Act on members of the
+committee.
+[s. 45]
+51.
+Effect of vacancies on committees
+(1)
+Subject to subsection (3), of section 55, where a vacancy occurs in any committee, joint committee
+or sub-committee, the committee in question may continue to act notwithstanding the vacancy
+or vacancies until that vacancy has or those vacancies have been ﬁlled by nomination, election or
+appointment, as the case may be.
+(2)
+Nothing in this section shall be construed as rendering it unnecessary at any meeting of a
+committee, joint committee or sub-committee for such quorum to be realised as may be provided
+for by or under this Act or in any standing orders made pursuant to this Act.
+(3)
+For the avoidance of doubt it is declared that no committee, joint committee or sub-committee
+shall hold any proceedings at any time while the number of its members present is less than the
+quorum provided for in respect of it.
+[s. 46]
+52.
+Sub-committees
+(1)
+Any committee or joint committee may appoint from amongst its members such sub-committee
+or sub-committees as it may deem expedient for the purposes of examining and reporting on
+any matter, but the committee shall not delegate any of its executive powers to any such sub-
+committee.
+(2)
+The number of members of a sub-committee and their term of ofﬁce shall be such as may be ﬁxed
+by the committee appointing it.
+(3)
+Subject to the standing orders of the urban authority, a sub-committee shall determine its own
+procedure.
+(4)
+A sub-committee shall not discharge any of the functions of an urban authority which have been
+delegated to the committee by which it was appointed.
+[s. 47]
+53.
+Joint committees
+(1)
+Subject to any general or speciﬁc directions given by the Minister in that behalf, an urban authority
+may concur with any one or more other urban authority or local government authorities, in
+appointing from among their respective members a joint committee of those authorities or of that
+authority and local government authority or authorities for any purpose in which they are jointly
+interested, and may delegate to that committee, subject to such restrictions or conditions as they
+may deem ﬁt to impose, any powers or functions of the authority relating to purposes for which the
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+22
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+joint committee is formed except such matters as the urban authority is not empowered to delegate
+by this Act.
+(2)
+Subject to this Act, the composition of any joint committee appointed under this section, the term
+of ofﬁce of its members and the area within which the committee is to perform its functions shall be
+determined by the authority or authorities and local government authorities appointing it.
+(3)
+A joint committee shall not incur any expenditure exceeding the amount allowed by the appointing
+authority.
+[s. 48]
+54.
+Delegation of powers to committee
+(1)
+Subject to subsection (2), and to any restrictions or conditions as it may deem ﬁt to impose, an
+urban authority may delegate to a committee the power to discharge any function on behalf of the
+authority.
+(2)
+An urban authority shall not delegate to any committee the power to—
+(a)
+make by-laws;
+(b)
+make and levy rates;
+(c)
+adopt estimates of revenue and expenditure of the authority;
+(d)
+impose fees and charges.
+(3)
+An urban authority may withdraw or alter any delegation to a committee, but no such withdrawal or
+alteration shall affect anything done in pursuance of any decisions lawfully taken by the committee.
+(4)
+Any function discharged or power exercised by a committee in pursuance of the delegation made to
+it under this section shall be deemed to have been discharged or exercised by the urban council.
+[s. 49]
+55.
+Proceedings of committees and sub-committees
+(1)
+The proceedings of every committee, sub-committee or joint committee of a district council shall,
+subject to this Act, be regulated in accordance with standing orders of the authority, subject to the
+following provisions of this section.
+(2)
+Minutes of the proceedings of a meeting of a committee joint committee or sub-committee shall
+include a record of the names of all members present and absent, and shall be drawn up and signed
+at the same or a subsequent meeting by the person presiding at that meeting, and any minutes so
+signed shall, in the absence of proof or error, be received in evidence without further proof.
+(3)
+The validity of any act or decision taken at any meeting of a committee, joint committee or sub-
+committee shall not be affected by any vacancy in its membership or any defect in the appointment
+of any of the persons attending the meeting.
+[s. 50]
+56.
+Admission of public to meetings of committees
+The proceedings of a committee, joint committee or sub-committee shall not be open to members of
+the public and the press, except in pursuance of a resolution of the urban authority appointing it or in
+pursuance of resolutions to that effect of all the authorities or category of authorities concurring to
+appoint that committee.
+[s. 51]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+23
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+57.
+Reports by committee
+Every committee, joint committee or sub-committee established or appointed under this Act shall, at one
+of the next two ordinary meetings of its appointing authority held after a meeting of the committee, joint
+committee or sub-committee, report its proceedings to that appointing authority for its consideration or,
+in the case of proceedings which relate to the discharge of functions delegated to the committee, for its
+information.
+[s. 52]
+58.
+Establishment of Service Board
+(1)
+An urban authority may for the purpose of discharging its functions within its area, establish by
+instrument published in the Gazette such service boards as it may deem necessary.
+(2)
+A Service board established under subsection (1) shall be answerable to the urban authority and
+shall perform such duties and exercise such functions as may be speciﬁed in, the instrument
+establishing it.
+[s. 52A]
+Part V – Functions of urban authorities (ss. 59-87)
+A – Functions (ss. 59-65)
+59.
+Duty to discharge functions
+(1)
+It shall be the duty of every urban authority to discharge the functions conferred upon it by this
+Act or by or under any other written law, and for that purpose, an urban authority may, within the
+limits of the functions so conferred, either by its own ofﬁcers or by duly appointed agents, do all
+things and acts as are lawful and necessary for the performance of its duties.
+(2)
+Save where the contrary is expressly provided for or appears from the context of the function
+or duty to be permitted or intended, every function conferred upon an urban authority shall be
+exercised in respect of all persons within its area of jurisdiction or the category or description of
+persons within its area of jurisdiction as are concerned in relation to the function in question.
+[s. 53]
+60.
+Objectives and functions of the local government authorities
+(1)
+It shall be the responsibility of each urban authority as a local government authority, subject to this
+Act—
+(a)
+to maintain and facilitate the maintenance of peace, order and good government within its
+area of jurisdiction;
+(b)
+to promote the social welfare and economic well-being of all persons within its area of
+jurisdiction;
+(c)
+subject to the national policy and plans for rural and urban development, to further the
+social and economic development of its area of jurisdiction;
+(d)
+to take necessary measures to protect and enhance the environment in order to promote
+sustainable development;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+24
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(e)
+to give effect to the meaningful decentralisation in political, ﬁnancial and administrative
+matters relating to the functions, power, responsibilities and services of all levels of local
+government authorities;
+(f)
+to promote and ensure democratic participation in, and control of, decision-making by the
+people concerned; and
+(g)
+to establish and maintain reliable sources of revenue and other resources enabling local
+government authorities to perform their functions effectively and to enhance ﬁnancial
+accountability of local government authorities, their members and employees.
+(2)
+In the performance of their functions, local government authorities shall—
+(a)
+provide their services in an efﬁcient and cost-effective manner and foster co-operation with
+civic groups and other persons or authorities;
+(b)
+accord due recognition to, and promote, gender awareness.
+(3)
+Nothing in this At shall be construed as prohibiting local government authorities from performing
+any function which is not the exclusive responsibility of the central government or of any other
+local government authority.
+(4)
+For the purposes of subsection (3), the Minister may, from time to time by order published in the
+Gazette, specify for urban authorities any matters which are the exclusive responsibility of the
+central government and those of any other local government authority.
+(5)
+For the purposes of the better execution of its functions, whether done alone or in co-operation
+and conjunction with any other local government authority or other relevant written written law, a
+local government authority shall take all such measures as in its opinion are necessary, desirable,
+conducive or expedient—
+(a)
+for the suppression of crime, the maintenance of peace and good order and the protection of
+public and private property lawfully acquired;
+(b)
+for the regulation and improvement of agriculture, trade, commerce and industry;
+(c)
+for the furtherance and enhancement of the health, education, and the social, cultural and
+recreational life of the people;
+(d)
+for the relief of poverty and distress, and for the assistance and amelioration of life for the
+young, the aged and the disabled or inﬁrm.
+[s. 54]
+61.
+Relations with central government
+In relation to the powers and functions of urban authorities conferred by this Act, the central government
+shall—
+(a)
+facilitate the exercise of those powers and the discharge of those functions in a manner that gives
+due recognition to the autonomy of local government authorities;
+(b)
+formulate a national policy and regulatory framework for the local government system in urban
+areas;
+(c)
+co-ordinate and monitor the performance of urban authorities for compliance with national
+policies, guidelines and standards; and
+(d)
+have due regard to the need to recognise and enhance the role of local government authorities in
+the provision of services and supervision of development activities within their respective areas.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+25
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(e)
+develop policies and provide for regulatory framework and ensure that the urban authorities
+shall lead other development agencies in their area of jurisdiction in the proper execution and
+implementation of those policies;
+(f)
+provide the necessary technical support to urban authorities for the development of respective
+sectors in their areas;
+(g)
+in work for the implementation of decisions and resolutions of the urban authorities which affect
+the development of their respective sectors;
+[s. 54A]
+62.
+Duties of urban authorities
+(1)
+Subject to this Act, it shall be the duty of every urban authority within its area of jurisdiction to—
+(a)
+establish and maintain ofﬁces and buildings for the purpose of transacting the business of
+the authority and for public meetings and assemblies;
+(b)
+take and require the taking of measures for the conservation of natural resources, the
+prevention of soil erosion and the prohibition and control of cultivation;
+(c)
+prevent or control the keeping, movement, control, destruction and sale of livestock, animals
+and birds, so that their keeping or use does not become a public nuisance or injurious to
+health;
+(d)
+provide for the treatment of congested area, for the closure and demolition of buildings
+or parts of buildings unﬁt for human or other habitat either from structural or sanitary
+causes or from the narrowness, closeness or bad arrangement of those buildings or of the
+streets; and for the prohibition of the use of such buildings for such habitation; and to pay
+compensation if it shall so think ﬁt;
+(e)
+provide for the inspection of all meat, ﬁsh, vegetables and all other foodstuffs of whatever
+kind or nature, and of liquids intended for human consumption, whether exposed for
+sale or not; and to seize and destroy all such foodstuffs or liquids as are unﬁt for human
+consumption (or to seize and otherwise deal with any foodstuffs or liquids intended for
+human consumption when and in such manner as may by by-laws be directed or allowed),
+and to supervise and control all bakeries;
+(f)
+provide, maintain, supervise and control public markets and pounds, and cold-storage
+depots, mineral water factories and public or private slaughter-houses, and all matters and
+things as may be necessary for the convenient use of such markets, pounds, cold-storage
+depots, mineral water factories and public or private slaughter-houses, and to impose fees,
+rents, and tolls in respect of the use of public markets, pounds or slaughterhouses by any
+person;
+(g)
+keep and maintain in good order and repair all public latrines, urinals, cesspits, dustbins and
+other receptacles for the temporary deposit and collection of rubbish, and public bathing
+and washing places, and to provide for the removal of all refuse and ﬁlth from any public or
+private place, and provide for the removal of nightsoil and the disposal of sewage from all
+premises and houses in its area, so as to prevent injury to health;
+(h)
+provide for and maintain a supply of electric lighting or other means of lighting streets and
+trunk roads (including bridges carrying trunk roads) and to provide lamps, lamp posts, and
+other materials and apparatus as may be deemed necessary for lighting its area;
+(i)
+provide for the prevention and abatement of public nuisances or of nuisances which may be
+injurious to the public health or to the good order of the area of the authority;
+(j)
+name or re-name, where necessary, all streets (such names to be afﬁxed in conspicuous
+places), and to cause the buildings in such streets to be numbered;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+26
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(k)
+make, keep and maintain clean and in good order and repair all streets and sewers together
+with all buildings, machinery, works and things belonging thereto which have or shall
+become vested in the authority, and to provide for the drainage of surface water. The
+authority shall have power to divert or alter the course of any street on sewer and to keep the
+same clear of obstructions so as not to be a nuisance or injurious to health;
+(l)
+keep clean all trunk roads within the area of the authority;
+(m)
+regulate any trade or business which may be noxious, injurious to the public health or a
+source of public danger, or which otherwise it is in the public interest expedient to regulate,
+and to provide for the issues of licences or permits to facilitate the regulation of any such
+trade of business, and for the imposition of fees in respect of such licences or permits;
+(n)
+regulate the use and conduct of public vehicles plying for hire and their fares, to regulate the
+routes and parking places to be used by such vehicles, to appropriate particular routes, roads,
+streets and parking places to speciﬁed classes of trafﬁc, and when necessary to provide for
+the identiﬁcation of all licensed vehicles;
+(o)
+undertake all other works, matters and services necessary for or conducive to the public
+safety, health or convenience, as it shall think ﬁt, or which the Minister may declare to be the
+functions of the urban authority.
+(2)
+In addition to the duties speciﬁed in subsection (1), an urban authority may perform any of the
+functions speciﬁed in the Schedule to this Act.
+[s. 55]
+63.
+Regulations conferring speciﬁc functions
+(1)
+For the purposes of ensuring the better performance by urban authorities of their general functions
+in accordance with the objects, purposes and provisions of this Act, the Minister may, subject to
+section 71, make regulations more particularly specifying the powers and duties to be exercised by
+any urban authority, or by any category of urban authorities, or by all urban authorities.
+(2)
+It shall be the duty of every local government authority in relation to which regulations are made
+under this section, to exercise the powers and discharge the duties conferred or imposed by the
+regulations to the best of its ability and resources.
+[s. 56]
+64.
+Functions and duties under other written laws
+(1)
+Where the regulations required or desired to be made in respect of any urban authority in
+pursuance of section 63 relate to any service or branch of government for which a Minister other
+than the Minister responsible, the regulations in question shall be made by that Minister after
+consultation with the Minister.
+(2)
+Every urban authority shall have power to do any act or thing in relation to any service or matter
+which is regulated or provided for by or under any written law or laws for which a Minister other
+than the Minister responsible, subject only to compliance by the authority with any administrative
+directions or legislative procedures issued or prescribed by the Minister or other competent
+appropriate authority concerned after consultation with or with the general or speciﬁc approval of
+the Minister.
+[s. 57]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+27
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+65.
+Liability of members
+(1)
+Without prejudice to the provisions of section 284A of the Penal Code 11 or of the Public Ofﬁcers
+(Recovery of Debts) Act 12 no act or thing done or omitted by any member of an urban authority
+shall, if done or omitted bona ﬁde in the execution or purported execution of his duties as a
+member, ofﬁcer, servant or agent, subject any such person to any action, liability or demand of any
+kind, subject to subsection (2).
+(2)
+Where in any proceeding a question arises respecting the bona ﬁdes of any act done in the
+purported pursuance of the functions of the urban authority, the burden of proving that the act in
+question was done bona ﬁde shall lie on the person alleging that it was so done.
+(3)
+There shall be freedom of speech and debate in any proceedings of the urban authority during
+council meetings and such freedom of speech and debate shall not be liable to be questioned in any
+court or other place outside the councils meetings.
+(4)
+Notwithstanding the provisions of this section, any member of an urban authority who exercises
+the powers conferred on him by this Act in abuse of the authority of his ofﬁce, commits an offence
+and may be proceeded against in accordance with section 96 of the Penal Code 13.
+[s. 58]
+B – Powers in relation to functions (ss. 66-76)
+66.
+Powers of urban authorities
+For the purposes of the better performance of the functions conferred upon it by this Act or any other
+written law, an urban authority shall have power—
+(a)
+to construct any new and necessary works in connection with any of the functions under this Act;
+(b)
+provide for the establishment, management, layout, planting, swimming baths, public libraries,
+museums and other places of public resort, recreation of entertainment for the use of the public,
+and to contribute to the cost of maintenance of any parks, gardens, swimming baths, public
+libraries, museums and other places of public resort, recreation or entertainment provided by
+persons for the use of the public;
+(c)
+to provide and maintain appliances for extinguishing ﬁres, and water-buckets, pipes, ﬁre escapes
+and other implements for safety or use in case of ﬁre;
+(d)
+to undertake the abatement of ﬁre and the prevention of the spread of it and for such purposes to
+enter any premises;
+(e)
+to design the layout of streets, building areas and other areas, and to provide for and authorise the
+adoption of such measures with respect to expropriation or limitation of user, and with respect to
+the assessment and time of payment of compensation, as the authority may consider necessary
+or desirable for the purpose of the convenient design and construction of such layouts; save that
+before any layout is made, the plan or plans of such layout or alteration shall be submitted for the
+approval of the Minister;
+11
+Cap. 16
+12
+Cap. 76
+13
+Cap. 16
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+28
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(f)
+to plant trees in any street and to erect tree guards to protect such trees; save that the streets shall
+not thereby be unduly obstructed;
+(g)
+with the approval of the Minister to engage in any form of municipal trading or industry;
+(h)
+with the approval of the Minister to engage in any form of transport service;
+(i)
+to provide for the imposition and ﬁxing of charges to be paid in respect of services rendered by the
+authority;
+(j)
+to provide for the licensing of building surveyors and for the examination of candidates for licences
+or otherwise for ensuring their technical ability, for the professional conduct of such building
+surveyors, for the cancellation of licences in cases of misconduct and for the scale of fees chargeable
+by licensed building surveyors for services rendered;
+(k)
+to provide for the establishment and management of a provident fund for the beneﬁt of the
+servants or any class of servant of the authority;
+(l)
+to appropriate particular routes, roads and streets to the use of public vehicles employed in the
+transport services undertaken and conducted by the authority, to the exclusion of the use of such
+routes, roads and streets by other public vehicles plying for passenger hire; save always that no such
+appropriation shall substantially affect to its detriment trafﬁc proceeding to or from places outside
+the limits of the area of the authority;
+(m)
+to provide for the control, management and treatment of domestic animals;
+(n)
+to prohibit or regulate the establishment and conduct of markets other than public markets
+established by the authority;
+(o)
+to prohibit or regulate the hawking of wares of the erection of stalls on or near any street;
+(p)
+to provide for the control and management of cinemas, theatres, circuses, dance-halls and places of
+public entertainment generally;
+(q)
+to provide for the care and welfare of the aged and destitute;
+(r)
+to provide for the control, use and licensing of vehicles other than motor vehicles;
+(s)
+to provide for the establishment and maintenance of regional schools;
+(t)
+to open and operate banking accounts with any authorised bankers;
+(u)
+to provide for the construction, leasing, sale and control of houses;
+(v)
+to undertake works and measures for or in connection with any local government purposes.
+[s. 59]
+67.
+Power to acquire land
+(1)
+Any urban authority may, by agreement, and with the prior approval of the Minister, acquire
+any land or right over of to the use of any land, within or without its area of jurisdiction, for the
+purposes of any of its functions.
+(2)
+For the purposes of any of its functions under this Act or any other written law, any urban authority
+may, with the prior approval of the Minister—
+(a)
+request the President to exercise the powers to acquire land conferred on him under the
+Land Acquisition Act 14, in respect of any land whether within or without the area of its
+jurisdiction;
+14
+Cap. 118
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+29
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(b)
+request the President to exercise the power conferred on him by the Land Act 15 to revoke a
+right of occupancy in respect of the land concerned.
+(3)
+Where the President agrees to any request made to him under paragraph (a) or (b) of subsection (2),
+the purpose for which the urban authority has made the request shall be deemed to be—
+(a)
+a public purpose for the purposes of the Land Acquisition Act 16; and
+(b)
+good cause for the revocation of a right of occupancy within the meaning of section 10 of the
+Land Act 17.
+(4)
+All expenses and compensation incurred in respect of acquisition of any land by the President or
+the revocation of any right of occupancy under this section shall be paid by the President; the urban
+authority concerned shall pay to the President the sum as the President may determine; and the
+rights in the land so acquired shall be granted to that authority on such terms and conditions as the
+President may determine.
+[s. 60]
+68.
+Power to let and mortgage land and charge rents
+Subject to this Act and to any other written law in force in relation to the acquisition, use of land and
+disposition of land, a local government authority may, with the approval of the Minister—
+(a)
+exchange, let, mortgage or charge any land or premises in its ownership or disposition; and
+(b)
+charge rent or fees in respect of the occupation, use or hire of any such land or premises.
+[s. 61]
+69.
+Power to accept gifts
+An urban council may accept, hold and administer any gift of property for any public purpose, or for the
+beneﬁt of the inhabitants of the area or any part of it, and may execute any works, including works or
+maintenance and improvement, incidental or consequential to the exercise of the powers conferred by this
+section.
+[s. 62]
+70.
+Power to contract
+(1)
+Subject to subsection (2), an urban council may enter into any contract necessary or desirable for
+the discharge of any of its functions under this Act.
+(2)
+No urban authority shall enter into any contract for supply of goods or materials or the execution
+of any works or the provision of any services without complying with the procedure of competitive
+tendering and other procedures set out in the Local Government Finances Act 18.
+15
+Cap. 113
+16
+Cap. 118
+17
+Cap. 113
+18
+Cap. 290
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+30
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(3)
+Any contract made by an urban authority shall be made in accordance with the standing orders
+of the authority or, if no provision in them relates to the making of contracts, in accordance with
+the directions of the Minister and, in the case of contracts for the supply of goods and materials or
+for execution of works to the value of shillings ten thousand or more, the standing orders or the
+directions shall—
+(a)
+require that notice of the intention of the authority to enter the contract shall be published
+and tenders invited; and
+(b)
+regulate the manner in which the notice shall be published and tenders invited; and
+(c)
+regulate the manner in which the notice shall be published and tenders given, but any urban
+authority may lawfully enter into a contract without publishing notice of the intention to
+enter into it in accordance with the requirements of its standing orders.
+(4)
+A person entering into a contract with an urban authority shall not be bound to enquire whether
+the entering by the authority into the intended contract complies with the standing orders of the
+urban authority and all contracts entered into by an urban authority, if otherwise valid, shall have
+full force and obligations of the authority under them, notwithstanding the standing orders or
+directions not having been complied with.
+[s. 63]
+71.
+Power to insure
+An urban authority may insure against risks of any type.
+[s. 64]
+72.
+Power to write off arrears of revenue, cash and stores
+(1)
+Subject to subsection (2), an urban authority may by resolution authorise the writing off as an
+irrecoverable debt in regard to which no further proceedings need be taken, of any sum due or
+payable to the authority from or by any person on the ground of the apparent irremediable poverty
+of that person or for other sufﬁcient cause.
+(2)
+No sum shall be written off by an urban authority as an irrecoverable debt without the prior
+approval of the Regional Commissioner, if it exceeds in any one case such amount as may be
+prescribed by the Regional Commissioner in respect of that authority, or if by so writing it off, the
+total sum written-off by that district council in that ﬁnancial year would exceed such amount as
+may be prescribed by the Regional Commissioner in respect of that district council.
+(3)
+Subject to subsection (4), an urban authority may, by resolution, authorise the writing off of
+deﬁciencies of cash or stores.
+(4)
+No deﬁciency shall be written-off by any authority without the prior approval of the Regional
+Commissioner if it exceeds in value any amount which may be prescribed by the Regional
+Commissioner for that council or if, by so writing it off, the total value of the deﬁciencies written
+off by that authority in that ﬁnancial year would exceed any amount which may be prescribed by the
+Regional Commissioner in respect of that authority.
+(5)
+Where the urban council is aggrieved by any of the decisions made by the Regional Commissioner
+under this section it may appeal to the Minister whose decision in the matter shall be ﬁnal.
+[s. 65]
+73.
+Power to charge fees
+(1)
+Subject to this Act and to any other written law, an urban authority may charge fees for any service
+or facility provided by it or for any licence or permit issued by the authority under this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+31
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(2)
+Subject to the prior approval of the Regional Commissioner, an urban authority may for good cause
+authorise the remission of any fees or other charges imposed under the provisions of this Act or any
+rules or by-laws made by or in respect of the authority under this Act.
+[s. 66]
+74.
+Duties of Director in respect of offences
+(1)
+Without prejudice to the generality of section 59 a Director shall—
+(a)
+on receiving information that any person in respect of whom the functions of the authority
+are exercisable, has committed an offence for which he may be arrested without a warrant of
+arrest shall order that and forthwith taken before a magistrate of court having jurisdiction
+over that person;
+(b)
+on receiving information that property of any description which has been stolen, whether
+within or outside the area of the urban authority, is within that area, shall cause that
+property to be seized and detained pending the order of the magistrate having jurisdiction in
+the matter and shall report the seizure and detention to that magistrate.
+(2)
+For the purposes of any of the powers of arrest conferred by this section, a Director shall have and
+may exercise and perform all the powers and duties which are by law conferred or imposed upon
+police ofﬁcers.
+(3)
+Where a director exercises the powers conferred on, him by this section in abuse of the authority
+of his ofﬁce, then, he as well as any other person involved in procuring the director to exercise the
+power in abuse of authority commits an offence and may be proceeded against in accordance with
+section 96 of the Penal Code 19.
+[s. 67]
+75.
+Duty of persons to appear before Director
+(1)
+Without prejudice to the generality of section 59 and 74, a Director may in writing require any
+person in respect of whom the functions of the authority are exercisable to appear before him for
+any of the purposes of this Act, and it shall be the duty of every person, when so directed, to attend
+before the Director.
+(2)
+Any person who, when lawfully required to attend before the Director pursuant to subsection (1),
+without reasonable excuse neglects, refuses or fails to attend as and when directed, commits an
+offence against this Act.
+(3)
+Any person acting on and in accordance with instructions lawfully given by a Director pursuant to
+this section shall be deemed to be empowered to do all that may reasonably be necessary to give
+effect to those instructions.
+[s. 68]
+76.
+The Courts
+The courts which shall have jurisdiction in relation to the area of an urban authority for the purposes of
+this Act shall be such competent courts as are or may be established by or under the written law relating to
+the establishment and powers of magistrates and other courts of Mainland Tanzania.
+[s. 69]
+19
+Cap. 16
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+32
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+C – Functions of the city council established subject to section 8 (s. 77)
+77.
+Functions of the city council
+The Functions of the city council shall be:
+(a)
+to co-ordinate the powers and functions of the urban authorities regarding infrastructure and land
+use planning;
+(b)
+to prepare a coherent city-wide framework for the purpose of enhancing sustainable development;
+(c)
+to promote co-operation between the city council and, or amongst local government authorities
+within the city area;
+(d)
+to deal with all matters in which there is an interdependency among the urban authorities;
+(e)
+to support and facilitate the overall functioning and performance of the urban authorities;
+(f)
+to provide peace and security and emergency services such ﬁre prevention and control, ambulance
+and police;
+(g)
+to perform such other functions as may be agreed upon between the City Council and other urban
+authorities; and
+(h)
+to perform major functions relating to protocol and ceremonies.
+[s. 69A]
+D – Powers of Minister (ss. 78-87)
+78.
+Discharge of duty of Minister under section 4
+For the purposes of discharging the responsibility in relation to local government imposed on him by
+section 4 of this Act, the Minister may, in addition to all other powers conferred on him by or under this
+Act—
+(a)
+subject to the provisions of any written law in that behalf cause modiﬁcations to be made in the
+development plans of any person or body of persons engaged in activities connected with or
+affecting the development and growth of local government authorities;
+(b)
+seek and secure modiﬁcations in the educational or training and development plans of any
+institution so as to facilitate the proper education and training of manpower for the stafﬁng of local
+government institutions;
+(c)
+subject to this Act and to any other written law in that behalf, do any other act or thing which in his
+opinion is designed to or may further the promotions of efﬁcient and democratic local government,
+having regard at all times to the national interests and the interests of the people of the United
+Republic.
+[s. 70]
+79.
+Power to enforce performance of functions
+(1)
+The Minister shall have power to take all measures which in his opinion are necessary, desirable
+or expedient for the enforcement of the performance by every urban authority of the functions
+conferred and the duties imposed on it by this Act, and may for that purpose invoke any of the
+powers vested in him by the provisions of this Part, subject to the other provisions of this Act or any
+other written law.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+33
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(2)
+Without prejudice to the generality of the discretion of the Minister in the exercise of his power
+under this section, the Minister shall order an inquiry to be conducted into the affairs of an urban
+authority before taking any measure of the nature referred to in subsection (1)—
+(a)
+where a new scheme proposed by an urban authority and requiring the approval of the
+Minister arouses serious local opposition or administrative doubts;
+(b)
+where the Minister is not fully convinced that an urban authority is conducting all its affairs
+satisfactorily;
+(c)
+where it is necessary that mute disputes or dissatisfaction about local administration be
+properly and fully aired; or
+(d)
+where it is proposed that changes be made in the boundaries of an urban authority or
+authorities or any area within its jurisdiction, so as to satisfy himself that there is among
+the inhabitants of and residents in the area concerned a general wish, or concurrence in the
+proposal, that the intended boundary variations be effected.
+[s. 71]
+80.
+Inquiries relating performance of functions
+(1)
+Notwithstanding the generality of the powers conferred on the Minister by to sections 81, 83 and
+84, he shall before taking any measure which is punitive or censorial in nature against an urban
+authority or any member or ofﬁcer of it as a consequence upon the failing or being cause to fail to
+satisfactorily perform its functions under this Act, cause an inquiry to be conducted into the matter.
+(2)
+For the purpose of an inquiry ordered to be conducted under this section, the Minister may appoint
+a person or a committee of persons to conduct the inquiry and to report to him the ﬁndings of the
+inquiry; and any such person or committee shall have and exercise such powers and enjoy all rights
+which are vested in a commission of inquiry constituted under the Commissions of Inquiry Act 20.
+[s. 72]
+81.
+Power to transfer functions
+Subject to the following provisions of this Part, where the Minister is satisﬁed, after inquiry under section
+80, that any urban authority is unable or has failed to exercise a particular function or all functions
+conferred upon it by this Act, he may transfer the power to perform that or those functions to such other
+person or body of persons as he may, by order published in the Gazette, specify.
+[s. 73]
+82.
+Expenses in respect of transferred functions
+Where any of the functions of an urban authority are transferred to any person or body of persons under
+section 81, the expenses incurred by that person or body of persons in discharging those functions shall be
+a debt due from the authority concerned to that person or, as the case may be, body of persons.
+[s. 74]
+83.
+Power to dissolve authority prematurely
+(1)
+If, after inquiry, the Minister is satisﬁed that any urban authority has made default in the
+performance of any functions conferred or imposed upon it by this Act or any other written law
+20
+Cap. 32
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+34
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+for the time being in force, he may make an order, to be published in the Gazette, declaring the
+authority to be in default and may, by the same or any other order—
+(a)
+for the purpose of removing the default, direct the authority to perform its functions in a
+manner and within such times as may be speciﬁed in the order; or
+(b)
+transfer to such person or body of persons as he may deem ﬁt such of the functions of the
+authority in default as may be speciﬁed in the order.
+(2)
+If an urban authority in respect of which an order has been made under paragraph (a) of subsection
+(1) fails to comply with any requirement of the order within the time or times speciﬁed for
+the requirement to be complied with, the Minister may make an order under paragraph (b) of
+subsection (1).
+(3)
+Where an order made under paragraph (a) of subsection (1) involves default in the performance
+of any or a majority of, or the basic functions of the authority, the Minister may, by the same or
+a subsequent order, dissolve or suspend the authority for such time as he may think ﬁt, from the
+performance of its functions as may be speciﬁed in the order and, where he dissolves the authority
+he shall specify a date, being not later than six months from the date of dissolution, for the holding
+of elections to constitute a new authority, or nomination for re-election.
+(4)
+Every order made under this section shall be laid before the Assembly at its next meeting following
+the making of the order.
+(5)
+Any person or body of persons to whom any of the functions of an urban authority are transferred
+under this section shall, when performing the functions and in respect of them, be deemed to
+be that authority for the purposes of this Act, and when so acting, shall have all the powers and
+immunities of that authority, including the power of afﬁxing its ofﬁcial seal.
+[s. 75]
+84.
+Power to dissolve councils in default
+(1)
+Without prejudice to the powers conferred upon him by the preceding provisions of this Part, where
+the Minister is satisﬁed that any urban authority has failed to comply with any of the provisions of
+this Act or any other written law, or has conducted its affairs in a manner incompatible with any
+of the provisions of this Act or any other written law, whether or not such failure or such conduct
+amounts to default by the authority in the performance of any function conferred or imposed
+upon the authority by or under this Act or any other written law, he may, by order published in the
+Gazette, dissolve the authority, and may, by the same or a subsequent order, transfer to such person
+or body of persons as he may think ﬁt all or any of the functions of the authority so dissolved.
+(2)
+Any person or body of persons to whom any of the functions of any urban authority have been
+transferred under subsection (1) shall, when performing those functions and in respect of them,
+be deemed to be that authority for the purposes of this Act and when so acting shall have all the
+powers and immunities of that authority, including the power of afﬁxing its ofﬁcial seal.
+(3)
+An order made under this section dissolving an urban authority shall not have effect so as to
+invalidate any act, matter or things validly done or omitted to be done by the authority or by any
+person or body of persons on its behalf and every licence, registration or permit lawfully issued,
+made or granted by the authority or by any person or body of persons on its behalf and still in
+force on the date of dissolution of the authority shall continue in force for the period speciﬁed in
+the licence, registration or permit unless it is sooner lawfully surrendered, forfeited, suspended,
+revoked or cancelled.
+[s. 76]
+85.
+Delegation of powers of Minister
+(1)
+The Minister may, by notice published in the Gazette, depute any person by name or by ofﬁce to
+exercise or perform on his behalf, subject to such conditions, exceptions, and qualiﬁcations as
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+35
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+may be speciﬁed in the notice, any of the powers and duties conferred upon him with respect to
+urban authorities which he may specify, other than the power conferred by section 4, the power to
+establish authorities, the power to make any rules or regulations, or give directions to authorities
+and the power to dissolve authorities, and upon such delegation or from the date speciﬁed in
+the notice, the delegate may exercise those powers and perform the duties, subject to the said
+conditions, exceptions or qualiﬁcations.
+(2)
+The Minister may similarly revoke any such notice and may exercise any powers or perform any
+duties conferred upon him by this Act notwithstanding the delegation by him of those powers or
+duties.
+[s. 77]
+86.
+Supply of information
+It shall be the duty of every urban authority to furnish the Minister and the Regional Commissioner with
+information as he may require in relation to his functions under this Act.
+[s. 78]
+87.
+Powers of Regional and District Commissioner
+In relation to the exercise of powers and performance of functions of local government authorities
+conferred by this Act, the role of the Regional Commissioner and of the District commissioners shall be to
+investigate the legality when questioned of actions and decisions of local government authorities within
+their areas of jurisdiction and to inform the Minister or take such other appropriate action as may be
+required.
+[s. 76A]
+Part VI – Legislative powers (ss. 88-97)
+88.
+Delegation of legislative authority
+The legislative authority in relation to all matters and things within the area of each urban authority is
+delegated to the urban authority concerned, and shall be exercised in respect of any matter or thing in
+accordance with the provisions of this Part and subject always to the provisions of any written law relevant
+to that matter or thing.
+[s. 79]
+89.
+Power of urban authorities to make by-laws
+(1)
+Every urban authority may, subject to the consent of the Minister, make by-laws for the carrying
+into effect and for the purposes of any function conferred on it by virtue of this Act or any other
+written law.
+(2)
+Any by-law made by an urban authority under this section shall be read and construed subject to
+this Act and to any other written law, and nothing in this Act shall be deemed to empower any
+urban authority to make any by-law over-riding or derogating from or inconsistent with any other
+written law in force in the United Republic in relation to the area of that urban authority.
+(3)
+By-laws made under this section may be made to apply to the whole of the area of jurisdiction of
+an urban authority of any part of it, and the power to make by-laws conferred by this section shall
+include power to make different by-laws in respect of different parts of the area of jurisdiction of an
+urban authority.
+[s. 80]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+36
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+90.
+Procedure where urban authority makes by-laws
+(1)
+Subject to the following provisions of this section where urban authority proposes to make any
+by-laws, it shall, at least two weeks before the meeting of the authority, at which it is proposed to
+consider the by-laws, give notice to the inhabitants of the area of its jurisdiction of its intention,
+in such manner as may most probably bring the notice to the attention of all persons likely to be
+affected by the by-laws indicating the precise purport of the by-laws proposed, and calling upon all
+interested persons within the area to lodge any objections or representations in writing with the
+authority within such time as may be prescribed.
+(2)
+If, upon the expiration of the notice, or not less than three days before the authority's meeting
+at which it is intended to consider the proposed by-laws, no objections or representations are
+received, or no person raising an objection satisﬁes the council that there is no need for the by-
+laws to be made, the authority shall proceed to make the by-laws proposed, taking into account any
+other kind of objections or representations made.
+(3)
+After any by-law or by-laws has or have been made or amended by the authority, the by-law, by-
+laws or amendment shall be submitted for the approval of the Minister, together with—
+(a)
+a copy of the minutes of the meeting of the authority at which the by-law or amendment was
+adopted;
+(b)
+a certiﬁcate by the Director that the preceding provisions of this section have been complied
+with;
+(c)
+copies of any objections against the adoption of the by-law, by-laws or amendment
+which may have been lodged in writing with the authority, or, if none have been lodged, a
+statement to that effect.
+(4)
+Where any objection has been lodged and has not been withdrawn, the Minister may approve, alter
+or reject any by-law, by-laws or amendment and consent to the by-law, by-laws or amendment so
+submitted to him.
+(5)
+Upon approval being given by the Minister to any by-law, by laws or amendment, with or without
+alteration pursuant to subsection (4), the by-law, by laws or amendment shall be published in the
+Gazette, and shall have full force of law within the area of the urban authority from the date of
+publication or the date of commencement speciﬁed in the by-law, by laws or amendment.
+[s. 81]
+91.
+Power of Minister to make uniform by-laws
+Where in the opinion of the Minister, it is necessary or desirable, for the purposes of the better
+development and fostering of the system of local government in urban authorities, that—
+(a)
+a certain by-law not involving any local variation be made by or in respect of all urban authorities;
+or
+(b)
+uniform by-laws regarding a speciﬁc subject or subjects is or are needed for all authorities or a
+category of them, he may, subject to section 92, make the required by-laws which shall come into
+operation upon publication in the Gazette or on such date as may be speciﬁed in the by-laws.
+[s. 82]
+92.
+Procedure where Minister makes uniform by-laws
+(1)
+No by-laws shall be made by the Minister pursuant to section 91 unless the provisions of this
+section have been complied with.
+(2)
+Where the Minister proposes to invoke the power conferred by section 91 to make uniform by-laws
+in respect of all or a category of urban authorities, he shall, at least two months before making
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+37
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+the by-laws by notice published in the Gazette and in any national newspaper or, as the case may
+be, any newspaper circulating in the area of the urban authorities or category of urban authorities
+proposed to be made, give notice of his intention, indicating the precise purport of the intended
+by-laws, and shall call upon all interested authorities affected, and persons within the area of
+jurisdiction of those urban authorities, to lodge any objections in writing with him in a manner and
+within such time as may be prescribed; and an urban authority may request that it be permitted to
+appear and be heard by the Minister.
+(3)
+Every urban authority which lodges an objection pursuant to subsection (2) shall, on request
+made to the Minister, be entitled to appear, by representatives, before the Minister and make
+representations further clarifying its objections, and the Minister shall not make or apply the
+proposed by-laws to any authority if its objections are upheld by him or until after the reasons for
+the rejection of any of its objections have been furnished in writing to that urban authority or its
+representative.
+(4)
+If, upon the expiration of the notice, no objections or representations have been received from
+any authority or any authority in the category of the urban authorities concerned, or no urban
+authority raising an objection satisﬁes the Minister that special provision should be made for that
+authority in the proposed by-laws or that it should be excluded from the application or any of their
+provisions, the Minister shall proceed to make the by-laws as intended, which shall come into
+operation upon publication in the Gazette or on a date speciﬁed in the by-laws.
+[s. 83]
+93.
+By-laws may impose special conditions
+(1)
+Any by-laws made under this Part may prescribe reasonable fees, charges and tariffs in relation to
+any act to be done or any licence, permit or other instrument or document granted or issued under
+them, and may require acts or things to be performed or done to the satisfaction of a prescribed
+person, and may empower a prescribed person to issue orders to any other person requiring acts
+or things to be performed or done, imposing conditions and prescribing periods and dates upon,
+within or before which such acts or things shall be performed or done or the conditions shall be
+fulﬁlled.
+(2)
+Any by-law made under this Act may confer upon an urban authority, and its ofﬁcers or employees
+powers of inspection, inquiry and execution of works as may be reasonably necessary for the proper
+carrying out of its enforcement.
+[s. 84]
+94.
+By-laws regulating building in urban authorities
+(1)
+Without prejudice to the generality of the power of authorities to make by-laws, an urban authority
+may make by-laws for the control, under permit or otherwise, of the construction of buildings
+and other structures and of the execution of work on existing buildings and structures and may by
+such by-laws, prescribe the conditions subject to which the construction of buildings and other
+structures and the execution of work on existing buildings and structures, may be undertaken and
+carried out.
+(2)
+In pursuance of subsection (1), an urban authority may make by-laws—
+(a)
+for the making and maintenance of passages, lanes and roads for the purpose of giving access
+to premises;
+(b)
+for the space about new buildings and buildings which are to be extended or altered, so as to
+ensure free circulation of air;
+(c)
+for building lines and the layout of buildings;
+(d)
+for the level of the ground ﬂoor of buildings;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+38
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(e)
+for the lighting and ventilation of buildings, the height of buildings and the dimension of
+rooms and corridors;
+(f)
+for reducing the risk of ﬁre in buildings and ensuring sufﬁcient means of exit from new or
+extended or altered buildings in the event of ﬁre;
+(g)
+preventing the construction of buildings and other structures which would be a
+disﬁgurement to the urban area or neighbourhood or not be in keeping with the architectural
+character of the neighbourhood and the execution of any work which would tend to make
+existing buildings and structures a disﬁgurement to the area or neighbourhood or not be in
+keeping with the architectural character of the neighbourhood;
+(h)
+respecting the repair and renovation of buildings and other structures, and compelling
+necessary repairs and renovations to buildings and other structures to be carried out;
+(i)
+for the certiﬁcation of dwelling-houses as having been constructed in accordance with the
+requirements of by-laws made under this section as condition precedent to the habitation;
+(j)
+respecting the construction of hoardings and similar structures and temporary buildings;
+(k)
+for the use of proper buildings, scaffolding, hoarding, machinery and appliances in
+connection with the construction, extension, alteration, repair and renovation of buildings
+and other structures;
+(l)
+prescribing the conditions to be satisﬁed by a site for any building or for any class of
+building;
+(m)
+respecting the provision of sanitary arrangements and conveniences of or in connection with
+new, extended or altered buildings;
+(n)
+for cutting into, laying open and pulling down any work suspected to have been executed in
+contravention of any by-law made under this section or any permit granted under any such
+by-law;
+(o)
+for the designations of streets as residential streets or shopping streets or business streets,
+and prescribing special requirements to be satisﬁed by buildings constructed;
+(p)
+for the drainage of streets, lands, compounds and new buildings;
+(q)
+respecting the level, width and construction of streets;
+(r)
+regulating or prohibiting the construction of wells;
+(s)
+respecting the period of duration of any permit provided for under any regulations made
+under this section and the extension of period, and for the revocation of permit if the
+construction of the building or execution of the work to which it relates is not begun within a
+time speciﬁed in such permit;
+(t)
+for the refusal of a permit to an applicant who has not completed a building or any work
+under a permit previously granted to him;
+(u)
+prescribing the forms to be used;
+(v)
+prescribing the fees to be paid in respect of any matter or thing prescribed by by-laws made
+under this section;
+(w)
+for matters connected with or incidental to the preceding matters.
+(3)
+The authority may further provide provisions as it may think necessary to the giving of notices, as
+to the deposit of loans, sections and speciﬁcations and other particulars by persons intending to lay
+out streets or to construct, extend, alter, repair and renovate buildings, for inspection by ofﬁcers in
+the manner as the provisions may specify and for the maintenance of building agents on the sites of
+works, and the keeping of proper plans.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+39
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(4)
+The by-laws may be made with respect to the area of the authority generally, or with respect to
+particular areas, buildings or works in the area of the urban authority.
+[s. 85]
+95.
+Evidence of by-laws made by urban authorities
+(1)
+Subject to subsection (2), a copy of a by-law purporting to be made by an urban authority upon
+which is endorsed a certiﬁcate purporting to be signed by the Chairman or other ofﬁcer of the
+authority authorised by the urban authority in that behalf, stating—
+(a)
+that the by-law was made and published by the urban authority in the manner required by
+this Act;
+(b)
+that the copy is a true copy of the by-law;
+(c)
+that on a speciﬁed date the by-law was duly approved by the Minister and came into
+operation on a speciﬁed date,
+shall be admitted in evidence in any court without further proof, and the certiﬁcate shall be
+evidence of the facts stated in it without further proof, and without proof of the handwriting or
+ofﬁcial position of the person purporting to sign the certiﬁcate.
+(2)
+Nothing in this section shall be construed as derogating from any provisions of the Evidence Act
+21 operating to permit a court to take cognizance of any by-laws without its due making being
+established by adduction of evidence.
+[s. 86]
+96.
+Copy of by-laws to be deposited at ofﬁces of urban authorities
+(1)
+A copy of every by-law made in accordance with this Part shall be kept at the ofﬁce of the urban
+authority by whom it was made or, as the case may be, in relation to which it is applicable, and shall
+at all reasonable times be open to inspection by the public free of charge, and a copy of it may be
+furnished on application, to any person affected by it on payment of such sum as the authority may
+determine.
+(2)
+An urban authority shall send a copy of every by-law made by it to every person or body of persons
+exercising jurisdiction in the area of the authority and to every ward committee to which the by-
+laws applies.
+(3)
+Any person, body of persons or ward committee which receives a copy of a by-law under this section
+shall deposit it at its ofﬁces and the copy so deposited shall be open to inspection by the public free
+of charge.
+[s. 87]
+97.
+Penalties for breach of by-laws
+(1)
+An urban authority may, in the by-laws it makes, annex to the breach of any by-law or any order
+made under it a ﬁne, not exceeding ﬁfty thousand or a term of imprisonment not exceeding twelve
+months or both and may subject to the limitations, annex different ﬁnes and different terms of
+imprisonment for successive or continuous breaches of any by-law.
+(2)
+Where any person is convicted of failing to comply with, or contravening, any conditions subject
+to which a licence or permit has been granted to him under the provisions of any by-law made
+under the provisions of this Act, the court may, in addition to, or in substitution for, any penalty
+21
+Cap. 6
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+40
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+prescribed by that by-law, cancel the licence or permit in respect of which the offence has been
+committed.
+(3)
+Any by-law may provide that in addition to any penalty, any expense incurred by the urban
+authority in consequence of any breach of that by-law or in the execution of any work directed by
+that by-law to be executed by him shall be paid by the person committing the breach of failing to
+execute the work and may be recoverable summarily as a civil debt.
+(4)
+The Director may, where he is satisﬁed that any person has committed an offence under any by-
+laws made under this Act, by order under his hand compound offence by requiring such person to
+make payment of a sum of money;
+Provided that—
+(a)
+such sum of money shall not be more than the maximum ﬁne provided for such offence and
+the whole of the amount of any levy or penalty due from such person;
+(b)
+the power conferred by this subsection shall only be exercised where the person admits in
+writing that he has committed the offence;
+(c)
+the Director shall give to the person from whom he receives such sum of money an ofﬁcial
+receipt therefor.
+[s. 88]
+Part VII – Provisions relating to legal proceedings (ss. 98-119)
+98.
+Offences
+Where any matter or thing is directed or prohibited to be done by or under this Act, or where any authority
+is given by this Act to any person to direct or prohibit anything or matter to be done, then if the act or
+thing directed to be done remains undone or if the prohibited act or thing is done, every person offending
+against the direction or prohibition shall in every such case be committing an offence against this Act or,
+as the case may be, the subsidiary legislation made under it.
+[s. 89]
+99.
+Powers of entry
+Subject to this Act, any ofﬁcer or employee of an urban authority duly authorised in that behalf, may at all
+reasonable times enter into or upon any land, building, premises or vessel within the area of the authority
+for the purposes carrying out any inspection, inquiry or the execution of works under the provisions of this
+Act or any by-law, regulation, rule or order made by or for the authority.
+[s. 90]
+100.
+Powers of arrest
+(1)
+Subject to subsection (3), any police ofﬁcer may arrest without warrant any person who commits
+any offence against this Act or any by-law or other subsidiary legislation made under it and any
+Director of Ward Secretary may arrest without warrant any person who in his presence, commits an
+offence against any by-law made by an urban authority.
+(2)
+Subject to the provisions of subsection (3), any ofﬁcer or employee of an urban authority in uniform
+and authorised in writing for the purpose by a Regional or District Commissioner, may arrest
+without warrant any person who in his presence commits any offence against any by-law of an
+urban authority made under this Act, and may, subject to the directions of the Regional or District
+Commissioner in question, detain that person as it may be reasonably necessary to deliver him
+before a court to be dealt with according to law.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+41
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(3)
+The powers conferred by subsections (1) and (2) shall only be exercised if the person proposing to
+arrest or detain any person has reasonable grounds for believing that that person will not attend a
+court in response to any process issued against him.
+[s. 91]
+101.
+Offence to obstruct
+Any person who—
+(a)
+wilfully obstructs any member of an urban authority or any of its ofﬁcers or employees in the
+execution of his duty;
+(b)
+being the occupier of any premises, prevents the owner of the premises, his agent or the person
+receiving rent for the premises from complying with any of the requirements of the authority;
+(c)
+being the occupier of any premises, on demand refuses or wilfully omits to disclose or wilfully
+misstates the name of the owner of the premises, his agent or the person receiving rent for the
+premises,
+commits an offence and shall be liable on conviction to a ﬁne not exceeding ﬁfty thousand shillings or to
+imprisonment for a term not exceeding three months or both.
+[s. 92]
+102.
+Penalty for unqualiﬁed person sitting or voting
+(1)
+Any person who—
+(a)
+having been elected or appointed as a member of an urban authority but not having been,
+at the time when he was elected or appointed, qualiﬁed to be so elected or appointed, sits or
+votes in the authority; or
+(b)
+sits or votes in an authority after his seat has become vacant or he has become disqualiﬁed
+from sitting or voting in it,
+knowing or having reasonable grounds for knowing, that he was so disqualiﬁed, or that his seat has
+become vacant, as the case may be, shall be liable to a penalty not exceeding ﬁfty thousand shillings
+for every day upon which he so sits or votes.
+(2)
+Such penalty shall be recoverable by action at the suit by the urban authority concerned.
+(3)
+The provisions of this section shall not apply in the case of any disqualiﬁcation from voting arising
+under the provisions of this Act regarding duty of members not interested in contracts.
+[s. 93]
+103.
+General penalty
+Any person who commits any offence against the provisions of this Act shall, for every such offence, be
+liable on conviction to the penalty expressly prescribed by this Act and, if no such penalty is prescribed, to
+a ﬁne not exceeding ﬁfty thousand shillings or to imprisonment for a term not exceeding three months or
+to both.
+[s. 94]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+42
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+104.
+Books to be prima facie evidence of sums due
+The books and register of any urban authority and any extracts from them certiﬁed by the Chairman or
+other ofﬁcer authorised in that behalf by the authority shall, in any proceeding for the recovery of any
+amount alleged to be due to the authority, be prima facie evidence of the amounts so due.
+[s. 95]
+105.
+Contravention by company or partnership
+Where any offence against any provision of this Act is committed by a company or partnership, every
+director, manager, secretary or other person having the management or control, in Mainland Tanzania, of
+the business or property in the case of a company, and every such person and each partner in the case of a
+partnership, shall severally be liable to be prosecuted and punished for the offence in like manner as if he
+had himself committed the offence, unless the act or omission constituting the offence took place without
+his knowledge, consent or connivance, but nothing in this section shall be deemed to exempt from liability
+any other person guilty of any such offence.
+[s. 96]
+106.
+Notice of suits
+(1)
+No suit shall be commenced against an urban authority until one month at least after written notice
+of intention to commence the suit has been served upon the authority by the intending plaintiff or
+his agent.
+(2)
+The notice served under this section shall state the cause of action, the name and place of abode of
+the intending plaintiff and the relief which he claims.
+[s. 97]
+107.
+Limitation of suits against authorities
+Nothing in this Act shall prejudice the right of an urban authority to rely upon any written law relating to
+the limitation of time for bringing proceedings.
+[s. 98]
+108.
+Mode of service on authority
+(1)
+Subject to subsection (2), the notice referred to in section 106 and any summons, notice or other
+documents required or authorised to be served on an authority shall be served by delivering it to,
+or by sending it by registered post addressed to the Chairman or the chief executive ofﬁcer of the
+authority at the principal ofﬁce of that authority.
+(2)
+The court may with regard to any particular suit or document order service on the authority to be
+effected otherwise, and in that case service shall be effected in accordance with the terms of the
+order.
+[s. 99]
+109.
+Appearance of authority in legal proceedings
+Subject to general instruction given by the Attorney General, in any prosecution by or on behalf of an
+urban authority in any court, and in any civil case or matter in a court in which an authority is a party, the
+authority may be represented by any ofﬁcer or employee duly authorised in that behalf by the authority,
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+43
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+notwithstanding that that ofﬁcer or employee is not an advocate within the meaning of the Advocates Act
+22.
+[s. 100]
+110.
+Trial of persons
+Save as is otherwise expressly provided, any person accused of an offence against this Act or any
+subsidiary legislation made under it may be tried by any court of competent jurisdiction.
+[s. 101]
+111.
+Preservation of jurisdiction of courts
+No court shall be precluded from trying an offence under this Act by reason only that the offence, if
+committed, was a breach of an order, resolution, by-law or rule issued or made by a member or members
+of the courts as a member or members of any urban authority or by reason only of the fact that the
+proceedings have been instituted by or on behalf of any member or ofﬁcer of or agent for an authority.
+[s. 102]
+112.
+Appeals
+All appeals by or against an urban authority shall, depending on the court of original jurisdiction in any
+particular matter, be brought before and heard by a competent court exercising appellate jurisdiction.
+[s. 103]
+113.
+Description of property
+Wherever in any criminal process or proceeding it is necessary to refer to the ownership or description of
+property belonging to or under the management of an urban authority, the property may be described as
+the property of the authority.
+[s. 104]
+114.
+Burden of proof as to who the occupier is
+If for any purpose or in any proceeding under this Act, a question arises as to whether any person is or is
+not the occupier of any tenement or building, the burden of proof that such person is not the occupier of
+the tenement or building shall be on the person who alleges that that person is not the occupier, and that
+person shall be deemed to be the occupier unless the contrary is shown.
+[s. 105]
+115.
+Name of authority need not be proved
+In any proceedings instituted by or on behalf of an urban authority it shall not be necessary to prove the
+corporate name or name of the authority or the constitution or the limits of its area.
+[s. 106]
+22
+Cap. 341
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+44
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+116.
+Service of notice by authority
+(1)
+Subject to this section, any notice, order or other document required or authorised by this or any
+other Act to be served by or on behalf of an urban authority or by an ofﬁcer of the authority, on any
+person shall be deemed to be duly served—
+(a)
+where the person to be served is a company, if the document is addressed to the secretary of
+the company at its registered ofﬁce or at its principal ofﬁce or place of business, and is either
+—
+(i)
+sent by registered post; or
+(ii)
+delivered at the registered ofﬁce, or at the principal ofﬁce or place of business, of the
+company;
+(b)
+where the person to be served is a partnership, if the document is addressed to the
+partnership at its principal place of business, identifying it by the name or the style under
+which its business is carried on, and is either—
+(i)
+sent by registered post; or
+(ii)
+delivered at that ofﬁce; or
+(c)
+where the person to be served is a public body, an urban authority, or a corporation,
+society or other body, if the document is addressed to the chief executive ofﬁcer, president,
+secretary, treasurer or other principal ofﬁcer of that body or authority, corporation or society
+at its principal ofﬁce and is either—
+(i)
+sent by registered post; or
+(ii)
+delivered at that ofﬁce; or
+(d)
+in any other case, if the document is addressed to the person to be served, and is either sent
+to him by registered post or delivered at his residence or place of business.
+(2)
+Any document which is required or authorised to be served on the owner or occupier of any
+premises may be addressed "the owner" or "the occupier", as the case may be, of those premises,
+naming them, without further name or description, and shall be deemed to be duly served—
+(a)
+if the document so addressed is sent or delivered in accordance with paragraph (d) of
+subsection (1); or
+(b)
+if the document so addressed or a copy of it so addressed is afﬁxed to some conspicuous part
+of the premises.
+(3)
+Where a document is served on a partnership in accordance with this section, the document shall be
+deemed to have been served on each partner.
+(4)
+For the purposes of enabling any document to be served on the owner of any premises, his agent
+or the person for the time being receiving rent for the premises, the urban authority may require
+the occupier of the premises to state the name and address of the owner, his agent or the person
+receiving rent for the premises.
+[s. 107]
+117.
+Authentication and execution of documents
+(1)
+Subject to the provisions of this Act, every by-law, order, notice or other document requiring
+authentication by an urban authority shall be deemed to be sufﬁciently authenticated without the
+seal of the authority if signed by two members of the authority or by the chief executive ofﬁcer of
+the authority or by any ofﬁcer of the authority duly authorised in that behalf by any resolution of
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+45
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+the authority, save that the authority shall cause at least one copy of every by-law made by it to be
+authenticated by the ofﬁcial seal of the authority and deposited in the ofﬁces of the authority.
+(2)
+Every instrument and deed shall be executed by an urban authority under its ofﬁcial seal. Any
+contract or other document shall be deemed to be duly executed by or on behalf of an authority if
+signed by the Chairman or the Vice-Chairman and by an ofﬁcer of the authority duly authorised in
+that behalf by a resolution of the authority.
+(3)
+Any document purporting to be a document duly authenticated or executed by or on behalf of an
+urban authority shall, unless the contrary is proved, be deemed to be a document so executed or
+authenticated.
+[s. 108]
+118.
+Publication of notices
+(1)
+Subject to subsection (2), and save as otherwise expressly provided in this Act or any other written
+law, the publication of any by-law, order, notice or other document required by this Act to be
+published shall be deemed to be duly made—
+(a)
+if it is published in the Gazette; or
+(b)
+if it is ﬁxed for a reasonable time in some conspicuous place on or near the outer door of
+the ofﬁce of the authority during ofﬁce hours or is made known in such other manner as is
+customary in the area of the authority.
+(2)
+Nothing in this section shall be construed as authorising the publication of any rules or regulations
+made under this Act otherwise than in the Gazette.
+[s. 109]
+119.
+Code of conduct
+The Minister may, by regulations published in the Gazette, establish a code of conduct for members of
+urban authorities.
+[s. 109A]
+Part VIII – Miscellaneous provisions (ss. 120-121)
+120.
+Repeal of laws
+[Repeals the Urban Councils (Interim Provisions) Act 23; the Urban Wards (Administration) Act 24 and the
+Municipalities Ordinance 25.]
+[s. 110]
+23
+Act No. 10 of 1976
+24
+Act No. 11 of 1978
+25
+R.L. Cap. 105
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+46
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+121.
+Savings
+Notwithstanding the repeal of the written laws speciﬁed in section 120, and unless there is, in any
+particular case, in this Act any express provision to the contrary—
+(a)
+no right, obligation or other entitlement of any person or body which was extinguished by the
+enactment and application of the Decentralisation of Government Administration (Interim
+Provisions) Act 26 shall be revived for the reason only of the establishment by this Act of an urban
+authority by the name or style of an authority previously existing in the area formerly of the
+authority dissolved by the Decentralisation of Government Administration (Interim Provisions) Act
+27;
+(b)
+all ofﬁcers and staff appointed to hold ofﬁces under any of the laws repealed and whose
+appointments are in force immediately before the commencement of this Act shall, unless their
+ofﬁces are abolished by virtue of this Act or until the appointments are terminated or new ofﬁcers
+are appointed in their places, continue to serve in those ofﬁces and shall, for that purpose, be
+deemed to be serving in those ofﬁces in pursuance of this Act;
+(c)
+all licences, permits, authorisations and other instruments or documents granted or given by an
+urban council shall, so long as they subsist on the date of commencement of this Act shall remain
+effective and in force until they expire, cease to have effect or are replaced by new ones issued or
+granted under this Act;
+(d)
+all proceedings pending in court by or against any urban council shall be continued and completed
+against the urban authority established in the area formerly under the jurisdiction of that urban
+council, but no ﬁnancial liability shall lie against the local government authority as a result of
+those proceedings save in accordance with the provisions of the Local Government Finances
+Act 28, relating to the disposition of liabilities of existing local government authorities after the
+commencement of this Act;
+(e)
+all subsidiary legislations made prior to the commencement of this Act in relation to the area of a
+new urban authority by a former urban council shall remain effective and in force in the area of the
+authority unless it is sooner amended, revoked or replaced by legislation made under this Act, and
+may be enforced by the urban authority as if it were subsidiary legislation made by that authority.
+[s. 111]
+Schedule (Section 62(2))
+Functions which urban authorities may perform
+(1)
+Provide services for the improvement of agriculture;
+(2)
+control or prescribe the methods of husbandry in respect of any agricultural land;
+(3)
+require the taking of measures as may be necessary for the preservation of harvested crops;
+(4)
+suppress or control animal or insect pests or plant pests, noxious weeds or plant diseases;
+26
+Act No. 27 of 1972
+27
+Act No. 27 of 1972
+28
+Cap. 290
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+47
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(5)
+declare any area of land to be reserved for the purpose of reconditioning, whether by artiﬁcial measures
+or natural regeneration or both, or for the purpose of planting with fodder plants and prohibit, control or
+regulate the use of such area;
+(6)
+provide services for the improvement of livestock;
+(7)
+build, equip and let shops and dwelling houses;
+(8)
+prohibit, restrict and regulate the construction, alteration, alignment and elevation of all buildings and
+other structures and of parts thereof, and compel the demolition, removal, repair or rendering safe of
+any building, structure or part thereof which, in the opinion of the authority is dangerous or unﬁt for
+occupation for structural or sanitary reasons or which otherwise constitutes a nuisance and for the doing
+of any such work as aforesaid at the cost of the owner or occupier and for recovering such costs;
+(9)
+provide for building lines and the lay-out of buildings;
+(10)
+regulate the amount of space to be allowed in and about buildings or securing the proper ventilation
+thereof and the free circulation of air;
+(11)
+regulate the closing of building or parts of buildings unﬁt for human habitation;
+(12)
+erect and maintain houses for occupation by such persons as the authority shall decide;
+(13)
+make advances upon such conditions as shall be thought ﬁt for the purpose of enabling the inhabitants of
+the area to build or to buy dwelling houses;
+(14)
+prescribe the conditions to be satisﬁed by a site for any building or for any class of buildings;
+(15)
+prohibit the construction of any new building unless the plans thereof have been submitted to and
+approved by the authority;
+(16)
+prohibit or regulate the use in any deﬁned area of any inﬂammable material in the construction or repair
+of any building;
+(17)
+establish, erect, equip and maintain social or welfare centres, public libraries and cinemas;
+(18)
+establish, erect, equip and maintain communal feeding centres and canteens for the supply of food and
+drink, including intoxicating liquors;
+(19)
+make grants of money towards the establishment and maintenance of libraries and museums;
+(20)
+acquire, hire, erect and maintain such ofﬁces and buildings as may be required for the purposes of the
+authority;
+(21)
+prohibit or regulate the making of borrow pits or other excavations;
+(22)
+require the proper conveyance, burial or cremation of deceased persons in cemeteries or otherwise;
+(23)
+conduct funerals;
+(24)
+establish, maintain and control burial and cremation grounds;
+(25)
+grant sums of money towards the establishment, equipment or maintenance of schools and educational
+institutions;
+(26)
+grant and maintain scholarships or bursaries to suitable inhabitants of the area to attend any school or
+other educational institution in Tanzania or elsewhere;
+(27)
+provide services and prescribe steps to be taken for the prevention, control or relief of famine, including
+relief works, the provision of seed, the acquisition, whether by purchase or compulsory deposit, of
+foodstuffs for storage, the storage of such foodstuffs and the control of movement of persons, whether for
+the purposes of feeding them or otherwise, and any other measure necessary for the purpose;
+(28)
+establish, maintain and control ﬁre brigades;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+48
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(29)
+establish, erect, maintain and control premises for the inspection, treatment, storage, sale and
+distribution of articles of food;
+(30)
+regulate or control the production and sale of milk and milk products;
+(31)
+provide services for the purchase, processing and sale of milk and milk products;
+(32)
+establish, maintain and regulate premises for the drying, cleaning and storing of hides and skins;
+(33)
+regulate or control the drying, cleaning and storage of hides and skins;
+(34)
+establish, regulate and control markets, regulate and control trade therein, construct market buildings,
+and let stands or plots in such matters;
+(35)
+prohibit, regulate or control trade otherwise than at established markets;
+(36)
+regulate and control the ﬁxing of and collection of storages, rents and tolls in markets;
+(37)
+take measures for the prevention and abatement of nuisances, including such as arising outside the area
+cause annoyance, danger or injury to health within the area;
+(38)
+secure the destruction of locusts in any stage of development;
+(39)
+exterminate and prevent the spread of tsetse ﬂy, mosquitoes, bugs and other insects;
+(40)
+establish, erect, maintain and control centres for the inspection and storage of produce;
+(41)
+regulate or control the inspection, movement and storage of produce;
+(42)
+safeguard and promote public health including the prevention of and the dealing with any outbreak or the
+prevalence of any disease;
+(43)
+control the residence and movement of persons in order to prevent or check the spread of sleeping
+sickness or other communicable disease;
+(44)
+build, equip and maintain, or grant sums of money towards the establishment, equipment or maintenance
+of hospitals, health centres, maternity clinics, dispensaries, asylums for the aged, destitute or inﬁrm or for
+orphans, or institutions for lepers;
+(45)
+establish and operate ambulance services;
+(46)
+establish, install, build, maintain and control drains, latrines, public lavatories, baths and wash places;
+(47)
+establish, maintain, operate and control drainage and sewerage works;
+(48)
+regulate the washing of clothes in public places within the area;
+(49)
+establish, maintain and carry out service for the removal and destruction of and otherwise dealing with
+night soil and all kinds of refuse;
+(50)
+establish, erect, maintain and control disinfecting stations;
+(51)
+prohibit the possession, conveyance, handling, sale or offering for sale, and provide for the destruction
+when deemed necessary of diseased animals or carcasses or of any article of food or drink which is
+diseased or unﬁt for human consumption;
+(52)
+control the movement of beggars in streets and public places;
+(53)
+require person to carry lights during certain hours in certain places;
+(54)
+suppress brothels and disorderly houses and take measures to prevent prostitution;
+(55)
+provide for the return of destitute persons to their homes;
+(56)
+prohibit, regulate and control meetings, processions, dances, beer parties and other assemblies;
+(57)
+regulate and control public collection of money in streets and other public places within the area;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+49
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(58)
+prohibit, regulate and control the use of ﬁrearms;
+(59)
+prohibit any act or conduct which in the opinion of the authority is likely to cause a riot or any disturbance
+or breach of the peace;
+(60)
+prohibit, restrict, regulate or license tribal or traditional dances;
+(61)
+establish, control and manage recreation grounds and open spaces and parks;
+(62)
+erect, supply and maintain buildings and equipment for recreational purposes;
+(63)
+establish, maintain and control camping grounds and out-pans;
+(64)
+regulate the upkeep of parks, gardens, recreation grounds and other public places;
+(65)
+establish, erect, maintain and control dipping tanks;
+(66)
+purchase and operate for hire agricultural tractors machinery;
+(67)
+operate and maintain crop processing or drying plants;
+(68)
+establish and maintain seed farms, plant nurseries, apiaries, ﬁsh ponds and animal at stud;
+(69)
+establish, maintain and operate aerodromes and landing grounds;
+(70)
+establish, erect, maintain and control public weighing machines;
+(71)
+establish, erect, maintain and control slaughter houses;
+(72)
+establish, erect, maintain and control laundries;
+(73)
+establish, erect, maintain and control cold storage works;
+(74)
+establish, maintain and control systems of lighting in public places;
+(75)
+establish, acquire and maintain omnibus or transport services;
+(76)
+establish, acquire and maintain ferry or boating services;
+(77)
+provide for the registration of births, deaths and marriage within any area in which such registration is not
+provided for by any other law;
+(78)
+require the notiﬁcation and registration of registration ofﬁcers and registrars for such purposes;
+(79)
+regulate and require the registration of the making of testamentary dispositions;
+(80)
+regulate and require the registration of transactions in immovable property;
+(81)
+make, maintain, alter, divert and close roads, streets and roads of any speciﬁed classes; paths, culverts,
+street drains and water courses;
+(82)
+make, maintain, alter and close bridges squares and open spaces;
+(83)
+name, number, and alter the names and numbers of roads, streets and houses;
+(84)
+prohibit or regulate the use of streets in the area;
+(85)
+provide that the owner or occupier of any land or tenements maintain, clear and keep free from vegetation
+the roads or paths adjoining his land or tenements;
+(86)
+regulate the use and lighting of bicycles and other vehicles;
+(87)
+engage in local trading or industry;
+(88)
+carry on any works or undertaking authorised by the Minister;
+(89)
+sell or buy products resulting from the carrying on, by or on behalf of the authority of any works or
+undertakings which the authority is authorised to carry on;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+50
+Local Government (Urban Authorities) Act, 1982 (Chapter 288) 
+ Tanzania
+(90)
+establish, provide, maintain and control public water supplies and impose water rates;
+(91)
+prevent the pollution of water in any river, stream, water course, well or other water supply in the area,
+and for this purpose prohibit, regulate or control the use of such water supply;
+(92)
+regulate or prohibit the sinking of wells and provide for the closing of wells;
+(93)
+regulate or prohibit the construction and use of furrows;
+(94)
+grant sums of money to any association existing for the promotion of arts and crafts or of recreation and
+sports or of the welfare of the inhabitants of the area;
+(95)
+regulate or control the use of swamp or marshlands;
+(96)
+establish, erect, maintain and control public monuments;
+(97)
+control and regulate the siting of advertisements and hoardings;
+(98)
+regulate the use and prevent the misuse or waste of or any interference with water, gas, oil or electric
+power;
+(99)
+do all things necessary for carrying out any of the purposes of this Act which the authority is authorised
+to carry out or for any purpose not speciﬁcally provided for in this Act which the Minister may determine
+to be a purpose incidental to the exercise by the authority of its powers and duties under the provisions of
+this Act;
+(100)
+incur all expenditure necessary for the carrying out of any of the purposes of this Act or any purpose not
+specially provided for in this Act which the Minister may determine to be a purpose incidental to the
+exercise by the authority of its powers and duties under the provisions of this Act;
+(101)
+provide funds for meeting the expenses of courts, including the provision of court houses and other
+buildings and personal emoluments for the staff of such courts;
+(102)
+engage paid labour for essential public works;
+(103)
+require the performance of unpaid communal labour or the payment of a composition in lieu thereof
+within the area of the authority for purposes covered by this Schedule and not barred by any Convention
+respecting the use of forced labour; and that
+(104)
+subject as aforesaid an authority may perform or shall perform any other functions whether similar to
+those enumerated in this Schedule or not, which may be speciﬁcally assigned to an authority by the
+Minister.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+51

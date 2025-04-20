@@ -1,0 +1,986 @@
+Tanzania
+National Health Insurance Fund Act
+Chapter 395
+Legislation as at 31 July 2002
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 25 of 2002, Act 11 of 2005, Chapter 430, Act 3 of 2009, Act 2 of 2010, Act 17 of 2010, Act 5 of
+2012, Act 6 of 2021.
+There may have been updates since this ﬁle was created.
+PDF created on 24 February 2025 at 13:04.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/1999/8/eng@2002-07-31
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+National Health Insurance Fund Act (Chapter 395)
+Contents
+Part I – Preliminary provisions (ss. 1-3) .....................................................................................................................................................  1
+1. Short title .................................................................................................................................................................................................... 1
+2. Application .................................................................................................................................................................................................. 1
+3. Interpretation ............................................................................................................................................................................................. 1
+Part II – National Health Insurance Fund (ss. 4-7) ................................................................................................................................. 2
+4. Establishment of the Fund and its objectives ..............................................................................................................................  2
+5. Management and administration ....................................................................................................................................................... 3
+6. Director-General ........................................................................................................................................................................................ 3
+7. Directors ....................................................................................................................................................................................................... 3
+Part III – Registration and contributions (ss. 8-10) ................................................................................................................................  3
+8. Registration with the Fund ..................................................................................................................................................................  3
+9. Rate of contribution ................................................................................................................................................................................ 3
+10. Board may vary rate of contribution .............................................................................................................................................. 3
+Part IV – Health care beneﬁts (ss. 11-18) .................................................................................................................................................  3
+11. Coverage .................................................................................................................................................................................................... 3
+12. Entitlement to beneﬁt .........................................................................................................................................................................  4
+13. Portability of beneﬁt ............................................................................................................................................................................ 4
+14. Membership .............................................................................................................................................................................................  4
+15. Identity card ............................................................................................................................................................................................  4
+16. Beneﬁt package ...................................................................................................................................................................................... 4
+17. Excluded health care services ........................................................................................................................................................... 4
+18. Disapplication .........................................................................................................................................................................................  5
+Part V – Health care providers (ss. 19-28) ................................................................................................................................................  5
+19. Accreditation of health facility ......................................................................................................................................................... 5
+20. Requirements for accreditation ........................................................................................................................................................ 5
+21. Accreditation eligibility .......................................................................................................................................................................  5
+22. Categorisation of health facilities ................................................................................................................................................... 6
+23. Choice of health care provider ......................................................................................................................................................... 6
+24. Accreditation of pharmacies .............................................................................................................................................................. 6
+25. Payment mechanism ............................................................................................................................................................................  6
+26. Quality assurance ..................................................................................................................................................................................  6
+27. Monitoring mechanism ........................................................................................................................................................................  6
+28. Payment of claims ................................................................................................................................................................................. 7
+ii
+Part VI – The National Health Insurance Board (ss. 29-31) ................................................................................................................ 7
+29. Establishment of the Board ............................................................................................................................................................... 7
+30. Functions and duties of the Board ................................................................................................................................................. 7
+31. Powers of Board ..................................................................................................................................................................................... 8
+Part VII – Financial provisions (ss. 32-39) ................................................................................................................................................. 8
+32. Financial resources ...............................................................................................................................................................................  8
+33. Management of funds .......................................................................................................................................................................... 9
+34. Annual and supplementary budget ................................................................................................................................................  9
+35. Power to borrow .................................................................................................................................................................................... 9
+36. Reserve Fund ........................................................................................................................................................................................... 9
+37. Accounts and audit .............................................................................................................................................................................  10
+38. Fund account ........................................................................................................................................................................................  10
+39. Accounts of the Board ....................................................................................................................................................................... 10
+Part VIII – Claims and appeals (ss. 40-42) .............................................................................................................................................. 10
+40. Claims ...................................................................................................................................................................................................... 10
+41. Grounds for appeal ............................................................................................................................................................................. 10
+42. Appeals Tribunal .................................................................................................................................................................................. 10
+Part IX – Legal proceedings, offences and penalties (ss. 43-48) ....................................................................................................  11
+43. Criminal proceedings ......................................................................................................................................................................... 11
+44. Procedure to recover sums due to Fund .................................................................................................................................... 11
+45. Penalty for late payment of contribution ..................................................................................................................................  11
+46. Joinder in cases of non-payment of contribution ................................................................................................................... 12
+47. Protection of contribution ................................................................................................................................................................ 12
+48. Protection of attachment ................................................................................................................................................................. 12
+Part X – General provisions (ss. 49-56) .................................................................................................................................................... 12
+49. Exemption from liability ..................................................................................................................................................................  12
+50. Regulations ............................................................................................................................................................................................ 12
+51. Inspectors ............................................................................................................................................................................................... 13
+52. Bonus ....................................................................................................................................................................................................... 13
+53. Exemptions ............................................................................................................................................................................................ 13
+54. Separability declaration .................................................................................................................................................................... 14
+55. Directions ...............................................................................................................................................................................................  14
+56. Remuneration ........................................................................................................................................................................................ 14
+Schedule (Section 29(2)) ................................................................................................................................................................................. 14
+iii
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+Tanzania
+National Health Insurance Fund Act
+Chapter 395
+Published in Tanzania Government Gazette
+Commenced on 1 December 1999
+[This is the version of this document as it was at 31 July 2002 to 19 December 2002.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[G.N. No. 320 of 1999; Act No. 8 of 1999]
+An Act to establish the National Health Insurance Fund and to provide for contributions to and payment
+of health care beneﬁts to certain government employees and to provide for related matters.
+Part I – Preliminary provisions (ss. 1-3)
+1.
+Short title
+This Act may be cited as the National Health Insurance Fund Act.
+2.
+Application
+(1)
+This Act shall apply to all civil servants other than those employed in the local government,
+defence, police, prison and those covered by the National Social Security Fund.
+(2)
+The Board may from time to time by Notice published in the Gazette determine any other category
+of members to the Fund.
+3.
+Interpretation
+In this Act, unless the context requires otherwise—
+"accreditation" means a process whereby the qualiﬁcation and capabilities of health care providers are
+veriﬁed for the purpose of conferring the privilege of participation in the scheme;
+"beneﬁciary" means a person entitled to health care beneﬁts under this Act;
+"beneﬁt package" means the services offered to a beneﬁciary;
+"Board" means the Board of Directors of the Fund;
+"capitation" means a payment mechanism where a ﬁxed rate is negotiated by the Fund for a speciﬁed
+period with a health care provider for delivery of health services due to a beneﬁciary;
+"child" includes a step child, a child born out of wedlock and any child to whom the member stands in loco
+parentis, who has not attained the age of eighteen years;
+"civil servant" means an employee of the Government, excluding local government, soldiers, police,
+prison ofﬁcers and those civil servants covered under the National Social Security Fund Act 1;
+1
+Cap. 50
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+"contribution" means the amount from salary or wages paid to the Fund by or on behalf of a member;
+"dependant" means a member of a family of a member who is wholly or in part dependent upon the
+member’s earning;
+"diagnostic procedure" means a procedure of analysis and examination for the identiﬁcation of a disease
+or health condition;
+"employee" means a person who performs services for the Government as a civil servant;
+"employer" means the Government employing the services of an employee;
+"enrolment" means the process of listing individuals who are members or dependants covered by the
+scheme;
+"Essential Drug List" means the list of drugs for Tanzania which is prepared by the Ministry;
+"fee for service" means a fee charged by a health care provider to the Fund for past services offered to a
+beneﬁciary;
+"Fund" means the National Health Insurance Fund;
+"health care institution" includes a dispensary, health centre, hospital and any other medical clinic;
+"health care providers" means a health care institution;
+"member" means a person registered with the Fund;
+"Minister" means the Minister responsible for health matters;
+"Ministry" means the Ministry of Health;
+"peer review" means a review of the treatment of a patient or the performance of a health care provider by
+a professional colleague;
+"Quality assurance" means review and assurance of quality of health care service, quality assessment and
+corrective action to a deﬁciency;
+"retiree" means a member who has ceased from being a civil servant;
+"scheme" means the National Health Insurance Scheme;
+"Tribunal" means the National Health Insurance Fund Tribunal;
+"utilisation review" means the evaluation of patient utilisation or of the appropriateness of health care
+services.
+Part II – National Health Insurance Fund (ss. 4-7)
+4.
+Establishment of the Fund and its objectives
+(1)
+There is hereby established an autonomous institution to be known as the National Health
+Insurance Fund.
+(2)
+The Fund shall be a body corporate with perpetual succession and a common seal and, shall in its
+own name be capable of—
+(a)
+suing and being sued;
+(b)
+acquiring and holding movable and immovable property, to dispose of property and to enter
+into any contract or other transaction which may be performed by a body corporate lawfully.
+(3)
+The objectives of the Fund shall be—
+(a)
+to administer the Scheme; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+(b)
+to formulate and promulgate policies for sound administration of the Scheme.
+5.
+Management and administration
+The management and administration of the Fund shall vest in the Board.
+6.
+Director-General
+(1)
+There shall be a Director-General of the Fund who shall be appointed by the Board and shall be
+responsible for the general conduct of the operations and management functions of the Fund and
+for other duties assigned to him by the Board from time to time.
+(2)
+A person shall not be qualiﬁed for appointment to be the Director-General unless he—
+(a)
+has the necessary training and experience in the ﬁeld of health insurance, health ﬁnancing
+or corporate management;
+(b)
+is not an interested party in any health care institution.
+(3)
+The Director-General shall be the Secretary to the Board.
+(4)
+The post of the Director-General shall be advertised and conﬁrmed by the Board for appointment
+after consultation with the Minister.
+7.
+Directors
+There shall be other Directors of the Fund whose posts shall be advertised and conﬁrmed by the Board for
+appointment.
+Part III – Registration and contributions (ss. 8-10)
+8.
+Registration with the Fund
+All contributing employers and employees shall be registered with the Fund.
+9.
+Rate of contribution
+(1)
+Each employer shall make a monthly contribution to the Fund of an equivalency of three per centum
+of his employee’s salary.
+(2)
+Treasury shall deposit the monthly contribution of the employee together with another three per
+centum contribution from the employer to the Fund.
+10.
+Board may vary rate of contribution
+The Board may, under an order published in the Gazette, vary the rate of the contributions speciﬁed under
+section 9 as it may deem proper.
+Part IV – Health care beneﬁts (ss. 11-18)
+11.
+Coverage
+(1)
+The Scheme shall cover—
+(a)
+all civil servants;
+(b)
+their spouses;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+(c)
+their children or dependants not exceeding four in number.
+(2)
+In the event of both spouses being civil servants, the Board may set criteria for enrolment of more
+than four children or dependants as beneﬁciaries under this Act.
+12.
+Entitlement to beneﬁt
+(1)
+A member whose contributions have been paid for three months after the coming into operation of
+the Fund shall be entitled to the beneﬁt package under the Fund.
+(2)
+Any person who has been employed as a civil servant after coming into operation of the Fund shall
+be entitled to the beneﬁt package after payment of three months' contribution.
+(3)
+A retiree who was a beneﬁciary of the Fund shall be entitled to the beneﬁt package for a period of
+three months after the retirement, after which the beneﬁt package and membership shall cease:
+Provided that the period of receiving the beneﬁt package after retirement may be reviewed by the
+Board.
+13.
+Portability of beneﬁt
+The Fund shall develop and enforce a mechanism and procedure that shall assure beneﬁts are portable
+across the areas of work within Mainland Tanzania.
+14.
+Membership
+(1)
+Every civil servant shall be a member of the Fund.
+(2)
+The Fund shall enrol the beneﬁciaries under this Act by identifying them and issuing to them the
+appropriate documents specifying the entitlement to the beneﬁt.
+15.
+Identity card
+(1)
+The Board shall issue a health insurance identity card to any beneﬁciary for identiﬁcation,
+veriﬁcation and utilisation recording purposes.
+(2)
+The issuance of the identity card shall be accompanied by an explanation to the enrolled member of
+his rights, privileges and obligations and a list of health care providers accredited by the Board shall
+be likewise attached thereto.
+16.
+Beneﬁt package
+(1)
+Subject to the provisions of this Act personal health services beneﬁts granted to a beneﬁciary shall
+be—
+(a)
+the inpatient's hospital care fee consisting of a ﬁxed sum determined by the Board;
+(b)
+the outpatient care consisting of drugs and medicine in generic prescription in accordance
+with the Essential Drug List unless an explicit exception is granted by the Fund.
+(2)
+If the actual fees for inpatient hospital care exceed the ﬁxed sum determined by the Board under
+paragraph (a) of subsection (1), the difference of that amount shall be paid by the beneﬁciary.
+(3)
+All costs not included in associated costs other than the costs referred to in paragraph (b) of
+subsection (1) shall be paid by the beneﬁciary.
+17.
+Excluded health care services
+The beneﬁts granted under the Scheme shall not cover—
+(a)
+health care services and drugs not prescribed in an accredited health facility;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+(b)
+public health care services;
+(c)
+illness or injuries arising from attempted suicide or self destruction while the person is insane or is
+of unsound mind;
+(d)
+purchase of eye lenses, wheel chairs or prosthetic appliances;
+(e)
+illegal abortions;
+(f)
+abuse in the use of drugs or alcohol and any other illness that may arise from such abuse;
+(g)
+employment injuries or illness arising from occupational hazards or accidents which are
+compensated under other schemes;
+(h)
+circumcision;
+(i)
+cosmetic surgery.
+18.
+Disapplication
+The provisions of section 100 of the Employment Act 2, which relates to provision of medicine and medical
+treatment, and section 31 of the Workers' Compensation Act 3, which relates to medical expenses, shall
+not apply to employers registered with the Fund.
+Part V – Health care providers (ss. 19-28)
+19.
+Accreditation of health facility
+The authority to grant accreditation to a health care provider is vested into the Board.
+20.
+Requirements for accreditation
+The requirements for accreditation of a health facility shall be—
+(a)
+the availability of human resources, equipment and physical structure that is in conformity with the
+standard of the relevant facility as determined by the Ministry;
+(b)
+the acceptance of a formal programme of quality assurance and utilisation review;
+(c)
+the acceptance of the payment mechanism speciﬁed by the Board;
+(d)
+adoption of referral protocols and health resources sharing arrangements;
+(e)
+the recognition of rights of patients;
+(f)
+the acceptance of information system requirements and regular transfer of information.
+21.
+Accreditation eligibility
+(1)
+A health facility shall be eligible for accreditation if it is in operation for at least three years.
+(2)
+The Board may vary the condition speciﬁed under subsection (1) in relation to any speciﬁc health
+facility taking into account the circumstances of the geographical area.
+2
+Cap. 366
+3
+Cap. 263
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+22.
+Categorisation of health facilities
+Any health facility shall be categorised into different levels of accredited health facilities regardless of
+whether it is private or public.
+23.
+Choice of health care provider
+A beneﬁciary requiring treatment or conﬁnement shall be free to choose the accredited health care
+provider subject to the area of jurisdiction and in the case of conﬁnement, the ceiling of such health care
+provider.
+24.
+Accreditation of pharmacies
+In case of non-availability of drugs from a health care provider speciﬁed under the Essential Drugs List,
+the Board may devise a mechanism for accreditation of pharmacies.
+25.
+Payment mechanism
+(1)
+The payment mechanism to a health care provider at the beginning shall be a fee for service which
+may be changed to capitation or other form of payment mechanism as the Board may determine
+from time to time.
+(2)
+Any money paid to a public health facility shall be deposited into the Health Services Fund Account
+4 established under section 11 of the Public Finance Act 5.
+(3)
+For the purposes of this section "public health facility" means any government health facility and
+any other health facility in which the government and the health care providers have entered into
+service agreement.
+26.
+Quality assurance
+A health care provider shall take part in programmes of quality assurance utilisation review and
+technology assessment to ensure that—
+(a)
+the quality of health care services is delivered in accordance with the standards speciﬁed by the
+Ministry from time to time;
+(b)
+acquisition and use of scarce and expensive medical technology and equipment are in consonance
+with the actual needs and standards of the medical practice and that the performance of medical
+procedure and administration of drugs are appropriate and consistent with accepted standards of
+medical practice and ethics and are respectful of the Tanzania Standard Guidelines for Treatment.
+27.
+Monitoring mechanism
+(1)
+The Fund shall enter into a contract with each health care provider to ensure that there are
+monitoring mechanisms to safeguard against—
+(a)
+over-utilisation of health care services;
+(b)
+under-utilisation of health care services;
+(c)
+unnecessary diagnostic and therapeutic procedures and intervention;
+4
+Cap. 21
+5
+Cap. 348
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+(d)
+irrational medication and prescription;
+(e)
+inappropriate referral practices.
+(2)
+The Fund may deny or reduce the payment of claims which are false or incorrect or when the
+claimant fails without justiﬁable cause to comply with the rules or regulations pertaining to
+payment of claims made under this Act.
+28.
+Payment of claims
+Any claim of money by a health care provider shall be paid within sixty days of presentation to the Fund
+for such claim.
+Part VI – The National Health Insurance Board (ss. 29-31)
+29.
+Establishment of the Board
+(1)
+There is established a Board to be known as the National Health Insurance Board.
+(2)
+The provisions of the Schedule to this Act shall have effect as to the composition of the Board, the
+appointment and tenure of its members, the proceedings of the Board and such other matters in
+relation to the Board.
+(3)
+The Minister may by order in the Gazette, amend, vary or replace all or any of the provisions of the
+Schedule to this Act.
+30.
+Functions and duties of the Board
+The functions and duties of the Board shall be—
+(a)
+to set up requisite procedures for the registration and enrolment of beneﬁciaries under this Act;
+(b)
+to devise control measures to prevent abuses of services;
+(c)
+to submit to the Ministry an annual report which shall contain the status of the Fund, its total
+disbursements, reserves, average costing to beneﬁciaries and any other data pertinent to the
+implementation of the scheme;
+(d)
+to organise its ofﬁce, appoint personnel or ﬁx their salary and other remuneration as may be
+deemed necessary and upon recommendation by the Director-General;
+(e)
+to supervise the provision of health beneﬁts and to inspect medical and ﬁnancial records pertaining
+to the Fund of the health care providers and beneﬁciaries;
+(f)
+to determine the requirements and issue guidelines for the accreditation of health care providers
+for the scheme in accordance with this Act;
+(g)
+to ensure the collection or recovery of all indebtedness and liabilities, including unpaid
+contributions in favour of the Fund;
+(h)
+to enter into, make, perform and carry out contracts of every kind and description with any person,
+ﬁrm or association or corporation, domestic or foreign for the better carrying out of this Act;
+(i)
+to enter and inspect accredited health facilities subject to rules and regulations promulgated by the
+Fund;
+(j)
+to formulate and implement guidelines on contributions and beneﬁts, portability of beneﬁts, cost
+containment and quality assurance, and health care provider arrangements, payment methods and
+referral systems;
+(k)
+to receive and manage goods, donations, and other forms of assistance;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+(l)
+to collect, deposit, invest, administer, and disburse the funds of the Scheme in accordance with the
+provision of the Act; and
+(m)
+to perform any other acts which are necessary for attainment of the objectives of the Fund and for
+proper enforcement of the provisions of this Act.
+31.
+Powers of Board
+In the performance of its functions and duties the Board shall have power to—
+(a)
+negotiate and enter into contracts with health care institutions, professionals, and other persons,
+juridical or natural, regarding the pricing, payment mechanisms, design and implementation of
+administrative and operating systems and procedures for ﬁnancing and delivery of health services;
+(b)
+acquire property, movable and immovable, which may be necessary or expedient for the attainment
+of the purposes of this Act;
+(c)
+set standards, rules and regulations necessary to ensure quality of care, appropriate utilisation of
+services, viability of the fund, satisfaction of members and overall accomplishment of the objectives
+of the Scheme;
+(d)
+establish branch ofﬁces when necessary;
+(e)
+authorise actuarial studies for the purpose of determining and ﬁxing, the necessary contributions
+and the extent and scope of beneﬁts of the beneﬁciaries of the scheme as its resources may permit
+in order to ensure adequate ﬁnancing and disbursement of funds to participants of the scheme;
+(f)
+hire and ﬁre staff of the Fund;
+(g)
+delegate some of its powers to any committee of the Board or to the Director-General or any
+employee of the Board on such conditions as may be speciﬁed by the Board;
+(h)
+establish any committee of the Board whenever it may deem necessary;
+(i)
+perform such other acts as it may deem appropriate for the attainment of the objectives of the Fund
+and for proper enforcement of the provisions of this Act.
+Part VII – Financial provisions (ss. 32-39)
+32.
+Financial resources
+The resources of the Fund shall consist of—
+(a)
+the employer’s and employee's contribution to the Fund;
+(b)
+any income generated from investments of the Fund approved under this Act;
+(c)
+such sums as may be received by way of donations and grants in aid;
+(d)
+ﬁnes and penalties payable under this Act;
+(e)
+such sums as may be appropriated by Parliament for the purposes; and
+(f)
+any sum which may in any manner become payable to or vested in the Board as a result of the
+performance by the Board of its functions and duties under this Act.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+33.
+Management of funds
+The use, disposition, investment, disbursement, administration and management of funds shall be
+governed by resolution of the Board subject to the following limitations, namely—
+(a)
+that all funds under the management and control of the Fund shall be subject to rules and
+regulations applicable to public funds;
+(b)
+that the administrative costs shall not exceed eight per centum of the total income of the Fund;
+(c)
+that reserve funds shall be set aside in the Reserve Account;
+(d)
+that any investment of the Fund shall be restricted to short term securities, interest bearing
+deposits and securities.
+34.
+Annual and supplementary budget
+(1)
+In this Act "ﬁnancial year" means any period not exceeding twelve consecutive months designated
+in that behalf by the Board.
+(2)
+The Board shall at its meeting before the beginning of any ﬁnancial year pass an annual budget of
+the amounts respectively—
+(a)
+expected to be received; and
+(b)
+expected to be disbursed,
+by the Board during that ﬁnancial year.
+(3)
+The Board may pass a supplementary budget detailing the disbursement in any ﬁnancial year if
+it requires to make any disbursement not provided for or of an amount in excess of the amount
+provided for in the annual budget for that ﬁnancial year.
+(4)
+The Board shall submit to the Minister for approval, the annual budget and every supplementary
+budget.
+(5)
+The Minister shall, upon receipt of the annual budget or any supplementary budget approve or
+disapprove the same or may approve subject to such amendments as he may deem ﬁt.
+35.
+Power to borrow
+The Board may borrow moneys for the purposes of the Fund by way of loan or overdraft, and upon such
+security and such terms relating to the repayment of the principal and the payment of interest as the
+Board may deem ﬁt.
+36.
+Reserve Fund
+(1)
+The Fund shall subject to subsections (2) and (3) set aside a portion of its accumulated revenues not
+needed to meet the costs of the current year's expenditures as Reserve Funds.
+(2)
+The total amount of reserves set aside under subsection (1) shall not exceed a ceiling equivalent to
+the amount estimated for one year's projected scheme’s expenditures.
+(3)
+Whenever actual reserves exceed the required ceiling at the end of the Fund's ﬁscal year, the
+scheme's beneﬁts shall be increased or member contributions decreased respectively in order to
+adjust expenditures or revenues to meet the required ceiling for reserve funds.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+37.
+Accounts and audit
+(1)
+The Board shall cause to be provided and kept proper books of accounts and records with respect to
+—
+(a)
+the receipt and expenditure of moneys by, and other ﬁnancial transactions of, the Fund;
+(b)
+the assets and liabilities of the Fund,
+and shall cause to be made out for every ﬁnancial year a balance sheet and a statement of account
+showing details of the income and expenditure of the Fund and all its assets and liabilities.
+(2)
+Not later than six months after the close of every ﬁnancial year the accounts including the balance
+sheet of the Fund relating to the ﬁnancial year shall be audited by the auditors appointed by the
+Board from time to time.
+(3)
+As soon as practicable after receipt by the Minister of the copy of the statement of account together
+with a copy of the report submitted under subsection (2) the Minister shall lay a copy of the report
+together with the statement of account before the National Assembly.
+38.
+Fund account
+The monies of the Fund shall be deemed to be funds held by the Board in trust for the members and the
+Government and shall be administered by the Board in accordance with the provisions of this Act.
+39.
+Accounts of the Board
+The Board shall cause to be kept, maintained and audited the accounts of the Fund and the Reserve
+Account.
+Part VIII – Claims and appeals (ss. 40-42)
+40.
+Claims
+A member or a health care provider who has been aggrieved by any decision made by the ofﬁcers of the
+Scheme may appeal to the Tribunal in accordance with the provisions of this Act.
+41.
+Grounds for appeal
+The following acts shall constitute valid grounds for an appeal, namely—
+(a)
+any violation of the rights of patient;
+(b)
+a wilful neglect of duties by the implementors of the Scheme that results in the loss or non-
+enjoyment of beneﬁts by beneﬁciaries;
+(c)
+unjustiﬁable delay in actions on claims;
+(d)
+delay in the processing of claims that extends beyond the period agreed upon; and
+(e)
+any other act or neglect that tends to undermine or defeat the purpose of this Act.
+42.
+Appeals Tribunal
+(1)
+There is established a National Health Insurance Fund Tribunal which shall have jurisdiction to
+adjudicate appeals on the grounds speciﬁed in section 41.
+(2)
+The Tribunal shall consist of a lawyer who shall be the chairman, a medical practitioner and one
+other person with experience in health insurance, all of whom shall be appointed by the Minister.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+(3)
+Regulations made under this Act shall prescribe the powers, rules, procedures and fees for the
+Tribunal and provide for the tenure and remuneration of members of the Tribunal.
+Part IX – Legal proceedings, offences and penalties (ss. 43-48)
+43.
+Criminal proceedings
+(1)
+Any person who—
+(a)
+for the purpose of evading payment of any contribution by him or some other person
+knowingly makes any false statement or representation or produces or furnishes or causes
+to be produced or furnished any document or information which he knows to be false in a
+material particular;
+(b)
+for the purpose of obtaining any beneﬁt or refund for himself or some other person,
+knowingly makes any false statement or representation or produces or causes to be produced
+any document or information which he knows to be false in a material particular;
+(c)
+misrepresents or fails to disclose any material fact;
+(d)
+fails to pay the required contribution under this Act;
+(e)
+fails without lawful excuse to produce documents required to be produced under this Act;
+(f)
+fails to comply with any rules or regulations made under this Act as a result of which there is
+loss to the Fund or the records of the contribution by the member cannot be maintained;
+(g)
+knowingly deducts from an employee’s salary in respect of a contribution to the Fund a sum
+greater than the employee's share of the statutory contribution;
+(h)
+misrepresents or fails to disclose any material fact as a result of which he obtains the
+beneﬁts which he is not entitled,
+commits an offence and is liable on conviction to a ﬁne of not less than two hundred thousand
+shillings but not exceeding one million shillings or to imprisonment for a term not exceeding three
+years or to both that ﬁne and imprisonment.
+(2)
+Any action for the recovery of contributions and all criminal proceedings under subsection (1)
+may be instituted in court by the Director-General, Inspector or any principal ofﬁcer of the Fund
+appointed by the Board.
+(3)
+For the purposes of this section, "court" means the District or Resident Magistrates’ Court.
+44.
+Procedure to recover sums due to Fund
+(1)
+The Court before whom any person is convicted of an offence under this Act may, without prejudice
+to any civil remedy, order such person to pay to the Fund the amount of the contribution due
+together with any penalty thereon or any other sum, and any sum so ordered shall be recoverable as
+a ﬁne and paid into the Fund.
+(2)
+All sums due to the Fund shall be recoverable as debts due to the Fund and without prejudice to any
+other remedy may be recovered by the Fund summarily as a civil debt.
+45.
+Penalty for late payment of contribution
+(1)
+If any contribution which any employer is liable to pay under this Act in respect of any employee
+is not paid on or before the day on which payment is due, a penalty equal to ﬁve per centum
+compounded interest of the amount of that contribution shall be payable by that employer for each
+month or part of a month that the contribution remains unpaid.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+(2)
+The penalty provided for under subsection (1) shall be recoverable as a sum due to the Fund, and
+when recovered shall be paid into the Fund.
+46.
+Joinder in cases of non-payment of contribution
+Notwithstanding anything to the contrary contained in any other written law, in any proceedings against
+an employer in respect of contributions due for more than one of his employees, the magistrate may
+permit one plaint or one charge sheet to be made or ﬁled in respect of all contributions claimed to be due.
+47.
+Protection of contribution
+The sum standing to the credit of a member shall, until paid out in accordance with the provisions of this
+Act, remain the property of the Fund and shall not form part of the assets of that person in the event of his
+bankruptcy or insolvency or be liable to attachment in satisfaction of his debts.
+48.
+Protection of attachment
+Notwithstanding anything to the contrary contained in any other written law, no execution or attachment
+or process of any like nature shall be issued against the contributions of any member, except in accordance
+with the terms of the Fund, and such contributions shall not form part of the assets of the member in the
+event of bankruptcy or insolvency.
+Part X – General provisions (ss. 49-56)
+49.
+Exemption from liability
+No act done or omitted to be done by any ofﬁcer of the Fund shall, when done or omitted bona ﬁde in
+execution or purported execution of his duties as such, subject any ofﬁcer to any action, liability or
+demand.
+50.
+Regulations
+(1)
+The Minister may upon recommendations from the Board make regulations prescribing—
+(a)
+the amount of beneﬁt and the period for which the beneﬁt shall be payable;
+(b)
+conditions or limitations to the beneﬁt;
+(c)
+the manner of making and the manner of determination of any claim to the beneﬁt;
+(d)
+the grades of members' entitlement;
+(e)
+the period for postponement of any payment of beneﬁt pending the relevant inquiry;
+(f)
+for any matters incidental to the payment and collection of any contribution or to the issue
+or replacement of any cards used under this Act;
+(g)
+for the remission in whole or in part of penalties so incurred in such circumstances and
+subject to such conditions as may be provided;
+(h)
+the particulars, information, proof or evidence to be furnished as to any question or
+matter arising under this Act, including any question or matter relevant to the payment
+of contributions by or in respect of any person, or the making or validity of any claim or
+application for the payment of any beneﬁt under this Act;
+(i)
+in respect of any action required or permitted to be taken under this Act, the time and
+manner of taking that action, the procedure to be followed, and the forms to be used;
+(j)
+fees, powers, rules and procedures for the Tribunal;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+(k)
+conditions for registration of members and procedure for enrolment of beneﬁciaries under
+this Act;
+(l)
+the mode of payment of claims;
+(m)
+the procedure for dealing with unclaimed money in the Fund;
+(n)
+the duties of employers respecting registration of employees;
+(o)
+the period for submission of annual and any other report as may be provided under this Act;
+(p)
+the procedure for appointment of the Director-General, other directors and other senior
+staffs of the Fund;
+(q)
+the rights of patients;
+(r)
+conditions for accreditation of health care providers;
+(s)
+the performance monitoring of health care providers;
+(t)
+the quality assurance of health care providers;
+(u)
+the procedure of ﬁling complaints before the Tribunal;
+(v)
+for offences and penalties;
+(w)
+status and operations of inspectors; and
+(x)
+any other matter for purposes of effective implementation of the Act.
+51.
+Inspectors
+(1)
+The Board may appoint inspectors for the purposes of this Act.
+(2)
+Any inspector on production of a certiﬁcate under the hand of the Director-General of his
+appointment as an inspector, may enter at all reasonable times on the premises or place and make
+any examination or inquiry necessary to obtain information for the purposes of this Act.
+(3)
+An inspector may, in the performance of his duties require any person to produce any documents
+relating to contributions to the Fund for inspection by him.
+(4)
+For the purposes of this section "premises" means any building or erection used for the purposes of
+business, but does not include a dwelling used exclusively for residential purposes.
+(5)
+Any person who—
+(a)
+wilfully delays or obstruct an inspector in the exercise of any power under this section; or
+(b)
+refuses or neglects to answer any question or to furnish any information or to produce any
+document when required to do so under this section,
+commits an offence and on conviction is liable to a ﬁne not exceeding ﬁve hundred thousand
+shillings.
+52.
+Bonus
+The Board may issue bonus to a member who did not utilise the health care services for a certain period
+depending on the viability of funds.
+53.
+Exemptions
+Notwithstanding any other written law—
+(a)
+no income tax shall be payable on the contributions and beneﬁts under this Act; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+(b)
+no stamp duty shall be payable on any receipt, instrument or document given or executed by
+the Board on behalf of the Fund or executed by any person in respect of the beneﬁt or refund of
+contributions under this Act.
+54.
+Separability declaration
+In the event of any provision under this Act or the application of such provision to any person or
+circumstances is declared invalid, the remainder of this Act or the application of the other remaining
+provisions to other persons or circumstances shall not be affected by the declaration.
+55.
+Directions
+The Minister may, subject to relevant government procedures, give to the Board directions of general
+or speciﬁc nature as to the performance of the Board of any of its functions in relation to any matter
+appearing to the Minister to affect national interest, and the Board shall give effect to such directions.
+56.
+Remuneration
+The Board shall determine the remuneration of its members but subject to approval by the Minister.
+Schedule (Section 29(2))
+Composition and proceedings of the Board
+1.
+Interpretation
+In this Schedule "member" means a member of the Board and includes the Chairman.
+2.
+Composition
+The members of the Board shall be—
+(a)
+two representatives from the Ministry of Health;
+(b)
+one representative from the Attorney-General’s Chambers;
+(c)
+one representative from the Trade Union of Government Health Employees (TUGHE);
+(d)
+one representative from the Association of Private Hospitals;
+(e)
+one representative from the Ministry of Finance;
+(f)
+two other members with expertise in business or insurance.
+3.
+Appointment and tenure
+Members of the Board shall be appointed by the Minister and shall each hold ofﬁce for a period of three
+years and may be reappointed for a further one term.
+4.
+Vacation of ofﬁce
+The ofﬁce of a member shall become vacant—
+(a)
+on his death;
+(b)
+upon resignation;
+(c)
+if he without sufﬁcient cause fails to attend three consecutive meetings of the Board;
+(d)
+if he becomes in any manner disqualiﬁed from membership of the Board.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+5.
+Filling of vacancies
+If a member dies, resigns or has his appointment terminated or otherwise vacates his ofﬁce before the
+expiry of the term for which he is appointed, the Minister may appoint a person to ﬁll the vacancy during
+the remainder of the term for which the vacating member was appointed.
+6.
+Chairman
+The Chairman shall be appointed by the Minister.
+7.
+Vice-Chairman
+The Board shall elect one of its members to be the Vice-Chairman.
+8.
+Secretary
+The Director-General shall act as the Secretary of the Board.
+9.
+Meetings and quorum
+(1)
+An ordinary meeting shall be held once every four months and convened by the Chairman and the
+notice of the meeting shall be sent to each member not less than fourteen days before the date of
+the meeting.
+(2)
+The Chairman, or in his absence the Vice-Chairman, shall be bound to convene a special meeting of
+the Board upon receipt of request signed by not less than ﬁve members, and not less than fourteen
+days’ notice of the meeting shall be given to the members.
+(3)
+One half of the total number of members shall form a quorum for any meeting of the Board.
+(4)
+There shall preside at any meeting of the Board—
+(a)
+the Chairman;
+(b)
+in the absence of the Chairman, the Vice-Chairman;
+(c)
+in the absence of the Chairman and the Vice-Chairman, such member as may be elected by
+other members for the purpose of that meeting.
+10.
+Voting
+(1)
+At any meeting of the Board, a decision of the majority of the members present and voting shall be
+deemed to be a decision of the Board.
+(2)
+In the event of equality of votes the Chairman of that meeting shall have a casting vote in addition
+to his deliberative vote.
+11.
+Decision by circulation of papers
+Notwithstanding the provisions of paragraph 9(4), a decision may be made by the Board without a
+meeting, by circulation of the relevant papers to all members and the expression in writing of their views
+to all members and the expression in writing of their views, but a member may require that any such
+decision shall be deferred until the matter is considered at a meeting of the Board.
+12.
+Minutes
+Minutes in proper form of each meeting shall be kept and shall be conﬁrmed by the Board at the next
+meeting and signed by the Chairman and the Secretary of the meeting.
+13.
+Vacancy
+The Board may act notwithstanding any vacancy in its membership.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+National Health Insurance Fund Act (Chapter 395) 
+ Tanzania
+14.
+Validity of proceedings
+The validity of any proceedings of the Board shall not be affected by any defect in the appointment of any
+member.
+15.
+Orders and directions
+All orders, directions, notices or other documents made or issued on behalf of the Board shall be signed by
+—
+(a)
+the Chairman of the Board; or
+(b)
+the Secretary or any ofﬁcer authorised in writing in that behalf by the Secretary.
+16.
+Seal
+The seal of the Board shall not be afﬁxed to any instrument except in the presence of the Director-General
+or such other ofﬁcer of the Board as the Board may appoint in that behalf.
+17.
+Proceedings
+Subject to the provisions of this Schedule the Board shall have power to regulate its own proceedings.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16

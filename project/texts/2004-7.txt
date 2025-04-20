@@ -1,0 +1,1895 @@
+Tanzania
+Labour Institutions Act, 2004
+Chapter 300
+Legislation as at 19 June 2020
+Note:
+There are outstanding amendments that have not yet been applied:
+Act 4 of 2025.
+There may have been updates since this ﬁle was created.
+PDF created on 24 March 2025 at 12:56.
+Collection last checked for updates: 31 July 2002.
+View online
+About this collection
+The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with
+improved formatting and with minor typographical errors corrected. All amendments have been applied directly to
+the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available
+for reference.
+This is a free download from the TanzLII website and is presented in collaboration with the Laws.Africa Legislation
+Collection, a collection of African legislation that is digitised by Laws.Africa and made available for free.
+www.tanzlii.org | info@tanzlii.org
+www.laws.africa | info@laws.africa
+FRBR URI: /akn/tz/act/2004/7/eng@2020-06-19
+There is no copyright on the legislative content of this document.
+This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely.
+i
+Labour Institutions Act, 2004 (Chapter 300)
+Contents
+Part I – Preliminary provisions ....................................................................................................................................................................... 1
+1. Short title .................................................................................................................................................................................................... 1
+2. Interpretation ............................................................................................................................................................................................. 1
+Part II – Labour, Economic and Social Council ........................................................................................................................................ 2
+3. Establishment of Council ......................................................................................................................................................................  2
+3A. Certain advocates exempted from provisions of the Act .......................................................................................................  2
+4. Composition of Council .......................................................................................................................................................................... 2
+5. Function and powers of Council ........................................................................................................................................................  3
+6. Tenure of ofﬁce and terms and conditions of membership ...................................................................................................... 4
+7. Removal of members and ﬁlling of vacancies ..............................................................................................................................  4
+8. Committee of Council ............................................................................................................................................................................. 4
+9. Meeting of Council .................................................................................................................................................................................. 5
+10. Administration of Council ................................................................................................................................................................... 5
+11. Annual report of Council .................................................................................................................................................................... 6
+Part III – Commission for Mediation and Arbitration ............................................................................................................................  6
+12. Establishment of Commission ........................................................................................................................................................... 6
+13. Independence and status of Commission ..................................................................................................................................... 6
+14. Functions of Commission ...................................................................................................................................................................  6
+15. Powers of Commission ........................................................................................................................................................................  6
+16. Composition of Commission .............................................................................................................................................................. 7
+17. Tenure and conditions of service of Commissioners ................................................................................................................. 7
+18. Director of Commission ....................................................................................................................................................................... 8
+19. Mediators and arbitrators ................................................................................................................................................................... 9
+20. Powers of mediators and arbitrators .............................................................................................................................................. 9
+21. Oaths ........................................................................................................................................................................................................ 10
+22. Staff of Commission ........................................................................................................................................................................... 10
+23. Finances of Commission ................................................................................................................................................................... 10
+24. Accounts and audits ........................................................................................................................................................................... 11
+25. Power to contract ................................................................................................................................................................................ 11
+26. Delegation of Commission’s powers ............................................................................................................................................  11
+27. Limitation of liability and limitation of disclosure ................................................................................................................. 12
+28. Annual report of Commission ........................................................................................................................................................  12
+Part IV – Essential Services Committee ...................................................................................................................................................  12
+29. Establishment of Essential Services Committee ...................................................................................................................... 12
+ii
+30. Functions of Essential Service Committee ................................................................................................................................  12
+31. Appointment of Essential Service Committee .......................................................................................................................... 12
+32. Powers of Essential Services Committee .................................................................................................................................... 13
+33. Administration of Essential Services Committee ..................................................................................................................... 13
+Part V – Wage boards .....................................................................................................................................................................................  14
+34. Interpretation ........................................................................................................................................................................................ 14
+35. Appointment of wage boards ......................................................................................................................................................... 14
+36. Functions and powers of wage boards ....................................................................................................................................... 15
+37. Investigations ........................................................................................................................................................................................ 16
+38. Report of wage board ....................................................................................................................................................................... 16
+39. Making of wage order ....................................................................................................................................................................... 17
+40. Period of operation of wage order ............................................................................................................................................... 18
+41. Legal effect of wage order .............................................................................................................................................................. 18
+42. Administration of wage board .......................................................................................................................................................  18
+Part VI – Labour administration and inspection ................................................................................................................................... 18
+43. Appointment of Labour Commissioner and other ofﬁcers ................................................................................................... 18
+44. Delegation .............................................................................................................................................................................................. 19
+45. Powers of labour ofﬁcers .................................................................................................................................................................  19
+45A. Power to compound offences ...................................................................................................................................................... 20
+46. Compliance order ................................................................................................................................................................................ 21
+47. Objections to compliance order ..................................................................................................................................................... 21
+48. Appeals from order of Labour Commissioner ........................................................................................................................... 22
+49. Offences in relation to labour ofﬁcers ........................................................................................................................................ 22
+Part VII – Labour Court ..................................................................................................................................................................................  22
+50. Establishment and constitution of Labour Court .................................................................................................................... 22
+51. Jurisdiction of Labour Court ............................................................................................................................................................ 23
+52. Powers of Labour Court .................................................................................................................................................................... 24
+53. Assessors ................................................................................................................................................................................................  24
+54. Deputy Registrar .................................................................................................................................................................................. 25
+55. Rules of Labour Court ....................................................................................................................................................................... 25
+56. Representation in Labour Court ....................................................................................................................................................  25
+57. Appeals from decisions of Labour Court .................................................................................................................................... 25
+58. References by Labour Commissioner to Labour Court and Court of Appeal of Tanzania ..........................................  25
+Part VIII – General ............................................................................................................................................................................................ 26
+59. Conﬁdentiality ......................................................................................................................................................................................  26
+iii
+60. Burden of proof ...................................................................................................................................................................................  26
+61. Presumption as to who is employee ...........................................................................................................................................  26
+62. Guidelines ..............................................................................................................................................................................................  27
+63. Offences .................................................................................................................................................................................................. 27
+64. Penalties ................................................................................................................................................................................................. 27
+65. Regulations ............................................................................................................................................................................................ 28
+66. Savings and transitional provisions ............................................................................................................................................. 28
+Schedule ................................................................................................................................................................................................................ 28
+iv
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+Tanzania
+Labour Institutions Act, 2004
+Chapter 300
+Published in Tanzania Government Gazette 24 on 11 June 2004
+Assented to on 4 June 2004
+There are multiple commencements
+Provisions
+Status
+Part I (section 1–2); Part II (section 3–11); Part III
+(section 12–28); Part IV (section 29–33); Part V
+(section 34–42); Part VI (section 43–49); Part VII
+(section 50–58); Part VIII (section 59–66)
+commenced on 1 February 2005 by Government
+Notice 24 of 2005.
+Part II, section 3A; Part VII, section 50(2)(c),
+section 54(a)–(c)
+commenced on 19 June 2020.
+[This is the version of this document as it was from 19 June 2020 to 13 March 2025.]
+[Note: This legislation was revised and consolidated as at 31 July 2002 and 30 November 2019 by the
+Attorney General's Ofﬁce, in compliance with the Laws Revision Act No. 7 of 1994, the Revised Laws and
+Annual Revision Act (Chapter 356 (R.L.)), and the Interpretation of Laws and General Clauses Act No.
+30 of 1972. All subsequent amendments have been researched and applied by Laws.Africa for TANZLII.]
+[Amended by Written Laws (Miscellaneous Amendments) Act, 2006 (Act 8 of 2006) on 12 January 2007]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 3) Act, 2010 (Act 17 of 2010) on 6 August 2010]
+[Amended by Employment and Labour Laws (Miscellaneous
+Amendments) Act, 2015 (Act 24 of 2015) on 18 September 2015]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 2) Act, 2016 (Act 4 of 2016) on 8 July 2016]
+[Amended by Written Laws (Miscellaneous Amendments) (No. 2) Act, 2020 (Act 3 of 2020) on 19 June 2020]
+[GN No. 8 of 2006; Acts Nos. 7 of 2004; 8 of 2006; 17 of 2010; 24 of 2015; 4 of 2016]
+An Act to provide for the establishment of Labour Institutions, to provide for their functions, powers and
+duties, and to provide for other matters related to them.
+Part I – Preliminary provisions
+1.
+Short title
+This Act may be cited as the Labour Institutions Act.
+2.
+Interpretation
+In this Act, unless the context otherwise requires—
+"Commission" means the Commission for Mediation and Arbitration established under section 12;
+"Council" means the Labour, Economic and Social Council established under section 3;
+"Court" means the Labour Court;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+1
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+"ELRA" means the Employment and Labour Relations Act;
+[Cap. 366]
+"Labour Commissioner" means the Labour Commissioner appointed in terms of section 43(1) and in the
+absence of the Labour Commissioner, the Deputy Labour Commissioner;
+"Labour Court" means the Labour Division of the High Court established in accordance with the
+provisions of section 50
+"labour laws" includes this Act and any other written law in respect of which the Minister is responsible;
+"labour ofﬁcer" means a labour ofﬁcer stipulated in section 43(3) and include the Labour Commissioner
+or the Deputy Labour Commissioner;
+"Minister" means subject to section 34(a), the Minister for the time being responsible for labour matters;
+"Permanent Secretary" means unless otherwise expressed in this Act, the Permanent Secretary of the
+Ministry responsible for labour matters;
+"Registrar of the Labour Court" means the Registrar appointed in terms of section 54;
+"Registrar of Organisations" means the Registrar appointed in terms of section 43(2) and in the absence
+of the Registrar, the Deputy Registrar appointed in terms of subsection (2);
+"sector" means an industry or a service or part of an industry or a service.
+[Act No. 17 of 2010 s. 18]
+Part II – Labour, Economic and Social Council
+3.
+Establishment of Council
+There is hereby established a Council for Labour, Economic and Social matters.
+3A.
+Certain advocates exempted from provisions of the Act
+(1)
+Without prejudice to the provisions of section 3, where an advocate is appointed by the President
+or any other authority to hold a position in the Government, National Assembly or Judiciary, his
+practising certiﬁcate shall be stayed until when he is relieved from his appointment, either by
+cessation of the appointment, retirement authorised to practice by the Attorney General pursuant
+to the provisions of section 17A of the Ofﬁce of Attorney General (Discharge of Duties) Act
+4.
+Composition of Council
+(1)
+The Council shall consist of the following members to be appointed by the Minister in accordance
+with this section—
+(a)
+Chairperson who shall not be—
+(i)
+a member, ofﬁcial or ofﬁce bearer of a trade union, employers association or
+federation; or
+(ii)
+an employee in the public service of the Government of the United Republic;
+(b)
+sixteen other members, comprising—
+(i)
+the Permanent Secretary and three other members to represent the interests of the
+Government;
+(ii)
+four members to represent the interests of employers;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+2
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(iii)
+four members to represent the interests of employees; and
+(iv)
+four members appointed because of their expertise in labour, economic, and social
+policy formulation.
+(2)
+Prior to appointing a member of the Council, the Minister shall by notice in writing, invite
+nominations from—
+(a)
+registered trade unions and federations of trade unions, if the member is to represent
+employees;
+or
+(b)
+registered employers’ associations and federations of employers’ associations, if the member
+is to represent employers;
+(c)
+those members of the Council representing the interests of employers and employees in
+respect of the members contemplated in subsection (1)(b)(iv).
+(3)
+With the approval of the Minister, the Council may co-opt other members to assist it in the
+performance of its functions, and such members shall not vote at meetings of the Council.
+5.
+Function and powers of Council
+(1)
+The function of the Council shall be—
+(a)
+to advise the Government through the Ministry on any of the following—
+(i)
+measures to promote economic growth and social equity;
+(ii)
+economic and social policy;
+(iii)
+any signiﬁcant changes to social and economic policy before it is submitted to
+cabinet;
+(iv)
+the promotion of a co-ordinated policy on labour, economic and social matters;
+(b)
+to advise the Minister on—
+(i)
+national labour market policy;
+(ii)
+any proposed labour law before it is submitted to cabinet;
+(iii)
+the prevention and reduction of unemployment;
+(iv)
+any issue arising from the International Labour Organisation;
+(v)
+any issue raised by any international or regional association of states of which the
+United Republic of Tanzania is a member;
+(vi)
+codes of good practice;
+(vii)
+collection and compilation of information and statistics relating to the administration
+of the labour laws;
+(viii)
+any other labour matter referred to the Council by the Minister or the Council
+considers useful to achieve the objects of the labour laws;
+(c)
+to ensure that employers and employees each nominate—
+(i)
+assessors for appointment of the panels of assessors referred to in section 53;
+(ii)
+individuals for appointment as members of the governing body of the Commission in
+terms of section 16;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+3
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(iii)
+individuals for appointment as members of the Essential Services Committee in terms
+of section 29;
+(d)
+to survey and analyse social and economic affairs;
+(e)
+to keep abreast of international developments in social and economic policy;
+(f)
+to evaluate the effectiveness of legislation and policy affecting social and economic policy;
+(g)
+to work in close cooperation with different ministries, statutory bodies, programmes
+and other forums or non-governmental agencies engaged in the formulation and the
+implementation of labour, economic, and social policy;
+(2)
+In the performance of its functions, the Council may conduct—
+(a)
+an investigation as it may consider necessary; or
+(b)
+research into labour, economic, and social policy.
+(3)
+The Council may determine its own rules for the performance of its functions.
+6.
+Tenure of ofﬁce and terms and conditions of membership
+(1)
+A member of the Council—
+(a)
+shall be appointed for three years; and
+(b)
+may be re-appointed at the end of the term of ofﬁce.
+(2)
+A member of the Council shall be paid allowances for attending meetings, travel and subsistence at
+a rate to be determined by the Minister on the recommendations of the Permanent Secretary after
+consultation with the Permanent Secretary of the Ofﬁce of Public Service Management.
+7.
+Removal of members and ﬁlling of vacancies
+(1)
+The Minister shall remove a member from ofﬁce if the member—
+(a)
+has resigned in writing and delivered the resignation to the Permanent Secretary;
+(b)
+no longer represents the interest in respect of which the member was appointed in terms of
+section 5(1)(b)(i), (ii) or (iii):
+Provided that, removal of a member on this ground shall be done only if requested by the
+constituency whose interests that member represents;
+(c)
+is guilty of serious misconduct relating to the performance of the member’s functions;
+(d)
+is not able to perform the functions of a member (due to illness or any other reason);
+(e)
+is absent from three meetings of the Council without permission or good cause;
+(f)
+is declared bankrupt; or
+(g)
+is convicted of a criminal offence and sentenced to imprisonment without an option of a ﬁne.
+(2)
+Whenever a vacancy occurs on the Council, the Minister shall appoint a member to ﬁll that vacancy
+for the unexpired term of ofﬁce, and while making such an appointment shall comply with the
+provisions of section 4.
+8.
+Committee of Council
+(1)
+The Council may, for the purpose of performing its functions—
+(a)
+establish committees to perform speciﬁc functions of the Council; and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+4
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(b)
+subject to the approval of the Minister, assign any of its functions to a committee on
+conditions it may deem necessary to impose.
+(2)
+A committee appointed by the Council—
+(a)
+shall be tripartite;
+(b)
+comprise at least three of its own members; and
+(c)
+may include any number of other committee members, but such members shall not vote
+in meetings of the committee if that committee has been assigned functions in terms of
+subsection (1)(b).
+(3)
+Any function performed by a committee in terms of this section shall be deemed to be performed by
+the Council.
+9.
+Meeting of Council
+(1)
+The Chairperson shall call—
+(a)
+at least three meetings of the Council in a calendar year;
+(b)
+meetings of the Council in accordance with its rules;
+(c)
+a special meeting of the Council—
+(i)
+at the written and motivated request of four members; or
+(ii)
+at the request of the Minister.
+(2)
+The Chairperson shall preside over all meetings of the Council at which the chairperson is present.
+(3)
+If the Chairperson is not present, the members may elect a chairperson from among their number
+to chair the meeting.
+(4)
+The majority of the members of the Council constitute a quorum provided that there is at least one
+member representing each of the following interests—
+(a)
+the government;
+(b)
+employers; and
+(c)
+employees.
+(5)
+A decision of the majority of the members of the Council present at the meeting shall be the
+decision of the Council.
+(6)
+In the case of a tied vote, the member presiding at the meeting shall have a casting vote in addition
+to that member’s deliberative vote.
+(7)
+The Council shall keep a written record of its meetings.
+10.
+Administration of Council
+(1)
+The Permanent Secretary—
+(a)
+shall provide members of staff in the Ministry available to be a Secretariat of the Council in
+the performance of its functions; and
+(b)
+may designate an ofﬁcer in the Ministry to serve as a Secretary to the Council.
+(2)
+The Council may contract with persons to assist it in the performance of its functions—
+(a)
+after consultation with the Permanent Secretary; and
+(b)
+with the approval of the Permanent Secretary as to the conditions of the contract.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+5
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+11.
+Annual report of Council
+The Council shall submit an annual report of its activities in each calendar year to the Minister before 30
+June of the next year.
+Part III – Commission for Mediation and Arbitration
+12.
+Establishment of Commission
+There is hereby established a Commission for Mediation and Arbitration.
+[Cap 4 s. 8]
+13.
+Independence and status of Commission
+(1)
+The Commission—
+(a)
+shall be an independent department of Government;
+(b)
+shall not, in the performance of its functions, be subjected to the direction or control of any
+person or authority; and
+(c)
+shall be independent of any political party, trade union, employers’ association, federation of
+trade unions or employers’ associations.
+(2)
+The Government, public authorities and other registered organisations and federations shall
+provide such assistance and cooperation as may be required to ensure the effectiveness of the
+provisions of subsection (1).
+(3)
+Subject to the provisions of this Act, the provisions of any written law relating to public
+departments shall apply to the Commission and the ofﬁce of the Commission, and any ofﬁce
+established under the Commission shall be a public ofﬁce.
+[Cap 4 s. 8]
+14.
+Functions of Commission
+(1)
+The functions of the Commission shall be to—
+(a)
+mediate any dispute referred to it in terms of any labour law;
+(b)
+determine any dispute referred to it by arbitration if—
+(i)
+a labour law requires the dispute to be determined by arbitration;
+(ii)
+the parties to the dispute agree to it being determined by arbitration;
+(iii)
+the Labour Court refers the dispute to the Commission to be determined by arbitration
+in terms of section 94(3)(a)(ii) of the Employment and Labour Relations Act.
+[Cap. 366]
+[Act No. 24 of 2015 s. 12]
+(2)
+The Commission may offer to mediate a dispute that has not been referred to it.
+15.
+Powers of Commission
+(1)
+In the performance of its functions, the Commission may—
+(a)
+appoint a director, mediators and arbitrators;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+6
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(b)
+assign mediators and arbitrators to mediate and arbitrate disputes in accordance with the
+provisions of any labour law;
+(c)
+establish ofﬁces in areas and at administrative levels as it may determine;
+(d)
+establish divisions of the Commission and assign particular responsibilities to them;
+(e)
+make rules to regulate—
+(i)
+its internal administration;
+(ii)
+the practice and procedure for mediating disputes;
+(iii)
+the practice and procedure for arbitrating disputes;
+(iv)
+the practice and procedure of the essential services committee;
+(f)
+publish guidelines; or
+(g)
+publish a code of ethics for mediators and arbitrators.
+(2)
+The Commission shall, by notice in the Gazette, publish any rules or guidelines prescribed in
+subsection (1) (e) and (f).
+16.
+Composition of Commission
+(1)
+The Commission shall consist of—
+(a)
+a chairperson, who shall not be—
+(i)
+a member, ofﬁcial or ofﬁce bearer of a trade union, employers association or
+federation; or
+(ii)
+an employee in the public service;
+(b)
+six other Commissioners.
+(2)
+The Chairperson shall be appointed from among persons who have knowledge, experience and a
+considerable degree of involvement in labour matters.
+(3)
+The President shall appoint—
+(a)
+the Chairperson, from a list of three persons recommended by the Council;
+(b)
+two Commissioners proposed by members of the Council representing the interests of
+employees;
+(c)
+two Commissioners proposed by members of the Council representing the interests of
+employers;
+(d)
+two Commissioners to represent the Government.
+(4)
+The appointment referred to in subsection (3) shall be made on the recommendation of the
+Minister after the Minister has consulted with the Council.
+17.
+Tenure and conditions of service of Commissioners
+(1)
+A Commissioner shall hold ofﬁce for a period of three years and shall be eligible for re-appointment
+at the end of the term of ofﬁce.
+(2)
+The ofﬁce of Commissioner shall not be a full time ofﬁce and a Commissioner shall not be paid
+a salary but shall be paid allowances for attending meetings, travel and subsistence at a rate
+determined by the Minister on the recommendation of the Permanent Secretary after consultation
+with the Permanent Secretary of the Ofﬁce of Public Service Management.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+7
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(3)
+The ofﬁce of a Commissioner shall become vacant if the Commissioner—
+(a)
+resigns;
+(b)
+is removed from ofﬁce in terms of subsection (4).
+(4)
+The President, on the recommendations of the Minister, shall remove a Commissioner from ofﬁce if
+the Commissioner—
+(a)
+no longer represents the interest in respect of which the member was appointed in terms of
+section 16(3):
+Provided that, removal of a Commissioner on this ground shall be done only if requested by
+the constituency whose interests that Commissioner represents;
+(b)
+is guilty of serious misconduct relating to the performance of the Commissioner’s functions;
+(c)
+is not able to perform the functions of a Commissioner (due to illness or any other reason);
+(d)
+is absent from three consecutive meetings of the Commission without permission or good
+cause;
+(e)
+is declared bankrupt; or
+(f)
+is convicted of a criminal offence and sentenced to imprisonment without an option of a ﬁne.
+(5)
+The Minister shall consult with the Council before making a recommendation to the President to
+remove a Commissioner from ofﬁce.
+(6)
+Whenever an ofﬁce of a Commissioner becomes vacant, the President shall appoint a Commissioner
+to ﬁll that vacancy for the unexpired term of ofﬁce and while making such an appointment, he shall
+comply with the provisions of section 16(3).
+18.
+Director of Commission
+(1)
+There shall be appointed a Director and a Deputy Director of the Commission.
+(2)
+The Commission, after consultation with the Minister, shall appoint a Director and a Deputy
+Director from among persons who are knowledgeable, skilled and experienced in labour relations
+and dispute prevention and resolution.
+(3)
+The Director shall be the chief executive of the Commission and subject to the general directions
+and control of the Commission—
+(a)
+be responsible for carrying out the policy decisions of the Commission and the day to day
+administration and management of the affairs of the Commission;
+(b)
+perform the functions that are conferred on the Director by any labour law or delegated to
+the Director by the Commission;
+(c)
+may mediate and arbitrate disputes referred to the Commission under the Employment and
+Labour Relations Act.
+[Cap. 366]
+(4)
+The Director shall, unless in any particular case the Commission otherwise directs in writing,
+attend all meetings of the Commission but shall have no vote.
+(5)
+The Director, in consultation with the Commission, may delegate any of his functions or the
+function of the Commission to any mediator, arbitrator or member of staff.
+(6)
+Notwithstanding any provisions in this Act, the Director may refer any dispute referred to the
+Commission to the Labour Court for its decision if it is in the public interest to do so.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+8
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+19.
+Mediators and arbitrators
+(1)
+The Commission shall appoint as many mediators and arbitrators as it considers necessary to
+perform the functions of the Commission.
+(2)
+The Commission may appoint mediators and arbitrators on either a full-time or part-time basis
+and on terms and conditions determined by it, in consultation with the Ofﬁce of the Public Service
+Management.
+(3)
+When appointing a mediator or arbitrator, the Commission shall have due regard to the need to
+constitute an independent and professional Commission.
+(4)
+The Commission shall prepare a code of conduct for mediators and arbitrators and ensure that they
+comply with the code of conduct in performing their functions.
+(5)
+The Commission shall be responsible for the control and discipline of mediators and arbitrators
+provided that the control or discipline does not amount to interference with the independence of
+the mediator or arbitrator in any dispute.
+(6)
+The Commission may remove a mediator or arbitrator from ofﬁce only for—
+(a)
+serious misconduct relating to the functions of a mediator or arbitrator;
+(b)
+incapacity relating to the functions of a mediator or arbitrator; or
+(c)
+a material violation of the code of conduct referred to in subsection (4).
+(7)
+Nothing in this Act or the Employment Labour Relations Act precludes—
+(a)
+a person being appointed as both a mediator and an arbitrator under this section;
+(b)
+such a person from being assigned to perform both capacities in respect of a dispute.
+[Cap. 366]
+(8)
+An assignment of a person in terms of subsection (7)(b) shall only take place where there are
+published rules and guidelines regulating the performance of such persons.
+20.
+Powers of mediators and arbitrators
+(1)
+Mediators and arbitrators appointed in terms of this Act may—
+(a)
+summon any person for questioning or to attend a mediation or arbitration hearing if the
+mediator or arbitrator considers that, that person’s attendance shall assist in the resolution
+of the dispute;
+(b)
+summon any person who is believed to have possession or control of any book, document or
+object relevant to the resolution of the dispute, to appear before the mediator or arbitrator to
+be questioned and to produce the book, document or object;
+(c)
+administer an oath or accept an afﬁrmation from any person called to give evidence; and
+(d)
+question any person about any matter relevant to the dispute.
+(2)
+Witness fees to a person who appears before a mediator or arbitrator in response to a summons
+issued in terms of this section shall be borne out by a party who calls that witness.
+(3)
+Where a witness is summoned by the Commission on its own motion, the cost for that witness shall
+be borne out by the Director of the Commission.
+(4)
+Notwithstanding the provisions of subsection (2), in a ﬁtting case, the Commission may order the
+cost for the witness to be paid by the Director of the Commission.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+9
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(5)
+Any person, who does or omits to do any of the acts provided for in paragraphs (a) to (i) of this
+subsection, commits contempt of the Commission—
+(a)
+if, after having been summoned to appear before a mediator or arbitrator, the person,
+without good cause, fails to appear at the place, date and time stated in the summons;
+(b)
+if, after having appeared in response to a summons, the person fails to remain in attendance
+until excused by the mediator or arbitrator;
+(c)
+by refusing to take the oath or to make an afﬁrmation as a witness when a mediator or
+arbitrator so requires;
+(d)
+by refusing to answer any question fully or to the best of that person’s knowledge and belief
+subject to any law entitling that person to refuse Io do so;
+(e)
+if the person, without good cause, fails to produce any book, document or object speciﬁed in
+the summons?'
+(f)
+if the person wilfully hinders a mediator or arbitrator in performing any function conferred
+by or in terms of any labour law;
+(g)
+if the person insults, disparages or belittles a mediator or arbitrator, or prejudices or
+improperly inﬂuences proceedings or improperly anticipates a mediator’s or arbitrator’s
+decision;
+(h)
+by wilfully interrupting the mediation or arbitration proceedings or misbehaving in any other
+manner during those proceedings;
+(i)
+by doing anything else in relation to the Commission which, if done in relation to a court of
+law, would have been contempt of court.
+[Act No. 8 of 2006 Sch.]
+21.
+Oaths
+A Commissioner, the Director, mediator and arbitrator shall, before entering upon the duties of ofﬁce, take
+and subscribe to an oath for the due performance of the functions of ofﬁce as set out in the Schedule to
+this Act.
+22.
+Staff of Commission
+(1)
+The Director may appoint staff after consulting the Commission.
+(2)
+The Commission, in consultation with the Ofﬁce of the Public Service Management, shall
+determine the remuneration of staff members.
+(3)
+The Director shall be responsible for the control and discipline of the staff.
+23.
+Finances of Commission
+(1)
+The funds and resources of the Commission shall consist of—
+(a)
+moneys appropriated by Parliament;
+(b)
+donations, grants or bequests as the Commission may from time to time receive without
+compromising the independence of the Commission;
+(c)
+such other moneys or property accruing to the Commission—
+(i)
+funder any written law; or
+(ii)
+in any other manner in the performance of its functions.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+10
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(2)
+The Commission shall be responsible to the National Assembly in accounting for its revenue and
+expenditure.
+(3)
+The ﬁnancial year of the Commission begins on ﬁrst July in each year and ends on thirtieth June of
+the next year.
+(4)
+In each ﬁnancial year, at a time determined by the Minister, the Commission shall submit to the
+Minister a detailed annual budget for the next ﬁnancial year including the Commission’s estimated
+income and expenditure and the requested appropriation from Parliament.
+(5)
+In preparing its estimates under subsection (4), the Commission shall have regard to the advice of
+the Minister and the Minister responsible for ﬁnance.
+(6)
+The Minister shall, upon receipt of an annual budget, table the budget before the National
+Assembly.
+24.
+Accounts and audits
+(1)
+The Commission shall—
+(a)
+keep proper books of accounts and records of its income, expenditure, assets and liabilities;
+(b)
+take all reasonable measures to ensure that the resources of the Commission are safeguarded
+and utilized in the most economic, efﬁcient and effective manner;
+(c)
+prepare appropriation accounts in accordance with the Public Finance Act;
+[Cap. 348]
+(d)
+prepare annual accounts in accordance with generally accepted accounting practice in
+respect of all its transactions.
+(2)
+The accounts of the Commission shall be audited by the Controller and Auditor General in respect
+of each ﬁnancial year.
+(3)
+After the audit, the Controller and the Auditor General shall certify the accounts of the Commission
+and submit the report to the Commission.
+25.
+Power to contract
+(1)
+The Commission may contract with any person to—
+(a)
+do work for the Commission;
+(b)
+perform any function on behalf of the Commission.
+(2)
+Any person with whom the Commission contracts shall be bound by the requirements of
+independence that binds the Commission under section 13.
+26.
+Delegation of Commission’s powers
+(1)
+The Commission may delegate in writing any of its functions, other than the functions prescribed
+below, to any member of the Commission, the Director, a committee of the Commission, and a
+mediator or arbitrator appointed in terms of section 19, and the functions that the Commission
+shall not delegate are—
+(a)
+appointing the Director;
+(b)
+appointing mediators and arbitrators under section 19;
+(c)
+approving the annual or supplementary budget for submission to the Minister in terms of
+section 23.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+11
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(2)
+The Commission may attach conditions to a delegation and may amend or revoke a delegation at
+any time.
+(3)
+The Commission may vary or set aside any decision made by a person acting in terms of a
+delegation made in terms of subsection (1).
+27.
+Limitation of liability and limitation of disclosure
+(1)
+The Commission shall be liable for any loss suffered by any person as a result of any act performed
+or omitted in good faith in the course of exercising the functions of the Commission.
+(2)
+The Commission may not disclose to any person, or in any court, any information or document
+acquired on a conﬁdential basis or without prejudice in the course of mediation.
+(3)
+In this section, "Commission" includes the Commission, a Commissioner and any person employed,
+appointed or contracted by the Commission.
+28.
+Annual report of Commission
+(1)
+Within six months after the end of the ﬁnancial year, the Commission shall prepare and submit to
+the National Assembly, through the Minister, an annual report in respect of that year containing—
+(a)
+a copy of the audited accounts of the Commission;
+(b)
+the auditor’s report on those accounts;
+(c)
+a report on the operations of the Commission; and
+(d)
+any other information that the Minister may require.
+(2)
+The Minister shall table the report with the National Assembly as soon as reasonably practicable.
+Part IV – Essential Services Committee
+29.
+Establishment of Essential Services Committee
+There is hereby established an Essential Services Committee within the Commission.
+30.
+Functions of Essential Service Committee
+The functions of the Essential Services Committee shall be—
+(a)
+to designate essential services in terms of section 76(3) of the Employment and Labour Relations
+Act; and
+[Cap. 366]
+(b)
+to determine disputes about whether or not an employee or employer is engaged in a designated
+essential service.
+31.
+Appointment of Essential Service Committee
+(1)
+The Minister shall, in consultation with the Council—
+(a)
+appoint ﬁve members with knowledge and experience of labour law and labour relations as
+members of the Essential Services Committee; and
+(b)
+appoint one of such members to be a Chairperson of the Committee.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+12
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(2)
+The Chairperson and members of the Essential Services Committee—
+(a)
+shall be appointed for three years;
+(b)
+may be re-appointed at the end of the term of ofﬁce; and
+(c)
+before assuming duties of ofﬁce, shall take and subscribe to an oath or afﬁrmation.
+(3)
+The Minister, on the recommendations of the Permanent Secretary, may determine the allowances
+to be paid to members of the Essential Services Committee for attending meetings, travel and
+subsistence.
+(4)
+The Permanent Secretary shall consult with the Permanent Secretary of the Ofﬁce for Public Service
+Management prior to the making of a recommendation stipulated in sub-section (3).
+(5)
+The Minister shall remove a member from ofﬁce if the member—
+(a)
+has resigned in writing and delivered the resignation to the Permanent Secretary;
+(b)
+is guilty of serious misconduct relating to the performance of the member’s functions;
+(c)
+is not able to perform the functions of a member (due to illness or any other reason);
+(d)
+is absent from three consecutive meetings of the Essential Services Committee without
+permission or good cause;
+(e)
+is declared bankrupt; or
+(f)
+is convicted of a criminal offence and sentenced to imprisonment without an option of a ﬁne.
+(6)
+Whenever a vacancy occurs on the Essential Services Committee, the Minister shall appoint a
+member to ﬁll that vacancy for the unexpired term of ofﬁce and while making such an appointment
+he shall comply with the provisions of subsection (1).
+[Act No. 24 of 2015 s. 13; Cap. 4 s. 8]
+32.
+Powers of Essential Services Committee
+(1)
+The Essential Services Committee may—
+(a)
+summon for questioning any person to attend a hearing if the Committee considers that,
+that person’s attendance will assist in the performance of its functions;
+(b)
+summon any person, who is believed to have possession or control of any book, document
+or object relevant to the performance of its functions, to appear before the Committee to be
+questioned and to produce the book, document or object;
+(c)
+administer an oath or accept an afﬁrmation from any person called to give evidence; and
+(d)
+question any person about any matter relevant to the performance of its functions.
+(2)
+Nothing in subsection (1) shall require any person to answer any question or furnish any
+information, book, document or object if there is a lawful ground for not doing so.
+(3)
+The Commission shall pay the prescribed witness fee to each person who appears before a mediator
+or arbitrator in response to a subpoena issued in terms of this section.
+33.
+Administration of Essential Services Committee
+(1)
+The Essential Services Committee may make rules for the conduct of its meetings.
+(2)
+The Commission shall provide staff available to be a Secretariat of the Essential Services Committee
+to assist it in the performance of its function.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+13
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+Part V – Wage boards
+34.
+Interpretation
+For the purpose of this Part, ‘Minister’ means—
+(a)
+the Minister for the time being responsible for the public service if the sector in respect of which
+the provisions of this Part are to apply is the whole or part of the public service; or
+(b)
+the Minister for the time being responsible for labour matters in respect of any other sector.
+35.
+Appointment of wage boards
+(1)
+The Minister may appoint a wage board in respect of a sector and area to investigate remuneration
+and terms and conditions of employment in any sector and area and shall report to the Minister on
+its ﬁndings and recommendations.
+(2)
+The Minister shall publish a notice in the Gazette prescribing—
+(a)
+the names of the individuals appointed as members of the wage board;
+(b)
+the terms of reference of the investigation including—
+(i)
+the sector and area to be investigated;
+(ii)
+the categories and classes of employees to be included in the investigation;
+(iii)
+the matters to be investigated; and
+(c)
+an invitation to members of the public to make written representations within a period
+prescribed in the notice.
+(3)
+The wage board shall consist of the following members—
+(a)
+in case of the private sector—
+(i)
+the Chairman;
+(ii)
+the Secretary;
+(iii)
+four members recommended by the Council to represent interests of employees;
+(iv)
+four members recommended by the Council to represent interests of the employer;
+(v)
+four members recommended by the Council to represent interests of the Government;
+and
+(vi)
+three members nominated by virtue of their professions,
+appointed by the Minister responsible for labour;
+(b)
+in case of public sector—
+(i)
+the Chairman;
+(ii)
+the Secretary;
+(iii)
+four members recommended by the Council to represent interests of employees;
+(iv)
+four members recommended by the Council to represent interests of the Government;
+(v)
+two members nominated by virtue of their professions,
+appointed by the Minister responsible for public service.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+14
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(4)
+A member appointed under subsection (3) shall not be a member of the Council.
+(5)
+The appointment of a member under this section shall consider the terms and conditions as may be
+prescribed in the regulations.
+(6)
+A member of a wage board shall hold ofﬁce until—
+(a)
+the Minister discharges the wage board;
+(b)
+the Minister has removed the member in terms of subsection (7).
+(7)
+The Minister—
+(a)
+may remove a member from ofﬁce at any time;
+(b)
+shall remove a member from ofﬁce if the member—
+(i)
+has resigned in writing and delivered the resignation to the Permanent Secretary;
+(ii)
+is guilty of serious misconduct relating to the performance of a member’s functions;
+(iii)
+is not able to perform the functions of a member (due to illness or any other reason);
+(iv)
+is absent from three consecutive meetings of the wage board without permission or
+good cause;
+(v)
+is declared bankrupt;
+(vi)
+is convicted of a criminal offence and sentenced to imprisonment without the option
+of a ﬁne.
+(8)
+Whenever a vacancy occurs on a wage board, the Minister shall appoint a member to ﬁll that
+vacancy in accordance with subsections (2) and (3).
+(9)
+The Minister, upon the recommendation of the Permanent Secretary, may determine the allowances
+to be paid to a member of a wage board for attending meetings, travel and subsistence.
+(10)
+The Permanent Secretary shall consult with the Permanent Secretary of the Ofﬁce for Public Service
+Management prior to making a recommendation stipulated in subsection (9).
+[Acts Nos. 8 of 2006 Sch.; 24 of 2015 s. 14]
+36.
+Functions and powers of wage boards
+(1)
+The functions of a wage board shall be within its terms of reference that is—
+(a)
+to conduct an investigation on a minimum remuneration and other conditions of
+employment;
+(b)
+to promote collective bargaining between registered trade unions, employers and registered
+employers’ associations;
+(c)
+to make recommendations to the Minister on a minimum wage and conditions of
+employment.
+(2)
+In the performance of its functions within its terms of reference, a wage board may—
+(a)
+question any person who may be able to provide information relevant to any investigation;
+(b)
+require, in writing, any person to furnish any information, book, document or object that is
+material to the investigation;
+(c)
+conduct public hearings;
+(d)
+facilitate negotiations on a minimum remuneration and conditions of employment between
+registered trade unions, employers and registered employers’ associations in the sector.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+15
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(3)
+It shall be an offence to refuse to answer any question or furnish any information, book, document
+or object without a lawful ground for that refusal.
+(4)
+At the request of a wage board, the Commission shall provide a mediator to facilitate the
+negotiations stipulated in subsection (2)(d).
+37.
+Investigations
+In any investigation, a wage board shall take into account—
+(a)
+Articles 22 and 23 of the Constitution of the United Republic of Tanzania;
+(b)
+any applicable Convention or recommendation of the International Labour Organisation, whether
+or not the United Republic of Tanzania is a signatory to the Convention;
+(c)
+all representations and other information submitted to it;
+(d)
+all relevant factors including—
+(i)
+the ability of employers to carry on their businesses successfully;
+(ii)
+the operation of small, medium and micro-enterprises;
+(iii)
+the operation of new enterprises;
+(iv)
+the cost of living;
+(v)
+the alleviation of poverty;
+(vi)
+the minimum subsistence level;
+(vii)
+the remuneration and terms and conditions of employment of employees employed in the
+East African Community in the sector;
+(viii)
+any collective agreements providing for remuneration and terms and conditions of
+employment in the sector;
+(ix)
+the likely impact of any proposed condition of employment on current employment or the
+creation of employment;
+(x)
+any other relevant matter.
+38.
+Report of wage board
+(1)
+On completion of an investigation and after considering all representations made to it, a wage
+board shall prepare and submit a report to the Minister, which shall consist of—
+(a)
+the board’s ﬁndings;
+(b)
+its recommendations on—
+(i)
+minimum wage for the sector and area;
+(ii)
+any term and condition of employment particular to the sector or area, including any
+variation of a basic employment condition referred to in section 9 of the Employment
+and Labour Relations Act.
+[Cap. 366]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+16
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(2)
+If as a result of any facilitation on the part of a wage board, the registered trade unions, employer
+organizations and employers in the sector conclude a collective agreement on the matters referred
+to in subsection (1)(b), the Board-
+(a)
+shall recommend the extension of that agreement to all employers and employees in the
+sector and area if the parties to the agreement are sufﬁciently representative of employers
+and employees in the sector and area; or
+(b)
+may recommend the extension of the agreement or provisions of the agreement to all
+employers and employees in the sector and area if the parties to the agreement are not
+sufﬁciently representative of employers and employees in the sector and area.
+(3)
+If a member of a wage board does not agree with a board’s report or any part thereof, he shall
+submit a minority report which shall be accompanied with the board’s report.
+39.
+Making of wage order
+(1)
+After considering the report and recommendations of the wage board and the Council, the Minister
+shall make a wage order determining the minimum wage and other conditions of employment for
+employees in any sector and area of economy.
+(2)
+For the purpose of this section, "Council" includes Public Service Joint Staff Council established
+under the Public Service (Negotiating Machinery) Act.
+[Cap. 105]
+(3)
+A wage order may, in respect of a sector and area—
+(a)
+set minimum rates of remuneration;
+(b)
+provide for the adjustment of minimum rates of remuneration;
+(c)
+set minimum terms and conditions of employment including any variation of basic
+conditions of employment referred to in section 13 of the Employment and Labour Relations
+Act;
+[Cap. 366]
+(d)
+regulate task based work, piece work, home work and contract work;
+(e)
+set minimum standards for housing and sanitation for employees who reside on the premises
+of the employer;
+(f)
+specify minimum conditions for trainees;
+(g)
+regulate workplace training and education; or
+(h)
+regulate any other matter concerning remuneration or other terms and conditions of
+employment.
+(4)
+Any provision of a wage order may apply to all or some of the employers and employees in the
+sector and area concerned.
+(5)
+If the Minister does not accept a recommendation of a wage board, the Minister may refer the
+recommendations back to the board for its reconsideration indicating the matters on which the
+Minister disagrees with the board.
+(6)
+Where the Minister fails to make a wage order within thirty days after receipt of the wages board
+and council’s report, the aggrieved party may, within thirty days, ﬁle an application before the
+Labour Court which shall compel the Minister to make the order within sixty days from the date of
+ﬁling the application.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+17
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(7)
+Every employer shall keep workers informed of the minimum wage rates in force by posting notices
+at the workplace or by any other more effective means.
+[Act No. 24 of 2015 s. 15]
+40.
+Period of operation of wage order
+(1)
+The provisions of a wage order shall remain binding until they are—
+(a)
+suspended or cancelled by the Minister in accordance with subsection (2);
+(b)
+amended or superseded by a new wage order; or
+(c)
+superseded by a collective agreement.
+(2)
+The Minister, after consulting the wage board and the parties to a wage order, may suspend or
+cancel all or part of the order by publishing a notice in the Gazette.
+41.
+Legal effect of wage order
+(1)
+A wage order shall be binding on all employers and employees described in the notice.
+(2)
+If a matter regulated in Part III of the Employment and Labour Relations Act is also regulated by a
+wage order, the provisions in the order shall prevail.
+[Cap. 366]
+(3)
+Any worker who has been paid wages below the prescribed minimum wage may apply to the District
+Court or Resident Magistrates’ Court for the recovery of the amount by which the worker was
+underpaid.
+42.
+Administration of wage board
+(1)
+The Labour Commissioner shall provide staff members of the Ministry available to assist wage
+board in the performance of its functions.
+(2)
+The wage board may form sub-committees to assist in the performance of its functions.
+(3)
+A wage board may contract persons to assist it in the performance of its functions-
+(a)
+after consultation with the Labour Commissioner; and
+(b)
+with the approval of the Permanent Secretary as to the contractual conditions of
+employment.
+[Act No. 24 of 2015 s. 16]
+Part VI – Labour administration and inspection
+43.
+Appointment of Labour Commissioner and other ofﬁcers
+(1)
+The President, shall appoint a Labour Commissioner and a Deputy Labour Commissioner, who shall
+be responsible for the administration of the labour laws.
+(2)
+The Minister shall appoint a Registrar of Organisations and a Deputy Registrar who shall be
+responsible for the regulation of trade unions, employer organisations and federations under Part
+IV of the Employment and Labour Relations Act.
+(3)
+The Minister shall, subject to organization structure approved by relevant authorities, appoint
+Assistant Labour Commissioners to assist Labour Commissioners in the performance of his
+functions.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+18
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(4)
+There shall be as many labour ofﬁcers as are necessary to administer and enforce the labour laws.
+[Act No. 24 of 2015 s. 17; Cap. 366]
+44.
+Delegation
+(1)
+The Labour Commissioner may, in writing, delegate to the Deputy Labour Commissioner, Assistant
+Labour Commissioners or any labour ofﬁcer, any of the Commissioner’s powers, functions and
+duties.
+(2)
+The Registrar of Organisations may, in writing, delegate to the Deputy Registrar any of the
+Registrar’s powers, functions or duties.
+(3)
+The Labour Commissioner or Registrar of Organisations, as the case may be, may—
+(a)
+attach conditions to a delegation and may amend or revoke a delegation at any time;
+(b)
+vary or set aside any decision made by a person acting in terms of a delegation made in terms
+of subsection (1) or (2).
+[Cap. 4 s. 8]
+45.
+Powers of labour ofﬁcers
+(1)
+For the purposes of the administration of labour laws, a labour ofﬁcer may—
+(a)
+at any reasonable time, enter any premises with a prescribed certiﬁcate of authorisation and
+—
+(i)
+require that the premises or any part of it shall not be disturbed during an inspection
+as long as it is reasonably necessary to search the premises;
+(ii)
+search for and examine any information book, document or object;
+(iii)
+seize or make a copy of any information, book, document or object;
+(iv)
+take a sample of any object found;
+(v)
+take measurements, readings, recordings or photographs; and
+(vi)
+question any person on the premises;
+(b)
+order, in the prescribed form, any person to appear before him at a speciﬁed date, time and
+place and to question that person;
+(c)
+require any person who has control over any information, book, document or object to
+furnish it and explain any entry in the information, book or document or on the object;
+(d)
+examine, make a copy or seize any book, document or object produced in terms of paragraph
+(c);
+(e)
+take a sample of any object produced in terms of paragraph (c);
+(f)
+give directions on where notices required in terms of this Act are to be posted;
+(g)
+request a member of the Police Force to assist in the exercise of the powers referred to in this
+subsection;
+(h)
+request any person to assist as an interpreter or otherwise in the exercise of the powers
+referred to in this subsection;
+(i)
+institute proceedings in the Resident Magistrate’s Court or District Court in respect of any
+contravention of any labour law and may appear and prosecute in the name of the Labour
+Commissioner;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+19
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(j)
+educate, advise and oversee the implementation of labour laws;
+(k)
+conduct and scrutinize any election or ballot of registered trade union or employer’s
+association if required to do so by the Labour Court or at the request of the union or
+association concerned; and
+(l)
+upon request, provide employees, employers, registered trade organizations and federations
+advice and training in skills for avoidance prevention and settlement of disputes.
+(2)
+Any information, book, document, sample or object referred to in this section shall be relevant to
+the enforcement and administration of the labour laws.
+(3)
+A labour ofﬁcer shall issue a receipt for any book, document or object seized in terms of this
+section.
+(4)
+If asked, a labour ofﬁcer shall produce the certiﬁcate referred to in subsection (1)(a).
+(5)
+Any police ofﬁcer requested to assist in terms of subsection (1), or any person requested to assist in
+terms of subsection (1), may accompany the labour ofﬁcer as if that member or person were a labour
+ofﬁcer.
+(6)
+Any individual in charge of any premises on which individuals are employed shall provide facilities
+as may be reasonably required in order for a labour ofﬁcer to exercise the powers referred to in
+subsection (1).
+[Act No. 24 of 2015 s. 18]
+45A.
+Power to compound offences
+(1)
+The labour ofﬁcer may, if satisﬁed that any person has not complied with any provision of the
+labour laws or regulations made under this Act, by order, compound such offences by requiring such
+person to make payment of a sum of money except that—
+(a)
+such sum of money shall not be less than one hundred thousand shillings; and
+(b)
+the labour ofﬁcer shall give a receipt to the person from whom he or she receives such sum of
+money.
+(2)
+Where an offence in compounded in accordance with the provisions of subsection(1) and
+proceedings are brought against the offender for the same offence, it shall be a good defence for the
+offender to prove to the satisfaction of the court that the offence with which the offender is charged
+has been compounded under subsection (1).
+(3)
+Any person who is aggrieved by any order made under subsection (1) may, within thirty days from
+the date of that order, appeal to the Labour Commissioner.
+(4)
+Where the employer fails to comply with the order given under this section within the prescribed
+time, the labour ofﬁcer shall, in addition to the sum of money ordered, require the employer to pay
+an interest at the rate prescribed in the regulations.
+(5)
+Subject to the provisions of this section, the labour ofﬁcer may seek for an execution order against
+the employer who fails to comply with the order issued under this section.
+(6)
+Notwithstanding the provisions of this section, where the labour ofﬁcer during inspection ﬁnds that
+the employer has defaulted to remit contributions or has underdeclared contributions to any social
+security fund, the labour ofﬁcer shall immediately report such matter to the relevant social security
+fund.
+[Act No. 4 of 2016 s. 33]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+20
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+46.
+Compliance order
+(1)
+A labour ofﬁcer who has reasonable grounds to believe that an employer has not complied with a
+provision of the labour laws may issue a compliance order in the prescribed form.
+(2)
+The labour ofﬁcer shall serve the compliance order on—
+(a)
+the employer;
+(b)
+any registered trade union with members among the employees affected by the order;
+(c)
+each employee affected by it.
+(3)
+The failure to serve the stipulated order on the persons stipulated in subsection (2)(b) shall not
+invalidate the order.
+(4)
+The employer shall display a copy of the order prominently at a place accessible to the affected
+employees at each workplace named in the order.
+(5)
+An employer shall comply with a compliance order issued in terms of subsection (1) within the
+period stated in the order.
+(6)
+The Labour Commissioner may apply to the Labour Court to enforce the compliance order if the
+employer has not complied with the order and has not objected to the order in terms of section
+47(1).
+47.
+Objections to compliance order
+(1)
+An employer may object in writing to a compliance order issued in terms of section 46 within 30
+days of receipt of that order.
+(2)
+The employer shall—
+(a)
+serve the objection on the Labour Commissioner;
+(b)
+serve a copy of the objection on any registered trade union with members among the
+employees; and
+(c)
+display a copy of the objection in a prominent place accessible to the employees affected by
+the order.
+(3)
+The Labour Commissioner, on good cause, may condone a late objection made in terms of
+subsection (1).
+(4)
+After considering any representations by the employer, the employees or a registered trade union,
+the Labour Commissioner—
+(a)
+may conﬁrm, modify or cancel an order;
+(b)
+shall specify the period within which the employer shall comply with any conﬁrmed or
+modiﬁed order.
+(5)
+The Labour Commissioner shall serve a copy of the order made under subsection (4) on—
+(a)
+the employer;
+(b)
+any registered trade union with members among the employees affected by the order; and
+(c)
+the employees affected by the order.
+(6)
+The failure to serve a copy of the order on the persons stipulated in subsection (5)(b) and (c) shall
+not invalidate the order.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+21
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(7)
+Where the Labour Commissioner conﬁrms or modiﬁes an order made under subsection (4), the
+employer shall comply with that order within the period speciﬁed in that order.
+(8)
+The Labour Commissioner may apply to the Labour Court to enforce the compliance order if the
+employer has not complied with the order and has not lodged an appeal in terms of section 48.
+[Cap. 4 s. 8]
+48.
+Appeals from order of Labour Commissioner
+(1)
+An employer may appeal to the Labour Court against an order of the Labour Commissioner within
+30 days of receipt of the order.
+(2)
+Upon an application by the employer, the Labour Court may, on such terms and conditions as it may
+impose, suspend the order of the Labour Commissioner pending the ﬁnal order of the Labour Court
+or any other appeal against the decision of the Labour Court.
+(3)
+The Labour Court, on good cause, may condone any appeal made after the 30 days have expired.
+(4)
+The Labour Court may conﬁrm, modify or cancel an order, and the order in respect of which is
+conﬁrmed, modiﬁed or cancelled shall specify the period within which the employer shall comply
+with the conﬁrmed or modiﬁed order.
+49.
+Offences in relation to labour ofﬁcers
+(1)
+Subject to subsection (2), any person who commits any of the following acts shall be guilty of an
+offence—
+(a)
+hindering or obstructing a labour ofﬁcer in the performance of the ofﬁcer’s functions or the
+exercise of the ofﬁcer’s powers;
+(b)
+refusing or failing to answer, without good reason, any question put by a labour ofﬁcer in
+terms of section 45 (1)(a)(vi) or (1)(c);
+(c)
+refusing or failing to appear in terms of section 45 (1)(b);
+(d)
+refusing or failing to furnish any information, book, document or object after being required
+to do so in terms of section 45 (1)(c);
+(e)
+wilfully furnishing false and misleading information to a labour ofﬁcer;
+(f)
+refusing or failing to comply with any lawful request of, or lawful order by, a labour ofﬁcer or
+any other person performing a function in terms of this Act or any other labour law;
+(g)
+falsely claiming to be a labour ofﬁcer.
+(2)
+It shall not be an offence to refuse to answer a question or produce any information, book,
+document or object if there is a lawful ground for the refusal.
+Part VII – Labour Court
+50.
+Establishment and constitution of Labour Court
+(1)
+There shall be established a Laboour Division of the High Court.
+(2)
+The Labour Division of the High Court shall consist of—
+(a)
+such number of Judges as the Chief Justice may consider necessary, one of whom shall be
+designated by Chief Justice as Judge In-Charge who shall head the Labour Court and shall
+designate any Judge to be in charge of any court zonal centre;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+22
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(b)
+such members of Deputy Registrars as the Chief Justice may consider necessary; and
+[paragraph (b) inserted by section 67(a)(i) of Act 3 of 2020]
+(c)
+two panels of assessors appointed in terms of section 53.
+[paragraph (c), previously paragraph (b) renamed by section 67(a)(ii) of Act 3 of 2020]
+(3)
+The Labour Division of the High Court shall be constituted by a Judge sitting with at least two
+assessors nominated by the presiding Judge from each of the panels appointed in terms of
+subsection (2)(c) of this section, provided that, it shall not be necessary for the Judge to sit with
+assessors—
+(a)
+in application proceedings;
+(b)
+if the parties to the dispute agree; or
+(c)
+if it is necessary for the expeditious determination of proceedings.
+[subsection (3) amended by section 67(b) of Act 3 of 2020]
+(4)
+The decision of the Labour Court shall be made by the Judge after taking into account the opinions
+of the assessors, if any, and if the Judge does not agree with such opinions, the Judge shall give
+reasons.
+(5)
+No proceedings of the Labour Division of the High Court shall be invalid for the reasons only that—
+(a)
+the appointment of an assessor was defective;
+(b)
+after the commencement of the proceedings, the Court proceeds without an assessor because
+—
+(i)
+an assessor is unable to sit; or
+(ii)
+the Judge of the Labour Court removes the assessor from the proceedings in the
+interest of the administration of justice.
+(6)
+No fees, cost or interest shall be payable in respect of any proceedings before the Court under the
+provisions of this Act.
+(7)
+Notwithstanding subsection (6)—
+(a)
+where any proceedings appear to the Court to be frivolous or vexatious, the Court may, in
+its discretion, order the party initiating such proceedings to defray the general costs and
+interest and, in default of payment, the said party shall be liable to imprisonment for such a
+period not exceeding one month as may be ordered by the court; and
+(b)
+the general cost or interest may be imposed upon the occasion of the trial and without any
+action or proceeding for the recovery.
+[Acts Nos. 8 of 2006 Sch.; 17 of 2010 s. 19]
+51.
+Jurisdiction of Labour Court
+Subject to the Constitution and the labour laws and over employment matter falling under common law,
+tortious liability, vicarious liability or breach of contract within the pecuniary jurisdiction of the High
+Court, the Labour Court has exclusive civil jurisdiction over any matter reserved for its decision by the
+labour laws.
+[Act No. 8 of 2006 Sch.]
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+23
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+52.
+Powers of Labour Court
+(1)
+In the performance of its functions, the Labour Court shall have all the powers of the High Court,
+save that in making a judgment, ruling, decision, order or decree in so far as it is relevant, the Court
+may take into account or consider the need-.
+(a)
+to maintain a high level of domestic capital accumulation with a view to increasing the rate
+of economic growth and to provide greater employment opportunities;
+(b)
+to maintain and expand the level of employment;
+(c)
+to develop payment-by-result schemes, or other wage incentive structures, which will induce
+an employee to make greater effort and relate increases in labour productivity;
+(d)
+to prevent gains in the wages of the employees from being affected adversely by unnecessary
+and unjustiﬁed price increases;
+(e)
+to preserve and promote the competitive position of local products in the domestic market as
+well as in the global market;
+(f)
+to establish and maintain reasonable differentials in rewards between different categorise of
+skills and levels of responsibility;
+(g)
+for the United Republic, to maintain a favourable balance of trade and balance of payment;
+(h)
+to ensure the continued ability of Government to ﬁnance development programs and
+recurrent expenditure in the public sector;
+(i)
+to maintain a fair relation between the incomes of different sectors of the community; or
+(j)
+for any scientiﬁc or social matter of great importance which the court may deem necessary
+and just to take into account or consider.
+(2)
+Subject to the provisions of subsection (1), on application of any of the parties and after hearing
+such parties as desired to be head or on its own motion without such notice, the Labour Court may
+at any stage transfer any matter submitted and pending before it for trial or disposal:
+Provided that, the matter is not resolved for the exclusive jurisdiction of the Labour Court by labour
+laws to another Court of competent jurisdiction
+(3)
+Where any matter has been transferred under subsection (2), the competent Court shall proceed to
+retry it or proceed from the state at which it was transferred.
+[Act No. 8 of 2006 Sch.]
+53.
+Assessors
+(1)
+The panels of assessors referred to in section 50(2)(b) shall be constituted as follows—
+(a)
+an employer panel drawn from a list of names nominated by the members of the Council
+representing the interests of employers; and
+(b)
+an employee panel drawn from a list of names nominated by the members of the Council
+representing the interests of employees.
+(2)
+The Judge Chairman may suspend a person from a panel referred to in subsection (1)—
+(a)
+if that person has resigned in writing and delivered the resignation to the Registrar of the
+Labour Court;
+(b)
+for misconduct inconsistent with the ethics of an assessor;
+(c)
+for inability to perform the functions of an assessor due to illness or any other reason;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+24
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(d)
+if that person fails to attend a hearing without permission of the Judge;
+(e)
+if that person is declared bankrupt; or
+(f)
+if that person is convicted of a criminal offence and sentenced to imprisonment.
+(3)
+Where the Judge Chairman or presiding Judge suspends any assessor or person from a panel of
+assessors constituting the Court, the Judge Chairman shall recommend to the appointing authority
+for his removal from the roll of assessors.
+[Acts Nos. 8 of 2006 Sch.; 17 of 2010 s. 20]
+54.
+Deputy Registrar
+There shall be Deputy Registrars who shall exercise powers and perform such duties as are conferred under
+—
+(a)
+section 28(8) of the Judiciary Administration Act;
+[Cap. 237]
+(b)
+Order XLIII of the Civil Procedure Code; and
+[Cap. 33]
+(c)
+rules made by the Chief Justice under section 55.
+[setion 54 substituted by section 68 of Act 3 of 2020]
+55.
+Rules of Labour Court
+(1)
+The Chief Justice, after consultation with the Minister, shall make rules to govern the practice and
+procedure of the Labour Court.
+(2)
+The rules shall, by notice, be published in the Gazette.
+56.
+Representation in Labour Court
+In any proceedings before the Labour Court, a party to the proceedings may appear in person or be
+represented by—
+(a)
+an ofﬁcial of a registered trade union or employers’ organisation;
+(b)
+a personal representative of the party’s own choice
+(c)
+an advocate.
+57.
+Appeals from decisions of Labour Court
+Any party to the proceedings in the Labour Court may appeal against the decision of that Court to the
+Court of Appeal of Tanzania on a point of law only.
+58.
+References by Labour Commissioner to Labour Court and Court of Appeal of Tanzania
+(1)
+The Labour Commissioner may—
+(a)
+refer any point of law, other than the point of law referred to in paragraph (b), to the Labour
+Court—
+(b)
+refer a point of law to the Court of Appeal if—
+(i)
+there are conﬂicting decisions of the Labour Court in respect of the same point of law;
+and
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+25
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(ii)
+the parties to the proceedings in those decisions have not appealed.
+(2)
+The Labour Commissioner shall serve any reference under subsection (1) on the Council.
+(3)
+Any registered organisation or registered federation with an interest in the subject matter of any
+reference under paragraph (a) or paragraph (b) may apply to the Court to which the reference is
+made to be joined as parties to the proceedings.
+Part VIII – General
+59.
+Conﬁdentiality
+(1)
+Subject to provisions of subsection (2), it shall be an offence for any person to disclose any
+information relating to the ﬁnancial or business affairs of another person if that information was
+acquired in the performance of any function or the exercise of any power under this Act.
+(2)
+Subsection (1) shall not apply if the information is disclosed in compliance with this Act—
+(a)
+to enable a person to perform a function or exercise a power under this Act;
+(b)
+in accordance with any written law;
+(c)
+for the purpose of the proper administration of this Act
+(d)
+for the purposes of the administration of justice;
+60.
+Burden of proof
+(1)
+In any proceedings concerning a contravention of any labour law, it shall be for the employer—
+(a)
+to prove that a record maintained by or for that employer is valid and accurate;
+(b)
+who has failed to keep a record required by any labour law, to prove compliance with any
+provision of those laws.
+(2)
+In any civil proceedings concerning a contravention of a labour law—
+(a)
+the person who alleges that a right or protection conferred by any labour law has been
+contravened shall prove the facts of the conduct said to constitute the contravention unless
+the provisions of subsection (1)(b) apply; and
+(b)
+the party who is alleged to have engaged in the conduct in question shall then prove that the
+conduct does not constitute a contravention.
+61.
+Presumption as to who is employee
+For the purposes of a labour law, a person who works for, or renders services to, any other person is
+presumed, until the contrary is proved, to be an employee, regardless of the form of the contract, if any
+one or more of the following factors is present—
+(a)
+the manner in which the person works is subject to the control or direction of another person;
+(b)
+the person’s hours of work are subject to the control or direction of another person;
+(c)
+in the case of a person who works for an organisation, the person is a part of that organization;
+(d)
+the person has worked for that other person for an average of at least forty ﬁve hours per month
+over the last three months;
+(e)
+the person is economically dependent on the other person for whom that person works or renders
+services;
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+26
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+(f)
+the person is provided with tools of trade or work equipment by the other person; or
+(g)
+the person only works for or renders services to one person.
+62.
+Guidelines
+(1)
+The Minister, after consultation with the Council, may—
+(a)
+issue guidelines for the proper administration of this Act;
+(b)
+change or replace a guideline.
+(2)
+Any guideline or any change to, or replacement of, a code or guideline shall be published in the
+Gazette.
+(3)
+Any person interpreting or applying this Act shall take into account any guideline published under
+this section.
+(4)
+If a person departs from the guideline, that person shall justify the departure.
+63.
+Offences
+(1)
+It shall be an offence to contravene sections 36, 49, 59 or any other section of or rules made under
+this Act.
+(2)
+It is an offence to—
+(a)
+attempt to inﬂuence improperly a person who is performing a function in terms of this law or
+any other labour law;
+(b)
+obtain or attempt to obtain any document by means of fraud, false pretences, or by
+presenting or submitting a false or forged document;
+(c)
+pretend to be any person appointed in terms of this Act or any other labour law;
+(d)
+furnish false information knowing that the information is false; or
+(e)
+hinder, obstruct or disobey any lawful order issued by a person performing a function in
+terms of this Act or any other labour law.
+[Acts Nos. 8 of 2006 Sch.; 17 of 2010 s. 20]
+64.
+Penalties
+(1)
+A District Court which includes a Resident Magistrate’s Court shall have jurisdiction to impose a
+penalty for an offence under this Act.
+(2)
+Any person convicted of any of the offences referred to in section 63 (1) shall be liable to—
+(a)
+a ﬁne not exceeding ﬁve million shillings;
+(b)
+imprisonment for a period of 3 months; or
+(c)
+both a ﬁne and imprisonment.
+(3)
+Any person convicted of any of the offences referred to in subsection (2) of section 63 shall be liable
+to—
+(a)
+a ﬁne not exceeding ten million shillings;
+(b)
+imprisonment for a period of 6 months; or
+(c)
+both a ﬁne and imprisonment.
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+27
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+65.
+Regulations
+(1)
+The Minister, after consultation with the Council, may make regulations and prescribe forms for the
+purpose of carrying out or giving effect to the principles and provisions of this Act.
+(2)
+In particular and without prejudice to the generality of the powers conferred by subsection (1)
+of this section, the Minister may make regulations for or in respect of all or any of the following
+matters—
+(a)
+all matters stated or required in this Act to be prescribed;
+(b)
+conduct of investigations by the Council;
+(c)
+procedure for appointing members of the Council to represent the interests of employers and
+employees;
+(d)
+regulating the establishment and conduct of committees of the Council
+(e)
+appointment and discharge of wage boards;
+(f)
+regulating investigations, public hearings and facilitation of negotiations by wage boards;
+(g)
+procedure for the suspension, cancellation, amendment or suspension of a wage order;
+(h)
+regulating the exercise of labour ofﬁcers’ powers of investigation and prosecution;
+(i)
+regulating the issuing of compliance orders and objections to those orders;
+(j)
+regulating the removal of members, Commissioners, mediators and arbitrators from ofﬁce;
+or
+(k)
+regulating annual reports of the Council and the Commission.
+66.
+Savings and transitional provisions
+(1)
+For the purpose of this section, "repealed laws" means the laws repealed under section 103 of the
+Employment and Labour Relations Act.
+(2)
+The Labour Commissioner, Registrar of Trade Union, Deputy Registrar of a Trade Union and labour
+ofﬁcers appointed under the repealed laws are deemed to be appointed under this Act as the Labour
+Registrar of Organizations, Deputy Registrar of Organisations and labour ofﬁcers respectively.
+[Cap. 366]
+Schedule
+Oaths of ofﬁce (Section 21)
+Oath for Commissioners
+I, ____________________, having been appointed a Commissioner of the Commission for Mediation and Arbitration,
+do swear/afﬁrm that I will discharge my functions without bias and will not directly or indirectly reveal any
+information that comes into my possession without the authorisation of the Commission or the Labour Court.
+SO HELP ME GOD
+Sworn/Afﬁrmed before me on this ______________ day of _______ 20 _______
+_________________
+President
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+28
+Labour Institutions Act, 2004 (Chapter 300) 
+ Tanzania
+Oath for Director, Mediator or Arbitrator
+I, _______________________, having been appointed a Director /Mediator /Arbitrator of the Commission for Mediation
+and Arbitration, do swear/afﬁrm that I will discharge my functions without bias and will not directly or indirectly
+reveal any information that comes into my possession without the authorisation of the Commission or the
+Labour Court.
+SO HELP ME GOD
+Sworn/Afﬁrmed before me on this ____________ day of __________ 20 _______
+__________________________
+Judge of the High Court
+By TanzLII.org and Laws.Africa. Share widely and freely. 
+29
