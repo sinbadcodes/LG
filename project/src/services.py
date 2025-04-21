@@ -36,13 +36,13 @@ openai_api_key = os.getenv("OPENAI_API_KEY")
 llm = ChatOpenAI(
     api_key=openai_api_key,
     model="gpt-4-turbo-preview",
-    temperature=0.3,
+    temperature=0.5,
 )
 
 streaming_llm = ChatOpenAI(
     api_key=openai_api_key,
     model="gpt-4-turbo-preview",
-    temperature=0.3,
+    temperature=0.5,
     streaming=True
 )
 
@@ -51,6 +51,7 @@ embedding = OpenAIEmbeddings(
     model="text-embedding-3-large",
     dimensions=1536
 )
+
 
 # Chat history storage
 chat_stores = {}
@@ -112,13 +113,13 @@ async def process_pdf(file_path: str, document_id: str) -> ProcessingStatus:
         ))
 
         # Prepare texts and metadata
-        texts = [doc.page_content for doc in agricultural_docs]
+        texts = [doc.page_content for doc in law_docs]
         metadatas = [{
             "document_id": document_id,
             "chunk_id": i,
             "source": os.path.basename(file_path),
             "date_processed": datetime.now().isoformat()
-        } for i in range(len(agricultural_docs))]
+        } for i in range(len(law_docs))]
         
         # Add to vector store
         db = Chroma(
@@ -137,7 +138,7 @@ async def process_pdf(file_path: str, document_id: str) -> ProcessingStatus:
             status=DocumentStatus.COMPLETED,
             message="Document processed successfully",
             document_id=document_id,
-            chunks_processed=len(agricultural_docs)
+            chunks_processed=len(law_docs)
         )
         update_processing_status(document_id, status)
         return status
