@@ -45,7 +45,7 @@ def read_root():
 
 @router.post("/chat",
     tags=["Chat"],
-    summary="Chat with SHAMBA BOT",
+    summary="Chat Lawguard",
     response_model=ChatResponse)
 async def chat(request: ChatRequest):
     """Non-streaming chat with SHAMBA BOT."""
