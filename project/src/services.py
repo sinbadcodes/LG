@@ -93,10 +93,37 @@ async def process_pdf(file_path: str, document_id: str) -> ProcessingStatus:
             
         # Filter for agricultural content
         law_terms = [
-            # English terms
-            'agriculture', 'farming', 'crop', 'livestock', 'soil', 'harvest',
-            'fertilizer', 'irrigation', 'pesticide', 'seeds', 'planting',
-        ]
+        # English terms
+        'law', 'justice', 'court', 'judge', 'jury', 'plaintiff', 'defendant', 'trial', 
+        'appeal', 'verdict', 'sentence', 'crime', 'offense', 'punishment', 'bail', 
+        'warrant', 'contract', 'evidence', 'testimony', 'prosecution', 'defense', 
+        'attorney', 'lawyer', 'advocate', 'rights', 'freedom', 'obligation', 'duty', 
+        'constitution', 'legislation', 'regulation', 'statute', 'act', 'ordinance', 
+        'amendment', 'clause', 'article', 'petition', 'motion', 'injunction', 
+        'litigation', 'arbitration', 'mediation', 'settlement', 'compensation',
+        'damages', 'tort', 'negligence', 'liability', 'property', 'ownership', 
+        'theft', 'robbery', 'assault', 'murder', 'fraud', 'corruption', 'bribery',
+        'witness', 'oath', 'affidavit', 'summons', 'subpoena', 'custody', 'appeal',
+        'tribunal', 'jurisdiction', 'penalty', 'probation', 'parole', 'detention',
+        'incarceration', 'human rights', 'civil rights', 'criminal law', 'civil law',
+        'family law', 'commercial law', 'international law', 'constitutional law',
+
+        # Swahili terms
+        'sheria', 'haki', 'mahakama', 'jaji', 'baraza', 'mlalamikaji', 'mtuhumiwa',
+        'kesi', 'rufaa', 'uamuzi', 'hukumu', 'uhalifu', 'kosa', 'adhabu', 'dhamana',
+        'hati ya kukamatwa', 'mkataba', 'ushahidi', 'ushuhuda', 'mashtaka', 
+        'utetezi', 'wakili', 'mwanasheria', 'mtetezi', 'haki', 'uhuru', 'wajibu', 
+        'katiba', 'sheria ndogo', 'kanuni', 'ibara', 'marekebisho', 'kipengele', 
+        'maombi', 'ombi', 'amri', 'mgogoro', 'upatanisho', 'usaluhishi', 
+        'fidia', 'madai', 'uzembe', 'uwajibikaji', 'mali', 'umiliki', 
+        'wizi', 'unyang’anyi', 'shambulio', 'mauaji', 'utapeli', 'ufisadi', 
+        'rushwa', 'shahidi', 'kiapo', 'taarifa ya kiapo', 'wito', 'amri ya mahakama', 
+        'kuzuiliwa', 'utaratibu', 'mahakama ya rufaa', 'eneo la mamlaka', 'adhabu', 
+        'uhuru wa masharti', 'uhuru wa muda', 'kifungo', 'haki za binadamu', 
+        'haki za kiraia', 'sheria ya jinai', 'sheria ya kiraia', 'sheria ya familia',
+        'sheria ya biashara', 'sheria ya kimataifa', 'sheria ya kikatiba'
+    ]
+
         
         law_docs = [
             doc for doc in documents 
